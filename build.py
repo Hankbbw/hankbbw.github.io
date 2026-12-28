@@ -12,7 +12,7 @@ GITHUB_USER = 'Hankbbw'
 BASE = f'https://{GITHUB_USER.lower()}.github.io'
 NAME = 'Hank 的投资笔记'
 ABOUT = (
-    '我是 Hank，一位业余投资人，也是一名金融和商业领域的学习者。',
+    '我是 Hank，一位金融、商业领域的学生和业余投资人。',
     '这里记录自己对投资、金融、商业的思考，仅个人观点记录，不构成投资建议。',
     '投资有风险，入市需谨慎。',
 )
