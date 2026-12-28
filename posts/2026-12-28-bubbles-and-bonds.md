@@ -6,11 +6,11 @@
 
 > **课程来源与致谢**
 >
-> [奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · [涨知识](https://space.bilibili.com/473168952/lists/7048126?type=season) · 2026.12.26 · [《假如你穿越成为1720年的牛顿》](https://www.bilibili.com/video/BV1ebSLzGEQd/)
+> [奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · [涨知识](https://space.bilibili.com/473168952/lists/7048126?type=season) · 2026.12.26 · [《假如你穿越成为1720年的牛顿》](/handouts/newton-1720/)
 >
 > [《国债的历史》](https://www.toutiao.com/video/6981475697923621389/)
 >
-> [《专业投机原理》· 纪念约翰罗：一课读懂经济、金融和财政](https://www.bilibili.com/video/BV1CD4y1o7PC/)
+> [《专业投机原理》· 纪念约翰罗：一课读懂经济、金融和财政](/handouts/john-law/)
 >
 > 感谢奇衡老师的无私分享。下文仅是我的个人思考记录。
 
@@ -36,7 +36,7 @@
 
 ## 密西西比公司靠什么给股东分红
 
-在法国摄政王奥尔良公爵菲利普的支持下，[约翰·劳](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=958)（John Law，亦译约翰·罗）于 1716 年创办银行，次年成立密西西比公司。到 1719 年，公司经合并成为印度公司，既经营海外贸易，又替王室征税。
+在法国摄政王奥尔良公爵菲利普的支持下，[约翰·劳](/handouts/john-law/#debt-exchange)（John Law，亦译约翰·罗）于 1716 年创办银行，次年成立密西西比公司。到 1719 年，公司经合并成为印度公司，既经营海外贸易，又替王室征税。
 
 <span id="王室欠公司的利息从公司应缴的包税款里扣"></span>劳提出，公司[按年息 3% 借给王室 16 亿里弗尔](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=22)，置换[平均利率约 4.5% 的旧债](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=25)。按利差估算，全部办成后王室每年可少付约 **2,400 万利弗尔**。
 
@@ -134,7 +134,7 @@
 
 ### 泡沫怎样改变了债主的选择
 
-[把三百年前的换债和今天的稳定币放在一起](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=1024)，最值得比较的，是债主得到了什么。
+[把三百年前的换债和今天的稳定币放在一起](/handouts/newton-1720/#section-9)，最值得比较的，是债主得到了什么。
 
 英法都给了公司贸易特权，法国还让公司替王室征税。股东肯为未来的利润出价，公司今天就能靠发行股票筹到钱。这就是收益的资本化。
 

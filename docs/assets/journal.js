@@ -16,6 +16,7 @@ if (slider) {
 const copy = document.querySelector('#copy')
 if (copy) {
   const url = document.querySelector('link[rel="canonical"]').href
+  const label = copy.textContent
   copy.hidden = false
   let timer
   copy.addEventListener('click', async () => {
@@ -23,9 +24,9 @@ if (copy) {
       await navigator.clipboard.writeText(url)
       copy.textContent = '链接已复制'
       clearTimeout(timer)
-      timer = setTimeout(() => { copy.textContent = '复制文章链接' }, 2200)
+      timer = setTimeout(() => { copy.textContent = label }, 2200)
     } catch {
-      window.prompt('复制文章链接', url)
+      window.prompt(label, url)
     }
   })
 }

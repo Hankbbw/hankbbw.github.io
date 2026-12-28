@@ -22,15 +22,7 @@ RIGHT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-
 RSS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.3" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>'
 
 
-def read_post(path):
-    # File names give posts permanent URLs even when the headline changes.
-    day = date.fromisoformat(path.stem[:10])
-    slug = path.stem[11:]
-    assert re.fullmatch('[a-z0-9-]+', slug)
-    title, intro, text = path.read_text().strip().split('\n\n', 2)
-    assert title.startswith('# ')
-    category = re.match(r'<!-- 分类：(.*?) -->', text)
-    tags = category[1] if category else ''
+def render_text(text):
     html = run(['pandoc', '-f', 'gfm', '-t', 'html5', '--wrap=none'],
                input=text, capture_output=True, text=True, check=True).stdout
     headings = []
@@ -40,12 +32,35 @@ def read_post(path):
         headings.append((ident, match[1]))
         return f'<h2 id="{ident}">{match[1]}</h2>'
 
-    html = re.sub(r'<h2[^>]*>(.*?)</h2>', number, html)
+    return re.sub(r'<h2[^>]*>(.*?)</h2>', number, html), headings
+
+
+def read_post(path):
+    # File names give posts permanent URLs even when the headline changes.
+    day = date.fromisoformat(path.stem[:10])
+    slug = path.stem[11:]
+    assert re.fullmatch('[a-z0-9-]+', slug)
+    title, intro, text = path.read_text().strip().split('\n\n', 2)
+    assert title.startswith('# ')
+    category = re.match(r'<!-- 分类：(.*?) -->', text)
+    tags = category[1] if category else ''
+    html, headings = render_text(text)
     minutes = max(1, round(len(re.sub(r'<[^>]*>|\s', '', html))/350))
     if '<!-- reserves -->' in html:
         html = html.replace('<!-- reserves -->', (ROOT/'reserves.html').read_text())
     return dict(day=day, slug=slug, title=title[2:], intro=intro, tags=tags, body=html,
                 minutes=minutes, headings=headings, url=f'/posts/{slug}/')
+
+
+def read_handout(path):
+    title, source, text = path.read_text().strip().split('\n\n', 2)
+    assert title.startswith('# ')
+    parts = title[2:].split('<wbr>')
+    title = ''.join(parts)
+    body, headings = render_text(text)
+    return dict(title=title, parts=parts, source=render_text(source)[0].strip(),
+                intro=f'奇衡DK-CAPITAL《{title}》图文讲义，按课程顺序整理口播与课件。',
+                body=body, headings=headings, url=f'/handouts/{path.stem}/')
 
 
 def page(route, title, description, content, active='', cover=''):
@@ -67,7 +82,7 @@ def page(route, title, description, content, active='', cover=''):
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="{NAME}">
 <meta property="og:title" content="{title}">
-<meta property="og:type" content="{'article' if route.startswith('/posts/') else 'website'}">
+<meta property="og:type" content="{'article' if route.startswith(('/posts/', '/handouts/')) else 'website'}">
 <meta property="og:description" content="{escape(description)}">
 <meta property="og:url" content="{BASE}{route}">
 {image}
@@ -133,27 +148,37 @@ def home(p):
 
 
 def article(p):
-    title = escape(p['title'])
     links = contents(p)
+    if 'source' in p:
+        title = ''.join(f'<span>{escape(part)}</span>' for part in p['parts'])
+        kind = '讲义'
+        header = f'<div class="source">{p["source"]}</div>'
+        credit = '主讲与课件 · 奇衡DK-CAPITAL'
+        back = '<a href="/posts/bubbles-and-bonds/">← 英法如何借泡沫重组国债</a>'
+    else:
+        title = escape(p['title'])
+        kind = '文章'
+        header = f'{meta(p)}\n      <p>{escape(p["intro"])}</p>'
+        credit = f'Hank · {p["day"]:%Y.%m.%d}'
+        back = '<a href="/archive/">← 文章归档</a>'
     page(p['url'],p['title'],p['intro'], f'''<div class="progress" aria-hidden="true"></div>
 <main class="wrap" id="main">
   <article>
     <header class="headline">
       <h1>{title}</h1>
-      {meta(p)}
-      <p>{escape(p['intro'])}</p>
+      {header}
     </header>
     <div class="reading">
-      <aside><nav aria-label="正文目录"><b>文章目录</b>{links}<a href="#top">回到顶部 ↑</a></nav></aside>
+      <aside><nav aria-label="正文目录"><b>{kind}目录</b>{links}<a href="#top">回到顶部 ↑</a></nav></aside>
       <div class="prose">
-        <details><summary>文章目录</summary>{links}</details>
+        <details><summary>{kind}目录</summary>{links}</details>
         {p['body']}
-        <div class="end"><img src="/assets/mark.svg" width="36" height="33" alt=""><span>Hank · {p["day"]:%Y.%m.%d}</span></div>
-        <div class="postnav"><a href="/archive/">← 文章归档</a><button type="button" id="copy" hidden aria-live="polite">复制文章链接</button></div>
+        <div class="end"><img src="/assets/mark.svg" width="36" height="33" alt=""><span>{credit}</span></div>
+        <div class="postnav">{back}<button type="button" id="copy" hidden aria-live="polite">复制{kind}链接</button></div>
       </div>
     </div>
   </article>
-</main>''', cover=cover_for(p))
+</main>''', cover=cover_for(p) if 'slug' in p else '')
 
 
 def archive():
@@ -178,15 +203,16 @@ def feed():
 <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
 {''.join(items)}
 </channel></rss>''')
-    paths = ['/', '/archive/'] + [p['url'] for p in posts]
+    paths = ['/', '/archive/'] + [p['url'] for p in posts + handouts]
     (OUT/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         ''.join(f'<url><loc>{BASE}{path}</loc></url>' for path in paths) + '</urlset>')
 
 
 posts = [read_post(f) for f in sorted((ROOT/'posts').glob('*.md'), reverse=True)]
+handouts = [read_handout(f) for f in sorted((ROOT/'handouts').glob('*.md'))]
 assert len({p['slug'] for p in posts}) == len(posts), 'Duplicate post slug'
 home(posts[0])
 archive()
-for post in posts:
+for post in posts + handouts:
     article(post)
 feed()
