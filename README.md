@@ -1,6 +1,6 @@
 # Hank 的投资笔记
 
-[博客首页](https://hanklei818.github.io/) · [归档](https://hanklei818.github.io/archive/) · [RSS](https://hanklei818.github.io/feed.xml)
+[博客首页](https://hankbbw.github.io/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
 
 文章原稿在 `posts/`，GitHub Pages 从 `main` 的 `/docs` 发布静态页面。
 

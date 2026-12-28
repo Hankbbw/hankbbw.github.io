@@ -8,10 +8,11 @@ import re
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'docs'
-BASE = 'https://hanklei818.github.io'
+GITHUB_USER = 'Hankbbw'
+BASE = f'https://{GITHUB_USER.lower()}.github.io'
 NAME = 'Hank 的投资笔记'
 BIO = '我是 Hank。这里记录我读金融史、看政策、做投资研究时，想不通又放不下的问题。'
-GH = 'https://github.com/HankLei818'
+GH = f'https://github.com/{GITHUB_USER}'
 RIGHT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>'
 RSS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.3" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>'
 
@@ -121,7 +122,7 @@ def home(p):
   <section class="outline"><h2>本篇目录</h2>{contents(p,p['url'])}</section>
   <section id="about"><h2>关于我</h2><p>{BIO}</p>
     <p>我喜欢把一个看似顺理成章的判断拆开，翻翻原文，算一笔账，再看看它还站不站得住。</p>
-    <a class="text-link" href="{GH}">@HankLei818 ↗</a>
+    <a class="text-link" href="{GH}">@{GITHUB_USER} ↗</a>
   </section>
 </div></main>''', '首页', cover)
 
