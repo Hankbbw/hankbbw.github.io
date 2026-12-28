@@ -14,111 +14,115 @@
 >
 > 感谢奇衡老师的无私分享。下文仅是我的个人思考记录。
 
-**英法两国都利用高股价降低了换债难度。** 同样数量的股票，作价越高，能换回的旧债就越多。法国得以按较低的利率重新借款，英国则取得了部分年金的提前赎回权。
+1720 年，英国有一批债主，每年从国库领 100 英镑。他们可以继续收年金，也可以拿年金换南海公司的股票。
 
-**美国《天才法案》有望增加短期美债需求。** 新增买盘影响新债利率，旧债仍按原合同还本付息。
+到 1723 年 4 月，把手里证券的市值和历次收款加起来，保留年金的人有 2,340 英镑，参加第二轮或第三轮换股的人有 [1,782 英镑](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=37)。
 
-## 战后英法约一半财政收入用于付息
+**换股的人少了 558 英镑。英国国库每年省下多少？**
 
-奇衡老师在[《国债的历史》第 17 课](https://www.toutiao.com/video/6981475697923621389/)讨论了国家信用对英法争霸的影响。债权人为承担违约风险要求的额外利息，称为**信用风险溢价**。政府履约的可信度越高，这笔融资成本就越低。
+当时一英镑也没省。国库照付 100 英镑，收款人换成了南海公司。直到 1727 年，年付款才降到 80 英镑。
 
-1694 年，[英格兰银行成立](https://www.toutiao.com/video/6986095876217242119/)，向政府提供 120 万英镑战争贷款，年息 8%，由议会指定的[船舶吨税和消费税等收入](https://www.bankofengland.co.uk/freedom-of-information/2015/28-august-2015-2)保障偿付。
+股价高涨时，债主愿意交出原本舍不得放手的合同。**国库能从中省下多少，取决于换债的条款和救市的代价。**
 
-战时军费激增，发债能把加税压力分摊到此后多年。财政学称之为[税收平滑](https://www.imf.org/-/media/files/publications/wp/2019/wpiea2019101.pdf#page=6)。代价是战后仍要长期拿出税收付息。
+## 一场战争，几代人付账
 
-| 财政负担 | [法国（万里弗尔）](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=11) | [英国（万英镑）](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=8) |
+[陈志武在《治国的金融之道》里举过一个例子](https://www.aisixiang.com/data/11455.html)。政府急需 100 亿元，可以当年加税 100 亿，也可以发行年息 5% 的永续国债，往后每年从税收中拿出 5 亿付息。
+
+把今天的军费分摊给几代人，靠的是[国家信用](https://www.toutiao.com/video/6981475697923621389/)。1694 年，[英格兰银行](https://www.toutiao.com/video/6986095876217242119/)借给政府 120 万英镑，年息 8%。议会拨出[船舶吨税和酒类消费税等收入](https://www.legislation.gov.uk/aep/WillandMar/5-6/20/body/enacted)，让债主知道往后的利息从哪儿来。
+
+战后，旧债占去了两国约一半的财政收入。[1715 年法国王室](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=11)年收入约 1.66 亿里弗尔，仅永续年金和售出官职后应付的固定款项就有 8,670 万。[英国在 1716 至 1717 财年](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=8)收入 650 万英镑，付息 340 万。
+
+两国都想借低息新债还高息旧债。**法国有权提前还钱，却筹不够钱。英国有些债即使筹够了钱，也得先征得债主同意。**
+
+## 密西西比公司靠什么给股东分红
+
+在法国摄政王奥尔良公爵菲利普的支持下，[约翰·劳](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=958)（John Law，亦译约翰·罗）于 1716 年创办银行，次年成立密西西比公司。到 1719 年，公司经合并成为印度公司，既经营海外贸易，又替王室征税。
+
+<span id="王室欠公司的利息从公司应缴的包税款里扣"></span>劳提出，公司[按年息 3% 借给王室 16 亿里弗尔](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=22)，置换[平均利率约 4.5% 的旧债](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=25)。按利差估算，全部办成后王室每年可少付约 **2,400 万利弗尔**。
+
+其中 1 亿是公司原有的政府债权，双方同意降息。余下 15 亿靠发新股。趁股价从 3,600 涨到 5,350 里弗尔，公司以[每股 5,000 里弗尔分批发行 30 万股](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=23)。后来，债主拿王室开出的赎债凭证就能直接认股。
+
+债主放弃固定利息，换来分享公司利润的机会。按劳在 1719 年底[给股东的收入预测](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=48)，公司全年收入 9,100 万利弗尔，海外贸易贡献 1,200 万，王室付息贡献 4,800 万。这笔利息从公司应缴的包税款里直接扣除。
+
+**债主成了股东，支撑分红的最大一笔收入仍是国库付的利息，金额是预计贸易收益的四倍。**
+
+## 南海公司怎样说服债主换股
+
+[南海公司成立于 1711 年](https://www.toutiao.com/video/6987048784882565645/)，一开始，给军队供货的商人就能拿政府欠条换股票。1720 年，财政大臣约翰·艾斯拉比和南海公司的约翰·布伦特想把这个办法用到九十九年期的年金上。
+
+假如市场利率从 5% 降到 4%，每年付 100 英镑的永续年金，现值就从 2,000 英镑升到 2,500 英镑。九十九年期的年金也会升值。利率越低，旧合同越值钱，债主越不愿放手。
+
+<span id="国库和债主拿到两份不同的报价"></span>议会批准，南海公司每换回一份年付 100 英镑的这类年金，国库就欠公司 2,000 英镑，公司获准增发同等面值的股票。拿多少股票给债主，由公司去谈。
+
+| [换股报价](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=36)（英镑） | 1720 年 5 月 | 8 月 |
 | --- | ---: | ---: |
-| 年份 | 1715 年 | 1716/17 财年 |
-| 财政收入 | 16,600 | 650 |
-| 年利息 | 至少 8,650 | 340 |
-| 利息占收入 | 至少 52% | 约 52% |
+| 每 100 英镑面值的作价 | 375 | 800 |
+| 给债主的股票面值 | 700 | 400 |
+| 另给现金或债券 | 575 | 400 |
+| 债主所得总报价 | 3,200 | 3,600 |
 
-法国的利息只计年金和出售官职产生的固定支出，未计短期欠款利息。
+到 8 月，**公司少给了面值 300 英镑的股票，债主拿到的报价反而多了 400 英镑。** [省下的股票还能另卖](https://finance.sina.cn/money/lczx/2016-12-02/detail-ifxyiayq2039188.d.html)，公司自然乐于推高股价。可股价一跌，8 月的报价在 9 月就被改了。
 
-**法国缺赎债资金，英国缺修改合同的权利。** 法国王室有权提前赎回大批旧债，却筹不齐现金。英国部分长期年金禁止政府提前赎回，降息需要债主同意。
+## 巴黎保股价，伦敦买年金
 
-## 法国以高价发股，置换高息国债
+[张正萍在比较两场泡沫时](https://m.bjnews.com.cn/detail/1746419743168733.html)指出，法国多走了一步。王室把劳的银行收归国有，后来又交给公司经营。负责发行纸币的人，也负责维持股价。
 
-奇衡老师在[《纪念约翰罗》第 16 分钟](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=958)讨论了用新证券置换旧债。法国的债转股改变了风险分配。**参与换股的债主放弃固定利息，换取公司未来利润的分配权。** 经营不及预期时，股东承担分红减少和股价下跌的损失。
+<span id="一股股票可以换走多少纸币"></span>1720 年 3 月 5 日，已任财政总监的劳开设窗口，按[每股 9,000 里弗尔](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=33)买卖股票。到 5 月下旬，公司买回了约 27% 的股份。股东拿走皇家银行增发的纸币。银行券一旦贬值，连没买过股票、只收过货款的人也要承担损失。
 
-在法国摄政王奥尔良公爵菲利普的支持下，约翰·劳（John Law，亦译约翰·罗）于 1716 年开办银行，1717 年成立密西西比公司。到 1719 年，公司已通过并购扩张为印度公司，兼有海外贸易特权和税收承包权。
+<span id="英国重新分配换股损失"></span>英国议会先后免去南海公司为取得换债资格而承诺上缴的[约 700 万英镑](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=32)。1722 年，在罗伯特·沃波尔推动下，[英格兰银行花了 420 万英镑](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=34)，从南海公司买下每年能向国库收取 20 万英镑的年金。
 
-<span id="王室欠公司的利息从公司应缴的包税款里扣"></span>公司的[换债方案](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=22)是以 3% 的年利率借给王室 16 亿里弗尔，供王室赎回[平均利率约 4.5% 的旧债](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=25)。王室应付的利息从公司应缴的包税款中扣除。若全部按计划置换，年利息可从 7,200 万降到 4,800 万，**每年节省 2,400 万利弗尔**。
+**巴黎的股东可以按固定价格把股票换成纸币。英国股东没有这项权利。** 只要国库履约，哪怕南海股价再跌一半，英格兰银行仍能照收年金。
 
-1719 年 8 月 26 日至 9 月 9 日，公司股价从 3,600 涨到 5,350 里弗尔。公司随即按每股 5,000 的价格分批发行 30 万股，计划筹集 15 亿里弗尔。后续发行[接受王室开具的赎债凭证等政府债权](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=23)，原债主可以直接转为股东。
+## 法国削减债权，英国争取赎回权
 
-据约翰·劳在 1719 年底向股东提供的[收入预测](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=48)，公司年收入预计为 9,100 万利弗尔，其中贸易贡献 1,200 万，王室付息贡献 4,800 万，占 **53%**。
+<span id="法国重新核定债权"></span>法国究竟在哪一步削减了债权？答案在王室公布的[清算表](https://www.chicagofed.org/-/media/publications/economic-perspectives/2016/ep2016-5-pdf.pdf?sc_lang=en#page=9)。
 
-**公司可以少发股票筹足资金，股东则要靠更多分红维持原有的股息率。** 以公司在 1719 年底[宣布的每股股息 200 里弗尔](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=48)计算，买入价为 5,000 里弗尔时，股息率是 4%。买入价升至 9,000，股息率降到 2.22%。要维持 4%，每股分红须增至 360 里弗尔。
+按 1721 至 1722 年的规则，假设两人都只申报 4,000 里弗尔银行券。钱来自政府赎债的，认八成，即 3,200 里弗尔。未申报来源的，只认 5%，即 200 里弗尔。债主按核准金额领取凭证，再换成新年金。
 
-## 英国用股票换回提前赎回权
+[芝加哥联储经济学家弗朗索瓦·韦尔德估算](https://www.chicagofed.org/publications/economic-perspectives/2016/5-velde)，从 1720 年到 1724 年，法国国债名义本金下降 17%，利息负担下降 36%。把起点移到实验之前，1717 年每 100 里弗尔财政收入中有 57 用于偿债，到 1724 年仍要拿出 46。
 
-英国在 [1711 年](https://debtcon6.princeton.edu/sites/g/files/toruqf3611/files/documents/velde.pdf#page=7)就允许军需债权人拿政府欠条换取[南海公司股票](https://www.toutiao.com/video/6987048784882565645/)。1720 年，南海公司的约翰·布伦特与财政大臣约翰·艾斯拉比把方案扩大到政府无法单方面赎回的年金。南海公司在[与英格兰银行的竞标](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=21)中胜出，方案获议会批准。
+再看英国。开头那批年金有到期日，政府却无权提前还。新债没有到期日，政府反倒[可以提前赎回](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=39)。以后利率下降，国库就能借更便宜的钱还旧债。
 
-**市场利率下降，固定年金的现值反而上升。** 债主收回本金再买入同风险、同期限的债券，利息收入就会减少。国库越想降息，债主越不愿换债。
+按新合同，2,000 英镑债务的利率在 1727 年从 5% 降至 4%，每年少付 20 英镑。计入此后的降息和可能多付的年份，按 5% 折现，英国在这批原本不能提前赎回的年金上，[节省的未来付款折合当时约 180 万英镑](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=38)。
 
-<span id="国库和债主拿到两份不同的报价"></span>每换入一份年付 100 英镑的九十九年期年金，南海公司就获得 2,000 英镑计息本金和同等面值的股票增发额度。给债主多少股票，由双方商定。
+我更看重[下一次借钱的价格](https://www.chicagofed.org/publications/economic-perspectives/2016/5-velde)。1718 年法国长期国债的市场收益率约为 10% 至 11%，1722 年依然如此，英国同期约为 5%。**法国可以核减上一批债主的债权，却很难让下一批债主按英国的利率把钱借给它。**
 
-| [同一类年金的换股报价](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=36) | 1720 年 5 月 | 1720 年 8 月 |
-| --- | ---: | ---: |
-| 面值 100 英镑的股票作价 | 375 | 800 |
-| 交给债主的股票面值 | 700 | 400 |
-| 另付现金或债券 | 575 | 400 |
-| 债主所得总报价（英镑） | 3,200 | 3,600 |
+## 《天才法案》如何影响美债需求
 
-**从 5 月到 8 月，公司少付了面值 300 英镑的股票，总报价却提高了 400 英镑。** 公司能把留出的股票再卖给其他投资者，用于支付承诺给国库的款项。股灾后，8 月的报价被重新调整。
+[把《天才法案》和三百年前的换债放在一起](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=1024)，相似之处在于政府都借助私人公司融资。过去吸引投资者的是海外贸易的利润，今天吸引商户的是随时能拿来付款的美元。
 
-换债后，国库按 2,000 英镑的 5% 付息，每年仍付 100 英镑。1727 年利率按约降至 4%，每年只付 **80 英镑**。
+[2026 年 11 月末](https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf#page=1)，美国联邦债务余额 40.91 万亿美元，其中公众持有 33.08 万亿。[2026 财年](https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_cs-final.pdf#page=18)，联邦收入 5.40 万亿美元，净利息支出 1.05 万亿，占收入的 19.5%。
 
-政府还取得了[提前赎回权](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=39)。这相当于给国库一份期权。利率下行时借新还旧，利率回升时保留原合同。
+<span id="一笔海外货款怎样成为美债买盘"></span>2025 年 7 月 18 日，特朗普签署《天才法案》。[财长贝森特当天表示](https://home.treasury.gov/news/press-releases/sb0197)，他预计稳定币将扩大美元在全球的使用，大幅增加美债需求。法案[定于 2027 年 1 月 18 日生效](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html)。
 
-## 法国承诺托价，英国收购年金
+按[法案第 4 条](https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm)，商户换入 1 万美元支付型稳定币，发行商至少要备有等值的合格资产。直接用作储备的美债，发行期限或剩余期限不得超过 93 天。短债到期快，急售时价格受利率变化的影响也较小，适合应付随时可能发生的赎回。
 
-<span id="一股股票可以换走多少纸币"></span>**法国的股价风险传到了货币体系。** 1720 年，劳出任财政总监，皇家银行交由公司经营。3 月 5 日，公司开设窗口，按[每股 9,000 里弗尔](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=33)买卖股票。固定收购价让股东能把下跌风险转给公司。卖盘越大，银行增发纸币的压力越大，持币人随之承担纸币贬值的风险。到 6 月，王室又发行[年息 2.5% 的永续年金](https://www.chicagofed.org/-/media/publications/working-papers/2003/wp2003-31-pdf.pdf#page=34)回收纸币，部分债务重新回到国库。
+发行商不能仅因用户持币或用币就向其付息。商户要支付便利，发行商赚储备收益。**国库想省下的利息，恰好是发行商在意的收入。**
 
-<span id="英国重新分配换股损失"></span>**英格兰银行承担的风险有明确边界。** 在罗伯特·沃波尔参与的善后方案中，英格兰银行[支付 420 万英镑](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=34)，买下南海公司持有的一笔年收入 20 万英镑的政府年金。此后南海股价再跌，也不会触发银行追加收购的义务。议会先后免去公司应缴国库的[约 500 万](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=32)和 [200 万英镑](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=34)。
+[Circle 的 2026 年三季报](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm)里，USDC 日均流通量同比增长 8%。可美联储调整利率后，平均储备收益率下降 0.61 个百分点，储备收入反而下降了 7.5%。
 
-## 英法重组国债的财政收益
+<span id="93-天的期限与两份偿付承诺"></span>[法案第 4(e)(1) 条和第 11(a) 条](https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm)把两份承诺分开了。发行商负责赎回，美国政府不担保稳定币。发行商破产时，持币人对法定储备按比例优先受偿。美债即使卖了，财政部仍得向新持有人还钱。
 
-<span id="法国重新核定债权"></span>**同一笔国债，在公司账上是资产，在国库账上是负债。** 股价下跌削减了股东财富，国库仍须按约付息。经济史学家弗朗索瓦·韦尔德根据清算后的债务余额和实际付款，估算了两国的减债收益。
-
-- **法国。** 经过换债、重新发债和债权清算，1720 至 1724 年，[国债名义本金下降 17%，利息负担下降 36%](https://www.chicagofed.org/publications/economic-perspectives/2016/5-velde)。但以股灾前的 1717 年为起点，偿债支出占财政收入的比例从约 57% 降至 1724 年的 46%，仍接近一半。
-- **英国。** 只计算原本不可赎回、后来完成置换的年金，计入付款期限和此后几次降息，按 5% 折现，国库[节省的支出现值约为 180 万英镑](https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-21.pdf#page=38)。这项估算不包括国库放弃的约 700 万英镑应收款。
-
-回到奇衡老师在[《涨知识》课末](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=992)提出的国力差异，英国的长期优势之一是以较低成本持续融资。 1718 年，法国长期国债的市场收益率约为 10% 至 11%，到 1722 年仍处于相近水平，英国同期[约为 5%](https://www.chicagofed.org/publications/economic-perspectives/2016/5-velde)。
-
-## 《天才法案》影响的是短债需求
-
-奇衡老师在[最后一张年表](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=1022)把 1716 年法国授权办银行、1720 年英国批准换债、2025 年美国通过《天才法案》并列。三者都借助金融机构，把公众对另一种资产的需求转化为政府的融资来源。
-
-截至 [2026 年 11 月底](https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf#page=1)，美国联邦债务余额约 40.91 万亿美元，其中公众持有 33.08 万亿。2026 财年联邦收入 5.40 万亿美元，净利息支出约 1.05 万亿，[占收入的 19.5%](https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_cs-final.pdf#page=18)。
-
-<span id="一笔海外货款怎样成为美债买盘"></span>2025 年 7 月 18 日，特朗普签署法案当天，[美国财长贝森特](https://home.treasury.gov/news/press-releases/sb0197)明确表示，预计稳定币将大幅增加美债需求。法案[定于 2027 年 1 月 18 日生效](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html)。
-
-<span id="93-天的期限与两份偿付承诺"></span>按[法案第 4 条和第 11 条](https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm)，发行商须持有至少等额的合格储备。直接作为储备的美债，发行期限或剩余期限不得超过 93 天。
-
-**短债能减少期限错配。** 持币人随时可能赎回，发行商持有短债就能更快收到到期回款。即使提前卖债，短债价格受利率波动的影响通常也较小。
-
-[法案第 4(a)(11) 条](https://www.law.cornell.edu/uscode/text/12/5903)禁止发行商仅因用户持有或使用稳定币就向其付息。持币人获得支付便利，发行商取得储备收益。据 USDC 发行商 [Circle 的 2026 年三季报](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm)，这项收益占当季总收入的 **76%**，其中也包括美债以外的资产收益。
-
-稳定币由发行商负责赎回，美国政府不提供直接担保。发行商破产时，持币人对法定储备有优先受偿权。**美债一经卖出，债权就转给了新买家。即使发行商破产，财政部仍须偿付这笔国债。**
-
-以下算例假定发行商按面值卖债，违规挪用并亏掉全部卖债款。
+下面假设发行商原有 100 亿美元美债，违规卖掉一部分，亏光了卖债所得。
 
 <!-- reserves -->
 
-## 短债买盘能减轻多少利息负担
+## 稳定币能替美国省下多少利息
 
-<span id="同样一万美元两种资金来源"></span>**稳定币增量不等于美债净买盘。** 货币基金卖出 1 亿美元短债，投资人把赎回款换成稳定币，发行商再买入同额短债，两笔买卖正好抵消。[美国财政部借款咨询委员会](https://home.treasury.gov/news/press-releases/sb0122)也讨论过这个问题。
+<span id="同样一万美元两种资金来源"></span>先看[买币的钱来自哪里](https://finance.sina.com.cn/stock/stockzmt/2025-07-25/doc-infhruwh5289568.shtml)。假如商户从货币基金赎回 1 万美元，基金卖出短债，发行商再买回同样多的短债，市场上就没多出一美元的净买盘。若原本只收本币的海外商户开始常备 1 万美元稳定币付货款，就更可能带来新增需求。
 
-**二级市场债券涨价，先受益的是原持有人。财政部能省多少，要看新债的发行价。** [国库券通常折价发行，到期按面值兑付](https://treasurydirect.gov/marketable-securities/understanding-pricing/)。假设发行量和期限不变，新增需求将每 100 美元面值的发行价从 99 美元推高到 99.10 美元，财政部的利息成本就从 1 美元降到 0.90 美元。
+[布鲁金斯学会的研究](https://www.brookings.edu/wp-content/uploads/2026/03/Liang-Dudley-GENIUS-Act.pdf#page=13)还指出，若稳定币替代美元现钞，美国政府会少一部分几乎不用付息的融资，私人发行商则能赚取储备利息。
 
-[国际清算银行的研究](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar.pdf#page=5)估计，五天内约 35 亿美元的稳定币净流入，使三个月期美债收益率在十天内相对短期利率走势下降近 4 个基点，影响约一个月后消退。
+新增买盘何时能替财政部省钱？以[折价发行的国库券](https://treasurydirect.gov/marketable-securities/understanding-pricing/)为例，到期同样还 100 美元，今天能卖 99.10 美元，比卖 99 美元少付 10 美分利息。
 
-假设[全部 7.61 万亿美元国库券](https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf#page=1)的融资成本都下降 4 个基点（0.04 个百分点），并持续一年，财政部可节省利息 **30.4 亿美元**（7.61 万亿 × 0.04%），相当于 2026 财年联邦净利息支出的 **0.29%**。
+[国际清算银行估计](https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar.pdf#page=5)，当稳定币在五天内净流入约 35 亿美元时，扣除短期利率走势的影响，三个月期美债收益率在十天内下降近 4 个基点。约一个月后，影响消退。
 
-**未来一两年，我预计稳定币会扩大美元在跨境支付中的使用，但美国财政部能省下的利息有限。** 如果境外新增买盘能持续几个季度，融资成本的下降也从三个月期国库券扩展到中长期国债，我会调高对节息规模的估计。
+做个偏乐观的估算。假设[全部 7.61 万亿美元国库券](https://fiscaldata.treasury.gov/static-data/published-reports/mspd-entire/MonthlyStatementPublicDebt_Entire_202611.pdf#page=1)的融资成本都降低 4 个基点（0.04 个百分点），而且持续整整一年。这样能省 **30.4 亿美元，相当于 2026 财年联邦净利息支出的 0.29%**。
 
-<span id="卖出政府持股可以少借多少钱"></span>美国参议院的 [S.4798 提案](https://www.govinfo.gov/content/pkg/BILLS-119s4798is/html/BILLS-119s4798is.htm)建议出售部分联邦持股偿债。卖股能减少债务，同时也减少政府持有的资产和未来可得的股息。
+<span id="卖出政府持股可以少借多少钱"></span>美国财政部的[2026 年 11 月借款咨询会议纪要](https://home.treasury.gov/news/press-releases/sb0680/)提到，2027 财年预计会有一小笔融资缺口，可以用短债补上。一级交易商列出的短债需求增长来源中，就有稳定币发行商。
 
-<span id="换成百年债债主为何肯签字"></span>**评估一项化债政策，我先看它改变了哪笔付款。** 稳定币能否帮美国节息，要看财政部新发国债时实际少付了多少利息。英法重组的是旧债，既要算每年少付了多少，也要算多付了几年。按同一折现率比较两份合同的本息现值，差额就是换债带来的财政收益。
+**我的判断是，未来一两年，稳定币对美国最大的财政价值在于短债更容易发行，节息幅度有限。** 财政部若顺势多发短债，就得更频繁地借新还旧。下次利率上升，付息成本也会更快跟着涨。
+
+要调高节息估计，我还得看到境外商户持续增持美元资产，财政部也能在市场利率相近时，连续几轮把国库券卖得更贵。
+
+<span id="换成百年债债主为何肯签字"></span>英国债主少了 558 英镑，国库的收益却要从年付款由 100 英镑降到 80 英镑算起。今天商户买入稳定币，美国财政部对旧债的承诺一条也没改。**要找美国省下的利息，我会去看下一场国债拍卖。**
