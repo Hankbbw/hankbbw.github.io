@@ -70,7 +70,7 @@ footer a:last-child { margin-left:auto }
 .headline .meta { justify-content:center }
 .headline p { margin:24px auto 0; max-width:34em; font:600 1.25rem/1.85 var(--song); text-align:center; text-wrap:balance }
 .reading { display:grid; grid-template-columns:23% minmax(0,704px); column-gap:7%; padding:44px 0 64px; align-items:start }
-aside { position:sticky; top:3rem }
+aside { position:sticky; top:3rem; max-height:calc(100vh - 4rem); overflow:auto }
 aside nav { align-items:stretch; flex-direction:column; padding-bottom:1rem; font-size:.9rem; color:var(--muted) }
 aside b { font:800 1.22rem var(--song); color:var(--ink) }
 aside ol { border-bottom:1px solid var(--rule); margin:1em 0 1.25em!important; padding-bottom:1em!important }
@@ -81,6 +81,16 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
 .prose > p { text-align:justify; margin:0 0 1.35em }
 .prose strong, .prose h2 { color:var(--ink) }
 .prose h2 { font-size:1.72em; line-height:1.5; margin:2.1em 0 .8em; scroll-margin-top:1rem }
+.prose h3 { font:800 1.27em/1.55 var(--song); margin:1.9em 0 .7em; color:var(--ink); text-wrap:pretty }
+.prose table { width:100%; border-collapse:collapse; border-block:1px solid var(--ink); margin:1.8em 0; font-size:.9em; line-height:1.7; font-variant-numeric:tabular-nums }
+.prose :is(th,td) { padding:.8em .75em; text-align:left; vertical-align:top }
+.prose th { background:#f0eee4; color:var(--ink) }
+.prose th:first-child { white-space:nowrap }
+.prose td { border-top:1px solid var(--rule) }
+.prose td:first-child { color:var(--ink); font-weight:550 }
+.prose :is(th,td)[style] { white-space:nowrap }
+.prose tr:last-child td[style] { color:var(--accent); font-weight:600 }
+.prose hr { margin:2.8em auto; border:0; width:4.5em; border-top:2px solid var(--accent) }
 .prose > ul, .prose > ol { padding-left:1.45em; margin-block:1em 1.5em }
 .prose > ul li, .prose > ol li { margin-bottom:.6em; padding-left:.2em }
 .prose li::marker { color:var(--accent) }
@@ -150,6 +160,10 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
   .headline p { text-align:left; font-size:1.07rem; margin-top:18px; text-wrap:wrap }
   .prose { font-size:1.055rem; line-height:1.96 }
   .prose h2 { font-size:1.38em; margin-top:1.9em }
+  .prose h3 { font-size:1.15em }
+  .prose table { font-size:clamp(.79rem,3.65vw,.94rem); line-height:1.65 }
+  .prose :is(th,td) { padding:.7em .38em }
+  .prose th:first-child { min-width:4.3em; white-space:normal }
   .experiment { margin:28px -8px; padding:18px 14px }
   .experiment figcaption { font-size:1.15em }
   .experiment .legend { font-size:.8em }
