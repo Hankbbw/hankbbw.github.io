@@ -1,0 +1,20 @@
+# Hank 的投资笔记
+
+[博客首页](https://hanklei818.github.io/) · [归档](https://hanklei818.github.io/archive/) · [RSS](https://hanklei818.github.io/feed.xml)
+
+文章原稿在 `posts/`，GitHub Pages 从 `main` 的 `/docs` 发布静态页面。
+
+## 写一篇文章
+
+1. 在 `posts/` 新建 `YYYY-MM-DD-english-slug.md`。第一段为一级标题，第二段为摘要，两段之间和摘要之后均需留空行。可在摘要后添加 `<!-- 分类：金融史、货币政策 -->`。二级标题自动进入阅读目录。
+2. 如需封面，把横向插图保存到 `docs/assets/english-slug.webp`。图片文件名和文章文件名去掉日期后的部分一致。
+3. 在仓库根目录运行以下命令。生成器使用 Python 3 和 Pandoc，无需前端构建工具。
+
+```sh
+python3 build.py
+python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
+```
+
+打开 [本地预览](http://127.0.0.1:8080/)，检查首页、目录和正文。将原稿和生成的 `docs/` 一起提交到 `main` 后，GitHub Pages 会发布更新。
+
+文章中出现的 `<!-- reserves -->` 会嵌入稳定币储备算例，模板位于 `reserves.html`。其他文章不需要这个标记。

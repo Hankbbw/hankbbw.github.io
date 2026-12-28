@@ -1,0 +1,186 @@
+"""Render a Markdown journal into the docs/ folder published by GitHub Pages."""
+from datetime import date, datetime, timezone, timedelta
+from email.utils import format_datetime
+from html import escape
+from pathlib import Path
+from subprocess import run
+import re
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / 'docs'
+BASE = 'https://hanklei818.github.io'
+NAME = 'Hank 的投资笔记'
+BIO = '我是 Hank。这里记录我读金融史、看政策、做投资研究时，想不通又放不下的问题。'
+GH = 'https://github.com/HankLei818'
+RIGHT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>'
+RSS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.3" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>'
+
+
+def read_post(path):
+    # File names give posts permanent URLs even when the headline changes.
+    day = date.fromisoformat(path.stem[:10])
+    slug = path.stem[11:]
+    assert re.fullmatch('[a-z0-9-]+', slug)
+    title, intro, text = path.read_text().strip().split('\n\n', 2)
+    assert title.startswith('# ')
+    category = re.match(r'<!-- 分类：(.*?) -->', text)
+    tags = category[1] if category else ''
+    html = run(['pandoc', '-f', 'gfm', '-t', 'html5', '--wrap=none'],
+               input=text, capture_output=True, text=True, check=True).stdout
+    headings = []
+
+    def number(match):
+        ident = 'section-' + str(len(headings)+1)
+        headings.append((ident, match[1]))
+        return f'<h2 id="{ident}">{match[1]}</h2>'
+
+    html = re.sub(r'<h2[^>]*>(.*?)</h2>', number, html)
+    minutes = max(1, round(len(re.sub(r'<[^>]*>|\s', '', html))/350))
+    if '<!-- reserves -->' in html:
+        html = html.replace('<!-- reserves -->', (ROOT/'reserves.html').read_text())
+    return dict(day=day, slug=slug, title=title[2:], intro=intro, tags=tags, body=html,
+                minutes=minutes, headings=headings, url=f'/posts/{slug}/')
+
+
+def page(route, title, description, content, active='', cover=''):
+    target = OUT / route.lstrip('/')
+    target.mkdir(exist_ok=True, parents=True)
+    title = escape(title) + ' · ' + NAME if title else NAME
+    nav = ''.join(f'<a href="{url}"' + (' aria-current="page"' if label == active else '') +
+                  f'>{label}</a>' for label, url in [('首页','/'),('归档','/archive/'),('关于','/#about')])
+    image = f'<meta property="og:image" content="{BASE}{cover}">' if cover else ''
+    (target/'index.html').write_text(f'''<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcfaf3">
+<title>{title}</title>
+<meta name="description" content="{escape(description)}">
+<link rel="canonical" href="{BASE}{route}">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="{NAME}">
+<meta property="og:title" content="{title}">
+<meta property="og:type" content="{'article' if route.startswith('/posts/') else 'website'}">
+<meta property="og:description" content="{escape(description)}">
+<meta property="og:url" content="{BASE}{route}">
+{image}
+<link rel="stylesheet" href="/assets/journal.css">
+<script src="/assets/journal.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到正文</a>
+<header class="mast wrap">
+  <a href="/" class="brand"><img width="43" height="40" src="/assets/mark.svg" alt="">{NAME}</a>
+  <nav aria-label="主导航">{nav}<a class="feed" href="/feed.xml" aria-label="RSS 订阅" title="RSS 订阅">{RSS}</a></nav>
+</header>
+{content}
+<footer class="wrap"><span>© {posts[0]['day'].year} Hank</span><a href="{GH}">GitHub ↗</a><a href="/feed.xml">RSS</a><a href="#top">回到顶部 ↑</a></footer>
+</body></html>
+''')
+
+
+def meta(p):
+    return (f'<div class="meta"><time datetime="{p["day"]}">{p["day"]:%Y.%m.%d}</time>'
+            f'<span>{p["tags"].replace("、"," / ")}</span><span>约 {p["minutes"]} 分钟</span></div>')
+
+
+def contents(p, base=''):
+    return '<ol>' + ''.join(f'<li><a href="{base}#{id}">{title}</a></li>'
+                            for id, title in p['headings']) + '</ol>'
+
+
+def entry(p):
+    return (f'<a class="entry" href="{p["url"]}"><time datetime="{p["day"]}">{p["day"]:%m.%d}</time>'
+            f'<strong>{escape(p["title"])}</strong><span>{p["tags"]}</span>{RIGHT}</a>')
+
+
+def cover_for(p):
+    asset = f'/assets/{p["slug"]}.webp'
+    return asset if (OUT / asset[1:]).exists() else ''
+
+
+def home(p):
+    headline = escape(p['title']).replace('，','，<br>',1)
+    cover = cover_for(p)
+    art = f'<img class="engraving" src="{cover}" alt="" width="1536" height="1024" fetchpriority="high">' if cover else ''
+    old = ('<section class="previous"><h2>往期文章</h2>' +
+           ''.join(map(entry, posts[1:5])) + '</section>') if len(posts)>1 else ''
+    page('/', '', BIO, f'''<main class="wrap" id="main">
+<section class="feature {'plain' if not cover else ''}">
+  <div class="lead">
+    <h1><a href="{p['url']}">{headline}</a></h1>
+    {meta(p)}
+    <p>{escape(p['intro'])}</p>
+    <a class="read" href="{p['url']}">阅读全文 {RIGHT}</a>
+  </div>
+  {art}
+</section>
+{old}
+<div class="below">
+  <section class="outline"><h2>本篇目录</h2>{contents(p,p['url'])}</section>
+  <section id="about"><h2>关于我</h2><p>{BIO}</p>
+    <p>我喜欢把一个看似顺理成章的判断拆开，翻翻原文，算一笔账，再看看它还站不站得住。</p>
+    <a class="text-link" href="{GH}">@HankLei818 ↗</a>
+  </section>
+</div></main>''', '首页', cover)
+
+
+def article(p):
+    title = escape(p['title'])
+    links = contents(p)
+    page(p['url'],p['title'],p['intro'], f'''<div class="progress" aria-hidden="true"></div>
+<main class="wrap" id="main">
+  <article>
+    <header class="headline">
+      <h1>{title}</h1>
+      {meta(p)}
+      <p>{escape(p['intro'])}</p>
+    </header>
+    <div class="reading">
+      <aside><nav aria-label="正文目录"><b>文章目录</b>{links}<a href="#top">回到顶部 ↑</a></nav></aside>
+      <div class="prose">
+        <details><summary>文章目录</summary>{links}</details>
+        {p['body']}
+        <div class="end"><img src="/assets/mark.svg" width="36" height="33" alt=""><span>Hank · {p["day"]:%Y.%m.%d}</span></div>
+        <div class="postnav"><a href="/archive/">← 文章归档</a><button type="button" id="copy" hidden aria-live="polite">复制文章链接</button></div>
+      </div>
+    </div>
+  </article>
+</main>''', cover=cover_for(p))
+
+
+def archive():
+    years = sorted({p['day'].year for p in posts},reverse=True)
+    archive = ''.join(f'<section><h2>{year}</h2>' +
+                      ''.join(entry(p) for p in posts if p['day'].year == year) +
+                      '</section>' for year in years)
+    page('/archive/', '文章归档', BIO, f'<main class="wrap archive" id="main"><h1>文章归档</h1>{archive}</main>', '归档')
+
+
+def feed():
+    items = []
+    for p in posts[:20]:
+        when = datetime.combine(p['day'], datetime.min.time(), tzinfo=timezone(timedelta(hours=8)))
+        url = BASE+p['url']
+        items.append(f'''<item><title>{escape(p['title'])}</title><link>{url}</link>
+<guid>{url}</guid><pubDate>{format_datetime(when)}</pubDate>
+<description>{escape(p['intro'])}</description></item>''')
+    (OUT/'feed.xml').write_text(f'''<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>{NAME}</title><link>{BASE}/</link><description>{BIO}</description><language>zh-CN</language>
+<atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
+{''.join(items)}
+</channel></rss>''')
+    paths = ['/', '/archive/'] + [p['url'] for p in posts]
+    (OUT/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+        ''.join(f'<url><loc>{BASE}{path}</loc></url>' for path in paths) + '</urlset>')
+
+
+posts = [read_post(f) for f in sorted((ROOT/'posts').glob('*.md'), reverse=True)]
+assert len({p['slug'] for p in posts}) == len(posts), 'Duplicate post slug'
+home(posts[0])
+archive()
+for post in posts:
+    article(post)
+feed()

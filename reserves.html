@@ -1,0 +1,10 @@
+<figure class="experiment" id="reserve-demo">
+  <figcaption>发行商亏了钱，谁来承担损失？</figcaption>
+  <label for="sold">卖债后亏掉的金额 <strong><output for="sold" id="lost">20</output> 亿美元</strong></label>
+  <input type="range" id="sold" min="0" max="100" step="5" value="20" aria-describedby="scenario">
+  <div class="ruler" aria-hidden="true"><span>0</span><span>50</span><span>100 亿</span></div>
+  <div class="debtbar" aria-hidden="true"><div></div></div>
+  <div class="legend"><span>储备中剩余 <b id="remaining">80</b> 亿</span><span>其他买家持有 <b id="others">20</b> 亿</span></div>
+  <p id="scenario" aria-live="polite">持币人合计损失 <b id="loss">20</b> 亿美元。美国政府仍欠债券持有人 <strong>100 亿美元</strong>。</p>
+  <small>假设按面值成交，储备以外无可追偿资产。</small>
+</figure>
