@@ -11,7 +11,12 @@ OUT = ROOT / 'docs'
 GITHUB_USER = 'Hankbbw'
 BASE = f'https://{GITHUB_USER.lower()}.github.io'
 NAME = 'Hank 的投资笔记'
-BIO = '我是 Hank。这里写金融史、货币政策和企业估值。'
+ABOUT = (
+    '我是 Hank，一位业余投资人，也是一名金融和商业领域的学习者。',
+    '这里记录自己对投资、金融、商业的思考，仅个人观点记录，不构成投资建议。',
+    '投资有风险，入市需谨慎。',
+)
+BIO = ''.join(ABOUT)
 GH = f'https://github.com/{GITHUB_USER}'
 RIGHT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>'
 RSS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.3" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>'
@@ -103,6 +108,7 @@ def cover_for(p):
 
 def home(p):
     headline = escape(p['title'])
+    about = ''.join(f'<p>{escape(line)}</p>' for line in ABOUT)
     cover = cover_for(p)
     art = f'<img class="engraving" src="{cover}" alt="" width="1536" height="1024" fetchpriority="high">' if cover else ''
     old = ('<section class="previous"><h2>往期文章</h2>' +
@@ -120,8 +126,7 @@ def home(p):
 {old}
 <div class="below">
   <section class="outline"><h2>本篇目录</h2>{contents(p,p['url'])}</section>
-  <section id="about"><h2>关于我</h2><p>{BIO}</p>
-    <p>读一份借款合同，我关心谁承诺了什么，万一兑现不了，损失由谁承担。读一家公司的年报，我想知道，今天的股价要求它明天赚多少钱。</p>
+  <section id="about"><h2>关于我</h2>{about}
     <a class="text-link" href="{GH}">@{GITHUB_USER} ↗</a>
   </section>
 </div></main>''', '首页', cover)
@@ -169,7 +174,7 @@ def feed():
 <description>{escape(p['intro'])}</description></item>''')
     (OUT/'feed.xml').write_text(f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>{NAME}</title><link>{BASE}/</link><description>{BIO}</description><language>zh-CN</language>
+<title>{NAME}</title><link>{BASE}/</link><description>{escape(BIO)}</description><language>zh-CN</language>
 <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
 {''.join(items)}
 </channel></rss>''')
