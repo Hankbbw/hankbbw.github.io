@@ -1,5 +1,7 @@
 # Hank 的投资笔记
 
+Hank 的个人投资博客，写金融史、货币政策和企业估值。
+
 [博客首页](https://hankbbw.github.io/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
 
 文章原稿在 `posts/`，GitHub Pages 从 `main` 的 `/docs` 发布静态页面。

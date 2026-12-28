@@ -78,6 +78,10 @@ aside li a, details a { display:flex; align-items:baseline; gap:12px; padding:9p
 aside [aria-current] { color:var(--accent); font-weight:600 }
 .prose { font-size:1.125rem; line-height:2; overflow-wrap:anywhere; color:var(--copy) }
 .prose details { display:none }
+.prose blockquote { margin:0 0 2em; border-left:3px solid var(--accent); padding:0 0 0 1.1em; font-size:.94em; line-height:1.85 }
+.prose blockquote p { margin:.4em 0 }
+.prose blockquote p:first-child strong { color:var(--accent); font-size:1.04em }
+.prose blockquote p:last-child { margin-top:.7em }
 .prose > p { text-align:justify; margin:0 0 1.35em }
 .prose strong, .prose h2 { color:var(--ink) }
 .prose h2 { font-size:1.72em; line-height:1.5; margin:2.1em 0 .8em; scroll-margin-top:1rem }
@@ -137,7 +141,6 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
   .brand img { width:32px }
   .feature { display:flex; flex-direction:column; align-items:stretch; padding:28px 0 32px }
   .engraving { order:-1; width:100%; max-width:420px; margin:0 auto 20px }
-  .feature h1 br { display:none }
   .feature:not(.plain) h1, .feature h1 { font-size:clamp(1.65rem,7.9vw,2.9rem); max-width:none; letter-spacing:0 }
   .lead p { max-width:none; margin:16px 0 22px; line-height:1.8 }
   .meta { margin-top:15px }
