@@ -10,7 +10,7 @@
 >
 > [《假如你穿越成为1720年的牛顿》](https://www.bilibili.com/video/BV1ebSLzGEQd/)
 >
-> 奇衡老师在[课末提问（16:32）](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=992)，同在 1720 年经历泡沫破裂，英法两国为何走向了不同的命运？[17:02 的年表](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=1022)又把这段历史接到了美国《天才法案》。感谢奇衡老师留下这道题，让我从牛顿个人的盈亏，追问到两国国库的得失。下文的账目复算、历史解释和政策推演是我个人的回答。
+> 奇衡老师在[课末提问（16:32）](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=992)，同在 1720 年经历泡沫破裂，英法两国为何走向了不同的命运？[17:02 的年表](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=1022)又把这段历史接到了美国《天才法案》。感谢奇衡老师的无私分享。下文仅是我的个人的思考记录。
 
 1720 年 7 月 27 日，牛顿写信给他在皇家铸币局的副手约翰·福基耶，委托他把几笔合计[每年能领 650 英镑的年金](https://www-users.cse.umn.edu/~odlyzko/doc/mania13.pdf#page=19)，拿去认购南海公司的股票。
 
