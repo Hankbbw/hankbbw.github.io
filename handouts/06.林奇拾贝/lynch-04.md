@@ -4,7 +4,7 @@
 
 ## 两个不同的阶段
 
-[![第 4 课图 01](images/04/01.jpg)](images/04/01.jpg)
+[![第 4 课图 01](../../docs/assets/handouts/lynch-04/04/01.webp)](../../docs/assets/handouts/lynch-04/04/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## SKU峰
 
-[![第 4 课图 02](images/04/02.jpg)](images/04/02.jpg)
+[![第 4 课图 02](../../docs/assets/handouts/lynch-04/04/02.webp)](../../docs/assets/handouts/lynch-04/04/02.webp)
 
 *图 02 · [回看 03:32](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=212)*
 
@@ -46,7 +46,7 @@
 
 这个东西越丰富的话，它能覆盖的客群就会越多、越广，但是呢，它的管理的难度也就越高。那么在97年到现在阶段的话，沃尔玛是所处的阶段，已经不是彼得·林奇所描述的那个沃尔玛了。它是SKU在减少的过程当中，寻求复购增加。
 
-[![第 4 课图 03](images/04/03.jpg)](images/04/03.jpg)
+[![第 4 课图 03](../../docs/assets/handouts/lynch-04/04/03.webp)](../../docs/assets/handouts/lynch-04/04/03.webp)
 
 *图 03 · [回看 07:47](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=467)*
 
@@ -54,7 +54,7 @@
 
 ## 学历史
 
-[![第 4 课图 04](images/04/04.jpg)](images/04/04.jpg)
+[![第 4 课图 04](../../docs/assets/handouts/lynch-04/04/04.webp)](../../docs/assets/handouts/lynch-04/04/04.webp)
 
 *图 04 · [回看 08:06](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=486)*
 
@@ -62,7 +62,7 @@
 
 所以这个也是很重要的，大家一定要在百忙之中抽时间去学习，对吧？这个，你现在睡觉，你将做梦。现在学习，你将圆梦。这个是人家名校的校训，是吧？我听完之后就永远记住了，所以我就一有时间就学习。
 
-[![第 4 课图 05](images/04/05.jpg)](images/04/05.jpg)
+[![第 4 课图 05](../../docs/assets/handouts/lynch-04/04/05.webp)](../../docs/assets/handouts/lynch-04/04/05.webp)
 
 *图 05 · [回看 09:05](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=545)*
 
@@ -72,7 +72,7 @@
 
 就是你不要单纯的看价，来脑洞这个价值。你要看它的商业模式和盈利模式，要建立一个比较这个坐标参照系，对吧？用这个参照物来衡量它的价值，最后才回到二级市场，看它的市值是高了还是低了。
 
-[![第 4 课图 06](images/04/06.jpg)](images/04/06.jpg)
+[![第 4 课图 06](../../docs/assets/handouts/lynch-04/04/06.webp)](../../docs/assets/handouts/lynch-04/04/06.webp)
 
 *图 06 · [回看 10:22](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=622)*
 
@@ -82,7 +82,7 @@
 
 他们的知识，你们通过我的讲解全部把握的话，我不相信你在创业、投资，或者说工作，干自己事业的过程当中，我不相信你们还会遇到新问题。你知道阳光之下没有新鲜事。那前提是你要花时间学完，不然的话你要用一生的精力去试错，这个成本就高了。所以学习永远都是最低成本的，去经历别人的人生，来走好自己的路。彼得·林奇，我最欣赏他的就是他很讲究这个调研。我一直都跟我的学生说，你们做事情最害怕，最忌讳是什么？不问苍生问鬼神。
 
-[![第 4 课图 07](images/04/07.jpg)](images/04/07.jpg)
+[![第 4 课图 07](../../docs/assets/handouts/lynch-04/04/07.webp)](../../docs/assets/handouts/lynch-04/04/07.webp)
 
 *图 07 · [回看 11:23](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=683)*
 
@@ -94,7 +94,7 @@
 
 ## 美国零售业的内卷之王
 
-[![第 4 课图 08](images/04/08.jpg)](images/04/08.jpg)
+[![第 4 课图 08](../../docs/assets/handouts/lynch-04/04/08.webp)](../../docs/assets/handouts/lynch-04/04/08.webp)
 
 *图 08 · [回看 12:45](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=765)*
 
@@ -140,7 +140,7 @@
 
 ## 欧美商界当中的蝗虫
 
-[![第 4 课图 09](images/04/09.jpg)](images/04/09.jpg)
+[![第 4 课图 09](../../docs/assets/handouts/lynch-04/04/09.webp)](../../docs/assets/handouts/lynch-04/04/09.webp)
 
 *图 09 · [回看 19:49](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=1189)*
 
@@ -154,7 +154,7 @@
 
 这个像不像我们最近几年整天在诟病电商导致实体店的一个损失？很像。但实际上当你有一个新的生产关系或者生产力来出现的时候，对旧的生产关系有一个破坏作用的时候，那么可能就会产生一定的这些负面的一些言论。但关键你看整体，你要整体地看。
 
-[![第 4 课图 10](images/04/10.jpg)](images/04/10.jpg)
+[![第 4 课图 10](../../docs/assets/handouts/lynch-04/04/10.webp)](../../docs/assets/handouts/lynch-04/04/10.webp)
 
 *图 10 · [回看 21:44](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=1304)*
 
@@ -190,7 +190,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 符合需求定理的需求曲线，只可以是向右下倾斜的
 
-[![第 4 课图 11](images/04/11.jpg)](images/04/11.jpg)
+[![第 4 课图 11](../../docs/assets/handouts/lynch-04/04/11.webp)](../../docs/assets/handouts/lynch-04/04/11.webp)
 
 *图 11 · [回看 27:33](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=1653)*
 
@@ -210,13 +210,13 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 沃尔玛创业初期的立足点
 
-[![第 4 课图 12](images/04/12.jpg)](images/04/12.jpg)
+[![第 4 课图 12](../../docs/assets/handouts/lynch-04/04/12.webp)](../../docs/assets/handouts/lynch-04/04/12.webp)
 
 *图 12 · [回看 30:29](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=1829)*
 
 沃尔玛创业初期的立足点是什么？百货业给沃尔玛留下的市场空白。这个利基是什么呢？还是要从这个西尔斯百货讲起。西尔斯百货是坐标里面的一个参照系。大家都跟它比照这个市场份额，比照这个坪效，跟他比照这个GMV，跟他比照这个利润，对吧？
 
-[![第 4 课图 13](images/04/13.jpg)](images/04/13.jpg)
+[![第 4 课图 13](../../docs/assets/handouts/lynch-04/04/13.webp)](../../docs/assets/handouts/lynch-04/04/13.webp)
 
 *图 13 · [回看 30:56](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=1856)*
 
@@ -234,7 +234,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 利基
 
-[![第 4 课图 14](images/04/14.jpg)](images/04/14.jpg)
+[![第 4 课图 14](../../docs/assets/handouts/lynch-04/04/14.webp)](../../docs/assets/handouts/lynch-04/04/14.webp)
 
 *图 14 · [回看 33:11](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=1991)*
 
@@ -260,11 +260,11 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 渠道为王
 
-[![第 4 课图 15](images/04/15.jpg)](images/04/15.jpg)
+[![第 4 课图 15](../../docs/assets/handouts/lynch-04/04/15.webp)](../../docs/assets/handouts/lynch-04/04/15.webp)
 
 *图 15 · [回看 37:25](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=2245)*
 
-[![第 4 课图 16](images/04/16.jpg)](images/04/16.jpg)
+[![第 4 课图 16](../../docs/assets/handouts/lynch-04/04/16.webp)](../../docs/assets/handouts/lynch-04/04/16.webp)
 
 *图 16 · [回看 37:32](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=2252)*
 
@@ -310,7 +310,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 你千万不要分开，你单纯相对垄断没用的。你只是凑热闹了，最后你很快就倒闭了。请把相对垄断、自产自销打在屏幕上。沃尔玛诞生的时候，就已经掌握了这个连锁商超赚钱的秘诀。
 
-[![第 4 课图 17](images/04/17.jpg)](images/04/17.jpg)
+[![第 4 课图 17](../../docs/assets/handouts/lynch-04/04/17.webp)](../../docs/assets/handouts/lynch-04/04/17.webp)
 
 *图 17 · [回看 44:20](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=2660)*
 
@@ -330,7 +330,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 密度战略
 
-[![第 4 课图 18](images/04/18.jpg)](images/04/18.jpg)
+[![第 4 课图 18](../../docs/assets/handouts/lynch-04/04/18.webp)](../../docs/assets/handouts/lynch-04/04/18.webp)
 
 *图 18 · [回看 47:09](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=2829)*
 
@@ -346,7 +346,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 然后呢，他把美国的一个州转化成一个阵，一个州一个州这样攻打。他具体是这样做的。
 
-[![第 4 课图 19](images/04/19.jpg)](images/04/19.jpg)
+[![第 4 课图 19](../../docs/assets/handouts/lynch-04/04/19.webp)](../../docs/assets/handouts/lynch-04/04/19.webp)
 
 *图 19 · [回看 49:32](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=2972)*
 
@@ -372,7 +372,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 天天平价
 
-[![第 4 课图 20](images/04/20.jpg)](images/04/20.jpg)
+[![第 4 课图 20](../../docs/assets/handouts/lynch-04/04/20.webp)](../../docs/assets/handouts/lynch-04/04/20.webp)
 
 *图 20 · [回看 53:44](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=3224)*
 
@@ -404,7 +404,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 把消费者的小单综合成为大单
 
-[![第 4 课图 21](images/04/21.jpg)](images/04/21.jpg)
+[![第 4 课图 21](../../docs/assets/handouts/lynch-04/04/21.webp)](../../docs/assets/handouts/lynch-04/04/21.webp)
 
 *图 21 · [回看 58:01](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=3481)*
 
@@ -436,7 +436,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 盈利靠业态，竞争靠品控
 
-[![第 4 课图 22](images/04/22.jpg)](images/04/22.jpg)
+[![第 4 课图 22](../../docs/assets/handouts/lynch-04/04/22.webp)](../../docs/assets/handouts/lynch-04/04/22.webp)
 
 *图 22 · [回看 62:48](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=3768)*
 
@@ -444,7 +444,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 那么折扣店其实在1997年开始就收缩了，他后面在扩张的是山姆会员店。所以很多人不理解沃尔玛，就觉得他疯了，一边关店一边在开店。他其实是用新业态来置换旧业态。那具体他是为了做什么呢？这个我们在DLC里面讲，如果你们解锁的话。
 
-[![第 4 课图 23](images/04/23.jpg)](images/04/23.jpg)
+[![第 4 课图 23](../../docs/assets/handouts/lynch-04/04/23.webp)](../../docs/assets/handouts/lynch-04/04/23.webp)
 
 *图 23 · [回看 63:27](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=3807)*
 
@@ -454,7 +454,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 ## 课后练习
 
-[![第 4 课图 24](images/04/24.jpg)](images/04/24.jpg)
+[![第 4 课图 24](../../docs/assets/handouts/lynch-04/04/24.webp)](../../docs/assets/handouts/lynch-04/04/24.webp)
 
 *图 24 · [回看 64:14](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=3854)*
 
@@ -466,7 +466,7 @@ P2往下，P1往下移动一点，观察你这个销量的变化。所以你往�
 
 好，C，纯粹做渠道，无自产自销的零售连锁，实在想象不出来如何实现盈利。抄一遍给我吧，记住吧。如果你去开个店，发现不能控制这个自产自销的东西，不能做这个事情的话，你及早抽身吧。别人拿你做出货的、接盘的人而已，是吧？
 
-[![第 4 课图 25](images/04/25.jpg)](images/04/25.jpg)
+[![第 4 课图 25](../../docs/assets/handouts/lynch-04/04/25.webp)](../../docs/assets/handouts/lynch-04/04/25.webp)
 
 *图 25 · [回看 66:12](https://www.bilibili.com/video/BV1YB4y1r7gB/?t=3972)*
 

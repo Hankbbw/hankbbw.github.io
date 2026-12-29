@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.10 · [今日头条原视频 ↗](https://www.toutiao.com/video/7017113682031149605/)
 
-[![第 043 课图 01　原课件](images/043-01.jpg)](images/043-01.jpg)
+[![第 043 课图 01　原课件](../../docs/assets/handouts/bonds-043/043-01.webp)](../../docs/assets/handouts/bonds-043/043-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7017113682031149605/?t=0)*
 
@@ -10,7 +10,7 @@
 
 我们继续讲《国债历史》这本书，阿姆斯特丹的外债市场，第二课。那么标题呢，是《荷兰，我不做大哥好多年》，下集。我是奇衡 DK-Capital，长按点赞强烈推荐。
 
-[![第 043 课图 02　原课件](images/043-02.jpg)](images/043-02.jpg)
+[![第 043 课图 02　原课件](../../docs/assets/handouts/bonds-043/043-02.webp)](../../docs/assets/handouts/bonds-043/043-02.webp)
 
 *图 02 · [回看 00:21](https://www.toutiao.com/video/7017113682031149605/?t=21)*
 
@@ -22,7 +22,7 @@
 
 更关键的是呢，他们发现了一种赚钱的方法。就在荷兰向波罗的海出口鲱鱼的同时呢，波罗的海地区的谷物，也进入到了地中海市场。所以的话呢，这个欧洲南部的粮食产量下降，而波兰的地主呢，则因为这种谷物贸易变得更加富有。然后这个贸易，就使得这个海上马车夫就崛起了。
 
-[![第 043 课图 03　原课件](images/043-03.jpg)](images/043-03.jpg)
+[![第 043 课图 03　原课件](../../docs/assets/handouts/bonds-043/043-03.webp)](../../docs/assets/handouts/bonds-043/043-03.webp)
 
 *图 03 · [回看 02:05](https://www.toutiao.com/video/7017113682031149605/?t=125)*
 

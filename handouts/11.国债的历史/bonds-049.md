@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.17 · [今日头条原视频 ↗](https://www.toutiao.com/video/7019983943084704263/)
 
-[![第 049 课图 01　原课件](images/049-01.jpg)](images/049-01.jpg)
+[![第 049 课图 01　原课件](../../docs/assets/handouts/bonds-049/049-01.webp)](../../docs/assets/handouts/bonds-049/049-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7019983943084704263/?t=0)*
 
@@ -10,13 +10,13 @@
 
 《奇衡涨知识》，《国债历史》给大家探讨一下，这位11岁就开始996和直播带货的文学家。
 
-[![第 049 课图 02　原课件](images/049-02.jpg)](images/049-02.jpg)
+[![第 049 课图 02　原课件](../../docs/assets/handouts/bonds-049/049-02.webp)](../../docs/assets/handouts/bonds-049/049-02.webp)
 
 *图 02 · [回看 00:20](https://www.toutiao.com/video/7019983943084704263/?t=20)*
 
 维多利亚王朝的黄金时代，第二节，狄更斯最好和最坏的时代，以及欧美来去就那几道板斧。长按点赞，强烈推荐。
 
-[![第 049 课图 03　原课件](images/049-03.jpg)](images/049-03.jpg)
+[![第 049 课图 03　原课件](../../docs/assets/handouts/bonds-049/049-03.webp)](../../docs/assets/handouts/bonds-049/049-03.webp)
 
 *图 03 · [回看 00:33](https://www.toutiao.com/video/7019983943084704263/?t=33)*
 
@@ -30,7 +30,7 @@
 
 每个星期，11岁的狄更斯呢，就工作六天，可能是006，也可能是996。反正他从小就体验到了世态炎凉。他的小说都是关注那个时代的社会小人物，基层的人物，这样子。他很有体会，因为他就是这样慢慢走过来的，逆袭成为大文学家的。
 
-[![第 049 课图 04　原课件](images/049-04.jpg)](images/049-04.jpg)
+[![第 049 课图 04　原课件](../../docs/assets/handouts/bonds-049/049-04.webp)](../../docs/assets/handouts/bonds-049/049-04.webp)
 
 *图 04 · [回看 02:56](https://www.toutiao.com/video/7019983943084704263/?t=176)*
 

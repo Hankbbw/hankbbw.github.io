@@ -4,7 +4,7 @@
 
 ## 滚滚前进沃尔沃
 
-[![第 28 课图 01](images/28/01.jpg)](images/28/01.jpg)
+[![第 28 课图 01](../../docs/assets/handouts/lynch-28/28/01.webp)](../../docs/assets/handouts/lynch-28/28/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV17o4y1E7JW/?t=0)*
 
@@ -20,7 +20,7 @@
 
 ## 车是用来开的，不是用来撞的
 
-[![第 28 课图 02](images/28/02.jpg)](images/28/02.jpg)
+[![第 28 课图 02](../../docs/assets/handouts/lynch-28/28/02.webp)](../../docs/assets/handouts/lynch-28/28/02.webp)
 
 *图 02 · [回看 02:52](https://www.bilibili.com/video/BV17o4y1E7JW/?t=172)*
 
@@ -30,19 +30,19 @@
 
 也就回应了，真正的优势其实是在知识产权这一块，不在于什么产能、具体的生产工艺，或者说更不在于市场营销。可以很明确地告诉你，你要基业长青，不在于市场营销。然后课程全部内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。我们在讲商业模式，在讲创业。
 
-[![第 28 课图 03](images/28/03.jpg)](images/28/03.jpg)
+[![第 28 课图 03](../../docs/assets/handouts/lynch-28/28/03.webp)](../../docs/assets/handouts/lynch-28/28/03.webp)
 
 *图 03 · [回看 04:12](https://www.bilibili.com/video/BV17o4y1E7JW/?t=252)*
 
 那么这是我们整个系列的版图。我们现在把《林奇与聂夫》上集，《林奇十三年》，已经讲完了，加上这一课，会讲完零售、金融、餐饮、汽车，后续就会开消费。这是我们讲过的课，也是我们一起学习的、增强功力的过程。那么当我们讲完了《林奇十三年》之后，就会开《聂夫三十年》。
 
-[![第 28 课图 04](images/28/04.jpg)](images/28/04.jpg)
+[![第 28 课图 04](../../docs/assets/handouts/lynch-28/28/04.webp)](../../docs/assets/handouts/lynch-28/28/04.webp)
 
 *图 04 · [回看 04:50](https://www.bilibili.com/video/BV17o4y1E7JW/?t=290)*
 
 这个是我们把学习的课程内容总结成为什么？一些模型。这些模型是帮助大家在创业或者说攀爬职场天梯的过程当中，少犯错误，少付出这个试错成本，用这些模型去更好地理解这个世界，理解商业世界，从而让自己的人生少走一些弯路。
 
-[![第 28 课图 05](images/28/05.jpg)](images/28/05.jpg)
+[![第 28 课图 05](../../docs/assets/handouts/lynch-28/28/05.webp)](../../docs/assets/handouts/lynch-28/28/05.webp)
 
 *图 05 · [回看 05:26](https://www.bilibili.com/video/BV17o4y1E7JW/?t=326)*
 
@@ -50,7 +50,7 @@
 
 ## 四大基本原则
 
-[![第 28 课图 06](images/28/06.jpg)](images/28/06.jpg)
+[![第 28 课图 06](../../docs/assets/handouts/lynch-28/28/06.webp)](../../docs/assets/handouts/lynch-28/28/06.webp)
 
 *图 06 · [回看 05:52](https://www.bilibili.com/video/BV17o4y1E7JW/?t=352)*
 
@@ -60,7 +60,7 @@
 
 ## 我们先讲广告
 
-[![第 28 课图 07](images/28/07.jpg)](images/28/07.jpg)
+[![第 28 课图 07](../../docs/assets/handouts/lynch-28/28/07.webp)](../../docs/assets/handouts/lynch-28/28/07.webp)
 
 *图 07 · [回看 07:06](https://www.bilibili.com/video/BV17o4y1E7JW/?t=426)*
 
@@ -100,7 +100,7 @@
 
 创造价值主要是客户付费之后解决他的痛点，也就是说针对的一定是有解痛点，在上面发力。请把有解痛点打在屏幕上。那你就能够知道我上一页PPT为什么问了痛点还是痒点之后，再问是营销还是价值，其实就是要问这个安全究竟有没有解？你们打在屏幕上，安全这个点有没有解？打在屏幕上，三、二、一。
 
-[![第 28 课图 08](images/28/08.jpg)](images/28/08.jpg)
+[![第 28 课图 08](../../docs/assets/handouts/lynch-28/28/08.webp)](../../docs/assets/handouts/lynch-28/28/08.webp)
 
 *图 08 · [回看 15:35](https://www.bilibili.com/video/BV17o4y1E7JW/?t=935)*
 
@@ -118,7 +118,7 @@
 
 那你可能会说，安全这个是无解痛点，能不能举一个有解痛点的例子给你？你不是很理解什么痛点叫做有解痛点，是吧？来，我给你举一个有解痛点的例子。这个其实是克莱斯勒它翻身的一个很重要的点，加多几个座位的大车车，是吧？
 
-[![第 28 课图 09](images/28/09.jpg)](images/28/09.jpg)
+[![第 28 课图 09](../../docs/assets/handouts/lynch-28/28/09.webp)](../../docs/assets/handouts/lynch-28/28/09.webp)
 
 *图 09 · [回看 18:14](https://www.bilibili.com/video/BV17o4y1E7JW/?t=1094)*
 
@@ -132,7 +132,7 @@
 
 ## 广告的世界是一场无限月读
 
-[![第 28 课图 10](images/28/10.jpg)](images/28/10.jpg)
+[![第 28 课图 10](../../docs/assets/handouts/lynch-28/28/10.webp)](../../docs/assets/handouts/lynch-28/28/10.webp)
 
 *图 10 · [回看 20:42](https://www.bilibili.com/video/BV17o4y1E7JW/?t=1242)*
 
@@ -148,7 +148,7 @@
 
 当然这个前提是你不能苛求广告公司，因为打造这种有解痛点解决方案的一定是你自己的公司本身。但是你要怎么做呢？这你没办法通过花钱给到广告公司，或者说现在叫流量运营商，没办法通过花钱来使得你基业长青。如果是这样的话，那世界上最有钱的人，任何一个行业他都能成功了。
 
-[![第 28 课图 11](images/28/11.jpg)](images/28/11.jpg)
+[![第 28 课图 11](../../docs/assets/handouts/lynch-28/28/11.webp)](../../docs/assets/handouts/lynch-28/28/11.webp)
 
 *图 11 · [回看 23:40](https://www.bilibili.com/video/BV17o4y1E7JW/?t=1420)*
 
@@ -156,7 +156,7 @@
 
 ## 斯凯孚集团，SKF
 
-[![第 28 课图 12](images/28/12.jpg)](images/28/12.jpg)
+[![第 28 课图 12](../../docs/assets/handouts/lynch-28/28/12.webp)](../../docs/assets/handouts/lynch-28/28/12.webp)
 
 *图 12 · [回看 24:37](https://www.bilibili.com/video/BV17o4y1E7JW/?t=1477)*
 
@@ -190,7 +190,7 @@
 
 ## 多重影分身
 
-[![第 28 课图 13](images/28/13.jpg)](images/28/13.jpg)
+[![第 28 课图 13](../../docs/assets/handouts/lynch-28/28/13.webp)](../../docs/assets/handouts/lynch-28/28/13.webp)
 
 *图 13 · [回看 32:04](https://www.bilibili.com/video/BV17o4y1E7JW/?t=1924)*
 
@@ -210,7 +210,7 @@
 
 ## 奇衡DK企业家闭环
 
-[![第 28 课图 14](images/28/14.jpg)](images/28/14.jpg)
+[![第 28 课图 14](../../docs/assets/handouts/lynch-28/28/14.webp)](../../docs/assets/handouts/lynch-28/28/14.webp)
 
 *图 14 · [回看 36:24](https://www.bilibili.com/video/BV17o4y1E7JW/?t=2184)*
 
@@ -226,7 +226,7 @@
 
 你不断地从本体里面让这些员工从打工人变成老板，自己去创业，自己对外融资。但是最重要是什么？你用技术、用核心部件、用知识产权绑定这个分身，去控制它。这样的分身多多益善，就好像某火锅店，你的店长再孵化更多的店长，开更多店，最终是什么？
 
-[![第 28 课图 15](images/28/15.jpg)](images/28/15.jpg)
+[![第 28 课图 15](../../docs/assets/handouts/lynch-28/28/15.webp)](../../docs/assets/handouts/lynch-28/28/15.webp)
 
 *图 15 · [回看 39:48](https://www.bilibili.com/video/BV17o4y1E7JW/?t=2388)*
 
@@ -242,7 +242,7 @@
 
 ## 它的竞争对手是谁呢？
 
-[![第 28 课图 16](images/28/16.jpg)](images/28/16.jpg)
+[![第 28 课图 16](../../docs/assets/handouts/lynch-28/28/16.webp)](../../docs/assets/handouts/lynch-28/28/16.webp)
 
 *图 16 · [回看 41:38](https://www.bilibili.com/video/BV17o4y1E7JW/?t=2498)*
 
@@ -254,7 +254,7 @@
 
 ## 吉利汽车
 
-[![第 28 课图 17](images/28/17.jpg)](images/28/17.jpg)
+[![第 28 课图 17](../../docs/assets/handouts/lynch-28/28/17.webp)](../../docs/assets/handouts/lynch-28/28/17.webp)
 
 *图 17 · [回看 43:28](https://www.bilibili.com/video/BV17o4y1E7JW/?t=2608)*
 
@@ -270,7 +270,7 @@
 
 更重要的是什么呢？在吉利去做这笔交易之前，它看到上汽与英国的罗孚，Rover，路虎，路虎的那个品牌，那个公司，去达成一个并购的协议，去收购一些车型和拿到了全系列发动机的知识产权，这个启发了吉利汽车。虽然后面这个福特插了一手，把这个路虎，这个Rover这个品牌拿走了，那叫罗孚，但也促成了上汽自主品牌荣威的一个诞生。
 
-[![第 28 课图 18](images/28/18.jpg)](images/28/18.jpg)
+[![第 28 课图 18](../../docs/assets/handouts/lynch-28/28/18.webp)](../../docs/assets/handouts/lynch-28/28/18.webp)
 
 *图 18 · [回看 46:48](https://www.bilibili.com/video/BV17o4y1E7JW/?t=2808)*
 

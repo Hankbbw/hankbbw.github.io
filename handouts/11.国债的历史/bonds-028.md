@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.09.05 · [今日头条原视频 ↗](https://www.toutiao.com/video/7004401810010014238/)
 
-[![第 028 课图 01　原课件](images/028-01.jpg)](images/028-01.jpg)
+[![第 028 课图 01　原课件](../../docs/assets/handouts/bonds-028/028-01.webp)](../../docs/assets/handouts/bonds-028/028-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7004401810010014238/?t=0)*
 
@@ -12,7 +12,7 @@
 
 很多人呢在遇到风险的时候才会用一种嘲笑的态度去自嘲也好，然后去发泄情绪。但是我们最重要的是了解金融史，避免这个风险，或者说能够转嫁就转嫁，对吧，你起码要认知。那么长按点赞的话呢是强烈推荐的，大家要长按点赞。
 
-[![第 028 课图 02　原课件](images/028-02.jpg)](images/028-02.jpg)
+[![第 028 课图 02　原课件](../../docs/assets/handouts/bonds-028/028-02.webp)](../../docs/assets/handouts/bonds-028/028-02.webp)
 
 *图 02 · [回看 00:44](https://www.toutiao.com/video/7004401810010014238/?t=44)*
 
@@ -24,7 +24,7 @@
 
 那么这是一个什么情况呢？当时是约翰·罗的一个经济实验。
 
-[![第 028 课图 03　原课件](images/028-03.jpg)](images/028-03.jpg)
+[![第 028 课图 03　原课件](../../docs/assets/handouts/bonds-028/028-03.webp)](../../docs/assets/handouts/bonds-028/028-03.webp)
 
 *图 03 · [回看 01:16](https://www.toutiao.com/video/7004401810010014238/?t=76)*
 

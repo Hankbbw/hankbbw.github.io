@@ -4,7 +4,7 @@
 
 ## 你知道自己一直在乱画趋势线吗？
 
-[![第 5 课图 01　你知道自己一直在乱画趋势线吗？](images/05/01.jpg)](images/05/01.jpg)
+[![第 5 课图 01　你知道自己一直在乱画趋势线吗？](../../docs/assets/handouts/trader-vic-05/05/01.webp)](../../docs/assets/handouts/trader-vic-05/05/01.webp)
 
 *图 01　你知道自己一直在乱画趋势线吗？ · [回看 00:04](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=4)*
 
@@ -24,7 +24,7 @@
 
 你不在我这里学习这个免费公开课的话，那些基本的东西，你要在二级市场里面交很多很多很多学费，才能够依稀朦胧地弄懂它。希望就花点时间，比如说花半小时看一看，把它看完。
 
-[![第 5 课图 02　复习道氏理论](images/05/02.jpg)](images/05/02.jpg)
+[![第 5 课图 02　复习道氏理论](../../docs/assets/handouts/trader-vic-05/05/02.webp)](../../docs/assets/handouts/trader-vic-05/05/02.webp)
 
 *图 02　复习道氏理论 · [回看 02:50](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=170)*
 
@@ -44,7 +44,7 @@
 
 ## 顺势者昌，逆势者亡
 
-[![第 5 课图 03　顺势者昌，逆势者亡](images/05/03.jpg)](images/05/03.jpg)
+[![第 5 课图 03　顺势者昌，逆势者亡](../../docs/assets/handouts/trader-vic-05/05/03.webp)](../../docs/assets/handouts/trader-vic-05/05/03.webp)
 
 *图 03　顺势者昌，逆势者亡 · [回看 04:53](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=293)*
 
@@ -58,7 +58,7 @@
 
 这什么意思啊？简而言之就是你顺势的话，当逆势反转的时候，你可能会错一次，你止住那次亏损就行了。但如果你是逆势不断地去跟这个市场作对，试图抢反弹的话，你很有可能在整个趋势过程当中错很多次，那你的本金就没了。
 
-[![第 5 课图 04　走势的后半段](images/05/04.jpg)](images/05/04.jpg)
+[![第 5 课图 04　走势的后半段](../../docs/assets/handouts/trader-vic-05/05/04.webp)](../../docs/assets/handouts/trader-vic-05/05/04.webp)
 
 *图 04　走势的后半段 · [回看 06:40](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=400)*
 
@@ -68,7 +68,7 @@
 
 ## 教科书的趋势和趋势线
 
-[![第 5 课图 05　教科书的趋势和趋势线](images/05/05.jpg)](images/05/05.jpg)
+[![第 5 课图 05　教科书的趋势和趋势线](../../docs/assets/handouts/trader-vic-05/05/05.webp)](../../docs/assets/handouts/trader-vic-05/05/05.webp)
 
 *图 05　教科书的趋势和趋势线 · [回看 07:13](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=433)*
 
@@ -78,7 +78,7 @@
 
 但是问题来了，你线性拟合不是对所有的点的分布形态都可以做的。这个就是很多人学了画趋势线之后，在实盘当中没有办法实施画趋势线。
 
-[![第 5 课图 06　实盘的趋势和趋势线](images/05/06.jpg)](images/05/06.jpg)
+[![第 5 课图 06　实盘的趋势和趋势线](../../docs/assets/handouts/trader-vic-05/05/06.webp)](../../docs/assets/handouts/trader-vic-05/05/06.webp)
 
 *图 06　实盘的趋势和趋势线 · [回看 08:11](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=491)*
 
@@ -90,7 +90,7 @@
 
 千万不要说画趋势线没用，它只是一种线性拟合，你是不懂得怎么画。但是你听完这课之后你就懂了，因为这是一些很简单的基础。只不过你去开户，你去入市，你去下单，整个过程都没有人教你，相当于你没有学车就直接扔个驾照给你，上路吧，没撞死你，你就学会开车了。
 
-[![第 5 课图 07　你知道自己一直在乱画趋势线吗？](images/05/07.jpg)](images/05/07.jpg)
+[![第 5 课图 07　你知道自己一直在乱画趋势线吗？](../../docs/assets/handouts/trader-vic-05/05/07.webp)](../../docs/assets/handouts/trader-vic-05/05/07.webp)
 
 *图 07　你知道自己一直在乱画趋势线吗？ · [回看 09:40](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=580)*
 
@@ -100,13 +100,13 @@
 
 ## 投资、投机还是交易？
 
-[![第 5 课图 08　投资、投机还是交易？](images/05/08.jpg)](images/05/08.jpg)
+[![第 5 课图 08　投资、投机还是交易？](../../docs/assets/handouts/trader-vic-05/05/08.webp)](../../docs/assets/handouts/trader-vic-05/05/08.webp)
 
 *图 08　投资、投机还是交易？ · [回看 10:19](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=619)*
 
 奇衡寄语。来到重点PPT了，这个时候纸和笔要拿好，这个弹幕要飘起来。画趋势线首先要确认这个投资、投机还是交易。这个是第二课的内容，印象中是，叫做“你投的是什么机”，投机投的什么机。
 
-[![第 5 课图 09　区间、趋势和成交量](images/05/09.jpg)](images/05/09.jpg)
+[![第 5 课图 09　区间、趋势和成交量](../../docs/assets/handouts/trader-vic-05/05/09.webp)](../../docs/assets/handouts/trader-vic-05/05/09.webp)
 
 *图 09　区间、趋势和成交量 · [回看 10:49](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=649)*
 
@@ -128,7 +128,7 @@
 
 ## 高低区间
 
-[![第 5 课图 10　高低区间](images/05/10.jpg)](images/05/10.jpg)
+[![第 5 课图 10　高低区间](../../docs/assets/handouts/trader-vic-05/05/10.webp)](../../docs/assets/handouts/trader-vic-05/05/10.webp)
 
 *图 10　高低区间 · [回看 13:39](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=819)*
 
@@ -148,7 +148,7 @@
 
 所以刚才我说了，你们在乱画趋势线嘛。你们有些人没有资格成为成功投资者的，你就整天在看高估低估。有些人没有这个，或者说他具备了这个条件成为这个成功投资者的，他天天在画趋势线，这个就不对了。你们自己评估一下自己的状况。
 
-[![第 5 课图 11　趋势与方向](images/05/11.jpg)](images/05/11.jpg)
+[![第 5 课图 11　趋势与方向](../../docs/assets/handouts/trader-vic-05/05/11.webp)](../../docs/assets/handouts/trader-vic-05/05/11.webp)
 
 *图 11　趋势与方向 · [回看 16:56](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=1016)*
 
@@ -156,7 +156,7 @@
 
 所以你成功投机客，投机的视角，你要记住一句话，就是右侧做多，左侧做空，然后注意指数或者说这个同一市场里面可以互相替代的品种的相互验证，你就成为成功的投机者了。它高估低估关你鬼事啊，它低估到退市，难道你持有它一直坚持到三板不卖吗？你以为你是翔哥啊？坐牢都跑赢99%散户。
 
-[![第 5 课图 12　成交量](images/05/12.jpg)](images/05/12.jpg)
+[![第 5 课图 12　成交量](../../docs/assets/handouts/trader-vic-05/05/12.webp)](../../docs/assets/handouts/trader-vic-05/05/12.webp)
 
 *图 12　成交量 · [回看 18:09](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=1089)*
 
@@ -170,13 +170,13 @@
 
 所以旺季就抢货，淡季囤钱。你做交易者，你就不要淡季的时候使劲在抢货，旺季的时候没钱。你记住这一页PPT的知识之后，你会亏少很多钱。
 
-[![第 5 课图 13　如果你没有考虑上述问题就画线](images/05/13.jpg)](images/05/13.jpg)
+[![第 5 课图 13　如果你没有考虑上述问题就画线](../../docs/assets/handouts/trader-vic-05/05/13.webp)](../../docs/assets/handouts/trader-vic-05/05/13.webp)
 
 *图 13　如果你没有考虑上述问题就画线 · [回看 19:43](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=1183)*
 
 所以如果你没有考虑上述问题就开始画线，那就是乱画。这是我说的，而且我觉得很有道理。
 
-[![第 5 课图 14　下一课《2B法则》](images/05/14.jpg)](images/05/14.jpg)
+[![第 5 课图 14　下一课《2B法则》](../../docs/assets/handouts/trader-vic-05/05/14.webp)](../../docs/assets/handouts/trader-vic-05/05/14.webp)
 
 *图 14　下一课《2B法则》 · [回看 19:53](https://www.bilibili.com/video/BV1MK4y1x7wL/?t=1193)*
 

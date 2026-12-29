@@ -4,7 +4,7 @@
 
 ## 怎样炒股票
 
-[![第 2 课图 01　《股票作手操盘术》与英文书名](images/02/01.jpg)](images/02/01.jpg)
+[![第 2 课图 01　《股票作手操盘术》与英文书名](../../docs/assets/handouts/zuoshou-02/02/01.webp)](../../docs/assets/handouts/zuoshou-02/02/01.webp)
 
 *图 01　《股票作手操盘术》与英文书名 · [回看 00:15](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=15)*
 
@@ -16,7 +16,7 @@
 
 这本书也跟《大话西游》是一样的。当年大家不重视它，但是一百年以来，所有股票作手，所有金融市场里面的操盘手，都非常推崇这本书。我也非常推崇这本书，尤其是我很喜欢他的思维模式跟他的文风。他拽拽的，但是你又觉得他讲得很有道理，你对他又爱又恨。
 
-[![第 2 课图 02　《股票作手操盘术》的八章目录](images/02/02.jpg)](images/02/02.jpg)
+[![第 2 课图 02　《股票作手操盘术》的八章目录](../../docs/assets/handouts/zuoshou-02/02/02.webp)](../../docs/assets/handouts/zuoshou-02/02/02.webp)
 
 *图 02　《股票作手操盘术》的八章目录 · [回看 02:38](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=158)*
 
@@ -26,7 +26,7 @@
 
 ## 杰西·利弗莫尔的生平
 
-[![第 2 课图 03　利弗莫尔的第一阶段](images/02/03.jpg)](images/02/03.jpg)
+[![第 2 课图 03　利弗莫尔的第一阶段](../../docs/assets/handouts/zuoshou-02/02/03.webp)](../../docs/assets/handouts/zuoshou-02/02/03.webp)
 
 *图 03　利弗莫尔的第一阶段 · [回看 03:43](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=223)*
 
@@ -46,7 +46,7 @@
 
 《股票作手回忆录》或者《股票作手操盘术》都不是教大家去做超短线的，而且它是主张不要频繁交易的。所以我通常会把《股票作手术录》，就是《操盘术》跟《回忆录》，跟另外一本完全风格、理念相反的《证券分析》放在一起的。两者其实我已经把它的核心的交易逻辑融合了，形成我自己的一个交易方法。反正《股票术录》它是不推荐大家频繁交易的。
 
-[![第 2 课图 04　做空铁路股和棉花交易](images/02/04.jpg)](images/02/04.jpg)
+[![第 2 课图 04　做空铁路股和棉花交易](../../docs/assets/handouts/zuoshou-02/02/04.webp)](../../docs/assets/handouts/zuoshou-02/02/04.webp)
 
 *图 04　做空铁路股和棉花交易 · [回看 07:07](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=427)*
 
@@ -56,7 +56,7 @@
 
 31岁的时候他听信高手，棉花大王。他自己是看空的，棉花大王做多，然后邀请他一起做多。结果杰西·利弗莫尔跟着棉花大王一起做多之后，两个人一起爆仓了。总结一条经验，就是要独立思考、自主决策，不要相信有什么高手。就算奇衡老师跟你说奇衡老师在做什么，但是这个事情也未必适合你，知道吧？千万不要盲目地抄作业。
 
-[![第 2 课图 05　钢铁股、小麦与1929年的大崩盘](images/02/05.jpg)](images/02/05.jpg)
+[![第 2 课图 05　钢铁股、小麦与1929年的大崩盘](../../docs/assets/handouts/zuoshou-02/02/05.webp)](../../docs/assets/handouts/zuoshou-02/02/05.webp)
 
 *图 05　钢铁股、小麦与1929年的大崩盘 · [回看 08:38](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=518)*
 
@@ -74,7 +74,7 @@
 
 ## 没有K线图的
 
-[![第 2 课图 06　上涨趋势和下跌趋势中的关键点](images/02/06.jpg)](images/02/06.jpg)
+[![第 2 课图 06　上涨趋势和下跌趋势中的关键点](../../docs/assets/handouts/zuoshou-02/02/06.webp)](../../docs/assets/handouts/zuoshou-02/02/06.webp)
 
 *图 06　上涨趋势和下跌趋势中的关键点 · [回看 11:02](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=662)*
 
@@ -86,7 +86,7 @@
 
 ## 投机游戏的门槛
 
-[![第 2 课图 07　投机的门槛与晚宴上的提问](images/02/07.jpg)](images/02/07.jpg)
+[![第 2 课图 07　投机的门槛与晚宴上的提问](../../docs/assets/handouts/zuoshou-02/02/07.webp)](../../docs/assets/handouts/zuoshou-02/02/07.webp)
 
 *图 07　投机的门槛与晚宴上的提问 · [回看 12:33](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=753)*
 
@@ -122,7 +122,7 @@
 
 所以后来杰西·利弗莫尔就只会很生硬地回答一句，“不知道。”我还没到这个境界，我还会苦口婆心地跟大家聊一下。什么时候我录课程就直接来一句，“你不要问我股票，我不知道。”那我可能就更加接近杰西·利弗莫尔了。有可能是他写这本书的时候他已经60多岁了，我现在还只是30多岁，这个可能是年龄的差距。我还是有点耐心的，没有放弃对人的希望。
 
-[![第 2 课图 08　赚有多快，亏就有多快](images/02/08.jpg)](images/02/08.jpg)
+[![第 2 课图 08　赚有多快，亏就有多快](../../docs/assets/handouts/zuoshou-02/02/08.webp)](../../docs/assets/handouts/zuoshou-02/02/08.webp)
 
 *图 08　赚有多快，亏就有多快 · [回看 20:22](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=1222)*
 
@@ -130,7 +130,7 @@
 
 ## 检验这个新点子是否有效
 
-[![第 2 课图 09　用历史行情记录检验新点子](images/02/09.jpg)](images/02/09.jpg)
+[![第 2 课图 09　用历史行情记录检验新点子](../../docs/assets/handouts/zuoshou-02/02/09.webp)](../../docs/assets/handouts/zuoshou-02/02/09.webp)
 
 *图 09　用历史行情记录检验新点子 · [回看 20:35](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=1235)*
 
@@ -148,7 +148,7 @@
 
 ## 归因而知进退
 
-[![第 2 课图 10　归因而知进退](images/02/10.jpg)](images/02/10.jpg)
+[![第 2 课图 10　归因而知进退](../../docs/assets/handouts/zuoshou-02/02/10.webp)](../../docs/assets/handouts/zuoshou-02/02/10.webp)
 
 *图 10　归因而知进退 · [回看 23:14](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=1394)*
 
@@ -164,7 +164,7 @@
 
 ## 预期即将到来的市场运动
 
-[![第 2 课图 11　消息公布后的市场反应](images/02/11.jpg)](images/02/11.jpg)
+[![第 2 课图 11　消息公布后的市场反应](../../docs/assets/handouts/zuoshou-02/02/11.webp)](../../docs/assets/handouts/zuoshou-02/02/11.webp)
 
 *图 11　消息公布后的市场反应 · [回看 25:19](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=1519)*
 
@@ -184,7 +184,7 @@
 
 ## 一则券商行业大整合的传闻
 
-[![第 2 课图 12　两家券商在合并传闻传出后的盘中走势](images/02/12.jpg)](images/02/12.jpg)
+[![第 2 课图 12　两家券商在合并传闻传出后的盘中走势](../../docs/assets/handouts/zuoshou-02/02/12.webp)](../../docs/assets/handouts/zuoshou-02/02/12.webp)
 
 *图 12　两家券商在合并传闻传出后的盘中走势 · [回看 28:15](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=1695)*
 
@@ -196,7 +196,7 @@
 
 另外一个就是看一下H股，H股的那个定价高明得多，比A股。A股那些就是用手抖，抖出来的股价，知道吧？
 
-[![第 2 课图 13　关于合并传闻的对话与两地市场的反应](images/02/13.jpg)](images/02/13.jpg)
+[![第 2 课图 13　关于合并传闻的对话与两地市场的反应](../../docs/assets/handouts/zuoshou-02/02/13.webp)](../../docs/assets/handouts/zuoshou-02/02/13.webp)
 
 *图 13　关于合并传闻的对话与两地市场的反应 · [回看 30:03](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=1803)*
 
@@ -210,7 +210,7 @@
 
 ## 专业交易者的心境管理
 
-[![第 2 课图 14　专业交易者和业余赌徒的下单顺序](images/02/14.jpg)](images/02/14.jpg)
+[![第 2 课图 14　专业交易者和业余赌徒的下单顺序](../../docs/assets/handouts/zuoshou-02/02/14.webp)](../../docs/assets/handouts/zuoshou-02/02/14.webp)
 
 *图 14　专业交易者和业余赌徒的下单顺序 · [回看 32:30](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=1950)*
 
@@ -230,7 +230,7 @@
 
 ## 市场怎么走，你怎么跟
 
-[![第 2 课图 15　个人意见与市场走势](images/02/15.jpg)](images/02/15.jpg)
+[![第 2 课图 15　个人意见与市场走势](../../docs/assets/handouts/zuoshou-02/02/15.webp)](../../docs/assets/handouts/zuoshou-02/02/15.webp)
 
 *图 15　个人意见与市场走势 · [回看 35:25](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=2125)*
 
@@ -238,7 +238,7 @@
 
 好像我之前，我是看空黄金的，但是黄金创新高。首先我自己不会因为我看空黄金，我去空它，知道吧？然后它创新高，跟我看空的观点相悖的时候，就表明我现在的交易的逻辑是错的，至少市场还没有证明我是对的。我也不会跟着去做多它，就宁愿不做了。是有这样的一个过程的，而不是说，我看空它，结果它涨上去，那我就马上去做多了，这个叫赌徒。知道区别没？
 
-[![第 2 课图 16　标普500指数的建仓与减仓记录](images/02/16.jpg)](images/02/16.jpg)
+[![第 2 课图 16　标普500指数的建仓与减仓记录](../../docs/assets/handouts/zuoshou-02/02/16.webp)](../../docs/assets/handouts/zuoshou-02/02/16.webp)
 
 *图 16　标普500指数的建仓与减仓记录 · [回看 36:22](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=2182)*
 
@@ -248,7 +248,7 @@
 
 它其实接近年线，年线的抛压会比较大。它远离年线的时候抛压没那么大，反正套住了他们不会动，接近年线的时候抛压就大了。而且整体还是下跌趋势，下跌趋势里面一个反弹，得些好处须回首。你不回首，等着吐回去啊，有这个可能性。我对猜它未来怎么走一点兴趣都没有，我只对我的浮盈什么时候兑现感兴趣。
 
-[![第 2 课图 17　原油的长期价格走势](images/02/17.jpg)](images/02/17.jpg)
+[![第 2 课图 17　原油的长期价格走势](../../docs/assets/handouts/zuoshou-02/02/17.webp)](../../docs/assets/handouts/zuoshou-02/02/17.webp)
 
 *图 17　原油的长期价格走势 · [回看 37:55](https://www.bilibili.com/video/BV1Hp4y1y74h/?t=2275)*
 

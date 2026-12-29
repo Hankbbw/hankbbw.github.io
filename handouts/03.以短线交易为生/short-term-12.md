@@ -4,7 +4,7 @@
 
 ## 用交易日效应赚钱
 
-[![第 12 课图 01　用交易日效应赚钱](images/12/01.jpg)](images/12/01.jpg)
+[![第 12 课图 01　用交易日效应赚钱](../../docs/assets/handouts/short-term-12/12/01.webp)](../../docs/assets/handouts/short-term-12/12/01.webp)
 
 *图 01　用交易日效应赚钱 · [回看 00:00](https://www.bilibili.com/video/BV11X4y1K7im/?t=0)*
 
@@ -36,7 +36,7 @@
 
 ## 我会结合股指期货来讲
 
-[![第 12 课图 02　收益曲线](images/12/02.jpg)](images/12/02.jpg)
+[![第 12 课图 02　收益曲线](../../docs/assets/handouts/short-term-12/12/02.webp)](../../docs/assets/handouts/short-term-12/12/02.webp)
 
 *图 02　收益曲线 · [回看 05:41](https://www.bilibili.com/video/BV11X4y1K7im/?t=341)*
 
@@ -46,7 +46,7 @@
 
 ## 市场是有效的，但并非随机
 
-[![第 12 课图 03　市场是有效的，但并非随机](images/12/03.jpg)](images/12/03.jpg)
+[![第 12 课图 03　市场是有效的，但并非随机](../../docs/assets/handouts/short-term-12/12/03.webp)](../../docs/assets/handouts/short-term-12/12/03.webp)
 
 *图 03　市场是有效的，但并非随机 · [回看 06:28](https://www.bilibili.com/video/BV11X4y1K7im/?t=388)*
 
@@ -76,7 +76,7 @@
 
 市场价格往往是有记忆的。最简单，你比如说当多空双方，期货市场多空双方胶着在一起的时候，会发生什么事情？会发生这个市场它的二级市场价格围绕着某一个中枢上下波动，争夺得很剧烈，这是一个很重要的特征。
 
-[![第 12 课图 04　价格波动不是投硬币](images/12/04.jpg)](images/12/04.jpg)
+[![第 12 课图 04　价格波动不是投硬币](../../docs/assets/handouts/short-term-12/12/04.webp)](../../docs/assets/handouts/short-term-12/12/04.webp)
 
 *图 04　价格波动不是投硬币 · [回看 11:45](https://www.bilibili.com/video/BV11X4y1K7im/?t=705)*
 
@@ -84,7 +84,7 @@
 
 ## 以我的一个交易策略为例
 
-[![第 12 课图 05　以我的一个交易策略为例](images/12/05.jpg)](images/12/05.jpg)
+[![第 12 课图 05　以我的一个交易策略为例](../../docs/assets/handouts/short-term-12/12/05.webp)](../../docs/assets/handouts/short-term-12/12/05.webp)
 
 *图 05　以我的一个交易策略为例 · [回看 12:00](https://www.bilibili.com/video/BV11X4y1K7im/?t=720)*
 
@@ -136,7 +136,7 @@
 
 ## 整个模型按照一致性的策略去交易所产生的结果
 
-[![第 12 课图 06　收益与回撤](images/12/06.jpg)](images/12/06.jpg)
+[![第 12 课图 06　收益与回撤](../../docs/assets/handouts/short-term-12/12/06.webp)](../../docs/assets/handouts/short-term-12/12/06.webp)
 
 *图 06　收益与回撤 · [回看 20:49](https://www.bilibili.com/video/BV11X4y1K7im/?t=1249)*
 
@@ -158,7 +158,7 @@
 
 ## 每月的一个情况
 
-[![第 12 课图 07　月度盈亏](images/12/07.jpg)](images/12/07.jpg)
+[![第 12 课图 07　月度盈亏](../../docs/assets/handouts/short-term-12/12/07.webp)](../../docs/assets/handouts/short-term-12/12/07.webp)
 
 *图 07　月度盈亏 · [回看 24:02](https://www.bilibili.com/video/BV11X4y1K7im/?t=1442)*
 
@@ -166,7 +166,7 @@
 
 也就是说你看到红柱，就当月赚到的钱，它其实就是当月一两根周一的阳线或者阴线里面赚到的。那当月这些绿柱就是亏的钱。亏的钱的话，就是周一并没有发生预期的这种波动，波动没有扩大。所以有些月份亏损多于盈利，这就会亏钱了。
 
-[![第 12 课图 08　不同月份的盈亏](images/12/08.jpg)](images/12/08.jpg)
+[![第 12 课图 08　不同月份的盈亏](../../docs/assets/handouts/short-term-12/12/08.webp)](../../docs/assets/handouts/short-term-12/12/08.webp)
 
 *图 08　不同月份的盈亏 · [回看 25:00](https://www.bilibili.com/video/BV11X4y1K7im/?t=1500)*
 
@@ -180,7 +180,7 @@
 
 ## 你要从赌客变成赌场
 
-[![第 12 课图 09　所有交易、多头交易和空头交易](images/12/09.jpg)](images/12/09.jpg)
+[![第 12 课图 09　所有交易、多头交易和空头交易](../../docs/assets/handouts/short-term-12/12/09.webp)](../../docs/assets/handouts/short-term-12/12/09.webp)
 
 *图 09　所有交易、多头交易和空头交易 · [回看 26:31](https://www.bilibili.com/video/BV11X4y1K7im/?t=1591)*
 
@@ -202,7 +202,7 @@
 
 ## 期指的交割日效应
 
-[![第 12 课图 10　期指交割日效应](images/12/10.jpg)](images/12/10.jpg)
+[![第 12 课图 10　期指交割日效应](../../docs/assets/handouts/short-term-12/12/10.webp)](../../docs/assets/handouts/short-term-12/12/10.webp)
 
 *图 10　期指交割日效应 · [回看 29:36](https://www.bilibili.com/video/BV11X4y1K7im/?t=1776)*
 
@@ -218,7 +218,7 @@ IF、IC跟IH这三种股指期货，中金所的，它的交割日是，就是�
 
 当然我没有针对交割日效应去做这个交易策略。我只做好那个移仓换月的一个自动交易的模块就OK了。
 
-[![第 12 课图 11　每周交易日效应](images/12/11.jpg)](images/12/11.jpg)
+[![第 12 课图 11　每周交易日效应](../../docs/assets/handouts/short-term-12/12/11.webp)](../../docs/assets/handouts/short-term-12/12/11.webp)
 
 *图 11　每周交易日效应 · [回看 31:52](https://www.bilibili.com/video/BV11X4y1K7im/?t=1912)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.03.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/7077113596689252872/)
 
-[![第 100 课图 01　原课件](images/100-01.jpg)](images/100-01.jpg)
+[![第 100 课图 01　原课件](../../docs/assets/handouts/bonds-100/100-01.webp)](../../docs/assets/handouts/bonds-100/100-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7077113596689252872/?t=0)*
 
@@ -12,7 +12,7 @@
 
 啊，卢卡斯悖论之谜啊。
 
-[![第 100 课图 02　原课件](images/100-02.jpg)](images/100-02.jpg)
+[![第 100 课图 02　原课件](../../docs/assets/handouts/bonds-100/100-02.webp)](../../docs/assets/handouts/bonds-100/100-02.webp)
 
 *图 02 · [回看 00:49](https://www.toutiao.com/video/7077113596689252872/?t=49)*
 
@@ -20,7 +20,7 @@
 
 那么1900年的话呢，英国允许信托公司和投资机构对加拿大、澳大利亚等地进行投资。那么英国资本输出份额呢与这个它的国民收入、人均收入啊成反比。
 
-[![第 100 课图 03　原课件](images/100-03.jpg)](images/100-03.jpg)
+[![第 100 课图 03　原课件](../../docs/assets/handouts/bonds-100/100-03.webp)](../../docs/assets/handouts/bonds-100/100-03.webp)
 
 *图 03 · [回看 01:22](https://www.toutiao.com/video/7077113596689252872/?t=82)*
 
@@ -34,7 +34,7 @@
 
 印度的数据，你针对一个经济学的一个理论的话呢你要看他来源，他的来源呢，然后你发现他是印度的数据。好，怎么办呢？
 
-[![第 100 课图 04　原课件](images/100-04.jpg)](images/100-04.jpg)
+[![第 100 课图 04　原课件](../../docs/assets/handouts/bonds-100/100-04.webp)](../../docs/assets/handouts/bonds-100/100-04.webp)
 
 *图 04 · [回看 03:20](https://www.toutiao.com/video/7077113596689252872/?t=200)*
 
@@ -44,7 +44,7 @@
 
 好了，那么新增长理论呢又认为啊……讲讲讲讲了一堆，反正就是来解释这个问题。但是实际上你面对一个经济学问题更务实的方法是，你先要去看看他的来源。
 
-[![第 100 课图 05　原课件](images/100-05.jpg)](images/100-05.jpg)
+[![第 100 课图 05　原课件](../../docs/assets/handouts/bonds-100/100-05.webp)](../../docs/assets/handouts/bonds-100/100-05.webp)
 
 *图 05 · [回看 04:22](https://www.toutiao.com/video/7077113596689252872/?t=262)*
 

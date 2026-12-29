@@ -4,7 +4,7 @@
 
 ## 你的进出场规则有没优势？（中）
 
-[![第 16 课图 01　你的进出场规则有没优势？（中）](images/16/01.jpg)](images/16/01.jpg)
+[![第 16 课图 01　你的进出场规则有没优势？（中）](../../docs/assets/handouts/selling-16/16/01.webp)](../../docs/assets/handouts/selling-16/16/01.webp)
 
 *图 01　你的进出场规则有没优势？（中） · [回看 00:00](https://www.bilibili.com/video/BV11v411M7ub/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 16 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/16/v152.jpg)](images/16/v152.jpg)
+[![第 16 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-16/16/v152.webp)](../../docs/assets/handouts/selling-16/16/v152.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 02:32](https://www.bilibili.com/video/BV11v411M7ub/?t=152)*
 
@@ -38,7 +38,7 @@
 
 如果你看不懂这句话的话，你就需要去把这个系列认真地学一遍。这个是处理二级市场的一些细节问题的。然后你会发现很多东西简化了之后，纷繁复杂的体系简化了之后，就是这一句话。
 
-[![第 16 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/16/v220.jpg)](images/16/v220.jpg)
+[![第 16 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-16/16/v220.webp)](../../docs/assets/handouts/selling-16/16/v220.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 03:40](https://www.bilibili.com/video/BV11v411M7ub/?t=220)*
 
@@ -52,7 +52,7 @@
 
 最后是坐标原则，建立坐标系，对价差下注，而不是对价格的方向下注。如果你对四个基本原则的一个理解想结合案例的话，你可以看《基本面是基本不变那一面》，有超过60万字，还有基础课国债历史也在连载中。
 
-[![第 16 课图 04　首先，建议学编程，做历史回测](images/16/02.jpg)](images/16/02.jpg)
+[![第 16 课图 04　首先，建议学编程，做历史回测](../../docs/assets/handouts/selling-16/16/02.webp)](../../docs/assets/handouts/selling-16/16/02.webp)
 
 *图 04　首先，建议学编程，做历史回测 · [回看 05:12](https://www.bilibili.com/video/BV11v411M7ub/?t=312)*
 
@@ -70,7 +70,7 @@
 
 ## 移动＋波动
 
-[![第 16 课图 05　移动＋波动](images/16/03.jpg)](images/16/03.jpg)
+[![第 16 课图 05　移动＋波动](../../docs/assets/handouts/selling-16/16/03.webp)](../../docs/assets/handouts/selling-16/16/03.webp)
 
 *图 05　移动＋波动 · [回看 07:22](https://www.bilibili.com/video/BV11v411M7ub/?t=442)*
 
@@ -82,7 +82,7 @@
 
 ## 复习　净利润与盈利因子
 
-[![第 16 课图 06　复习　净利润与盈利因子](images/16/04.jpg)](images/16/04.jpg)
+[![第 16 课图 06　复习　净利润与盈利因子](../../docs/assets/handouts/selling-16/16/04.webp)](../../docs/assets/handouts/selling-16/16/04.webp)
 
 *图 06　复习　净利润与盈利因子 · [回看 08:32](https://www.bilibili.com/video/BV11v411M7ub/?t=512)*
 
@@ -96,7 +96,7 @@
 
 ## 离群
 
-[![第 16 课图 07　离群](images/16/05.jpg)](images/16/05.jpg)
+[![第 16 课图 07　离群](../../docs/assets/handouts/selling-16/16/05.webp)](../../docs/assets/handouts/selling-16/16/05.webp)
 
 *图 07　离群 · [回看 10:17](https://www.bilibili.com/video/BV11v411M7ub/?t=617)*
 
@@ -116,7 +116,7 @@
 
 这个时候你就要看了，究竟这些小概率的情况有没有发生什么规律，你就要看了。如果你能解决这个问题的话，就会使得总亏损大幅减少。就是你设计的过程当中你可能会遇到一些问题，你解决了，有可能让你的总亏损大幅减少。
 
-[![第 16 课图 08　以单组Seraphim为例](images/16/06.jpg)](images/16/06.jpg)
+[![第 16 课图 08　以单组Seraphim为例](../../docs/assets/handouts/selling-16/16/06.webp)](../../docs/assets/handouts/selling-16/16/06.webp)
 
 *图 08　以单组Seraphim为例 · [回看 13:06](https://www.bilibili.com/video/BV11v411M7ub/?t=786)*
 
@@ -128,7 +128,7 @@
 
 ## 运气
 
-[![第 16 课图 09　运气](images/16/07.jpg)](images/16/07.jpg)
+[![第 16 课图 09　运气](../../docs/assets/handouts/selling-16/16/07.webp)](../../docs/assets/handouts/selling-16/16/07.webp)
 
 *图 09　运气 · [回看 14:04](https://www.bilibili.com/video/BV11v411M7ub/?t=844)*
 
@@ -152,7 +152,7 @@
 
 ## 成本
 
-[![第 16 课图 10　成本](images/16/08.jpg)](images/16/08.jpg)
+[![第 16 课图 10　成本](../../docs/assets/handouts/selling-16/16/08.webp)](../../docs/assets/handouts/selling-16/16/08.webp)
 
 *图 10　成本 · [回看 16:54](https://www.bilibili.com/video/BV11v411M7ub/?t=1014)*
 
@@ -164,7 +164,7 @@
 
 ## 月化收益率、月平均收益与标准差
 
-[![第 16 课图 11　月化收益率、月平均收益与标准差](images/16/09.jpg)](images/16/09.jpg)
+[![第 16 课图 11　月化收益率、月平均收益与标准差](../../docs/assets/handouts/selling-16/16/09.webp)](../../docs/assets/handouts/selling-16/16/09.webp)
 
 *图 11　月化收益率、月平均收益与标准差 · [回看 18:01](https://www.bilibili.com/video/BV11v411M7ub/?t=1081)*
 
@@ -178,7 +178,7 @@
 
 那这个月收益标准差，这个实际上是月乖离的一个风险，月收益乖离的一个风险，这个值要待会儿算一算，大家才知道这个是用来干吗的。
 
-[![第 16 课图 12　月化　平仓收益与平仓损失](images/16/10.jpg)](images/16/10.jpg)
+[![第 16 课图 12　月化　平仓收益与平仓损失](../../docs/assets/handouts/selling-16/16/10.webp)](../../docs/assets/handouts/selling-16/16/10.webp)
 
 *图 12　月化　平仓收益与平仓损失 · [回看 19:46](https://www.bilibili.com/video/BV11v411M7ub/?t=1186)*
 
@@ -186,7 +186,7 @@
 
 ## 最大资产回撤
 
-[![第 16 课图 13　最大资产回撤](images/16/11.jpg)](images/16/11.jpg)
+[![第 16 课图 13　最大资产回撤](../../docs/assets/handouts/selling-16/16/11.webp)](../../docs/assets/handouts/selling-16/16/11.webp)
 
 *图 13　最大资产回撤 · [回看 20:19](https://www.bilibili.com/video/BV11v411M7ub/?t=1219)*
 
@@ -204,7 +204,7 @@
 
 然后发生期，发生的过程是这样。然后最长的资产回撤持续时间，持续那么久，就是16、17年那两年。然后，哦，15、16年，15、16年，17年还有一段时间，因为它是这个交易日嘛，交易日。所以这两个数是不一样的，这两个数是不一样。
 
-[![第 16 课图 14　最大平仓交易回撤](images/16/12.jpg)](images/16/12.jpg)
+[![第 16 课图 14　最大平仓交易回撤](../../docs/assets/handouts/selling-16/16/12.webp)](../../docs/assets/handouts/selling-16/16/12.webp)
 
 *图 14　最大平仓交易回撤 · [回看 22:42](https://www.bilibili.com/video/BV11v411M7ub/?t=1362)*
 
@@ -216,7 +216,7 @@
 
 就这个过程当中，如果你扛不住，就实际上是亏了16.56%，你扛住了，实际上亏了9.27%。所以它其实有很细致的过程。
 
-[![第 16 课图 15　净利润、年化收益率与回撤](images/16/13.jpg)](images/16/13.jpg)
+[![第 16 课图 15　净利润、年化收益率与回撤](../../docs/assets/handouts/selling-16/16/13.webp)](../../docs/assets/handouts/selling-16/16/13.webp)
 
 *图 15　净利润、年化收益率与回撤 · [回看 23:59](https://www.bilibili.com/video/BV11v411M7ub/?t=1439)*
 
@@ -240,7 +240,7 @@
 
 ## ULCER指数
 
-[![第 16 课图 16　ULCER指数](images/16/14.jpg)](images/16/14.jpg)
+[![第 16 课图 16　ULCER指数](../../docs/assets/handouts/selling-16/16/14.webp)](../../docs/assets/handouts/selling-16/16/14.webp)
 
 *图 16　ULCER指数 · [回看 26:27](https://www.bilibili.com/video/BV11v411M7ub/?t=1587)*
 
@@ -264,13 +264,13 @@
 
 ## 夏普指数
 
-[![第 16 课图 17　夏普指数](images/16/15.jpg)](images/16/15.jpg)
+[![第 16 课图 17　夏普指数](../../docs/assets/handouts/selling-16/16/15.webp)](../../docs/assets/handouts/selling-16/16/15.webp)
 
 *图 17　夏普指数 · [回看 29:27](https://www.bilibili.com/video/BV11v411M7ub/?t=1767)*
 
 第二个是所有学院派都很熟悉的夏普指数。这个也是算超额收益率，每一单位超额收益率它承担了多少单位的一个风险，或者一单位的风险带来了多少单位的超额收益率，大概是这样的。然后夏普比率的话，这块就相对OK一点。
 
-[![第 16 课图 18　索丁诺比率](images/16/16.jpg)](images/16/16.jpg)
+[![第 16 课图 18　索丁诺比率](../../docs/assets/handouts/selling-16/16/16.webp)](../../docs/assets/handouts/selling-16/16/16.webp)
 
 *图 18　索丁诺比率 · [回看 29:55](https://www.bilibili.com/video/BV11v411M7ub/?t=1795)*
 
@@ -292,7 +292,7 @@
 
 ## 从哪些维度去评价一个模型？
 
-[![第 16 课图 19　从哪些维度去评价一个模型？](images/16/17.jpg)](images/16/17.jpg)
+[![第 16 课图 19　从哪些维度去评价一个模型？](../../docs/assets/handouts/selling-16/16/17.webp)](../../docs/assets/handouts/selling-16/16/17.webp)
 
 *图 19　从哪些维度去评价一个模型？ · [回看 32:50](https://www.bilibili.com/video/BV11v411M7ub/?t=1970)*
 

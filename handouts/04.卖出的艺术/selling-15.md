@@ -4,7 +4,7 @@
 
 ## 如何判断交易策略是否可行（上）
 
-[![第 15 课图 01　如何判断交易策略是否可行（上）](images/15/01.jpg)](images/15/01.jpg)
+[![第 15 课图 01　如何判断交易策略是否可行（上）](../../docs/assets/handouts/selling-15/15/01.webp)](../../docs/assets/handouts/selling-15/15/01.webp)
 
 *图 01　如何判断交易策略是否可行（上） · [回看 00:00](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=0)*
 
@@ -44,7 +44,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 15 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/15/v269.jpg)](images/15/v269.jpg)
+[![第 15 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-15/15/v269.webp)](../../docs/assets/handouts/selling-15/15/v269.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 04:29](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=269)*
 
@@ -62,7 +62,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 那么如果你看不懂这句话什么意思，请你爬楼去看这个系列。这些都是组装的积木，最终什么适合你，看你自己。
 
-[![第 15 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/15/v386.jpg)](images/15/v386.jpg)
+[![第 15 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-15/15/v386.webp)](../../docs/assets/handouts/selling-15/15/v386.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 06:26](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=386)*
 
@@ -86,7 +86,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 坐标原则，建立坐标参照系，对价差下注，而不是对价格下注。这个在我的专栏《基本面是基本不变的那一面》有超过60万字，通过近几年来的一些案例以及时间的一个验证和复盘，来不断地去阐述格雷厄姆力，来自本杰明·格雷厄姆《证券分析》里面的他的框架。我把它归纳为格雷厄姆力，产生这个价差的回归。这个是原则。
 
-[![第 15 课图 04　卖艺结局篇预计有上中下三课，解决一个问题](images/15/02.jpg)](images/15/02.jpg)
+[![第 15 课图 04　卖艺结局篇预计有上中下三课，解决一个问题](../../docs/assets/handouts/selling-15/15/02.webp)](../../docs/assets/handouts/selling-15/15/02.webp)
 
 *图 04　卖艺结局篇预计有上中下三课，解决一个问题 · [回看 09:51](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=591)*
 
@@ -106,7 +106,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 ## 如何判断可行不可行
 
-[![第 15 课图 05　如何判断可行不可行](images/15/03.jpg)](images/15/03.jpg)
+[![第 15 课图 05　如何判断可行不可行](../../docs/assets/handouts/selling-15/15/03.webp)](../../docs/assets/handouts/selling-15/15/03.webp)
 
 *图 05　如何判断可行不可行 · [回看 12:13](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=733)*
 
@@ -154,7 +154,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 ## 净利润、总盈利、总亏损与盈利因子
 
-[![第 15 课图 06　净利润、总盈利、总亏损与盈利因子](images/15/04.jpg)](images/15/04.jpg)
+[![第 15 课图 06　净利润、总盈利、总亏损与盈利因子](../../docs/assets/handouts/selling-15/15/04.webp)](../../docs/assets/handouts/selling-15/15/04.webp)
 
 *图 06　净利润、总盈利、总亏损与盈利因子 · [回看 19:02](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=1142)*
 
@@ -188,7 +188,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 ## 收益率、年化收益率与最大资产回撤
 
-[![第 15 课图 07　收益率、年化收益率与最大资产回撤](images/15/05.jpg)](images/15/05.jpg)
+[![第 15 课图 07　收益率、年化收益率与最大资产回撤](../../docs/assets/handouts/selling-15/15/05.webp)](../../docs/assets/handouts/selling-15/15/05.webp)
 
 *图 07　收益率、年化收益率与最大资产回撤 · [回看 24:01](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=1441)*
 
@@ -236,7 +236,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 ## 交易次数、胜率与盈亏比
 
-[![第 15 课图 08　交易次数、胜率与盈亏比](images/15/06.jpg)](images/15/06.jpg)
+[![第 15 课图 08　交易次数、胜率与盈亏比](../../docs/assets/handouts/selling-15/15/06.webp)](../../docs/assets/handouts/selling-15/15/06.webp)
 
 *图 08　交易次数、胜率与盈亏比 · [回看 31:52](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=1912)*
 
@@ -284,7 +284,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 ## 最大单盈、最大单亏与持仓周期
 
-[![第 15 课图 09　最大单盈、最大单亏、最大连盈、最大连亏与持仓周期](images/15/07.jpg)](images/15/07.jpg)
+[![第 15 课图 09　最大单盈、最大单亏、最大连盈、最大连亏与持仓周期](../../docs/assets/handouts/selling-15/15/07.webp)](../../docs/assets/handouts/selling-15/15/07.webp)
 
 *图 09　最大单盈、最大单亏、最大连盈、最大连亏与持仓周期 · [回看 40:16](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=2416)*
 
@@ -302,7 +302,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 然后平均亏损周期，平均亏损周期的话要考察亏损交易是否及时平仓。你会看到，平均亏损周期我的时间短一半，短一半，也就是说我相对我的盈利来说的话，我是能够及时平仓的。
 
-[![第 15 课图 10　待续　如何判断交易策略是否可行（中）](images/15/08.jpg)](images/15/08.jpg)
+[![第 15 课图 10　待续　如何判断交易策略是否可行（中）](../../docs/assets/handouts/selling-15/15/08.webp)](../../docs/assets/handouts/selling-15/15/08.webp)
 
 *图 10　待续　如何判断交易策略是否可行（中） · [回看 43:11](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=2591)*
 
@@ -314,7 +314,7 @@ UBW是教你在这个右侧出来之前，你怎么样去建底仓的。如果�
 
 你要像研究一个火箭，或研究一个宇宙飞船那样子，有足够多的量化指标和那个传感器去感受，你在太空中飞行的过程有没有遇到异常。没有异常，那你就继续光速飞行，就这样子了。有大量的这些量化指标要去学习。
 
-[![第 15 课图 11　收盘你不听，开盘嘤嘤嘤。](images/15/v2653.jpg)](images/15/v2653.jpg)
+[![第 15 课图 11　收盘你不听，开盘嘤嘤嘤。](../../docs/assets/handouts/selling-15/15/v2653.webp)](../../docs/assets/handouts/selling-15/15/v2653.webp)
 
 *图 11　收盘你不听，开盘嘤嘤嘤。 · [回看 44:13](https://www.bilibili.com/video/BV1Qf4y1c7sf/?t=2653)*
 

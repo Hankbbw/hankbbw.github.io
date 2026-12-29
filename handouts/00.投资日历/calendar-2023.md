@@ -4,7 +4,7 @@
 
 ## 元旦老人和今年的八个字
 
-[![2023 年课件 01　投资日历 · 坚持学习](images/2023/01.png)](images/2023/01.png)
+[![2023 年课件 01　投资日历 · 坚持学习](../../docs/assets/handouts/calendar-2023/2023/01.webp)](../../docs/assets/handouts/calendar-2023/2023/01.webp)
 
 *图 01　投资日历 · 坚持学习 · [回看 00:00](https://www.bilibili.com/video/BV1RY41127fd/?t=0)*
 
@@ -18,7 +18,7 @@
 
 我的精神食粮就是看国漫，你们的精神食粮是什么呢？希望其中之一就是我的涨知识。以后我老了，每年等我更新投资日历的粉丝会叫我“元旦老人”。
 
-[![2023 年课件 02　白鹭飞处，胜券在握](images/2023/02.png)](images/2023/02.png)
+[![2023 年课件 02　白鹭飞处，胜券在握](../../docs/assets/handouts/calendar-2023/2023/02.webp)](../../docs/assets/handouts/calendar-2023/2023/02.webp)
 
 *图 02　白鹭飞处，胜券在握 · [回看 02:36](https://www.bilibili.com/video/BV1RY41127fd/?t=156)*
 
@@ -32,7 +32,7 @@
 
 ## 一月，第四个星期三碰上春节
 
-[![2023 年课件 03　一月，春节期间的交割顺延](images/2023/03.png)](images/2023/03.png)
+[![2023 年课件 03　一月，春节期间的交割顺延](../../docs/assets/handouts/calendar-2023/2023/03.webp)](../../docs/assets/handouts/calendar-2023/2023/03.webp)
 
 *图 03　一月，春节期间的交割顺延 · [回看 04:04](https://www.bilibili.com/video/BV1RY41127fd/?t=244)*
 
@@ -48,7 +48,7 @@
 
 ## 二月和三月，先看数据，再等议息
 
-[![2023 年课件 04　二月，上一季度的货币报告](images/2023/04.png)](images/2023/04.png)
+[![2023 年课件 04　二月，上一季度的货币报告](../../docs/assets/handouts/calendar-2023/2023/04.webp)](../../docs/assets/handouts/calendar-2023/2023/04.webp)
 
 *图 04　二月，上一季度的货币报告 · [回看 07:17](https://www.bilibili.com/video/BV1RY41127fd/?t=437)*
 
@@ -58,7 +58,7 @@
 
 二月份还有一个很重要的日子，美联储 2023 年首次利率决议。不过，我觉得影响大的还要看三月份那一次。2 月 9 号、10 号就会看到一月份的数据。再看两个交割日，一个 17 号，一个 22 号。
 
-[![2023 年课件 05　三月，两会与美联储议息](images/2023/05.png)](images/2023/05.png)
+[![2023 年课件 05　三月，两会与美联储议息](../../docs/assets/handouts/calendar-2023/2023/05.webp)](../../docs/assets/handouts/calendar-2023/2023/05.webp)
 
 *图 05　三月，两会与美联储议息 · [回看 09:03](https://www.bilibili.com/video/BV1RY41127fd/?t=543)*
 
@@ -74,7 +74,7 @@
 
 ## 四至六月，年报、一季报和货币报告
 
-[![2023 年课件 06　四月，年报和一季报](images/2023/06.png)](images/2023/06.png)
+[![2023 年课件 06　四月，年报和一季报](../../docs/assets/handouts/calendar-2023/2023/06.webp)](../../docs/assets/handouts/calendar-2023/2023/06.webp)
 
 *图 06　四月，年报和一季报 · [回看 11:19](https://www.bilibili.com/video/BV1RY41127fd/?t=679)*
 
@@ -84,7 +84,7 @@
 
 四月份最重要的是什么？**花时间看年报和一季报。** 每年这个都是基本功。你不看，再盲目去猜涨跌，跟猜大小差不多。一定要认真了解事实是什么，再去思考其他的。你没看就说它没用，这是不可取的。整体来说，四月份是个小小的真空期，业绩为王。
 
-[![2023 年课件 07　五月，一季度货币报告](images/2023/07.png)](images/2023/07.png)
+[![2023 年课件 07　五月，一季度货币报告](../../docs/assets/handouts/calendar-2023/2023/07.webp)](../../docs/assets/handouts/calendar-2023/2023/07.webp)
 
 *图 07　五月，一季度货币报告 · [回看 12:50](https://www.bilibili.com/video/BV1RY41127fd/?t=770)*
 
@@ -96,7 +96,7 @@
 
 怎么办？放松心情，控制血压，健康第一。五月份看完货币报告再说。从五月份开始，表上月底就可以看到当月的 PMI 了，这些都比较重要。
 
-[![2023 年课件 08　六月，端午和父亲节](images/2023/08.png)](images/2023/08.png)
+[![2023 年课件 08　六月，端午和父亲节](../../docs/assets/handouts/calendar-2023/2023/08.webp)](../../docs/assets/handouts/calendar-2023/2023/08.webp)
 
 *图 08　六月，端午和父亲节 · [回看 14:32](https://www.bilibili.com/video/BV1RY41127fd/?t=872)*
 
@@ -106,7 +106,7 @@
 
 ## 七至九月，从表情包日看到杭州亚运会
 
-[![2023 年课件 09　七月，上半年的经济运行情况](images/2023/09.png)](images/2023/09.png)
+[![2023 年课件 09　七月，上半年的经济运行情况](../../docs/assets/handouts/calendar-2023/2023/09.webp)](../../docs/assets/handouts/calendar-2023/2023/09.webp)
 
 *图 09　七月，上半年的经济运行情况 · [回看 15:35](https://www.bilibili.com/video/BV1RY41127fd/?t=935)*
 
@@ -116,7 +116,7 @@
 
 你再看其中一个交割日叫什么？中伏。请把“中伏”打在屏幕上。当然啦，这个“中伏”怎么读，看你具体遇到什么情况。整体来说，七月还是会比较热闹的，因为中报会出来了。每个月美国的 CPI 也还是要看的，因为美国调整利率就是为了控制 CPI。
 
-[![2023 年课件 10　八月，二季度货币报告和央行年会](images/2023/10.png)](images/2023/10.png)
+[![2023 年课件 10　八月，二季度货币报告和央行年会](../../docs/assets/handouts/calendar-2023/2023/10.webp)](../../docs/assets/handouts/calendar-2023/2023/10.webp)
 
 *图 10　八月，二季度货币报告和央行年会 · [回看 16:52](https://www.bilibili.com/video/BV1RY41127fd/?t=1012)*
 
@@ -126,7 +126,7 @@
 
 七月的数据要看一看。不过，我最重要的还是看刚才那两个。它们的变化会直接影响后面的动向，尤其是大宗商品的动向，这个很重要。
 
-[![2023 年课件 11　九月，杭州亚运会和中秋](images/2023/11.png)](images/2023/11.png)
+[![2023 年课件 11　九月，杭州亚运会和中秋](../../docs/assets/handouts/calendar-2023/2023/11.webp)](../../docs/assets/handouts/calendar-2023/2023/11.webp)
 
 *图 11　九月，杭州亚运会和中秋 · [回看 18:26](https://www.bilibili.com/video/BV1RY41127fd/?t=1106)*
 
@@ -140,7 +140,7 @@
 
 ## 十月，从秋糖会讲到家里那袋白砂糖
 
-[![2023 年课件 12　十月，三季报和秋糖会](images/2023/12.png)](images/2023/12.png)
+[![2023 年课件 12　十月，三季报和秋糖会](../../docs/assets/handouts/calendar-2023/2023/12.webp)](../../docs/assets/handouts/calendar-2023/2023/12.webp)
 
 *图 12　十月，三季报和秋糖会 · [回看 20:44](https://www.bilibili.com/video/BV1RY41127fd/?t=1244)*
 
@@ -158,7 +158,7 @@
 
 ## 十一月和十二月，最后两个月才想逆袭？
 
-[![2023 年课件 13　十一月，三季度货币报告](images/2023/13.png)](images/2023/13.png)
+[![2023 年课件 13　十一月，三季度货币报告](../../docs/assets/handouts/calendar-2023/2023/13.webp)](../../docs/assets/handouts/calendar-2023/2023/13.webp)
 
 *图 13　十一月，三季度货币报告 · [回看 24:00](https://www.bilibili.com/video/BV1RY41127fd/?t=1440)*
 
@@ -170,13 +170,13 @@
 
 常识积累到一定程度，关键时刻用上了，你会觉得幸福来敲门。平时不注意积累，关键时刻没抓住那一张很重要的入场券，你可能就会错过了。
 
-[![2023 年课件 14　十二月，现场改过的月历](images/2023/14.png)](images/2023/14.png)
+[![2023 年课件 14　十二月，现场改过的月历](../../docs/assets/handouts/calendar-2023/2023/14.webp)](../../docs/assets/handouts/calendar-2023/2023/14.webp)
 
 *图 14　十二月，现场改过的月历 · [回看 26:06](https://www.bilibili.com/video/BV1RY41127fd/?t=1566)*
 
 十二月。这里好像我错了，脑雾了，脑雾了。没关系，十二月没有也没关系。到了最后一个月，我倾向于休息了。看看还有没有补充。
 
-[![2023 年课件 15　兔年文章预告](images/2023/15.png)](images/2023/15.png)
+[![2023 年课件 15　兔年文章预告](../../docs/assets/handouts/calendar-2023/2023/15.webp)](../../docs/assets/handouts/calendar-2023/2023/15.webp)
 
 *图 15　兔年文章预告 · [回看 26:43](https://www.bilibili.com/video/BV1RY41127fd/?t=1603)*
 

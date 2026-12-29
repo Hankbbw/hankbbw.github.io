@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.12 · [今日头条原视频 ↗](https://www.toutiao.com/video/6972582001232577060/)
 
-[![第 003 课图 01　原课件](images/003-01.jpg)](images/003-01.jpg)
+[![第 003 课图 01　原课件](../../docs/assets/handouts/bonds-003/003-01.webp)](../../docs/assets/handouts/bonds-003/003-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6972582001232577060/?t=0)*
 
@@ -12,7 +12,7 @@
 
 我们继续给大家讲这个《国债的历史》这本书。
 
-[![第 003 课图 02　原课件](images/003-02.jpg)](images/003-02.jpg)
+[![第 003 课图 02　原课件](../../docs/assets/handouts/bonds-003/003-02.webp)](../../docs/assets/handouts/bonds-003/003-02.webp)
 
 *图 02 · [回看 00:28](https://www.toutiao.com/video/6972582001232577060/?t=28)*
 
@@ -20,7 +20,7 @@
 
 为什么国债要强调自己的信用度最高？
 
-[![第 003 课图 03　原课件](images/003-03.jpg)](images/003-03.jpg)
+[![第 003 课图 03　原课件](../../docs/assets/handouts/bonds-003/003-03.webp)](../../docs/assets/handouts/bonds-003/003-03.webp)
 
 *图 03 · [回看 00:45](https://www.toutiao.com/video/6972582001232577060/?t=45)*
 

@@ -4,7 +4,7 @@
 
 ## 区分好人与恶棍的界限
 
-[![第 3 课图 01](images/03/01.jpg)](images/03/01.jpg)
+[![第 3 课图 01](../../docs/assets/handouts/market-03/03/01.webp)](../../docs/assets/handouts/market-03/03/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=0)*
 
@@ -14,13 +14,13 @@
 
 我们主要是讲历史，这些都是美国历史人物，你们认识几个？可以把他的名字打在屏幕上。这些人都是与这个杀人事件，里面真的确确实实的，美国开国元勋还有一群人都受到牵连了。怎么回事呢？你理解这个事情，你就能够理解市场背后运作的逻辑。
 
-[![第 3 课图 02](images/03/02.jpg)](images/03/02.jpg)
+[![第 3 课图 02](../../docs/assets/handouts/market-03/03/02.webp)](../../docs/assets/handouts/market-03/03/02.webp)
 
 *图 02 · [回看 01:18](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=78)*
 
 听完这一课你就理解为什么2021年美国国会山股神，这是什么东西呢？为什么会有国会山股神呢？这个是2021年美股的回报率。你看到什么股神巴菲特也只能够排，一二三四五六七，只能排第七，成为007。然后全部那些大佬都排在两个人后面，这神雕侠侣。这是两个什么鬼人呢？
 
-[![第 3 课图 03](images/03/03.jpg)](images/03/03.jpg)
+[![第 3 课图 03](../../docs/assets/handouts/market-03/03/03.webp)](../../docs/assets/handouts/market-03/03/03.webp)
 
 *图 03 · [回看 01:50](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=110)*
 
@@ -28,7 +28,7 @@
 
 大家自己品，千万不要被他们的名头所误。因为很多人他对资本市场有一个很严重的误解，就是这个人，他的履历怎么样，然后曾经做过什么位置，所以用来判断他的可信度，用来判断真假。这个是一个严重的误区。学过这一课的小伙伴们就知道这个知识点，一定要独立思考，不要轻易地相信别人，也不要理他的头衔是什么。你关注事情的本质，关注逻辑。
 
-[![第 3 课图 04](images/03/04.jpg)](images/03/04.jpg)
+[![第 3 课图 04](../../docs/assets/handouts/market-03/03/04.webp)](../../docs/assets/handouts/market-03/03/04.webp)
 
 *图 04 · [回看 03:03](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=183)*
 
@@ -40,13 +40,13 @@
 
 然后这一课你还要学到一个重要的概念，就是从汉密尔顿提出来的必要之恶，necessary evil。必要之恶是什么意思呢？学完这一课你就知道了。
 
-[![第 3 课图 05](images/03/05.jpg)](images/03/05.jpg)
+[![第 3 课图 05](../../docs/assets/handouts/market-03/03/05.webp)](../../docs/assets/handouts/market-03/03/05.webp)
 
 *图 05 · [回看 04:20](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=260)*
 
 学招式，请先学完收藏夹里面的四个系列公开课，我就把它全部点出来了。你在我的收藏夹里面可以找到这四个系列，都已经完结了，都是全系列免费的。大家可以看，可以学习，学习怎么进场、怎么抗干扰、怎么调整站位、怎么出场。
 
-[![第 3 课图 06](images/03/06.jpg)](images/03/06.jpg)
+[![第 3 课图 06](../../docs/assets/handouts/market-03/03/06.webp)](../../docs/assets/handouts/market-03/03/06.webp)
 
 *图 06 · [回看 04:39](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=279)*
 
@@ -54,7 +54,7 @@
 
 你违背四个原则，尤其是违背第一个原则，你都不要说是跟我学习的。2021年是学招式，我2020年、2021年有相关的一些系列学招式，2022年学内力，内力。
 
-[![第 3 课图 07](images/03/07.jpg)](images/03/07.jpg)
+[![第 3 课图 07](../../docs/assets/handouts/market-03/03/07.webp)](../../docs/assets/handouts/market-03/03/07.webp)
 
 *图 07 · [回看 05:14](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=314)*
 
@@ -64,7 +64,7 @@
 
 ## 威廉·杜尔案
 
-[![第 3 课图 08](images/03/08.jpg)](images/03/08.jpg)
+[![第 3 课图 08](../../docs/assets/handouts/market-03/03/08.webp)](../../docs/assets/handouts/market-03/03/08.webp)
 
 *图 08 · [回看 06:05](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=365)*
 
@@ -74,7 +74,7 @@
 
 为了方便大家理解，我把罪魁祸首的解释说出来了，是作恶犯罪的头目，也是灾祸的主要原因。罪魁祸首，我们讨论的是这个问题，我们定义很清晰了。
 
-[![第 3 课图 09](images/03/09.jpg)](images/03/09.jpg)
+[![第 3 课图 09](../../docs/assets/handouts/market-03/03/09.webp)](../../docs/assets/handouts/market-03/03/09.webp)
 
 *图 09 · [回看 07:16](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=436)*
 
@@ -84,11 +84,11 @@
 
 ## 旋转门计划从提交到落地的时间差
 
-[![第 3 课图 10](images/03/10.jpg)](images/03/10.jpg)
+[![第 3 课图 10](../../docs/assets/handouts/market-03/03/10.webp)](../../docs/assets/handouts/market-03/03/10.webp)
 
 *图 10 · [回看 08:01](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=481)*
 
-[![第 3 课图 11](images/03/11.jpg)](images/03/11.jpg)
+[![第 3 课图 11](../../docs/assets/handouts/market-03/03/11.webp)](../../docs/assets/handouts/market-03/03/11.webp)
 
 *图 11 · [回看 08:06](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=486)*
 
@@ -96,7 +96,7 @@
 
 汉密尔顿向国会提交了一个叫作《公共信用报告》，是他的满分作文，汉密尔顿的满分作文。根据这份报告，国会将会授权美国的财政部，财政部来实施，发行新币来回收旧币，同时发行新债来清偿旧债。旧币、旧债会退出市场，新币、新债垄断市场，然后联邦政府信用取代各州政府信用。非常圆满，是不是？完美而圆满。但是它能实施吗？它能实施吗？
 
-[![第 3 课图 12](images/03/12.jpg)](images/03/12.jpg)
+[![第 3 课图 12](../../docs/assets/handouts/market-03/03/12.webp)](../../docs/assets/handouts/market-03/03/12.webp)
 
 *图 12 · [回看 09:20](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=560)*
 
@@ -104,7 +104,7 @@
 
 可能你们不会想这个问题，但今天我启发你思考。给你答案，因为大部分待回收的旧币和旧债，在旋转门计划公布之后，就被手握充足黄金的投机集团快速控制了。
 
-[![第 3 课图 13](images/03/13.jpg)](images/03/13.jpg)
+[![第 3 课图 13](../../docs/assets/handouts/market-03/03/13.webp)](../../docs/assets/handouts/market-03/03/13.webp)
 
 *图 13 · [回看 09:57](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=597)*
 
@@ -114,7 +114,7 @@
 
 然后他没有黄金，黄金在哪里？黄金在民间，在华尔街的投机集团的手中。他们一听到旋转门计划的消息，马上就动手了，动用自己的渠道和关系去回收这些旧币、旧债，囤积好之后，他们才跟美国政府去叫板了。这种做法在今天的华尔街依然存在。
 
-[![第 3 课图 14](images/03/14.jpg)](images/03/14.jpg)
+[![第 3 课图 14](../../docs/assets/handouts/market-03/03/14.webp)](../../docs/assets/handouts/market-03/03/14.webp)
 
 *图 14 · [回看 11:41](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=701)*
 
@@ -126,13 +126,13 @@
 
 以及为什么他后来有很大的嫌疑，一直被杰斐逊所攻击呢？就是坐庄这个纽约银行的就是他的副手威廉·杜尔，所以他后来一直都跟这个威廉·杜尔案脱不了干系。这是第一名嫌疑人。
 
-[![第 3 课图 15](images/03/15.jpg)](images/03/15.jpg)
+[![第 3 课图 15](../../docs/assets/handouts/market-03/03/15.webp)](../../docs/assets/handouts/market-03/03/15.webp)
 
 *图 15 · [回看 13:26](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=806)*
 
 第二名嫌疑人是谁呢？杰斐逊。四次反对旋转门计划的人，带头的就是他。他经典对白之一就是“我是银行的敌人”。大家都知道银行的敌人只有一个，就是抢银行的人，简称劫匪。所以他为什么叫杰斐逊？开个玩笑。
 
-[![第 3 课图 16](images/03/16.jpg)](images/03/16.jpg)
+[![第 3 课图 16](../../docs/assets/handouts/market-03/03/16.webp)](../../docs/assets/handouts/market-03/03/16.webp)
 
 *图 16 · [回看 13:52](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=832)*
 
@@ -148,7 +148,7 @@
 
 所以美国的一个政治，它的一个博弈，其实它背后是利益的博弈。你千万不要相信一些什么自不自由、收不收关税的博弈，千万不要相信这些，它都是利益集团背后的利益。
 
-[![第 3 课图 17](images/03/17.jpg)](images/03/17.jpg)
+[![第 3 课图 17](../../docs/assets/handouts/market-03/03/17.webp)](../../docs/assets/handouts/market-03/03/17.webp)
 
 *图 17 · [回看 16:08](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=968)*
 
@@ -170,7 +170,7 @@
 
 这也是2008年次贷危机之后，美国的监管，证监会重新提出来要强化监管这个恶意的投机，这也是必要之恶的第二重解释。所以必要之恶这个词是在整个金融体系里面是非常非常重要的一个理念。这是重要的知识点。
 
-[![第 3 课图 18](images/03/18.jpg)](images/03/18.jpg)
+[![第 3 课图 18](../../docs/assets/handouts/market-03/03/18.webp)](../../docs/assets/handouts/market-03/03/18.webp)
 
 *图 18 · [回看 19:35](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1175)*
 
@@ -188,7 +188,7 @@
 
 ## 旋转门计划带来大量的债券
 
-[![第 3 课图 19](images/03/19.jpg)](images/03/19.jpg)
+[![第 3 课图 19](../../docs/assets/handouts/market-03/03/19.webp)](../../docs/assets/handouts/market-03/03/19.webp)
 
 *图 19 · [回看 21:51](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1311)*
 
@@ -200,7 +200,7 @@
 
 汉密尔顿就写了信给威廉·杜尔，表达了他的担忧，希望他收手，但是威廉·杜尔是没有回信的。有一个点要注意了，给威廉·杜尔提供资本的是亨利·诺克斯。这个人是谁呢？时任美国的战争部长，军费在他手上，美国的军费在他手上。可以理解吧？
 
-[![第 3 课图 20](images/03/20.jpg)](images/03/20.jpg)
+[![第 3 课图 20](../../docs/assets/handouts/market-03/03/20.webp)](../../docs/assets/handouts/market-03/03/20.webp)
 
 *图 20 · [回看 23:24](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1404)*
 
@@ -216,7 +216,7 @@
 
 这是格林斯潘连续做四任美联储主席的时候使用的方法，不投入到本国市场，投入到其他国家去。但是这个是有问题的，它是相当于把灾难输出给其他国家。这个点给大家讲透了，这个又是一个知识点。
 
-[![第 3 课图 21](images/03/21.jpg)](images/03/21.jpg)
+[![第 3 课图 21](../../docs/assets/handouts/market-03/03/21.webp)](../../docs/assets/handouts/market-03/03/21.webp)
 
 *图 21 · [回看 26:11](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1571)*
 
@@ -226,7 +226,7 @@
 
 你作为学习这个课程的人，你要知道，当通胀往金融市场输出的时候，这个就是击鼓传花的开始。你不理解击鼓传花的话，你可以去百度一下，去搜索一下。击鼓传花，把“击鼓传花”打在屏幕上。
 
-[![第 3 课图 22](images/03/22.jpg)](images/03/22.jpg)
+[![第 3 课图 22](../../docs/assets/handouts/market-03/03/22.webp)](../../docs/assets/handouts/market-03/03/22.webp)
 
 *图 22 · [回看 27:22](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1642)*
 
@@ -236,7 +236,7 @@
 
 ## 一个市场传闻和威廉·杜尔的诡计
 
-[![第 3 课图 23](images/03/23.jpg)](images/03/23.jpg)
+[![第 3 课图 23](../../docs/assets/handouts/market-03/03/23.webp)](../../docs/assets/handouts/market-03/03/23.webp)
 
 *图 23 · [回看 28:22](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1702)*
 
@@ -258,7 +258,7 @@
 
 然后有一个细节，2008年次贷危机前夕，这华尔街的大投行，它是用大众的钱去买入次级债，自己的高管却暗中去做空次级债。所以历史会不断地重复，阳光之下没有新鲜事。
 
-[![第 3 课图 24](images/03/24.jpg)](images/03/24.jpg)
+[![第 3 课图 24](../../docs/assets/handouts/market-03/03/24.webp)](../../docs/assets/handouts/market-03/03/24.webp)
 
 *图 24 · [回看 31:36](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1896)*
 
@@ -266,13 +266,13 @@
 
 你看，比如说这个菲利普·利文斯顿的后代，包括了第什么，谁的第一夫人呢？第三十二任总统富兰克林·罗斯福的妻子。然后罗斯福的家族也参与了这一次威廉·杜尔的一个投机，他们是借钱给威廉·杜尔。所以很有渊源的，大家要知道。就好像你认真查一下，发现整个欧洲其实都是跟英国的某一位老奶奶相关的。他们都是有血缘关系的，整个欧洲各个皇室。然后美国的话，你就要开始留意了，各个家族之间的联姻。这个联姻是你理解他们的利益，以及理解他们一些奇怪行为的重要的逻辑起点。又是一个知识点。
 
-[![第 3 课图 25](images/03/25.jpg)](images/03/25.jpg)
+[![第 3 课图 25](../../docs/assets/handouts/market-03/03/25.webp)](../../docs/assets/handouts/market-03/03/25.webp)
 
 *图 25 · [回看 32:52](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1972)*
 
 刚才讲的还有一个罗伯特·利文斯顿，刚才那两兄弟是他的堂叔。然后他们还有一些兄弟姐妹，利文斯顿家族非常富有，非常富有，在当时。
 
-[![第 3 课图 26](images/03/26.jpg)](images/03/26.jpg)
+[![第 3 课图 26](../../docs/assets/handouts/market-03/03/26.webp)](../../docs/assets/handouts/market-03/03/26.webp)
 
 *图 26 · [回看 33:09](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=1989)*
 
@@ -282,7 +282,7 @@
 
 ## 威廉·杜尔的火上加油和利文斯顿家族的猛泼冷水
 
-[![第 3 课图 27](images/03/27.jpg)](images/03/27.jpg)
+[![第 3 课图 27](../../docs/assets/handouts/market-03/03/27.webp)](../../docs/assets/handouts/market-03/03/27.webp)
 
 *图 27 · [回看 34:15](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2055)*
 
@@ -294,7 +294,7 @@
 
 你认真思考一下会发现，吹涨泡沫也是他，打击投机也是他。这个值得深思，值得深思。然后每当你在新闻上看到一些打击投机的一些公告的时候，大家就要注意了。注意了，也是一个很重要的知识点。
 
-[![第 3 课图 28](images/03/28.jpg)](images/03/28.jpg)
+[![第 3 课图 28](../../docs/assets/handouts/market-03/03/28.webp)](../../docs/assets/handouts/market-03/03/28.webp)
 
 *图 28 · [回看 35:37](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2137)*
 
@@ -314,7 +314,7 @@
 
 ## 威廉·杜尔穷途末路和市场恐慌
 
-[![第 3 课图 29](images/03/29.jpg)](images/03/29.jpg)
+[![第 3 课图 29](../../docs/assets/handouts/market-03/03/29.webp)](../../docs/assets/handouts/market-03/03/29.webp)
 
 *图 29 · [回看 38:51](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2331)*
 
@@ -324,7 +324,7 @@
 
 威廉·杜尔为了填补这个窟窿，不顾一切地周围借钱，但是谁也不愿意借一分钱给他。市场就是这样的，你不需要钱的时候大把人愿意借钱给你，但是你一需要钱的时候，别人一知道你没钱，一分钱都不会借给你。很重要的知识点。
 
-[![第 3 课图 30](images/03/30.jpg)](images/03/30.jpg)
+[![第 3 课图 30](../../docs/assets/handouts/market-03/03/30.webp)](../../docs/assets/handouts/market-03/03/30.webp)
 
 *图 30 · [回看 40:00](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2400)*
 
@@ -338,7 +338,7 @@
 
 我就拿最近一个新闻来讲，最近几个月新闻，有个操纵市场被抓了，他给出来的反应是什么？是：“我读书少，不太懂，能不能少罚一点？”跟威廉·杜尔的反应是完全不一样。历史书已经没有记载了，他心中充满了什么鬼神圣，不知道。所以这个才是旋转门计划杀人事件悬案的最大的一个疑点。
 
-[![第 3 课图 31](images/03/31.jpg)](images/03/31.jpg)
+[![第 3 课图 31](../../docs/assets/handouts/market-03/03/31.webp)](../../docs/assets/handouts/market-03/03/31.webp)
 
 *图 31 · [回看 42:15](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2535)*
 
@@ -348,7 +348,7 @@
 
 股市恐慌所带来的损失跟自然灾害摧毁了纽约所带来的损失差不多。因为纽约当时就值五百万，整个纽约就值五百万，威廉·杜尔这次导致市场恐慌，市场损失也五百万美元。
 
-[![第 3 课图 32](images/03/32.jpg)](images/03/32.jpg)
+[![第 3 课图 32](../../docs/assets/handouts/market-03/03/32.webp)](../../docs/assets/handouts/market-03/03/32.webp)
 
 *图 32 · [回看 43:08](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2588)*
 
@@ -360,7 +360,7 @@
 
 结果市场的恐慌并未对美国经济整体产生长期的负面影响，最终损失的都是那群投机者。
 
-[![第 3 课图 33](images/03/33.jpg)](images/03/33.jpg)
+[![第 3 课图 33](../../docs/assets/handouts/market-03/03/33.webp)](../../docs/assets/handouts/market-03/03/33.webp)
 
 *图 33 · [回看 44:14](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2654)*
 
@@ -372,7 +372,7 @@
 
 ## 威廉·杜尔的朋友圈
 
-[![第 3 课图 34](images/03/34.jpg)](images/03/34.jpg)
+[![第 3 课图 34](../../docs/assets/handouts/market-03/03/34.webp)](../../docs/assets/handouts/market-03/03/34.webp)
 
 *图 34 · [回看 45:32](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2732)*
 
@@ -380,7 +380,7 @@
 
 菲利普·斯凯勒是他的商业伙伴，与威廉·杜尔进行了大量的贸易，因为威廉·杜尔他是种树的，卖木材的，曾经给英国的海军提供了军需，后来是给美国的陆军提供军需。是菲利普·斯凯勒说服威廉·杜尔搬到纽约的，所以这两个人其实关系很紧密。
 
-[![第 3 课图 35](images/03/35.jpg)](images/03/35.jpg)
+[![第 3 课图 35](../../docs/assets/handouts/market-03/03/35.webp)](../../docs/assets/handouts/market-03/03/35.webp)
 
 *图 35 · [回看 46:20](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2780)*
 
@@ -388,13 +388,13 @@
 
 更重要的是，他女儿伊丽莎白嫁给了美国第一任财长亚历山大·汉密尔顿。哈哈，终于知道他是谁了，汉密尔顿的老丈人。当然这里要特别说明，伊丽莎白不是《银魂》里面那个伊丽莎白，不是，人家是正儿八经的一个大家闺秀。
 
-[![第 3 课图 36](images/03/36.jpg)](images/03/36.jpg)
+[![第 3 课图 36](../../docs/assets/handouts/market-03/03/36.webp)](../../docs/assets/handouts/market-03/03/36.webp)
 
 *图 36 · [回看 47:12](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2832)*
 
 又来了，在1777年到1778年，威廉·杜尔曾经是纽约州参议员。1779年的时候罗伯特·莫里斯为威廉·杜尔安排了合同，让威廉·杜尔为美国的军队提供物资。这个胖的就叫作罗伯特·莫里斯，这个人又是谁呢？
 
-[![第 3 课图 37](images/03/37.jpg)](images/03/37.jpg)
+[![第 3 课图 37](../../docs/assets/handouts/market-03/03/37.webp)](../../docs/assets/handouts/market-03/03/37.webp)
 
 *图 37 · [回看 47:37](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=2857)*
 
@@ -412,7 +412,7 @@
 
 莫里斯离职的时候推荐了他一直欣赏的亚历山大·汉密尔顿作为他的替代人选。但是到了18世纪90年代中期，他负债累累，一贫如洗。是不是很唏嘘呢？
 
-[![第 3 课图 38](images/03/38.jpg)](images/03/38.jpg)
+[![第 3 课图 38](../../docs/assets/handouts/market-03/03/38.webp)](../../docs/assets/handouts/market-03/03/38.webp)
 
 *图 38 · [回看 50:17](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3017)*
 
@@ -424,7 +424,7 @@
 
 1783年无法征收关税，美国财政收入匮乏。1787年的时候大陆会议因为财政问题终于批准了关税法案，征关税。批准了之后汉密尔顿就登场了，没批准汉密尔顿都没有登场。
 
-[![第 3 课图 39](images/03/39.jpg)](images/03/39.jpg)
+[![第 3 课图 39](../../docs/assets/handouts/market-03/03/39.webp)](../../docs/assets/handouts/market-03/03/39.webp)
 
 *图 39 · [回看 51:31](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3091)*
 
@@ -434,7 +434,7 @@
 
 然后北美银行采取的是英格兰银行的模式，英格兰银行的模式。英格兰银行是什么模式呢？给大家复习一下。你可能会想，你有了北美银行，为什么还要旋转门计划？你开了银行，把那些旧币给收掉就是了，对不对？
 
-[![第 3 课图 40](images/03/40.jpg)](images/03/40.jpg)
+[![第 3 课图 40](../../docs/assets/handouts/market-03/03/40.webp)](../../docs/assets/handouts/market-03/03/40.webp)
 
 *图 40 · [回看 52:52](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3172)*
 
@@ -448,17 +448,17 @@
 
 有一个很重要的点，很重要的点，刚才记住了，华盛顿叫罗伯特·莫里斯去担任美国财长，罗伯特·莫里斯是直接把华盛顿给拒绝了。但是亚历山大·汉密尔顿在1780年的时候建议莫里斯去担任美国财政总监一职的时候，他就欣然同意了。请把“懂”打在屏幕上。
 
-[![第 3 课图 41](images/03/41.jpg)](images/03/41.jpg)
+[![第 3 课图 41](../../docs/assets/handouts/market-03/03/41.webp)](../../docs/assets/handouts/market-03/03/41.webp)
 
 *图 41 · [回看 54:58](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3298)*
 
-[![第 3 课图 42](images/03/42.jpg)](images/03/42.jpg)
+[![第 3 课图 42](../../docs/assets/handouts/market-03/03/42.webp)](../../docs/assets/handouts/market-03/03/42.webp)
 
 *图 42 · [回看 55:05](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3305)*
 
 我们来看一下他的朋友圈，讲回威廉·杜尔。威廉·杜尔后来娶了亚历山大将军的女儿。这个威廉·亚历山大将军怎么回事呢？其他的先了解一下历史就行了，最重要的一点是他娶了威廉·利文斯顿的姐妹为妻。这个威廉·利文斯顿就是我刚才说的利文斯顿两兄弟的弟弟，所以这个人的女儿实际上与利文斯顿家族是亲戚。
 
-[![第 3 课图 43](images/03/43.jpg)](images/03/43.jpg)
+[![第 3 课图 43](../../docs/assets/handouts/market-03/03/43.webp)](../../docs/assets/handouts/market-03/03/43.webp)
 
 *图 43 · [回看 55:33](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3333)*
 
@@ -468,7 +468,7 @@
 
 所以总结一下就是，表面上是同事，其实我们都是一家人，相亲相爱的一家人。请把“懂”打在屏幕上。你要通过这个了解历史，去了解华尔街。华尔街那些表面的，跟你讲什么模型、估值，那些是表面的。它背后运作，它的逻辑是怎么样子的？你要知道它背后一些利益。
 
-[![第 3 课图 44](images/03/44.jpg)](images/03/44.jpg)
+[![第 3 课图 44](../../docs/assets/handouts/market-03/03/44.webp)](../../docs/assets/handouts/market-03/03/44.webp)
 
 *图 44 · [回看 56:54](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3414)*
 
@@ -476,7 +476,7 @@
 
 ## 汉密尔顿的遗产
 
-[![第 3 课图 45](images/03/45.jpg)](images/03/45.jpg)
+[![第 3 课图 45](../../docs/assets/handouts/market-03/03/45.webp)](../../docs/assets/handouts/market-03/03/45.webp)
 
 *图 45 · [回看 57:02](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3422)*
 
@@ -486,7 +486,7 @@
 
 也就是说现在美国它五条命只剩下三条命，但是依然能够维持它的霸权。一个是它的银行体系，一个是它的国债市场，还有一个是它的税收。这个是我们要理解汉密尔顿的遗产，legacy。汉密尔顿遗产，它对我们理解今天美国这个我们的对手，有一个非常重要的点。
 
-[![第 3 课图 46](images/03/46.jpg)](images/03/46.jpg)
+[![第 3 课图 46](../../docs/assets/handouts/market-03/03/46.webp)](../../docs/assets/handouts/market-03/03/46.webp)
 
 *图 46 · [回看 58:31](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3511)*
 
@@ -494,7 +494,7 @@
 
 然后他也给出了打败美国的攻略。五个魂器，五条命。但现在美国已经毁掉一个了，它跟黄金脱钩了，它的美元的信用，大家都知道怎么回事了。第二个是制造业空心了，然后它要本土制造业要恢复也不是一时半会儿的事，所以现在美国只剩下三条命在支撑它。你听过我课的话，你就对今天的世界理解得更加完整一点。
 
-[![第 3 课图 47](images/03/47.jpg)](images/03/47.jpg)
+[![第 3 课图 47](../../docs/assets/handouts/market-03/03/47.webp)](../../docs/assets/handouts/market-03/03/47.webp)
 
 *图 47 · [回看 59:17](https://www.bilibili.com/video/BV1T34y1C7Jn/?t=3557)*
 

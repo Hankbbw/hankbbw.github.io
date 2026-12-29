@@ -4,7 +4,7 @@
 
 ## 在混沌中建立有胜算的秩序
 
-[![第 21 课图 01　传统图形分析](images/21/01.jpg)](images/21/01.jpg)
+[![第 21 课图 01　传统图形分析](../../docs/assets/handouts/short-term-21/21/01.webp)](../../docs/assets/handouts/short-term-21/21/01.webp)
 
 *图 01　传统图形分析 · [回看 00:00](https://www.bilibili.com/video/BV1sA411L76v/?t=0)*
 
@@ -18,7 +18,7 @@
 
 干货是一定是最后才讲的。我们这节课讲图形，可能有些小伙伴就会有疑惑，为什么要讲图形？当你身边的人跟你对这个看不看图有分歧的时候，你可以把我这句话拿出来怼他。
 
-[![第 21 课图 02　打牌与看牌](images/21/02.jpg)](images/21/02.jpg)
+[![第 21 课图 02　打牌与看牌](../../docs/assets/handouts/short-term-21/21/02.webp)](../../docs/assets/handouts/short-term-21/21/02.webp)
 
 *图 02　打牌与看牌 · [回看 01:17](https://www.bilibili.com/video/BV1sA411L76v/?t=77)*
 
@@ -28,7 +28,7 @@
 
 可以把很复杂的事情简化成一两句话，记住了，遇到特定情景的时候你就会自然而然蹦出我说过的一两句话出来，然后你就不会走更多的弯路。这个就是学习的目的。
 
-[![第 21 课图 03　《以交易为生》第三章](images/21/03.jpg)](images/21/03.jpg)
+[![第 21 课图 03　《以交易为生》第三章](../../docs/assets/handouts/short-term-21/21/03.webp)](../../docs/assets/handouts/short-term-21/21/03.webp)
 
 *图 03　《以交易为生》第三章 · [回看 02:32](https://www.bilibili.com/video/BV1sA411L76v/?t=152)*
 
@@ -36,7 +36,7 @@
 
 ## 图表师的入门是手绘K线图
 
-[![第 21 课图 04　图表师的入门是手绘 K 线图](images/21/04.jpg)](images/21/04.jpg)
+[![第 21 课图 04　图表师的入门是手绘 K 线图](../../docs/assets/handouts/short-term-21/21/04.webp)](../../docs/assets/handouts/short-term-21/21/04.webp)
 
 *图 04　图表师的入门是手绘 K 线图 · [回看 02:52](https://www.bilibili.com/video/BV1sA411L76v/?t=172)*
 
@@ -70,7 +70,7 @@ K线图一定要手绘。达到一定的层次之后，你看到的电脑屏幕�
 
 ## 图形揉进了希望、恐惧和想象
 
-[![第 21 课图 05　图形与想象](images/21/05.jpg)](images/21/05.jpg)
+[![第 21 课图 05　图形与想象](../../docs/assets/handouts/short-term-21/21/05.webp)](../../docs/assets/handouts/short-term-21/21/05.webp)
 
 *图 05　图形与想象 · [回看 08:16](https://www.bilibili.com/video/BV1sA411L76v/?t=496)*
 
@@ -82,7 +82,7 @@ K线图一定要手绘。达到一定的层次之后，你看到的电脑屏幕�
 
 ## 你所见的皆故意被你所见
 
-[![第 21 课图 06　你所见的，皆故意被你所见](images/21/06.jpg)](images/21/06.jpg)
+[![第 21 课图 06　你所见的，皆故意被你所见](../../docs/assets/handouts/short-term-21/21/06.webp)](../../docs/assets/handouts/short-term-21/21/06.webp)
 
 *图 06　你所见的，皆故意被你所见 · [回看 09:44](https://www.bilibili.com/video/BV1sA411L76v/?t=584)*
 
@@ -118,7 +118,7 @@ You’ve heard the term. Then you also know that in poker, you never play your h
 
 你打了这个疫苗之后，再去看这个图，哦，一根阳线。其实就是市场故意给你看到，现在要做多，要进攻了，就是空头还没出来还价。给你一根阴线的时候你就知道，现在市场是处于相对比较弱了，还没找到足够多的接盘，还在往下找。你要知道在跟你对话。
 
-[![第 21 课图 07　图表基础](images/21/07.jpg)](images/21/07.jpg)
+[![第 21 课图 07　图表基础](../../docs/assets/handouts/short-term-21/21/07.webp)](../../docs/assets/handouts/short-term-21/21/07.webp)
 
 *图 07　图表基础 · [回看 16:38](https://www.bilibili.com/video/BV1sA411L76v/?t=998)*
 
@@ -128,7 +128,7 @@ You’ve heard the term. Then you also know that in poker, you never play your h
 
 ## 这个是书中的一些形态
 
-[![第 21 课图 08　趋势线](images/21/08.jpg)](images/21/08.jpg)
+[![第 21 课图 08　趋势线](../../docs/assets/handouts/short-term-21/21/08.webp)](../../docs/assets/handouts/short-term-21/21/08.webp)
 
 *图 08　趋势线 · [回看 17:27](https://www.bilibili.com/video/BV1sA411L76v/?t=1047)*
 
@@ -136,19 +136,19 @@ You’ve heard the term. Then you also know that in poker, you never play your h
 
 那现在就走出了下跌趋势，然后来一根阳线。一般来说还是放量，不过成交量不重要，我不看量。
 
-[![第 21 课图 09　矩形](images/21/09.jpg)](images/21/09.jpg)
+[![第 21 课图 09　矩形](../../docs/assets/handouts/short-term-21/21/09.webp)](../../docs/assets/handouts/short-term-21/21/09.webp)
 
 *图 09　矩形 · [回看 18:09](https://www.bilibili.com/video/BV1sA411L76v/?t=1089)*
 
 然后这种叫矩形。矩形，箱体，箱体突破。然后下跌过程当中也有箱体，震荡找方向，它还在箱体内。这是矩形。
 
-[![第 21 课图 10　三角形](images/21/10.jpg)](images/21/10.jpg)
+[![第 21 课图 10　三角形](../../docs/assets/handouts/short-term-21/21/10.webp)](../../docs/assets/handouts/short-term-21/21/10.webp)
 
 *图 10　三角形 · [回看 18:34](https://www.bilibili.com/video/BV1sA411L76v/?t=1114)*
 
 三角形，这个就比较经典一点，三角形。三角形的话按照书中就说，前面一波上涨，然后有三角形，三角形这个收敛的话，大概率会上涨。一般的技术分析会这样讲。
 
-[![第 21 课图 11　楔形](images/21/11.jpg)](images/21/11.jpg)
+[![第 21 课图 11　楔形](../../docs/assets/handouts/short-term-21/21/11.webp)](../../docs/assets/handouts/short-term-21/21/11.webp)
 
 *图 11　楔形 · [回看 18:56](https://www.bilibili.com/video/BV1sA411L76v/?t=1136)*
 
@@ -166,7 +166,7 @@ You’ve heard the term. Then you also know that in poker, you never play your h
 
 ## 当你记住所有图形之后
 
-[![第 21 课图 12　你记住了很多图形，却已忘记了这句话](images/21/12.jpg)](images/21/12.jpg)
+[![第 21 课图 12　你记住了很多图形，却已忘记了这句话](../../docs/assets/handouts/short-term-21/21/12.webp)](../../docs/assets/handouts/short-term-21/21/12.webp)
 
 *图 12　你记住了很多图形，却已忘记了这句话 · [回看 21:16](https://www.bilibili.com/video/BV1sA411L76v/?t=1276)*
 

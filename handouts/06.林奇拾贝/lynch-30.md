@@ -4,7 +4,7 @@
 
 ## 企业经营的高端局怎么打？
 
-[![第 30 课图 01](images/30/01.jpg)](images/30/01.jpg)
+[![第 30 课图 01](../../docs/assets/handouts/lynch-30/30/01.webp)](../../docs/assets/handouts/lynch-30/30/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV14V4y1r7aN/?t=0)*
 
@@ -28,7 +28,7 @@
 
 ## 懂卖
 
-[![第 30 课图 02](images/30/02.jpg)](images/30/02.jpg)
+[![第 30 课图 02](../../docs/assets/handouts/lynch-30/30/02.webp)](../../docs/assets/handouts/lynch-30/30/02.webp)
 
 *图 02 · [回看 04:04](https://www.bilibili.com/video/BV14V4y1r7aN/?t=244)*
 
@@ -48,7 +48,7 @@
 
 ## 我坚持更新，你们坚持学习
 
-[![第 30 课图 03](images/30/03.jpg)](images/30/03.jpg)
+[![第 30 课图 03](../../docs/assets/handouts/lynch-30/30/03.webp)](../../docs/assets/handouts/lynch-30/30/03.webp)
 
 *图 03 · [回看 07:00](https://www.bilibili.com/video/BV14V4y1r7aN/?t=420)*
 
@@ -56,13 +56,13 @@
 
 当我们讲完林奇13年之后，我们就会讲涅夫30年。我坚持更新，你们坚持学习，好不好？把“坚持学习”打在屏幕上。
 
-[![第 30 课图 04](images/30/04.jpg)](images/30/04.jpg)
+[![第 30 课图 04](../../docs/assets/handouts/lynch-30/30/04.webp)](../../docs/assets/handouts/lynch-30/30/04.webp)
 
 *图 04 · [回看 07:46](https://www.bilibili.com/video/BV14V4y1r7aN/?t=466)*
 
 这个是我们之前学过的课程，把一些内容总结成模型，方便大家记忆，方便大家去理解现实，更好地理解自己面对的挑战和自己所处的环境，减少这个试错的成本。
 
-[![第 30 课图 05](images/30/05.jpg)](images/30/05.jpg)
+[![第 30 课图 05](../../docs/assets/handouts/lynch-30/30/05.webp)](../../docs/assets/handouts/lynch-30/30/05.webp)
 
 *图 05 · [回看 08:10](https://www.bilibili.com/video/BV14V4y1r7aN/?t=490)*
 
@@ -70,7 +70,7 @@
 
 如果不能改造的，那么你去识别一下，有没有你可以进入的行业甚至企业，它本身就是在这个领域的品牌寻租商。可能作为一个职业选择，或者作为一个投资方向、创业方向，就是你创业的时候模仿谁，一个参照物。这三个点上面你有一个借鉴，所以花几十分钟，一个钟头内去学习，是有价值的。
 
-[![第 30 课图 06](images/30/06.jpg)](images/30/06.jpg)
+[![第 30 课图 06](../../docs/assets/handouts/lynch-30/30/06.webp)](../../docs/assets/handouts/lynch-30/30/06.webp)
 
 *图 06 · [回看 09:12](https://www.bilibili.com/video/BV14V4y1r7aN/?t=552)*
 
@@ -78,7 +78,7 @@
 
 ## 四大基本原则
 
-[![第 30 课图 07](images/30/07.jpg)](images/30/07.jpg)
+[![第 30 课图 07](../../docs/assets/handouts/lynch-30/30/07.webp)](../../docs/assets/handouts/lynch-30/30/07.webp)
 
 *图 07 · [回看 09:52](https://www.bilibili.com/video/BV14V4y1r7aN/?t=592)*
 
@@ -88,7 +88,7 @@
 
 ## 阅读理解
 
-[![第 30 课图 08](images/30/08.jpg)](images/30/08.jpg)
+[![第 30 课图 08](../../docs/assets/handouts/lynch-30/30/08.webp)](../../docs/assets/handouts/lynch-30/30/08.webp)
 
 *图 08 · [回看 11:14](https://www.bilibili.com/video/BV14V4y1r7aN/?t=674)*
 
@@ -104,7 +104,7 @@
 
 然后它不是很敢涨价，担心这个竞争对手，万一你涨价人家降价，你这个市场就没了，对不对？然后当时它的CEO说一句话，就是“通胀被遏制，如果不能从价格和数量中获得增长，则必须从成本中获得增长”。
 
-[![第 30 课图 09](images/30/09.jpg)](images/30/09.jpg)
+[![第 30 课图 09](../../docs/assets/handouts/lynch-30/30/09.webp)](../../docs/assets/handouts/lynch-30/30/09.webp)
 
 *图 09 · [回看 13:51](https://www.bilibili.com/video/BV14V4y1r7aN/?t=831)*
 
@@ -172,7 +172,7 @@
 
 但是如果你疯狂投广告，然后消费者很认可你，只买你的这个品牌，这种就没什么问题了。理解吗？
 
-[![第 30 课图 10](images/30/10.jpg)](images/30/10.jpg)
+[![第 30 课图 10](../../docs/assets/handouts/lynch-30/30/10.webp)](../../docs/assets/handouts/lynch-30/30/10.webp)
 
 *图 10 · [回看 26:16](https://www.bilibili.com/video/BV14V4y1r7aN/?t=1576)*
 
@@ -186,7 +186,7 @@
 
 ## 企业经营的高端局
 
-[![第 30 课图 11](images/30/11.jpg)](images/30/11.jpg)
+[![第 30 课图 11](../../docs/assets/handouts/lynch-30/30/11.webp)](../../docs/assets/handouts/lynch-30/30/11.webp)
 
 *图 11 · [回看 28:00](https://www.bilibili.com/video/BV14V4y1r7aN/?t=1680)*
 
@@ -222,7 +222,7 @@
 
 ## 消费品的品牌为什么有价值呢？
 
-[![第 30 课图 12](images/30/12.jpg)](images/30/12.jpg)
+[![第 30 课图 12](../../docs/assets/handouts/lynch-30/30/12.webp)](../../docs/assets/handouts/lynch-30/30/12.webp)
 
 *图 12 · [回看 33:50](https://www.bilibili.com/video/BV14V4y1r7aN/?t=2030)*
 
@@ -236,7 +236,7 @@
 
 ## 流量盲盒的基本结构
 
-[![第 30 课图 13](images/30/13.jpg)](images/30/13.jpg)
+[![第 30 课图 13](../../docs/assets/handouts/lynch-30/30/13.webp)](../../docs/assets/handouts/lynch-30/30/13.webp)
 
 *图 13 · [回看 36:02](https://www.bilibili.com/video/BV14V4y1r7aN/?t=2162)*
 
@@ -260,7 +260,7 @@
 
 ## 菲利普·莫里斯
 
-[![第 30 课图 14](images/30/14.jpg)](images/30/14.jpg)
+[![第 30 课图 14](../../docs/assets/handouts/lynch-30/30/14.webp)](../../docs/assets/handouts/lynch-30/30/14.webp)
 
 *图 14 · [回看 40:12](https://www.bilibili.com/video/BV14V4y1r7aN/?t=2412)*
 
@@ -274,7 +274,7 @@
 
 然后打男性的市场，理性、独立、自由，然后成了爆款。它是一个广告商，我不认为它是一个烟草商。烟草商多了去了，但是它懂得把这个品牌打到不同的这个产品上面去，来进行不同的定价，你知道吗？同样的材料放在不同的包装盒里面，卖不同的价格，你知道吗？
 
-[![第 30 课图 15](images/30/15.jpg)](images/30/15.jpg)
+[![第 30 课图 15](../../docs/assets/handouts/lynch-30/30/15.webp)](../../docs/assets/handouts/lynch-30/30/15.webp)
 
 *图 15 · [回看 42:54](https://www.bilibili.com/video/BV14V4y1r7aN/?t=2574)*
 
@@ -288,7 +288,7 @@
 
 ## 卡夫的历史
 
-[![第 30 课图 16](images/30/16.jpg)](images/30/16.jpg)
+[![第 30 课图 16](../../docs/assets/handouts/lynch-30/30/16.webp)](../../docs/assets/handouts/lynch-30/30/16.webp)
 
 *图 16 · [回看 44:42](https://www.bilibili.com/video/BV14V4y1r7aN/?t=2682)*
 
@@ -300,7 +300,7 @@
 
 ## 奥利奥
 
-[![第 30 课图 17](images/30/17.jpg)](images/30/17.jpg)
+[![第 30 课图 17](../../docs/assets/handouts/lynch-30/30/17.webp)](../../docs/assets/handouts/lynch-30/30/17.webp)
 
 *图 17 · [回看 45:46](https://www.bilibili.com/video/BV14V4y1r7aN/?t=2746)*
 
@@ -312,7 +312,7 @@
 
 ## 米勒啤酒
 
-[![第 30 课图 18](images/30/18.jpg)](images/30/18.jpg)
+[![第 30 课图 18](../../docs/assets/handouts/lynch-30/30/18.webp)](../../docs/assets/handouts/lynch-30/30/18.webp)
 
 *图 18 · [回看 47:10](https://www.bilibili.com/video/BV14V4y1r7aN/?t=2830)*
 
@@ -332,7 +332,7 @@
 
 当然我，你看到我前面PPT你就知道我也不喝酒。我反对，反对喝酒。我们这些要保持理性的，你喝得醉醺醺的怎么思考问题，怎么算账？你对数据就不敏感了。所以我也希望大家少点应酬这些事情。现在你喝再多，你没本事一样没用的。
 
-[![第 30 课图 19](images/30/19.jpg)](images/30/19.jpg)
+[![第 30 课图 19](../../docs/assets/handouts/lynch-30/30/19.webp)](../../docs/assets/handouts/lynch-30/30/19.webp)
 
 *图 19 · [回看 50:52](https://www.bilibili.com/video/BV14V4y1r7aN/?t=3052)*
 
@@ -340,7 +340,7 @@
 
 所以你在户外，你要怎么样？你不是在室内去消费的话，你户外方便的就是听装，用易拉罐。然后客户经常去超市，那你怎么办？你就要放在超市。理解吗？你不能把你产品放在高端私人会所，没人要你这个产品。你放在超市，大家就会买了。
 
-[![第 30 课图 20](images/30/20.jpg)](images/30/20.jpg)
+[![第 30 课图 20](../../docs/assets/handouts/lynch-30/30/20.webp)](../../docs/assets/handouts/lynch-30/30/20.webp)
 
 *图 20 · [回看 51:48](https://www.bilibili.com/video/BV14V4y1r7aN/?t=3108)*
 
@@ -352,13 +352,13 @@
 
 ## 它擅长包装自己
 
-[![第 30 课图 21](images/30/21.jpg)](images/30/21.jpg)
+[![第 30 课图 21](../../docs/assets/handouts/lynch-30/30/21.webp)](../../docs/assets/handouts/lynch-30/30/21.webp)
 
 *图 21 · [回看 53:08](https://www.bilibili.com/video/BV14V4y1r7aN/?t=3188)*
 
 这个菲利普·莫里斯在控烟运动的过程当中就改名了。但是每次想到这个我就沉默了，其实内心在偷笑。它没有改主营业务，它改了名字，请把“哈哈”打在屏幕上。很明显这种就是毫无悔改之意。
 
-[![第 30 课图 22](images/30/22.jpg)](images/30/22.jpg)
+[![第 30 课图 22](../../docs/assets/handouts/lynch-30/30/22.webp)](../../docs/assets/handouts/lynch-30/30/22.webp)
 
 *图 22 · [回看 53:34](https://www.bilibili.com/video/BV14V4y1r7aN/?t=3214)*
 
@@ -366,7 +366,7 @@
 
 它改成奥驰亚之后，这个烟草业务还占60%的贡献，其他的杂七杂八的占30%。所以它的现金奶牛依然是它原来的主业，但是它可以通过收购、包装，把销售、市场份额做上去，再出售，用这种方式来收它的品牌租金。
 
-[![第 30 课图 23](images/30/23.jpg)](images/30/23.jpg)
+[![第 30 课图 23](../../docs/assets/handouts/lynch-30/30/23.webp)](../../docs/assets/handouts/lynch-30/30/23.webp)
 
 *图 23 · [回看 54:26](https://www.bilibili.com/video/BV14V4y1r7aN/?t=3266)*
 
@@ -388,7 +388,7 @@
 
 ## 赢得胜利需要投入多少资金
 
-[![第 30 课图 24](images/30/24.jpg)](images/30/24.jpg)
+[![第 30 课图 24](../../docs/assets/handouts/lynch-30/30/24.webp)](../../docs/assets/handouts/lynch-30/30/24.webp)
 
 *图 24 · [回看 57:12](https://www.bilibili.com/video/BV14V4y1r7aN/?t=3432)*
 
@@ -398,7 +398,7 @@
 
 最后回顾一下以前讲过的一些案例以及它的模型。
 
-[![第 30 课图 25](images/30/25.jpg)](images/30/25.jpg)
+[![第 30 课图 25](../../docs/assets/handouts/lynch-30/30/25.webp)](../../docs/assets/handouts/lynch-30/30/25.webp)
 
 *图 25 · [回看 58:10](https://www.bilibili.com/video/BV14V4y1r7aN/?t=3490)*
 

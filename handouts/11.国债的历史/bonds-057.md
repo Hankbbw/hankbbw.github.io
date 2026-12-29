@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.31 · [今日头条原视频 ↗](https://www.toutiao.com/video/7024896590397571621/)
 
-[![第 057 课图 01　原课件](images/057-01.jpg)](images/057-01.jpg)
+[![第 057 课图 01　原课件](../../docs/assets/handouts/bonds-057/057-01.webp)](../../docs/assets/handouts/bonds-057/057-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7024896590397571621/?t=0)*
 
@@ -12,7 +12,7 @@
 
 很多人听到这个大萧条，可能第一时间反应是美国那个大萧条。但实际上，在之前就已经发生过了。所以很多人他对1900年前后的一些历史都不是太清楚，所以的话呢，我们可以了解一下历史，借鉴一下。长按点赞，强烈推荐。
 
-[![第 057 课图 02　原课件](images/057-02.jpg)](images/057-02.jpg)
+[![第 057 课图 02　原课件](../../docs/assets/handouts/bonds-057/057-02.webp)](../../docs/assets/handouts/bonds-057/057-02.webp)
 
 *图 02 · [回看 00:43](https://www.toutiao.com/video/7024896590397571621/?t=43)*
 

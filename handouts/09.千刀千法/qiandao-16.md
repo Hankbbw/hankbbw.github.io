@@ -4,7 +4,7 @@
 
 ## 名为赠品，实为获客
 
-[![第 16 课图 01　名为赠品，实为获客](images/16/01.jpg)](images/16/01.jpg)
+[![第 16 课图 01　名为赠品，实为获客](../../docs/assets/handouts/qiandao-16/16/01.webp)](../../docs/assets/handouts/qiandao-16/16/01.webp)
 
 *图 01　名为赠品，实为获客 · [回看 00:00](https://www.bilibili.com/video/BV1e7336SEaj/?t=0)*
 
@@ -18,19 +18,19 @@
 
 然后充电勋章，这个黄色小闪电，黄色小闪电，佩戴的攻略在动态置顶帖。那么课程全部内容，仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。我们在讲商业，讲做生意，依然是反复强调，如果你不储备反直觉的常识，那么你将困于反常识的直觉。
 
-[![第 16 课图 02　反直觉的常识](images/16/02.jpg)](images/16/02.jpg)
+[![第 16 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-12/12/02.webp)](../../docs/assets/handouts/qiandao-12/12/02.webp)
 
 *图 02　反直觉的常识 · [回看 02:14](https://www.bilibili.com/video/BV1e7336SEaj/?t=134)*
 
 你会永远都后悔，当时自己为什么那么笨呢？其实不是当时那么笨，是你不积累足够多的反直觉的常识的话呢，你是至今仍然笨，跟当时、现在、过去没有太大的关系。不要以为只是当时笨，平时很聪明，错误。
 
-[![第 16 课图 03　四大原则](images/16/03.jpg)](images/16/03.jpg)
+[![第 16 课图 03　四大原则](../../docs/assets/handouts/qiandao-16/16/03.webp)](../../docs/assets/handouts/qiandao-16/16/03.webp)
 
 *图 03　四大原则 · [回看 02:45](https://www.bilibili.com/video/BV1e7336SEaj/?t=165)*
 
 那么在讲之前呢，必须要讲这个四大原则。家国原则排第一位，为人处事，个人与国家利益相一致，我们这学到的所有知识，你都要个人与国家利益相一致，去应用。然后息价原则、取舍原则和坐标原则，这个我们在4＋1＋3的收藏夹、合集里面，都有渗透，大家就爬楼学习就好了。学习我这个免费公开课系列，最好的时间有两个，第一个是六年前，另一个就是现在，知道吗？
 
-[![第 16 课图 04　Selling](images/16/04.jpg)](images/16/04.jpg)
+[![第 16 课图 04　Selling](../../docs/assets/handouts/qiandao-16/16/04.webp)](../../docs/assets/handouts/qiandao-16/16/04.webp)
 
 *图 04　Selling · [回看 03:29](https://www.bilibili.com/video/BV1e7336SEaj/?t=209)*
 
@@ -46,7 +46,7 @@
 
 ## GWP
 
-[![第 16 课图 05　GWP](images/16/05.jpg)](images/16/05.jpg)
+[![第 16 课图 05　GWP](../../docs/assets/handouts/qiandao-16/16/05.webp)](../../docs/assets/handouts/qiandao-16/16/05.webp)
 
 *图 05　GWP · [回看 05:49](https://www.bilibili.com/video/BV1e7336SEaj/?t=349)*
 
@@ -74,7 +74,7 @@
 
 ## 雅诗兰黛
 
-[![第 16 课图 06　雅诗兰黛与 GWP](images/16/06.jpg)](images/16/06.jpg)
+[![第 16 课图 06　雅诗兰黛与 GWP](../../docs/assets/handouts/qiandao-16/16/06.webp)](../../docs/assets/handouts/qiandao-16/16/06.webp)
 
 *图 06　雅诗兰黛与 GWP · [回看 10:19](https://www.bilibili.com/video/BV1e7336SEaj/?t=619)*
 
@@ -86,7 +86,7 @@
 
 所以也是跟《千刀千法》同时代的，所以 GWP 的策略，你要理解成是100年前的东西，不是最近五六十年的东西。然后1950年代的时候，她把这个思路系统化、门槛化，要买够一定金额才送。这个我又想起那个什么，要凑齐多少款包，然后才有资格换购一个什么什么款包的，那个奢侈品，那个包包，那个是玩到极致了，玩到极致。
 
-[![第 16 课图 07　购买门槛与打折](images/16/07.jpg)](images/16/07.jpg)
+[![第 16 课图 07　购买门槛与打折](../../docs/assets/handouts/qiandao-16/16/07.webp)](../../docs/assets/handouts/qiandao-16/16/07.webp)
 
 *图 07　购买门槛与打折 · [回看 12:10](https://www.bilibili.com/video/BV1e7336SEaj/?t=730)*
 
@@ -104,7 +104,7 @@
 
 ## 三个缺点与六个重点
 
-[![第 16 课图 08　三个缺点与六个重点](images/16/08.jpg)](images/16/08.jpg)
+[![第 16 课图 08　三个缺点与六个重点](../../docs/assets/handouts/qiandao-16/16/08.webp)](../../docs/assets/handouts/qiandao-16/16/08.webp)
 
 *图 08　三个缺点与六个重点 · [回看 14:44](https://www.bilibili.com/video/BV1e7336SEaj/?t=884)*
 
@@ -120,7 +120,7 @@ GWP 有六个重点。那么它门槛呢？门槛是在当前，订单价值，�
 
 你还赠品，你还 DIY，还个性化？人家标准化。那进度条可视化，让别人看到，其实这个东西就是，鼓励这个消费者买更多，同时通过赠品的给出去使消费者获益。就这样。还有就是阶梯，阶梯，就是满多少，就什么档，满多少是什么档，引导这个消费者，一步一步地跟这个消费的、促进的、促销的策略起作用。
 
-[![第 16 课图 09　竞争条件与法律红线](images/16/09.jpg)](images/16/09.jpg)
+[![第 16 课图 09　竞争条件与法律红线](../../docs/assets/handouts/qiandao-16/16/09.webp)](../../docs/assets/handouts/qiandao-16/16/09.webp)
 
 *图 09　竞争条件与法律红线 · [回看 17:53](https://www.bilibili.com/video/BV1e7336SEaj/?t=1073)*
 
@@ -146,7 +146,7 @@ GWP 之所以不被一概禁止，因为它同时满足五个点。满足五个�
 
 ## 赠品券
 
-[![第 16 课图 10　霍纳与赠品券](images/16/10.jpg)](images/16/10.jpg)
+[![第 16 课图 10　霍纳与赠品券](../../docs/assets/handouts/qiandao-16/16/10.webp)](../../docs/assets/handouts/qiandao-16/16/10.webp)
 
 *图 10　霍纳与赠品券 · [回看 22:59](https://www.bilibili.com/video/BV1e7336SEaj/?t=1379)*
 
@@ -176,7 +176,7 @@ GWP 之所以不被一概禁止，因为它同时满足五个点。满足五个�
 
 ## 电钟与银器
 
-[![第 16 课图 11　电钟、银器与回访](images/16/11.jpg)](images/16/11.jpg)
+[![第 16 课图 11　电钟、银器与回访](../../docs/assets/handouts/qiandao-16/16/11.webp)](../../docs/assets/handouts/qiandao-16/16/11.webp)
 
 *图 11　电钟、银器与回访 · [回看 28:05](https://www.bilibili.com/video/BV1e7336SEaj/?t=1685)*
 
@@ -198,7 +198,7 @@ GWP 之所以不被一概禁止，因为它同时满足五个点。满足五个�
 
 ## 独家合作
 
-[![第 16 课图 12　独家合作](images/16/12.jpg)](images/16/12.jpg)
+[![第 16 课图 12　独家合作](../../docs/assets/handouts/qiandao-16/16/12.webp)](../../docs/assets/handouts/qiandao-16/16/12.webp)
 
 *图 12　独家合作 · [回看 31:10](https://www.bilibili.com/video/BV1e7336SEaj/?t=1870)*
 

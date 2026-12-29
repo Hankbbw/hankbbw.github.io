@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.05.02 · [今日头条原视频 ↗](https://www.toutiao.com/video/7093060181844001317/)
 
-[![第 116 课图 01　原课件](images/116-01.jpg)](images/116-01.jpg)
+[![第 116 课图 01　原课件](../../docs/assets/handouts/bonds-116/116-01.webp)](../../docs/assets/handouts/bonds-116/116-01.webp)
 
 *图 01 · [回看 00:04](https://www.toutiao.com/video/7093060181844001317/?t=4)*
 
@@ -10,7 +10,7 @@
 
 继续讲这个奇衡涨知识，《国债历史》这本书，讲到了沙俄国债何去何从这个篇章，第二集，沙俄最大的债权人是谁呢？主权债务可以废除吗？长按点赞，强烈推荐了。
 
-[![第 116 课图 02　原课件](images/116-02.jpg)](images/116-02.jpg)
+[![第 116 课图 02　原课件](../../docs/assets/handouts/bonds-116/116-02.webp)](../../docs/assets/handouts/bonds-116/116-02.webp)
 
 *图 02 · [回看 00:23](https://www.toutiao.com/video/7093060181844001317/?t=23)*
 
@@ -22,7 +22,7 @@
 
 然后各国也看得到了。所以投资人就联想了，废除外债就无法重新筹集这个资金。所以他们认为这个苏维埃政府他只是暂时这样子说了，他只要他需要筹集这个资金的时候就会撤回这个废除外债的决定。当时市场预期是这样的。
 
-[![第 116 课图 03　原课件](images/116-03.jpg)](images/116-03.jpg)
+[![第 116 课图 03　原课件](../../docs/assets/handouts/bonds-116/116-03.webp)](../../docs/assets/handouts/bonds-116/116-03.webp)
 
 *图 03 · [回看 02:07](https://www.toutiao.com/video/7093060181844001317/?t=127)*
 
@@ -30,7 +30,7 @@
 
 那葡萄牙政府呢从此就一直被抵制，你不还钱，你再想来这个金融中心里面去借钱，不可能。那么后来那个葡萄牙政府呢借不到钱呢就急了，所以在1891年重新开始偿还原来的债务。所以投资人呢，根据这个历史案例的认知，就认为这个苏维埃政府应该在某一个时间点会撤回这个废除外债的决定的。
 
-[![第 116 课图 04　原课件](images/116-04.jpg)](images/116-04.jpg)
+[![第 116 课图 04　原课件](../../docs/assets/handouts/bonds-116/116-04.webp)](../../docs/assets/handouts/bonds-116/116-04.webp)
 
 *图 04 · [回看 03:17](https://www.toutiao.com/video/7093060181844001317/?t=197)*
 
@@ -40,7 +40,7 @@
 
 那么由于当时法国是沙俄最大的债权人，然后呢，英法俄之间的这个关系，使得这个投资人呢认为这个沙俄的国债最终会被法国代为偿还。所以不讲你都不知道有这么搞笑的一些事情，是吧，就相当于担保人，这个主权债务还有担保人。
 
-[![第 116 课图 05　原课件](images/116-05.jpg)](images/116-05.jpg)
+[![第 116 课图 05　原课件](../../docs/assets/handouts/bonds-116/116-05.webp)](../../docs/assets/handouts/bonds-116/116-05.webp)
 
 *图 05 · [回看 04:26](https://www.toutiao.com/video/7093060181844001317/?t=266)*
 

@@ -4,7 +4,7 @@
 
 ## 投票机和称重机
 
-[![第 16 课图 01](images/16/01.jpg)](images/16/01.jpg)
+[![第 16 课图 01](../../docs/assets/handouts/market-16/16/01.webp)](../../docs/assets/handouts/market-16/16/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1fF411L7VV/?t=0)*
 
@@ -16,11 +16,11 @@
 
 那市场是什么呢？本杰明·格雷厄姆说，市场是一部投票机。无数个市场的个体的决策，它一部分是取决于理性，一部分是取决于情绪。他已经给市场做了一个定性了。这意味着有些证券只要市场不认可，你持有一万年也不会价值回归的。《证券分析》是直接反对长期投资的。这就是看过与没看过这本书的区别。
 
-[![第 16 课图 02](images/16/02.jpg)](images/16/02.jpg)
+[![第 16 课图 02](../../docs/assets/handouts/market-16/16/02.webp)](../../docs/assets/handouts/market-16/16/02.webp)
 
 *图 02 · [回看 02:08](https://www.bilibili.com/video/BV1fF411L7VV/?t=128)*
 
-[![第 16 课图 03](images/16/03.jpg)](images/16/03.jpg)
+[![第 16 课图 03](../../docs/assets/handouts/market-16/16/03.webp)](../../docs/assets/handouts/market-16/16/03.webp)
 
 *图 03 · [回看 02:37](https://www.bilibili.com/video/BV1fF411L7VV/?t=157)*
 
@@ -58,7 +58,7 @@
 
 好了，要回答三个问题了。巴菲特的爷爷是开杂货店的吗？这个好像刚才已经答过了。
 
-[![第 16 课图 04](images/16/04.jpg)](images/16/04.jpg)
+[![第 16 课图 04](../../docs/assets/handouts/market-16/16/04.webp)](../../docs/assets/handouts/market-16/16/04.webp)
 
 *图 04 · [回看 09:53](https://www.bilibili.com/video/BV1fF411L7VV/?t=593)*
 
@@ -72,7 +72,7 @@
 
 ## 罗斯福与高盛
 
-[![第 16 课图 05](images/16/05.jpg)](images/16/05.jpg)
+[![第 16 课图 05](../../docs/assets/handouts/market-16/16/05.webp)](../../docs/assets/handouts/market-16/16/05.webp)
 
 *图 05 · [回看 11:37](https://www.bilibili.com/video/BV1fF411L7VV/?t=697)*
 
@@ -86,7 +86,7 @@
 
 富兰克林·罗斯福他本身就是美国四大家族之一了，他叔叔就是之前的西奥多·罗斯福，所以叫大小罗斯福，都做总统，就像后来的大小布什那样子。罗斯福的一号赞助商就是我们上一节课讲过的老肯尼迪。肯尼迪也是美国四大家族之一，但是这个四大家族之一，是他的发家是因为成功赞助了罗斯福才发家的，所以四大家族里面，他不是比较老的另外三大家族的对手。
 
-[![第 16 课图 06](images/16/06.jpg)](images/16/06.jpg)
+[![第 16 课图 06](../../docs/assets/handouts/market-16/16/06.webp)](../../docs/assets/handouts/market-16/16/06.webp)
 
 *图 06 · [回看 15:10](https://www.bilibili.com/video/BV1fF411L7VV/?t=910)*
 
@@ -96,7 +96,7 @@
 
 高盛在这个西德尼·温伯格接手之前，它是德裔犹太人的票号，德裔犹太人从欧洲跑过来美国建立的，然后借钱给美国的。高盛崛起源自于它押对了富兰克林·罗斯福的宝。富兰克林·罗斯福上任，他是干嘛？他的主要工作就是斩草除根。除谁的根呢？除摩根。
 
-[![第 16 课图 07](images/16/07.jpg)](images/16/07.jpg)
+[![第 16 课图 07](../../docs/assets/handouts/market-16/16/07.webp)](../../docs/assets/handouts/market-16/16/07.webp)
 
 *图 07 · [回看 16:38](https://www.bilibili.com/video/BV1fF411L7VV/?t=998)*
 
@@ -122,7 +122,7 @@
 
 我讲了一页PPT去铺垫这个人有多牛，你以为我真的是为了讲这个西德尼·温伯格有多牛吗？我是为了铺垫下一页PPT。设计对白，“像我这样牛的人会亲自见一个十岁的小孩，是因为什么呢？”
 
-[![第 16 课图 08](images/16/08.jpg)](images/16/08.jpg)
+[![第 16 课图 08](../../docs/assets/handouts/market-16/16/08.webp)](../../docs/assets/handouts/market-16/16/08.webp)
 
 *图 08 · [回看 20:44](https://www.bilibili.com/video/BV1fF411L7VV/?t=1244)*
 
@@ -130,7 +130,7 @@
 
 这个时候问题留给你了，ABC哪一个？为什么这么牛的人会去见十岁小孩呢？A，是因为这个人从08年穿越回来，他知道巴菲特将来很有出息，会出资救高盛的。B，因为这个人想招一个童工，降低成本，想忽悠巴菲特入职。C，是因为这个小孩真名叫做沃伦巴撕葱，他爸这个人得罪不起。
 
-[![第 16 课图 09](images/16/09.jpg)](images/16/09.jpg)
+[![第 16 课图 09](../../docs/assets/handouts/market-16/16/09.webp)](../../docs/assets/handouts/market-16/16/09.webp)
 
 *图 09 · [回看 22:15](https://www.bilibili.com/video/BV1fF411L7VV/?t=1335)*
 
@@ -166,7 +166,7 @@
 
 他1927年成为了一名股票经纪人，但是1929年美股崩盘了，1930年沃伦·巴菲特出生，1931年联合州立银行倒闭，这个是霍华德·巴菲特当时合作的一个金融机构，霍华德彻底失业了。
 
-[![第 16 课图 10](images/16/10.jpg)](images/16/10.jpg)
+[![第 16 课图 10](../../docs/assets/handouts/market-16/16/10.webp)](../../docs/assets/handouts/market-16/16/10.webp)
 
 *图 10 · [回看 30:36](https://www.bilibili.com/video/BV1fF411L7VV/?t=1836)*
 
@@ -204,7 +204,7 @@
 
 最后沃伦·巴菲特只好干嘛？只好回去结婚了，去继承家业去了，对吧？那结婚对象是霍华德·巴菲特的竞选赞助商威廉·汤普森的女儿，苏珊·汤普森。这是什么？这是家族联姻。沃伦·巴菲特说，苏珊·巴菲特就像他的父亲一样。家族联姻。
 
-[![第 16 课图 11](images/16/11.jpg)](images/16/11.jpg)
+[![第 16 课图 11](../../docs/assets/handouts/market-16/16/11.webp)](../../docs/assets/handouts/market-16/16/11.webp)
 
 *图 11 · [回看 38:42](https://www.bilibili.com/video/BV1fF411L7VV/?t=2322)*
 
@@ -228,7 +228,7 @@
 
 当时人们习惯以道氏理论和道琼斯指数来分析股票行情，对单一股票停留在原始粗糙的阶段。普通投资者在投资的时候通常选择债券，对于股票，很多人会觉得过于投机，风险太大，就没有办法定价了。
 
-[![第 16 课图 12](images/16/12.jpg)](images/16/12.jpg)
+[![第 16 课图 12](../../docs/assets/handouts/market-16/16/12.webp)](../../docs/assets/handouts/market-16/16/12.webp)
 
 *图 12 · [回看 43:08](https://www.bilibili.com/video/BV1fF411L7VV/?t=2588)*
 
@@ -242,7 +242,7 @@
 
 1923年，由于一战结束之后杜邦公司失去了军火暴利来源，股价大跌。而通用汽车因为汽车的市场需求大增，利润直线上升，股价大涨。这个时候格雷厄姆发现，杜邦公司持有通用38%以上的股份，还在不断增持，两者之间的价差是一种错误。他就认为应该怎么做呢？他当时就是买进杜邦，然后做空这个通用汽车。
 
-[![第 16 课图 13](images/16/13.jpg)](images/16/13.jpg)
+[![第 16 课图 13](../../docs/assets/handouts/market-16/16/13.webp)](../../docs/assets/handouts/market-16/16/13.webp)
 
 *图 13 · [回看 45:55](https://www.bilibili.com/video/BV1fF411L7VV/?t=2755)*
 
@@ -272,7 +272,7 @@
 
 ## 天下券商出美林
 
-[![第 16 课图 14](images/16/14.jpg)](images/16/14.jpg)
+[![第 16 课图 14](../../docs/assets/handouts/market-16/16/14.webp)](../../docs/assets/handouts/market-16/16/14.webp)
 
 *图 14 · [回看 50:48](https://www.bilibili.com/video/BV1fF411L7VV/?t=3048)*
 
@@ -286,7 +286,7 @@
 
 当这群人去不断地推广证券分析的理论的时候，就会有越来越多的人去积极地寻找低估的股票，所以低估的股票就会更快地价值回归。
 
-[![第 16 课图 15](images/16/15.jpg)](images/16/15.jpg)
+[![第 16 课图 15](../../docs/assets/handouts/market-16/16/15.webp)](../../docs/assets/handouts/market-16/16/15.webp)
 
 *图 15 · [回看 52:54](https://www.bilibili.com/video/BV1fF411L7VV/?t=3174)*
 
@@ -302,7 +302,7 @@
 
 但是里面有个比较模糊的是，为什么他挑选铁路债的时候要更高的安全边际呢？就表明它风险很高，对吧？那铁路债你现在看这个铁路，有什么风险，不是公用事业股吗？所以我第一次看这本书的时候，我不理解为什么他会这样表述。因为我所处的时代，我们所处的时代，铁路产业是低增长公共事业，为什么需要更高的保障倍数、安全边际呢？
 
-[![第 16 课图 16](images/16/16.jpg)](images/16/16.jpg)
+[![第 16 课图 16](../../docs/assets/handouts/market-16/16/16.webp)](../../docs/assets/handouts/market-16/16/16.webp)
 
 *图 16 · [回看 55:15](https://www.bilibili.com/video/BV1fF411L7VV/?t=3315)*
 
@@ -316,13 +316,13 @@
 
 受欢迎程度取决于大众对该公司及该公司证券的熟悉程度，以及该证券的出货难易程度。受欢迎程度，直接我把它翻译为抱团度，抱团取暖的抱团，比如说机构抱团的抱团。还有出货难易度，我直接翻译成市场是否活跃。市场越活跃的话，它流动性溢价就越高。
 
-[![第 16 课图 17](images/16/17.jpg)](images/16/17.jpg)
+[![第 16 课图 17](../../docs/assets/handouts/market-16/16/17.webp)](../../docs/assets/handouts/market-16/16/17.webp)
 
 *图 17 · [回看 57:49](https://www.bilibili.com/video/BV1fF411L7VV/?t=3469)*
 
 所以人家是很务实的。这就是为什么从本杰明·格雷厄姆到巴菲特，都喜欢到处介绍自己正在买进的股票。你如果说他们有什么策略，我就给你总结一个，就是他们买进并到处说。他的目的是提升大众对该公司和该公司证券的熟悉程度，从而为持仓创造更活跃的市场。更活跃的市场会怎么样？更多人去投机就涨了。这个就是他们的算盘。没这么复杂的，你不要把他神化了，有什么神奇的方法，没有。
 
-[![第 16 课图 18](images/16/18.jpg)](images/16/18.jpg)
+[![第 16 课图 18](../../docs/assets/handouts/market-16/16/18.webp)](../../docs/assets/handouts/market-16/16/18.webp)
 
 *图 18 · [回看 58:25](https://www.bilibili.com/video/BV1fF411L7VV/?t=3505)*
 

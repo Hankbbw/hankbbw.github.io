@@ -4,7 +4,7 @@
 
 ## 在火车轨道上面捡米粒
 
-[![第 18 课图 01　在学会资金管理之前你什么都不是](images/18/01.jpg)](images/18/01.jpg)
+[![第 18 课图 01　在学会资金管理之前你什么都不是](../../docs/assets/handouts/short-term-18/18/01.webp)](../../docs/assets/handouts/short-term-18/18/01.webp)
 
 *图 01　在学会资金管理之前你什么都不是 · [回看 00:00](https://www.bilibili.com/video/BV1QV411v77V/?t=0)*
 
@@ -28,7 +28,7 @@
 
 ## 为什么说我的交易计划是零分？
 
-[![第 18 课图 02　大多数交易员使用误打误撞的方法](images/18/02.jpg)](images/18/02.jpg)
+[![第 18 课图 02　大多数交易员使用误打误撞的方法](../../docs/assets/handouts/short-term-18/18/02.webp)](../../docs/assets/handouts/short-term-18/18/02.webp)
 
 *图 02　大多数交易员使用误打误撞的方法 · [回看 03:49](https://www.bilibili.com/video/BV1QV411v77V/?t=229)*
 
@@ -86,7 +86,7 @@
 
 ## 盈利的时候可以加仓，亏损的时候可以减仓
 
-[![第 18 课图 03　资金管理的精髓](images/18/03.jpg)](images/18/03.jpg)
+[![第 18 课图 03　资金管理的精髓](../../docs/assets/handouts/short-term-18/18/03.webp)](../../docs/assets/handouts/short-term-18/18/03.webp)
 
 *图 03　资金管理的精髓 · [回看 13:07](https://www.bilibili.com/video/BV1QV411v77V/?t=787)*
 
@@ -126,7 +126,7 @@
 
 ## 凯利公式不适用于二级市场投资
 
-[![第 18 课图 04　凯利公式的问题在哪里？](images/18/04.jpg)](images/18/04.jpg)
+[![第 18 课图 04　凯利公式的问题在哪里？](../../docs/assets/handouts/short-term-18/18/04.webp)](../../docs/assets/handouts/short-term-18/18/04.webp)
 
 *图 04　凯利公式的问题在哪里？ · [回看 19:19](https://www.bilibili.com/video/BV1QV411v77V/?t=1159)*
 
@@ -152,7 +152,7 @@
 
 ## 我有一个资金管理公式
 
-[![第 18 课图 05　资金管理公式](images/18/05.jpg)](images/18/05.jpg)
+[![第 18 课图 05　资金管理公式](../../docs/assets/handouts/short-term-18/18/05.webp)](../../docs/assets/handouts/short-term-18/18/05.webp)
 
 *图 05　资金管理公式 · [回看 23:43](https://www.bilibili.com/video/BV1QV411v77V/?t=1423)*
 
@@ -164,7 +164,7 @@
 
 ## 我也有一个资金管理的心法
 
-[![第 18 课图 06　资金管理心法](images/18/06.jpg)](images/18/06.jpg)
+[![第 18 课图 06　资金管理心法](../../docs/assets/handouts/short-term-18/18/06.webp)](../../docs/assets/handouts/short-term-18/18/06.webp)
 
 *图 06　资金管理心法 · [回看 24:53](https://www.bilibili.com/video/BV1QV411v77V/?t=1493)*
 

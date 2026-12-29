@@ -4,7 +4,7 @@
 
 ## 不是价格在动，而是美元在动
 
-[![第 1 课图 01　不是价格在动，而是美元在动](images/01/01.jpg)](images/01/01.jpg)
+[![第 1 课图 01　不是价格在动，而是美元在动](../../docs/assets/handouts/trader-vic-01/01/01.webp)](../../docs/assets/handouts/trader-vic-01/01/01.webp)
 
 *图 01　不是价格在动，而是美元在动 · [回看 00:12](https://www.bilibili.com/video/BV1U5411W7SZ/?t=12)*
 
@@ -20,7 +20,7 @@
 
 ## 纽约市的“BIG MAC”
 
-[![第 1 课图 02　纽约市的“BIG MAC”](images/01/02.jpg)](images/01/02.jpg)
+[![第 1 课图 02　纽约市的“BIG MAC”](../../docs/assets/handouts/trader-vic-01/01/02.webp)](../../docs/assets/handouts/trader-vic-01/01/02.webp)
 
 *图 02　纽约市的“BIG MAC” · [回看 01:50](https://www.bilibili.com/video/BV1U5411W7SZ/?t=110)*
 
@@ -78,7 +78,7 @@
 
 ## 《专业投机原理》第23章
 
-[![第 1 课图 03　《专业投机原理》第23章](images/01/03.jpg)](images/01/03.jpg)
+[![第 1 课图 03　《专业投机原理》第23章](../../docs/assets/handouts/trader-vic-01/01/03.webp)](../../docs/assets/handouts/trader-vic-01/01/03.webp)
 
 *图 03　《专业投机原理》第23章 · [回看 11:18](https://www.bilibili.com/video/BV1U5411W7SZ/?t=678)*
 
@@ -86,7 +86,7 @@
 
 整本书最重要的那个没有了，相当于你买一只烧鸡没鸡腿，知道吧？证明这个翻译的人，即使他懂金融，他也不懂交易的。很多人懂金融不懂交易的。
 
-[![第 1 课图 04　美元的历史走势与未来发展](images/01/04.jpg)](images/01/04.jpg)
+[![第 1 课图 04　美元的历史走势与未来发展](../../docs/assets/handouts/trader-vic-01/01/04.webp)](../../docs/assets/handouts/trader-vic-01/01/04.webp)
 
 *图 04　美元的历史走势与未来发展 · [回看 11:53](https://www.bilibili.com/video/BV1U5411W7SZ/?t=713)*
 
@@ -94,7 +94,7 @@
 
 所以你没有这一章的内容的话，那本书你可以退了，趁着七天无责任退书。但是它讲很多，我会把它总结成一句话就行了。所以你看我的课程的话就是为了省时间，你不用去慢慢读这本书。
 
-[![第 1 课图 05　维克多·斯波朗迪](images/01/05.jpg)](images/01/05.jpg)
+[![第 1 课图 05　维克多·斯波朗迪](../../docs/assets/handouts/trader-vic-01/01/05.webp)](../../docs/assets/handouts/trader-vic-01/01/05.webp)
 
 *图 05　维克多·斯波朗迪 · [回看 12:32](https://www.bilibili.com/video/BV1U5411W7SZ/?t=752)*
 
@@ -104,7 +104,7 @@
 
 ## 维克多·斯波朗迪四大金句
 
-[![第 1 课图 06　维克多·斯波朗迪四大金句](images/01/06.jpg)](images/01/06.jpg)
+[![第 1 课图 06　维克多·斯波朗迪四大金句](../../docs/assets/handouts/trader-vic-01/01/06.webp)](../../docs/assets/handouts/trader-vic-01/01/06.webp)
 
 *图 06　维克多·斯波朗迪四大金句 · [回看 13:16](https://www.bilibili.com/video/BV1U5411W7SZ/?t=796)*
 
@@ -116,7 +116,7 @@
 
 “如果你知道何谓趋势，而且也知道它在什么时候最可能发生变化，你实际上已经掌握了市场获利的全部知识了。”第四句跟第一句一样，都是废话。但是怎么做才是最重要的，当你知道怎么做之后，你就知道这句话的精妙之处了。
 
-[![第 1 课图 07　如果美元波澜不惊，那么世界岁月静好](images/01/07.jpg)](images/01/07.jpg)
+[![第 1 课图 07　如果美元波澜不惊，那么世界岁月静好](../../docs/assets/handouts/trader-vic-01/01/07.webp)](../../docs/assets/handouts/trader-vic-01/01/07.webp)
 
 *图 07　如果美元波澜不惊，那么世界岁月静好 · [回看 14:55](https://www.bilibili.com/video/BV1U5411W7SZ/?t=895)*
 
@@ -124,13 +124,13 @@
 
 ## 每个交易员必须知道的美元历史
 
-[![第 1 课图 08　每个交易员必须知道的美元历史](images/01/08.jpg)](images/01/08.jpg)
+[![第 1 课图 08　每个交易员必须知道的美元历史](../../docs/assets/handouts/trader-vic-01/01/08.webp)](../../docs/assets/handouts/trader-vic-01/01/08.webp)
 
 *图 08　每个交易员必须知道的美元历史 · [回看 15:25](https://www.bilibili.com/video/BV1U5411W7SZ/?t=925)*
 
 所以每个交易员必须知道美元的历史。
 
-[![第 1 课图 09　汉密尔顿和杰斐逊](images/01/09.jpg)](images/01/09.jpg)
+[![第 1 课图 09　汉密尔顿和杰斐逊](../../docs/assets/handouts/trader-vic-01/01/09.webp)](../../docs/assets/handouts/trader-vic-01/01/09.webp)
 
 *图 09　汉密尔顿和杰斐逊 · [回看 15:28](https://www.bilibili.com/video/BV1U5411W7SZ/?t=928)*
 
@@ -152,7 +152,7 @@
 
 ## 从总统选举结果判断美元走向
 
-[![第 1 课图 10　从总统选举结果判断美元走向](images/01/10.jpg)](images/01/10.jpg)
+[![第 1 课图 10　从总统选举结果判断美元走向](../../docs/assets/handouts/trader-vic-01/01/10.webp)](../../docs/assets/handouts/trader-vic-01/01/10.webp)
 
 *图 10　从总统选举结果判断美元走向 · [回看 19:21](https://www.bilibili.com/video/BV1U5411W7SZ/?t=1161)*
 
@@ -174,7 +174,7 @@
 
 然后发行不需要金银局限的纸币，就是印钞票。就共和党喜欢印钞票，喜欢庞大的国债。你看当时克林顿已经把美国的一个财政整理好了，然后小布什一上任，国债规模创新高，是吧？然后土地也是他们关注的东西。
 
-[![第 1 课图 11　五种主要市场参与者](images/01/11.jpg)](images/01/11.jpg)
+[![第 1 课图 11　五种主要市场参与者](../../docs/assets/handouts/trader-vic-01/01/11.webp)](../../docs/assets/handouts/trader-vic-01/01/11.webp)
 
 *图 11　五种主要市场参与者 · [回看 22:22](https://www.bilibili.com/video/BV1U5411W7SZ/?t=1342)*
 
@@ -186,7 +186,7 @@
 
 还有就是中央银行。中央银行买美元作为一个储备，为什么呢？它要偿还外债，通常就用美元了。
 
-[![第 1 课图 12　无节制的财政](images/01/12.jpg)](images/01/12.jpg)
+[![第 1 课图 12　无节制的财政](../../docs/assets/handouts/trader-vic-01/01/12.webp)](../../docs/assets/handouts/trader-vic-01/01/12.webp)
 
 *图 12　无节制的财政 · [回看 23:15](https://www.bilibili.com/video/BV1U5411W7SZ/?t=1395)*
 
@@ -196,7 +196,7 @@
 
 ## 美元指数与欧元
 
-[![第 1 课图 13　美元指数与欧元](images/01/13.jpg)](images/01/13.jpg)
+[![第 1 课图 13　美元指数与欧元](../../docs/assets/handouts/trader-vic-01/01/13.webp)](../../docs/assets/handouts/trader-vic-01/01/13.webp)
 
 *图 13　美元指数与欧元 · [回看 24:03](https://www.bilibili.com/video/BV1U5411W7SZ/?t=1443)*
 
@@ -206,13 +206,13 @@
 
 所以很多人会觉得美国会针对中国，No，美国首先要搞定欧洲，因为威胁美元的是欧元，不是人民币。
 
-[![第 1 课图 14　美元与原油](images/01/14.jpg)](images/01/14.jpg)
+[![第 1 课图 14　美元与原油](../../docs/assets/handouts/trader-vic-01/01/14.webp)](../../docs/assets/handouts/trader-vic-01/01/14.webp)
 
 *图 14　美元与原油 · [回看 25:02](https://www.bilibili.com/video/BV1U5411W7SZ/?t=1502)*
 
 好，美元直接与原油互相影响，因为美元在跟黄金脱钩之后，它最重要的作用就是可以用来买原油，这是各个国家都需要的，买原油。所以哪个国家不用美元去结算原油，那么那个国家很有可能就会拥有大规模杀伤性武器，然后就会有美军去那边军事演习。所以这个就是美元的利益跟原油的一个关系。
 
-[![第 1 课图 15　黄金、美元与标普500](images/01/15.jpg)](images/01/15.jpg)
+[![第 1 课图 15　黄金、美元与标普500](../../docs/assets/handouts/trader-vic-01/01/15.webp)](../../docs/assets/handouts/trader-vic-01/01/15.webp)
 
 *图 15　黄金、美元与标普500 · [回看 25:37](https://www.bilibili.com/video/BV1U5411W7SZ/?t=1537)*
 
@@ -220,7 +220,7 @@
 
 就是说标普500短期内涨多了，那些交易员就会做空一下黄金。买，不是做空，是买一下黄金来对冲一下，是这样子来做的。然后如果是这个标普500，如果是调整到位了，可能经济要开始复苏了，那么黄金可能短期又涨过头了，那些交易员又开始做空黄金。它是这样的，黄金跟标普500指数之间有一个套利关系，具体不展开了。
 
-[![第 1 课图 16　美元指数的历史走势](images/01/16.jpg)](images/01/16.jpg)
+[![第 1 课图 16　美元指数的历史走势](../../docs/assets/handouts/trader-vic-01/01/16.webp)](../../docs/assets/handouts/trader-vic-01/01/16.webp)
 
 *图 16　美元指数的历史走势 · [回看 26:25](https://www.bilibili.com/video/BV1U5411W7SZ/?t=1585)*
 
@@ -232,7 +232,7 @@
 
 如果川普连任，还继续是共和党去执政的话，那么美元指数在这个位置，你就要小心它未来几年会涨到头了。
 
-[![第 1 课图 17　商品指数](images/01/17.jpg)](images/01/17.jpg)
+[![第 1 课图 17　商品指数](../../docs/assets/handouts/trader-vic-01/01/17.webp)](../../docs/assets/handouts/trader-vic-01/01/17.webp)
 
 *图 17　商品指数 · [回看 27:48](https://www.bilibili.com/video/BV1U5411W7SZ/?t=1668)*
 

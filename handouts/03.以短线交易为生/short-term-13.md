@@ -4,7 +4,7 @@
 
 ## 短线获利形态共性（一）
 
-[![第 13 课图 01　短线获利形态共性（一）](images/13/01.jpg)](images/13/01.jpg)
+[![第 13 课图 01　短线获利形态共性（一）](../../docs/assets/handouts/short-term-13/13/01.webp)](../../docs/assets/handouts/short-term-13/13/01.webp)
 
 *图 01　短线获利形态共性（一） · [回看 00:00](https://www.bilibili.com/video/BV1KX4y1T7Jn/?t=0)*
 
@@ -20,7 +20,7 @@
 
 ## 反直觉
 
-[![第 13 课图 02　反直觉](images/13/02.jpg)](images/13/02.jpg)
+[![第 13 课图 02　反直觉](../../docs/assets/handouts/short-term-13/13/02.webp)](../../docs/assets/handouts/short-term-13/13/02.webp)
 
 *图 02　反直觉 · [回看 01:32](https://www.bilibili.com/video/BV1KX4y1T7Jn/?t=92)*
 
@@ -48,7 +48,7 @@
 
 也是当时有小伙伴问我，分形不是说不看包含吗？为什么我连包含也算进去？来了。
 
-[![第 13 课图 03　美元日线图](images/13/03.jpg)](images/13/03.jpg)
+[![第 13 课图 03　美元日线图](../../docs/assets/handouts/short-term-13/13/03.webp)](../../docs/assets/handouts/short-term-13/13/03.webp)
 
 *图 03　美元日线图 · [回看 04:24](https://www.bilibili.com/video/BV1KX4y1T7Jn/?t=264)*
 
@@ -70,7 +70,7 @@
 
 然后就开始观察右边的低点有没有抬高。如果抬高了，OK，那么在这几根K线，这几根美国线就进去了，这样来做。
 
-[![第 13 课图 04　从包含出现开始观察分形排列](images/13/04.jpg)](images/13/04.jpg)
+[![第 13 课图 04　从包含出现开始观察分形排列](../../docs/assets/handouts/short-term-13/13/04.webp)](../../docs/assets/handouts/short-term-13/13/04.webp)
 
 *图 04　从包含出现开始观察分形排列 · [回看 07:00](https://www.bilibili.com/video/BV1KX4y1T7Jn/?t=420)*
 
@@ -86,7 +86,7 @@
 
 下节课的话是短线获利形态共性，应该是二了，不是一了，马上改一改先，强迫症发作了。短线获利形态共性（二），攻击日形态。把它切开来讲，你们学完之后在实盘当中去检验。
 
-[![第 13 课图 05　攻击日形态](images/13/05.jpg)](images/13/05.jpg)
+[![第 13 课图 05　攻击日形态](../../docs/assets/handouts/short-term-13/13/05.webp)](../../docs/assets/handouts/short-term-13/13/05.webp)
 
 *图 05　攻击日形态 · [回看 08:29](https://www.bilibili.com/video/BV1KX4y1T7Jn/?t=509)*
 

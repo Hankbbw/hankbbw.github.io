@@ -4,7 +4,7 @@
 
 ## 低知名度成长
 
-[![第 7 课图 01　闷声发大财又叫“低知名度成长”](images/07/01.jpg)](images/07/01.jpg)
+[![第 7 课图 01　闷声发大财又叫“低知名度成长”](../../docs/assets/handouts/neff-07/07/01.webp)](../../docs/assets/handouts/neff-07/07/01.webp)
 
 *图 01　闷声发大财又叫“低知名度成长” · [回看 00:00](https://www.bilibili.com/video/BV1QK421k75G/?t=0)*
 
@@ -22,7 +22,7 @@
 
 那么教训三的话，你有两个教训够了，不需要再解锁第三个教训了。那么课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 7 课图 02　不懂门道，一地驼毛](images/07/02.jpg)](images/07/02.jpg)
+[![第 7 课图 02　不懂门道，一地驼毛](../../docs/assets/handouts/neff-07/07/02.webp)](../../docs/assets/handouts/neff-07/07/02.webp)
 
 *图 02　不懂门道，一地驼毛 · [回看 02:19](https://www.bilibili.com/video/BV1QK421k75G/?t=139)*
 
@@ -30,7 +30,7 @@
 
 为什么你不懂门道？因为你要先去学习，再去参与，而不是说一脚踩进去，然后还 all in，然后再去买教训。你一旦不懂门道就一脚踩进去，all in 去买教训的话，你耳边就会不断地回响着，“很快就剪好啦，凑热闹是要交点学费的啦，以后你就懂啦，嘿嘿。”这样子。
 
-[![第 7 课图 03　家国、息价、取舍、坐标](images/07/03.jpg)](images/07/03.jpg)
+[![第 7 课图 03　家国、息价、取舍、坐标](../../docs/assets/handouts/neff-07/07/03.webp)](../../docs/assets/handouts/neff-07/07/03.webp)
 
 *图 03　家国、息价、取舍、坐标 · [回看 03:29](https://www.bilibili.com/video/BV1QK421k75G/?t=209)*
 
@@ -38,7 +38,7 @@
 
 好，这二、三、四就是息价原则、取舍原则和坐标原则。这三大原则我们会在各种各样的案例里面去渗透。学习这些知识是为了师夷长技以自强，师夷长技以制夷。
 
-[![第 7 课图 04　《钢之炼金术师》](images/07/04.jpg)](images/07/04.jpg)
+[![第 7 课图 04　《钢之炼金术师》](../../docs/assets/handouts/neff-07/07/04.webp)](../../docs/assets/handouts/neff-07/07/04.webp)
 
 *图 04　《钢之炼金术师》 · [回看 04:19](https://www.bilibili.com/video/BV1QK421k75G/?t=259)*
 
@@ -58,7 +58,7 @@
 
 ## 非标准化、小而美、不可复制
 
-[![第 7 课图 05　非标准化、小而美、不可复制的细分市场](images/07/05.jpg)](images/07/05.jpg)
+[![第 7 课图 05　非标准化、小而美、不可复制的细分市场](../../docs/assets/handouts/neff-07/07/05.webp)](../../docs/assets/handouts/neff-07/07/05.webp)
 
 *图 05　非标准化、小而美、不可复制的细分市场 · [回看 07:29](https://www.bilibili.com/video/BV1QK421k75G/?t=449)*
 
@@ -70,7 +70,7 @@
 
 ## 去 7-Eleven 买一罐可乐
 
-[![第 7 课图 06　把卖热门产品当成创业](images/07/06.jpg)](images/07/06.jpg)
+[![第 7 课图 06　把卖热门产品当成创业](../../docs/assets/handouts/neff-07/07/06.webp)](../../docs/assets/handouts/neff-07/07/06.webp)
 
 *图 06　把卖热门产品当成创业 · [回看 08:46](https://www.bilibili.com/video/BV1QK421k75G/?t=526)*
 
@@ -146,7 +146,7 @@
 
 ## 低调去干，十年磨一剑
 
-[![第 7 课图 07　发现需求、开发产品和设法交付](images/07/07.jpg)](images/07/07.jpg)
+[![第 7 课图 07　发现需求、开发产品和设法交付](../../docs/assets/handouts/neff-07/07/07.webp)](../../docs/assets/handouts/neff-07/07/07.webp)
 
 *图 07　发现需求、开发产品和设法交付 · [回看 26:17](https://www.bilibili.com/video/BV1QK421k75G/?t=1577)*
 
@@ -158,7 +158,7 @@
 
 ## 一个 App 的生意
 
-[![第 7 课图 08　卖课、卖设备、开健身房、卖虚拟奖牌](images/07/08.jpg)](images/07/08.jpg)
+[![第 7 课图 08　卖课、卖设备、开健身房、卖虚拟奖牌](../../docs/assets/handouts/neff-07/07/08.webp)](../../docs/assets/handouts/neff-07/07/08.webp)
 
 *图 08　卖课、卖设备、开健身房、卖虚拟奖牌 · [回看 28:04](https://www.bilibili.com/video/BV1QK421k75G/?t=1684)*
 
@@ -210,7 +210,7 @@
 
 记不记得头几页 PPT 里面？你看到这种你看到不理解的，但是人家又做得风风火火的，往往就是这种低知名度成长的一些信号，一些线索，一些方向，帮助你们从日常生活当中找到机会、案例。
 
-[![第 7 课图 09　创业，要能屈能伸](images/07/09.jpg)](images/07/09.jpg)
+[![第 7 课图 09　创业，要能屈能伸](../../docs/assets/handouts/neff-07/07/09.webp)](../../docs/assets/handouts/neff-07/07/09.webp)
 
 *图 09　创业，要能屈能伸 · [回看 38:43](https://www.bilibili.com/video/BV1QK421k75G/?t=2323)*
 
@@ -218,7 +218,7 @@
 
 ## 那些年倒卖废钢、废纸的勇士
 
-[![第 7 课图 10　变废为宝](images/07/10.jpg)](images/07/10.jpg)
+[![第 7 课图 10　变废为宝](../../docs/assets/handouts/neff-07/07/10.webp)](../../docs/assets/handouts/neff-07/07/10.webp)
 
 *图 10　变废为宝 · [回看 39:05](https://www.bilibili.com/video/BV1QK421k75G/?t=2345)*
 
@@ -244,7 +244,7 @@
 
 可能我一开始就忽视了这个人，虽然他卖鱼的。上一个你认识的知名的卖鱼的那叫高启强。这个卖鱼的，他提供了资本，没有这个资本的话，那阿宝和爷叔都是白搭的。而且他不合理的地方在于，他借了一次亏了，阿宝亏了还再借一次，这个是不合理的地方。但是这个艺术嘛，源于生活，高于生活，要接受，要接受。
 
-[![第 7 课图 11　从无到有的信心和决心](images/07/11.jpg)](images/07/11.jpg)
+[![第 7 课图 11　从无到有的信心和决心](../../docs/assets/handouts/neff-07/07/11.webp)](../../docs/assets/handouts/neff-07/07/11.webp)
 
 *图 11　从无到有的信心和决心 · [回看 44:00](https://www.bilibili.com/video/BV1QK421k75G/?t=2640)*
 
@@ -254,7 +254,7 @@
 
 ## 废物管理公司
 
-[![第 7 课图 12　废物管理巨头 WM](images/07/12.jpg)](images/07/12.jpg)
+[![第 7 课图 12　废物管理巨头 WM](../../docs/assets/handouts/neff-07/07/12.webp)](../../docs/assets/handouts/neff-07/07/12.webp)
 
 *图 12　废物管理巨头 WM · [回看 44:57](https://www.bilibili.com/video/BV1QK421k75G/?t=2697)*
 
@@ -276,7 +276,7 @@
 
 ## 价格引领者
 
-[![第 7 课图 13　价格引领者](images/07/13.jpg)](images/07/13.jpg)
+[![第 7 课图 13　价格引领者](../../docs/assets/handouts/neff-07/07/13.webp)](../../docs/assets/handouts/neff-07/07/13.webp)
 
 *图 13　价格引领者 · [回看 48:20](https://www.bilibili.com/video/BV1QK421k75G/?t=2900)*
 
@@ -292,7 +292,7 @@
 
 所以在这种低集中度的行业里面，有一个企业它愿意这样子来做，来竞争、角逐这个领域的价格引领者，那么它就能够实现这种低知名度的一个成长。你看不见它成长，但是它就在成长。
 
-[![第 7 课图 14　第二增长曲线](images/07/14.jpg)](images/07/14.jpg)
+[![第 7 课图 14　第二增长曲线](../../docs/assets/handouts/neff-07/07/14.webp)](../../docs/assets/handouts/neff-07/07/14.webp)
 
 *图 14　第二增长曲线 · [回看 51:21](https://www.bilibili.com/video/BV1QK421k75G/?t=3081)*
 
@@ -300,7 +300,7 @@
 
 ## 再生钢回收
 
-[![第 7 课图 15　再生钢回收](images/07/15.jpg)](images/07/15.jpg)
+[![第 7 课图 15　再生钢回收](../../docs/assets/handouts/neff-07/07/15.webp)](../../docs/assets/handouts/neff-07/07/15.webp)
 
 *图 15　再生钢回收 · [回看 52:01](https://www.bilibili.com/video/BV1QK421k75G/?t=3121)*
 
@@ -326,7 +326,7 @@
 
 你千万不要说，哎呀，有些行业那么重，重资产，然后又高污染，有什么看头啊？我就不往这个方向想了，里面可能没有什么可做的生意，没有什么成长性。但是时代是会发展的，我们要用发展的眼光去看问题，尤其是紧扣这个节能环保、资源的再生利用这个主题，去思考问题，去重新审视传统产业，在里面寻找低知名度成长的机会。
 
-[![第 7 课图 16　To be continued](images/07/16.jpg)](images/07/16.jpg)
+[![第 7 课图 16　To be continued](../../docs/assets/handouts/neff-07/07/16.webp)](../../docs/assets/handouts/neff-07/07/16.webp)
 
 *图 16　To be continued · [回看 57:29](https://www.bilibili.com/video/BV1QK421k75G/?t=3449)*
 

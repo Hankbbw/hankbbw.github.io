@@ -4,7 +4,7 @@
 
 ## One Piece，One Ford
 
-[![第 27 课图 01](images/27/01.jpg)](images/27/01.jpg)
+[![第 27 课图 01](../../docs/assets/handouts/lynch-27/27/01.webp)](../../docs/assets/handouts/lynch-27/27/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1dL411U7ZY/?t=0)*
 
@@ -22,7 +22,7 @@
 
 ## 前进之路
 
-[![第 27 课图 02](images/27/02.jpg)](images/27/02.jpg)
+[![第 27 课图 02](../../docs/assets/handouts/lynch-27/27/02.webp)](../../docs/assets/handouts/lynch-27/27/02.webp)
 
 *图 02 · [回看 02:54](https://www.bilibili.com/video/BV1dL411U7ZY/?t=174)*
 
@@ -40,7 +40,7 @@
 
 ## 那就挖一个搞飞机的来
 
-[![第 27 课图 03](images/27/03.jpg)](images/27/03.jpg)
+[![第 27 课图 03](../../docs/assets/handouts/lynch-27/27/03.webp)](../../docs/assets/handouts/lynch-27/27/03.webp)
 
 *图 03 · [回看 05:46](https://www.bilibili.com/video/BV1dL411U7ZY/?t=346)*
 
@@ -56,7 +56,7 @@
 
 ## 如果我的团队不成功，那么我也不可能成功
 
-[![第 27 课图 04](images/27/04.jpg)](images/27/04.jpg)
+[![第 27 课图 04](../../docs/assets/handouts/lynch-27/27/04.webp)](../../docs/assets/handouts/lynch-27/27/04.webp)
 
 *图 04 · [回看 08:20](https://www.bilibili.com/video/BV1dL411U7ZY/?t=500)*
 
@@ -68,7 +68,7 @@
 
 学习的过程当中，你们还需要同步爬楼学习我在收藏夹里面的《作手术录》《砖头》《以短线交易秘诀为生》《卖艺》和《与弈》，也是全系列免费。这个就是我说的“4+1”了，1就是《与弈》，4就是前面这四个。
 
-[![第 27 课图 05](images/27/05.jpg)](images/27/05.jpg)
+[![第 27 课图 05](../../docs/assets/handouts/lynch-27/27/05.webp)](../../docs/assets/handouts/lynch-27/27/05.webp)
 
 *图 05 · [回看 09:46](https://www.bilibili.com/video/BV1dL411U7ZY/?t=586)*
 
@@ -78,19 +78,19 @@
 
 然后怎么样？把多余资产卖掉，收回现金，然后再用现金去投新的资产，接收新的品牌线、新的价值、新的资产。可能在将来某一刻需要用钱的时候再卖掉，这个也会涉及到我们讲的一个换家战术，在后面会讲。
 
-[![第 27 课图 06](images/27/06.jpg)](images/27/06.jpg)
+[![第 27 课图 06](../../docs/assets/handouts/lynch-27/27/06.webp)](../../docs/assets/handouts/lynch-27/27/06.webp)
 
 *图 06 · [回看 11:00](https://www.bilibili.com/video/BV1dL411U7ZY/?t=660)*
 
 好，这个是以往总结的一些模型。你看到这个是艾伦·穆拉利小红花，我把它总结成奇衡DK小红花，这是帮助你平衡自己的人生的。
 
-[![第 27 课图 07](images/27/07.jpg)](images/27/07.jpg)
+[![第 27 课图 07](../../docs/assets/handouts/lynch-27/27/07.webp)](../../docs/assets/handouts/lynch-27/27/07.webp)
 
 *图 07 · [回看 11:12](https://www.bilibili.com/video/BV1dL411U7ZY/?t=672)*
 
 收藏夹里面有“4+1”系列公开课，全部免费的，包括这个系列也是免费的，供大家去学习，提升自己。最有价值的投资就是投资自己，武装自己的头脑。
 
-[![第 27 课图 08](images/27/08.jpg)](images/27/08.jpg)
+[![第 27 课图 08](../../docs/assets/handouts/lynch-27/27/08.webp)](../../docs/assets/handouts/lynch-27/27/08.webp)
 
 *图 08 · [回看 11:32](https://www.bilibili.com/video/BV1dL411U7ZY/?t=692)*
 
@@ -98,7 +98,7 @@
 
 ## 艾伦·穆拉利
 
-[![第 27 课图 09](images/27/09.jpg)](images/27/09.jpg)
+[![第 27 课图 09](../../docs/assets/handouts/lynch-27/27/09.webp)](../../docs/assets/handouts/lynch-27/27/09.webp)
 
 *图 09 · [回看 12:06](https://www.bilibili.com/video/BV1dL411U7ZY/?t=726)*
 
@@ -120,7 +120,7 @@
 
 我把这些人的经历告诉你们，就是要告诉你们，为什么这些人能够那么出色，被老板选中？为什么波音那么多工程师，没有批发这种艾伦·穆拉利的？就是因为人家没有放弃学习，持续地武装自己的头脑，然后抓住了人生的某一两次机会就够了，可能只有一次就够了，竞聘的一次。
 
-[![第 27 课图 10](images/27/10.jpg)](images/27/10.jpg)
+[![第 27 课图 10](../../docs/assets/handouts/lynch-27/27/10.webp)](../../docs/assets/handouts/lynch-27/27/10.webp)
 
 *图 10 · [回看 16:26](https://www.bilibili.com/video/BV1dL411U7ZY/?t=986)*
 
@@ -160,7 +160,7 @@
 
 那我说这个东西目的是什么呢？为了帮助你们更好地建立这种平衡的思想，去理解下面的利益相关方的一个模型。来了，艾伦·穆拉利，利益相关方的一个模型，强调的是共赢。但是这世界上没有真正的共赢，一边赢肯定有人会输的。
 
-[![第 27 课图 11](images/27/11.jpg)](images/27/11.jpg)
+[![第 27 课图 11](../../docs/assets/handouts/lynch-27/27/11.webp)](../../docs/assets/handouts/lynch-27/27/11.webp)
 
 *图 11 · [回看 22:46](https://www.bilibili.com/video/BV1dL411U7ZY/?t=1366)*
 
@@ -174,7 +174,7 @@
 
 ## 利益相关者理论
 
-[![第 27 课图 12](images/27/12.jpg)](images/27/12.jpg)
+[![第 27 课图 12](../../docs/assets/handouts/lynch-27/27/12.webp)](../../docs/assets/handouts/lynch-27/27/12.webp)
 
 *图 12 · [回看 24:18](https://www.bilibili.com/video/BV1dL411U7ZY/?t=1458)*
 
@@ -190,7 +190,7 @@
 
 业绩做得好，没用，你业绩做得好，你是销冠的时候有用，你业绩做得好，你是CEO的时候，不是唯一的。你要清楚，你不要将来遇到挫折了才搞明白这一点，毫无意义。你现在就学了就知道了。
 
-[![第 27 课图 13](images/27/13.jpg)](images/27/13.jpg)
+[![第 27 课图 13](../../docs/assets/handouts/lynch-27/27/13.webp)](../../docs/assets/handouts/lynch-27/27/13.webp)
 
 *图 13 · [回看 26:56](https://www.bilibili.com/video/BV1dL411U7ZY/?t=1616)*
 
@@ -202,7 +202,7 @@
 
 ## 环境、社会和公司治理
 
-[![第 27 课图 14](images/27/14.jpg)](images/27/14.jpg)
+[![第 27 课图 14](../../docs/assets/handouts/lynch-27/27/14.webp)](../../docs/assets/handouts/lynch-27/27/14.webp)
 
 *图 14 · [回看 28:12](https://www.bilibili.com/video/BV1dL411U7ZY/?t=1692)*
 
@@ -216,7 +216,7 @@
 
 ## 你曾受过的苦都是你的财富
 
-[![第 27 课图 15](images/27/15.jpg)](images/27/15.jpg)
+[![第 27 课图 15](../../docs/assets/handouts/lynch-27/27/15.webp)](../../docs/assets/handouts/lynch-27/27/15.webp)
 
 *图 15 · [回看 30:02](https://www.bilibili.com/video/BV1dL411U7ZY/?t=1802)*
 
@@ -230,7 +230,7 @@
 
 那么“9·11”事件之后美国航空业是一片萧条，波音业绩被空客超越了。他就怎么样？推动机构精简，并推出低能耗飞机787，来跟空客竞争。先把爱员工打在屏幕上。刚才叫你们关注这个他的体系，他的理念，爱员工。
 
-[![第 27 课图 16](images/27/16.jpg)](images/27/16.jpg)
+[![第 27 课图 16](../../docs/assets/handouts/lynch-27/27/16.webp)](../../docs/assets/handouts/lynch-27/27/16.webp)
 
 *图 16 · [回看 31:56](https://www.bilibili.com/video/BV1dL411U7ZY/?t=1916)*
 
@@ -246,7 +246,7 @@
 
 然后航空公司，你要知道航空公司就是这种飞机制造商的金主。如果航空公司遇到了困难的话，那么他们资金紧张就会交货后延期付款。交货之后延期付款，就会导致航空公司的上游，飞机制造商会出现资金链断裂，所以艾伦·穆拉利他保持现金流是对的。
 
-[![第 27 课图 17](images/27/17.jpg)](images/27/17.jpg)
+[![第 27 课图 17](../../docs/assets/handouts/lynch-27/27/17.webp)](../../docs/assets/handouts/lynch-27/27/17.webp)
 
 *图 17 · [回看 34:58](https://www.bilibili.com/video/BV1dL411U7ZY/?t=2098)*
 
@@ -256,7 +256,7 @@
 
 好，然后他就被挖去福特那边去了，因为他在波音始终做不了真正的CEO，只是代理CEO，就相当于主持工作，简单来说就是主持，像个庙里面的住持。然后他就去福特，福特说，来呀，这里一把手，想怎么玩怎么玩，把你在波音那里总结的经验搞一套啊。波音四万多个零件，还要在空中飞，我这个一万多个零件，你肯定搞得定。
 
-[![第 27 课图 18](images/27/18.jpg)](images/27/18.jpg)
+[![第 27 课图 18](../../docs/assets/handouts/lynch-27/27/18.webp)](../../docs/assets/handouts/lynch-27/27/18.webp)
 
 *图 18 · [回看 35:56](https://www.bilibili.com/video/BV1dL411U7ZY/?t=2156)*
 
@@ -266,7 +266,7 @@
 
 那加入之后怎么办呢？卖卖卖。阿斯顿·马丁，卖。路虎、捷豹，卖。沃尔沃，卖。关闭17家工厂，精简5万个岗位，占了原北美地区员工总人数的三分之一。请把爱员工打在屏幕上。
 
-[![第 27 课图 19](images/27/19.jpg)](images/27/19.jpg)
+[![第 27 课图 19](../../docs/assets/handouts/lynch-27/27/19.webp)](../../docs/assets/handouts/lynch-27/27/19.webp)
 
 *图 19 · [回看 37:13](https://www.bilibili.com/video/BV1dL411U7ZY/?t=2233)*
 
@@ -300,7 +300,7 @@
 
 ## 急诊室的外科手术医生
 
-[![第 27 课图 20](images/27/20.jpg)](images/27/20.jpg)
+[![第 27 课图 20](../../docs/assets/handouts/lynch-27/27/20.webp)](../../docs/assets/handouts/lynch-27/27/20.webp)
 
 *图 20 · [回看 44:20](https://www.bilibili.com/video/BV1dL411U7ZY/?t=2660)*
 
@@ -320,7 +320,7 @@
 
 ## 换家战术
 
-[![第 27 课图 21](images/27/21.jpg)](images/27/21.jpg)
+[![第 27 课图 21](../../docs/assets/handouts/lynch-27/27/21.webp)](../../docs/assets/handouts/lynch-27/27/21.webp)
 
 *图 21 · [回看 47:18](https://www.bilibili.com/video/BV1dL411U7ZY/?t=2838)*
 
@@ -330,7 +330,7 @@
 
 ## 多元化往往变成多元恶化
 
-[![第 27 课图 22](images/27/22.jpg)](images/27/22.jpg)
+[![第 27 课图 22](../../docs/assets/handouts/lynch-27/27/22.webp)](../../docs/assets/handouts/lynch-27/27/22.webp)
 
 *图 22 · [回看 48:30](https://www.bilibili.com/video/BV1dL411U7ZY/?t=2910)*
 
@@ -346,17 +346,17 @@
 
 ## 沃尔沃
 
-[![第 27 课图 23](images/27/23.jpg)](images/27/23.jpg)
+[![第 27 课图 23](../../docs/assets/handouts/lynch-27/27/23.webp)](../../docs/assets/handouts/lynch-27/27/23.webp)
 
 *图 23 · [回看 50:36](https://www.bilibili.com/video/BV1dL411U7ZY/?t=3036)*
 
 好，那么下节课就讲这个沃尔沃了。One Piece，One Ford讲完了。沃尔沃就是福特在艾伦·穆拉利接手的时候卖出来的一个经典案例。它是经罗斯柴尔德家族的牵线，以及融资服务，来卖出来的。我们下节课讲一下。最后回顾一下以前的一些模型。
 
-[![第 27 课图 24](images/27/24.jpg)](images/27/24.jpg)
+[![第 27 课图 24](../../docs/assets/handouts/lynch-27/27/24.webp)](../../docs/assets/handouts/lynch-27/27/24.webp)
 
 *图 24 · [回看 51:00](https://www.bilibili.com/video/BV1dL411U7ZY/?t=3060)*
 
-[![第 27 课图 25](images/27/25.jpg)](images/27/25.jpg)
+[![第 27 课图 25](../../docs/assets/handouts/lynch-27/27/25.webp)](../../docs/assets/handouts/lynch-27/27/25.webp)
 
 *图 25 · [回看 51:16](https://www.bilibili.com/video/BV1dL411U7ZY/?t=3076)*
 

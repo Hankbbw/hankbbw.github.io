@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.03.27 · [今日头条原视频 ↗](https://www.toutiao.com/video/7079655871529255431/)
 
-[![第 103 课图 01　原课件](images/103-01.jpg)](images/103-01.jpg)
+[![第 103 课图 01　原课件](../../docs/assets/handouts/bonds-103/103-01.webp)](../../docs/assets/handouts/bonds-103/103-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7079655871529255431/?t=0)*
 
@@ -16,7 +16,7 @@
 
 我们一起来学习这段历史。魏玛共和国，恶魔诞生之地。
 
-[![第 103 课图 02　原课件](images/103-02.jpg)](images/103-02.jpg)
+[![第 103 课图 02　原课件](../../docs/assets/handouts/bonds-103/103-02.webp)](../../docs/assets/handouts/bonds-103/103-02.webp)
 
 *图 02 · [回看 00:53](https://www.toutiao.com/video/7079655871529255431/?t=53)*
 
@@ -24,7 +24,7 @@
 
 那么纳粹党那么坏，为什么他们能够上台呢？为什么会有选票支持他们上台呢？你学过本章你就知道，这魏玛这个共和国这个政体在经济上面表现得更差，民不聊生。但是具体是怎么回事呢？我们继续学习一下。
 
-[![第 103 课图 03　原课件](images/103-03.jpg)](images/103-03.jpg)
+[![第 103 课图 03　原课件](../../docs/assets/handouts/bonds-103/103-03.webp)](../../docs/assets/handouts/bonds-103/103-03.webp)
 
 *图 03 · [回看 01:48](https://www.toutiao.com/video/7079655871529255431/?t=108)*
 
@@ -32,7 +32,7 @@
 
 你看一下右手边这位选手，是100万马克的零花钱，一张100万马克。然后下面这一张呢，一张是1000万马克。你如果觉得这个已经很夸张了，告诉你有更夸张的。
 
-[![第 103 课图 04　原课件](images/103-04.jpg)](images/103-04.jpg)
+[![第 103 课图 04　原课件](../../docs/assets/handouts/bonds-103/103-04.webp)](../../docs/assets/handouts/bonds-103/103-04.webp)
 
 *图 04 · [回看 02:28](https://www.toutiao.com/video/7079655871529255431/?t=148)*
 
@@ -40,7 +40,7 @@
 
 基本上这个你发工资，然后你就必须要飞奔去买面包，不然的话可能你走过去的时候面包已经升值了，买不起了。搞成这样，当时魏玛共和国。
 
-[![第 103 课图 05　原课件](images/103-05.jpg)](images/103-05.jpg)
+[![第 103 课图 05　原课件](../../docs/assets/handouts/bonds-103/103-05.webp)](../../docs/assets/handouts/bonds-103/103-05.webp)
 
 *图 05 · [回看 02:54](https://www.toutiao.com/video/7079655871529255431/?t=174)*
 

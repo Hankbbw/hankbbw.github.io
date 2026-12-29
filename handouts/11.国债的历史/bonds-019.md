@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.11 · [今日头条原视频 ↗](https://www.toutiao.com/video/6983682361003082276/)
 
-[![第 019 课图 01　原课件](images/019-01.jpg)](images/019-01.jpg)
+[![第 019 课图 01　原课件](../../docs/assets/handouts/bonds-019/019-01.webp)](../../docs/assets/handouts/bonds-019/019-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6983682361003082276/?t=0)*
 
 好，大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK跟Capital之间是有一小横的。继续讲这个国债的历史，国债诞生与考验，第三集，题目是九年战争，英国地主说“宝宝心里苦”。这是怎么回事呢？
 
-[![第 019 课图 02　原课件](images/019-02.jpg)](images/019-02.jpg)
+[![第 019 课图 02　原课件](../../docs/assets/handouts/bonds-019/019-02.webp)](../../docs/assets/handouts/bonds-019/019-02.webp)
 
 *图 02 · [回看 00:23](https://www.toutiao.com/video/6983682361003082276/?t=23)*
 

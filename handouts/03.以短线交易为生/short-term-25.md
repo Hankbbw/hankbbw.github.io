@@ -4,7 +4,7 @@
 
 ## 三重滤网系统
 
-[![第 25 课图 01　三重滤网系统](images/25/01.jpg)](images/25/01.jpg)
+[![第 25 课图 01　三重滤网系统](../../docs/assets/handouts/short-term-25/25/01.webp)](../../docs/assets/handouts/short-term-25/25/01.webp)
 
 *图 01　三重滤网系统 · [回看 00:00](https://www.bilibili.com/video/BV1264y1d7Eu/?t=0)*
 
@@ -20,7 +20,7 @@
 
 ## 市场波动是一场群体幻觉
 
-[![第 25 课图 02　市场波动是一场群体幻觉](images/25/02.jpg)](images/25/02.jpg)
+[![第 25 课图 02　市场波动是一场群体幻觉](../../docs/assets/handouts/short-term-25/25/02.webp)](../../docs/assets/handouts/short-term-25/25/02.webp)
 
 *图 02　市场波动是一场群体幻觉 · [回看 02:09](https://www.bilibili.com/video/BV1264y1d7Eu/?t=129)*
 
@@ -72,7 +72,7 @@
 
 ## 第一重滤网是市场潮流
 
-[![第 25 课图 03　第一重滤网，市场潮流](images/25/03.jpg)](images/25/03.jpg)
+[![第 25 课图 03　第一重滤网，市场潮流](../../docs/assets/handouts/short-term-25/25/03.webp)](../../docs/assets/handouts/short-term-25/25/03.webp)
 
 *图 03　第一重滤网，市场潮流 · [回看 10:23](https://www.bilibili.com/video/BV1264y1d7Eu/?t=623)*
 
@@ -90,7 +90,7 @@
 
 ## 一边学一边练
 
-[![第 25 课图 04　买入、卖出和观望](images/25/04.jpg)](images/25/04.jpg)
+[![第 25 课图 04　买入、卖出和观望](../../docs/assets/handouts/short-term-25/25/04.webp)](../../docs/assets/handouts/short-term-25/25/04.webp)
 
 *图 04　买入、卖出和观望 · [回看 12:49](https://www.bilibili.com/video/BV1264y1d7Eu/?t=769)*
 
@@ -106,7 +106,7 @@
 
 ## 第二重的滤网，市场波浪
 
-[![第 25 课图 05　第二重滤网，市场波浪](images/25/05.jpg)](images/25/05.jpg)
+[![第 25 课图 05　第二重滤网，市场波浪](../../docs/assets/handouts/short-term-25/25/05.webp)](../../docs/assets/handouts/short-term-25/25/05.webp)
 
 *图 05　第二重滤网，市场波浪 · [回看 14:54](https://www.bilibili.com/video/BV1264y1d7Eu/?t=894)*
 
@@ -134,7 +134,7 @@
 
 简单地说，这个“拟”字就是说，相当于把子弹给上膛了，但是扣扳机并不是通过高抛低吸的指标来判断的。
 
-[![第 25 课图 06　周线和日线](images/25/06.jpg)](images/25/06.jpg)
+[![第 25 课图 06　周线和日线](../../docs/assets/handouts/short-term-25/25/06.webp)](../../docs/assets/handouts/short-term-25/25/06.webp)
 
 *图 06　周线和日线 · [回看 19:09](https://www.bilibili.com/video/BV1264y1d7Eu/?t=1149)*
 
@@ -176,7 +176,7 @@
 
 ## 第三重的滤网，盘中突破
 
-[![第 25 课图 07　第三重滤网，盘中突破](images/25/07.jpg)](images/25/07.jpg)
+[![第 25 课图 07　第三重滤网，盘中突破](../../docs/assets/handouts/short-term-25/25/07.webp)](../../docs/assets/handouts/short-term-25/25/07.webp)
 
 *图 07　第三重滤网，盘中突破 · [回看 25:45](https://www.bilibili.com/video/BV1264y1d7Eu/?t=1545)*
 
@@ -194,7 +194,7 @@
 
 ## 凡是涉及到交易的，一定有止损的
 
-[![第 25 课图 08　多单和空单的止损](images/25/08.jpg)](images/25/08.jpg)
+[![第 25 课图 08　多单和空单的止损](../../docs/assets/handouts/short-term-25/25/08.webp)](../../docs/assets/handouts/short-term-25/25/08.webp)
 
 *图 08　多单和空单的止损 · [回看 28:04](https://www.bilibili.com/video/BV1264y1d7Eu/?t=1684)*
 
@@ -210,7 +210,7 @@
 
 ## 三重滤网可以化解震荡指标的钝化
 
-[![第 25 课图 09　总结](images/25/09.jpg)](images/25/09.jpg)
+[![第 25 课图 09　总结](../../docs/assets/handouts/short-term-25/25/09.webp)](../../docs/assets/handouts/short-term-25/25/09.webp)
 
 *图 09　总结 · [回看 30:15](https://www.bilibili.com/video/BV1264y1d7Eu/?t=1815)*
 

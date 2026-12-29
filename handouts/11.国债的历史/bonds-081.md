@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.11 · [今日头条原视频 ↗](https://www.toutiao.com/video/7040387240106820103/)
 
-[![第 081 课图 01　原课件](images/081-01.jpg)](images/081-01.jpg)
+[![第 081 课图 01　原课件](../../docs/assets/handouts/bonds-081/081-01.webp)](../../docs/assets/handouts/bonds-081/081-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7040387240106820103/?t=0)*
 
 小伙伴们大家好，我是收盘之后最才华横溢的奇衡DK-Capital，DK跟Capital之间是有一小横的。继续给大家讲这个奇衡涨知识的《国债历史》这本书啊，明治维新与国债第七课——从关税抵押贷款到首次在伦敦发国债。长按点赞，强烈推荐。
 
-[![第 081 课图 02　原课件](images/081-02.jpg)](images/081-02.jpg)
+[![第 081 课图 02　原课件](../../docs/assets/handouts/bonds-081/081-02.webp)](../../docs/assets/handouts/bonds-081/081-02.webp)
 
 *图 02 · [回看 00:20](https://www.toutiao.com/video/7040387240106820103/?t=20)*
 
@@ -30,7 +30,7 @@
 
 然后确实是缺钱啊，那怎么办呢？
 
-[![第 081 课图 03　原课件](images/081-03.jpg)](images/081-03.jpg)
+[![第 081 课图 03　原课件](../../docs/assets/handouts/bonds-081/081-03.webp)](../../docs/assets/handouts/bonds-081/081-03.webp)
 
 *图 03 · [回看 02:56](https://www.toutiao.com/video/7040387240106820103/?t=176)*
 
@@ -48,7 +48,7 @@
 
 金本位制，还有就是这种给一个国家贷款然后就要这个国家以关税为抵押啊，如果没钱还就直接冲到人家海关那里去征税，霸王条款啊，非常恶劣。
 
-[![第 081 课图 04　原课件](images/081-04.jpg)](images/081-04.jpg)
+[![第 081 课图 04　原课件](../../docs/assets/handouts/bonds-081/081-04.webp)](../../docs/assets/handouts/bonds-081/081-04.webp)
 
 *图 04 · [回看 05:14](https://www.toutiao.com/video/7040387240106820103/?t=314)*
 

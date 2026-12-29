@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.03.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/7077112366135149086/)
 
-[![第 099 课图 01　原课件](images/099-01.jpg)](images/099-01.jpg)
+[![第 099 课图 01　原课件](../../docs/assets/handouts/bonds-099/099-01.webp)](../../docs/assets/handouts/bonds-099/099-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7077112366135149086/?t=0)*
 
 好，小伙伴们大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK 跟 Capital 之间是有一小横的。继续讲这个奇衡涨知识里面的《国债历史》这本书，这个伦敦外债市场这一章的话呢，有很多小伙伴说，哎，为什么没有五、六、七三课啊？我修改了一下然后重新放上来。题目是“出口商品可谋生，出口钞票可致富”。长按点赞强烈推荐。
 
-[![第 099 课图 02　原课件](images/099-02.jpg)](images/099-02.jpg)
+[![第 099 课图 02　原课件](../../docs/assets/handouts/bonds-099/099-02.webp)](../../docs/assets/handouts/bonds-099/099-02.webp)
 
 *图 02 · [回看 00:31](https://www.toutiao.com/video/7077112366135149086/?t=31)*
 
@@ -32,7 +32,7 @@
 
 那资本输出呢就这样的一个过程。因为英法他支持的是，南北战争里面支持的是南方，所以的话呢在北方打赢了之后呢，英法他们的金融资本在美国那边其实被挤出了。那么华尔街呢它是本地资本再加上这个荷兰和这个德意志两部分的一个资本，这个是一个很深的渊源，这个会深刻地影响到一战时期甚至二战的一个过程。后面再慢慢讲。
 
-[![第 099 课图 03　原课件](images/099-03.jpg)](images/099-03.jpg)
+[![第 099 课图 03　原课件](../../docs/assets/handouts/bonds-099/099-03.webp)](../../docs/assets/handouts/bonds-099/099-03.webp)
 
 *图 03 · [回看 04:53](https://www.toutiao.com/video/7077112366135149086/?t=293)*
 

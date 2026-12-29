@@ -4,7 +4,7 @@
 
 ## 不能用于实战的知识都是糟粕
 
-[![第 9 课图 01　复盘 COMEX 白银](images/09/01.jpg)](images/09/01.jpg)
+[![第 9 课图 01　复盘 COMEX 白银](../../docs/assets/handouts/short-term-09/09/01.webp)](../../docs/assets/handouts/short-term-09/09/01.webp)
 
 *图 01　复盘 COMEX 白银 · [回看 00:00](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=0)*
 
@@ -48,7 +48,7 @@
 
 ## 自行去分析COMEX白银
 
-[![第 9 课图 02　第七课留下的白银作业](images/09/02.jpg)](images/09/02.jpg)
+[![第 9 课图 02　第七课留下的白银作业](../../docs/assets/handouts/short-term-09/09/02.webp)](../../docs/assets/handouts/short-term-09/09/02.webp)
 
 *图 02　第七课留下的白银作业 · [回看 07:20](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=440)*
 
@@ -60,13 +60,13 @@
 
 有些人他是做，比如说五分钟周期的，他可能是两天、三天，其实已经比较长线的了，坦白讲，你说长线短线。如果你是做60分钟周期，做日线级别的，你两天持仓就是短线。你可能要持有两到五个工作日、交易日这样子，波动才够的。这个我也在课里面讲过。
 
-[![第 9 课图 03　上次作业的位置](images/09/03.jpg)](images/09/03.jpg)
+[![第 9 课图 03　上次作业的位置](../../docs/assets/handouts/short-term-09/09/03.webp)](../../docs/assets/handouts/short-term-09/09/03.webp)
 
 *图 03　上次作业的位置 · [回看 09:02](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=542)*
 
 这个是当时的情形。当时布置作业的时候，我把它放大了，然后把威廉指标给调出来了。很多人当时看到这个之后，有的人看多，有的人看空，但是有一个很大的问题是什么呢？
 
-[![第 9 课图 04　威廉指标](images/09/04.jpg)](images/09/04.jpg)
+[![第 9 课图 04　威廉指标](../../docs/assets/handouts/short-term-09/09/04.webp)](../../docs/assets/handouts/short-term-09/09/04.webp)
 
 *图 04　威廉指标 · [回看 09:14](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=554)*
 
@@ -96,7 +96,7 @@
 
 也就是说实际上我裸K交易的话，我看到绵绵的阴线，杀杀杀杀杀杀，但是整体波动在缩小的时候，它突然间来一根阳线，那么我会依托这根阳线就开始去试盘了。这是一个反转的信号。但是你观察威廉指标也是可以的，它是同样的一个东西。
 
-[![第 9 课图 05　第一课第四张课件](images/09/05.jpg)](images/09/05.jpg)
+[![第 9 课图 05　第一课第四张课件](../../docs/assets/handouts/short-term-09/09/05.webp)](../../docs/assets/handouts/short-term-09/09/05.webp)
 
 *图 05　第一课第四张课件 · [回看 13:42](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=822)*
 
@@ -120,19 +120,19 @@
 
 ## 底分形只是它的一个名字
 
-[![第 9 课图 06　第一个低点](images/09/06.jpg)](images/09/06.jpg)
+[![第 9 课图 06　第一个低点](../../docs/assets/handouts/short-term-09/09/06.webp)](../../docs/assets/handouts/short-term-09/09/06.webp)
 
 *图 06　第一个低点 · [回看 17:01](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=1021)*
 
 又来了，上次布置作业的时候还是这个圈圈里面，这几根。这里涉及到威廉分形。
 
-[![第 9 课图 07　两个低点](images/09/07.jpg)](images/09/07.jpg)
+[![第 9 课图 07　两个低点](../../docs/assets/handouts/short-term-09/09/07.webp)](../../docs/assets/handouts/short-term-09/09/07.webp)
 
 *图 07　两个低点 · [回看 17:07](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=1027)*
 
 你看，在这幅图里面，你看到从波动开始收窄，就是这个区间里面，里面的最低点是这个，对吧？你找到了一个最低点的话，你就要从最低点左右看一看有没有产生各一个底分形。
 
-[![第 9 课图 08　右侧的价格区间](images/09/08.jpg)](images/09/08.jpg)
+[![第 9 课图 08　右侧的价格区间](../../docs/assets/handouts/short-term-09/09/08.webp)](../../docs/assets/handouts/short-term-09/09/08.webp)
 
 *图 08　右侧的价格区间 · [回看 17:23](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=1043)*
 
@@ -152,7 +152,7 @@
 
 这一根阳线，最右边的这根阳线就是空头的第一只救生艇。如果它不坐上这只救生艇，那么我们就会逼它用更高的成本去坐下一个救生艇。
 
-[![第 9 课图 09　威廉分形的先进性](images/09/09.jpg)](images/09/09.jpg)
+[![第 9 课图 09　威廉分形的先进性](../../docs/assets/handouts/short-term-09/09/09.webp)](../../docs/assets/handouts/short-term-09/09/09.webp)
 
 *图 09　威廉分形的先进性 · [回看 19:44](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=1184)*
 
@@ -168,13 +168,13 @@
 
 所以掌握了威廉分形，你可以很敏感地进场。很敏感地进场的话，赚谁的钱呢？赚那些学习传统技术分析的、等头肩底出来的人的钱。我把这个讲得很透了，你要赚谁的钱我也讲清楚给你了。
 
-[![第 9 课图 10　第一只救生艇](images/09/10.jpg)](images/09/10.jpg)
+[![第 9 课图 10　第一只救生艇](../../docs/assets/handouts/short-term-09/09/10.webp)](../../docs/assets/handouts/short-term-09/09/10.webp)
 
 *图 10　第一只救生艇 · [回看 22:04](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=1324)*
 
 空头的第一只救生艇就在这里了，空头不走的话，就会在更高的位置走。
 
-[![第 9 课图 11　白银与布林通道](images/09/11.jpg)](images/09/11.jpg)
+[![第 9 课图 11　白银与布林通道](../../docs/assets/handouts/short-term-09/09/11.webp)](../../docs/assets/handouts/short-term-09/09/11.webp)
 
 *图 11　白银与布林通道 · [回看 22:12](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=1332)*
 
@@ -184,7 +184,7 @@
 
 第七课的第15张PPT，奇衡波幅不对称定理。
 
-[![第 9 课图 12　奇衡波幅不对称定理](images/09/12.jpg)](images/09/12.jpg)
+[![第 9 课图 12　奇衡波幅不对称定理](../../docs/assets/handouts/short-term-09/09/12.webp)](../../docs/assets/handouts/short-term-09/09/12.webp)
 
 *图 12　奇衡波幅不对称定理 · [回看 22:22](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=1342)*
 
@@ -194,7 +194,7 @@
 
 所以这种做法就叫做波动中性。这个就是我赚钱的最重要的一个逻辑，波动中性。它往哪边摆动我就跟哪边，我不去预测行情怎么走。行情告诉我怎么走，我就跟着它一起走。这个是杰西·利弗莫尔在《股票作手回忆录》里面最重要的表述。
 
-[![第 9 课图 13　指标和成交位置](images/09/13.jpg)](images/09/13.jpg)
+[![第 9 课图 13　指标和成交位置](../../docs/assets/handouts/short-term-09/09/13.webp)](../../docs/assets/handouts/short-term-09/09/13.webp)
 
 *图 13　指标和成交位置 · [回看 23:37](https://www.bilibili.com/video/BV1Nr4y1F7Us/?t=1417)*
 

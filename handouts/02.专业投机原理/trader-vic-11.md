@@ -4,7 +4,7 @@
 
 ## 维克多三大指导原则
 
-[![第 11 课图 01　维克多三大指导原则](images/11/01.jpg)](images/11/01.jpg)
+[![第 11 课图 01　维克多三大指导原则](../../docs/assets/handouts/trader-vic-11/11/01.webp)](../../docs/assets/handouts/trader-vic-11/11/01.webp)
 
 *图 01　维克多三大指导原则 · [回看 00:00](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=0)*
 
@@ -18,7 +18,7 @@
 
 ## 复习方法一　减法
 
-[![第 11 课图 02　复习方法一　减法](images/11/02.jpg)](images/11/02.jpg)
+[![第 11 课图 02　复习方法一　减法](../../docs/assets/handouts/trader-vic-11/11/02.webp)](../../docs/assets/handouts/trader-vic-11/11/02.webp)
 
 *图 02　复习方法一　减法 · [回看 02:08](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=128)*
 
@@ -34,7 +34,7 @@
 
 所以我采取的是做减法，我没有证据证明A发生，那就默认是B。我用年线来判断，这个上节课讲过的。
 
-[![第 11 课图 03　反复确认是牛是熊](images/11/03.jpg)](images/11/03.jpg)
+[![第 11 课图 03　反复确认是牛是熊](../../docs/assets/handouts/trader-vic-11/11/03.webp)](../../docs/assets/handouts/trader-vic-11/11/03.webp)
 
 *图 03　反复确认是牛是熊 · [回看 04:05](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=245)*
 
@@ -46,7 +46,7 @@
 
 所以我不讨论明天是涨还是跌，我要反复确认现在是牛还是熊。在年线上方的话，无论他是不是牛市，我当做牛市来做。
 
-[![第 11 课图 04　一周后](images/11/04.jpg)](images/11/04.jpg)
+[![第 11 课图 04　一周后](../../docs/assets/handouts/trader-vic-11/11/04.webp)](../../docs/assets/handouts/trader-vic-11/11/04.webp)
 
 *图 04　一周后 · [回看 05:29](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=329)*
 
@@ -54,13 +54,13 @@
 
 ## 复习方法二　校验
 
-[![第 11 课图 05　复习方法二　校验](images/11/05.jpg)](images/11/05.jpg)
+[![第 11 课图 05　复习方法二　校验](../../docs/assets/handouts/trader-vic-11/11/05.webp)](../../docs/assets/handouts/trader-vic-11/11/05.webp)
 
 *图 05　复习方法二　校验 · [回看 05:46](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=346)*
 
 好，我给出了第二个方法是校验，就是两个市场之间去校验。厨房里面不会只有一只蟑螂。你看到这个太细的话，你把每一只蟑螂它每根jiojio的腿毛都分析清楚的话，这个无助于你了解这个厨房的现状。所以当一个国家处于牛市或熊市的时候，它主要的股指方向都是相同的，同时向上，或同时向下。
 
-[![第 11 课图 06　多品种联动观察](images/11/06.jpg)](images/11/06.jpg)
+[![第 11 课图 06　多品种联动观察](../../docs/assets/handouts/trader-vic-11/11/06.webp)](../../docs/assets/handouts/trader-vic-11/11/06.webp)
 
 *图 06　多品种联动观察 · [回看 06:15](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=375)*
 
@@ -68,13 +68,13 @@
 
 ## 方法三　底线
 
-[![第 11 课图 07　方法三　底线](images/11/07.jpg)](images/11/07.jpg)
+[![第 11 课图 07　方法三　底线](../../docs/assets/handouts/trader-vic-11/11/07.webp)](../../docs/assets/handouts/trader-vic-11/11/07.webp)
 
 *图 07　方法三　底线 · [回看 06:34](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=394)*
 
 那么还有给出了一个底线思维，就是在大级别的周期之下呢，前期高点或者前期低点是作为重要的参考。
 
-[![第 11 课图 08　我要怎样不动](images/11/08.jpg)](images/11/08.jpg)
+[![第 11 课图 08　我要怎样不动](../../docs/assets/handouts/trader-vic-11/11/08.webp)](../../docs/assets/handouts/trader-vic-11/11/08.webp)
 
 *图 08　我要怎样不动 · [回看 06:44](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=404)*
 
@@ -82,13 +82,13 @@
 
 最可怕的是当你看对了你不在里面，它真正往这个方向表现的时候你不在里面，这个才是最可怕的。亏钱的时候有你份，赚钱的时候你没份。
 
-[![第 11 课图 09　一周后的沪深指数](images/11/09.jpg)](images/11/09.jpg)
+[![第 11 课图 09　一周后的沪深指数](../../docs/assets/handouts/trader-vic-11/11/09.webp)](../../docs/assets/handouts/trader-vic-11/11/09.webp)
 
 *图 09　一周后的沪深指数 · [回看 07:12](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=432)*
 
 那么一周之后的话，你看还是在这个上证，K线图还是在这个去年的一个高点上方，对吧？然后深圳跟上海都是比较一致的，相对来说也是比较强的，没有证据证明它在往下杀，对吧？
 
-[![第 11 课图 10　交易就像减肥](images/11/10.jpg)](images/11/10.jpg)
+[![第 11 课图 10　交易就像减肥](../../docs/assets/handouts/trader-vic-11/11/10.webp)](../../docs/assets/handouts/trader-vic-11/11/10.webp)
 
 *图 10　交易就像减肥 · [回看 07:34](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=454)*
 
@@ -96,7 +96,7 @@
 
 ## 三大指导原则
 
-[![第 11 课图 11　三大指导原则](images/11/11.jpg)](images/11/11.jpg)
+[![第 11 课图 11　三大指导原则](../../docs/assets/handouts/trader-vic-11/11/11.webp)](../../docs/assets/handouts/trader-vic-11/11/11.webp)
 
 *图 11　三大指导原则 · [回看 07:59](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=479)*
 
@@ -118,7 +118,7 @@
 
 ## 以板块为例，政策改变基本面
 
-[![第 11 课图 12　以板块为例，政策改变基本面](images/11/12.jpg)](images/11/12.jpg)
+[![第 11 课图 12　以板块为例，政策改变基本面](../../docs/assets/handouts/trader-vic-11/11/12.webp)](../../docs/assets/handouts/trader-vic-11/11/12.webp)
 
 *图 12　以板块为例，政策改变基本面 · [回看 09:59](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=599)*
 
@@ -166,7 +166,7 @@
 
 ## 过去与未来
 
-[![第 11 课图 13　过去与未来](images/11/13.jpg)](images/11/13.jpg)
+[![第 11 课图 13　过去与未来](../../docs/assets/handouts/trader-vic-11/11/13.webp)](../../docs/assets/handouts/trader-vic-11/11/13.webp)
 
 *图 13　过去与未来 · [回看 19:13](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=1153)*
 
@@ -200,7 +200,7 @@
 
 ## 保险股与第三条原则
 
-[![第 11 课图 14　保险股与第三条原则](images/11/14.jpg)](images/11/14.jpg)
+[![第 11 课图 14　保险股与第三条原则](../../docs/assets/handouts/trader-vic-11/11/14.webp)](../../docs/assets/handouts/trader-vic-11/11/14.webp)
 
 *图 14　保险股与第三条原则 · [回看 25:18](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=1518)*
 
@@ -214,7 +214,7 @@
 
 这个时候就存在了一种市场有可能还沉迷于某些错误的信念的时候，那么你怎么样去行动，这个就看你的经验跟你的这个交易的模型、策略，跟胆量没有太大关系。如果你做交易需要胆量的话，“我大胆买进，我敢于买进”——所有需要胆量的交易都是投机，不是投资。然后这个投机跟赌博，我认为这个界限也很模糊。
 
-[![第 11 课图 15　再看维克多三大指导原则](images/11/15.jpg)](images/11/15.jpg)
+[![第 11 课图 15　再看维克多三大指导原则](../../docs/assets/handouts/trader-vic-11/11/15.webp)](../../docs/assets/handouts/trader-vic-11/11/15.webp)
 
 *图 15　再看维克多三大指导原则 · [回看 27:22](https://www.bilibili.com/video/BV1qt4y1S7MZ/?t=1642)*
 

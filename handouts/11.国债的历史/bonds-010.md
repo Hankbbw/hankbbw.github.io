@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.22 · [今日头条原视频 ↗](https://www.toutiao.com/video/6976291080127906318/)
 
-[![第 010 课图 01　原课件](images/010-01.jpg)](images/010-01.jpg)
+[![第 010 课图 01　原课件](../../docs/assets/handouts/bonds-010/010-01.webp)](../../docs/assets/handouts/bonds-010/010-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6976291080127906318/?t=0)*
 
@@ -10,13 +10,13 @@
 
 如何用美债来判断美股会不会崩盘呢？这个是我们讲这个《国债的历史》系列用来解决现实问题的一个很重要的点。
 
-[![第 010 课图 02　原课件](images/010-02.jpg)](images/010-02.jpg)
+[![第 010 课图 02　原课件](../../docs/assets/handouts/bonds-010/010-02.webp)](../../docs/assets/handouts/bonds-010/010-02.webp)
 
 *图 02 · [回看 00:23](https://www.toutiao.com/video/6976291080127906318/?t=23)*
 
 奇衡 DK 读书会，每课学点金融史，讲讲《国债的历史》。之前我们讲了，探讨了美国敢不敢债务违约，那么这节课的话呢就探讨一下如何用美债来判断美股会不会崩盘。
 
-[![第 010 课图 03　原课件](images/010-03.jpg)](images/010-03.jpg)
+[![第 010 课图 03　原课件](../../docs/assets/handouts/bonds-010/010-03.webp)](../../docs/assets/handouts/bonds-010/010-03.webp)
 
 *图 03 · [回看 00:40](https://www.toutiao.com/video/6976291080127906318/?t=40)*
 
@@ -30,7 +30,7 @@
 
 但是呢，如果发生以下情形的时候就要注意了：
 
-[![第 010 课图 04　原课件](images/010-04.jpg)](images/010-04.jpg)
+[![第 010 课图 04　原课件](../../docs/assets/handouts/bonds-010/010-04.webp)](../../docs/assets/handouts/bonds-010/010-04.webp)
 
 *图 04 · [回看 02:19](https://www.toutiao.com/video/6976291080127906318/?t=139)*
 

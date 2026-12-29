@@ -4,7 +4,7 @@
 
 ## 复盘平安
 
-[![第 9 课图 01　复盘平安](images/09/01.jpg)](images/09/01.jpg)
+[![第 9 课图 01　复盘平安](../../docs/assets/handouts/selling-09/09/01.webp)](../../docs/assets/handouts/selling-09/09/01.webp)
 
 *图 01　复盘平安 · [回看 00:00](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=0)*
 
@@ -18,7 +18,7 @@
 
 ## 形成自己的投资体系，以交易为生
 
-[![第 9 课图 02　形成自己的投资体系，以交易为生](images/09/02.jpg)](images/09/02.jpg)
+[![第 9 课图 02　形成自己的投资体系，以交易为生](../../docs/assets/handouts/selling-09/09/02.webp)](../../docs/assets/handouts/selling-09/09/02.webp)
 
 *图 02　形成自己的投资体系，以交易为生 · [回看 01:52](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=112)*
 
@@ -32,7 +32,7 @@
 
 学习所有的知识最终就是为了自己摸索出一套体系，最好是能够量化，能够固化到计算机算法里面，让计算机自动执行的。这个时候你会感受到交易会去到一个新的层次。只要你是主观的，还是要靠猜行情来进行交易的，你还需要努力地去学习。
 
-[![第 9 课图 03　奇衡DK每分钟价值历史走势图](images/09/03.jpg)](images/09/03.jpg)
+[![第 9 课图 03　奇衡DK每分钟价值历史走势图](../../docs/assets/handouts/selling-09/09/03.webp)](../../docs/assets/handouts/selling-09/09/03.webp)
 
 *图 03　奇衡DK每分钟价值历史走势图 · [回看 03:45](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=225)*
 
@@ -46,7 +46,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 9 课图 04　奇衡DK铁粉和爽身粉应知应会（1）](images/09/04.jpg)](images/09/04.jpg)
+[![第 9 课图 04　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-09/09/04.webp)](../../docs/assets/handouts/selling-09/09/04.webp)
 
 *图 04　奇衡DK铁粉和爽身粉应知应会（1） · [回看 05:40](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=340)*
 
@@ -60,7 +60,7 @@
 
 你学习我的这一套东西的话，你是要下苦功的，绝对不是说，我听完一课之后我掌握了一个指标，然后第二天就封神了，这些都是骗钱的，知道吧？远离过度的投资学习，增强自己的内在修养、修为。
 
-[![第 9 课图 05　奇衡DK铁粉和爽身粉应知应会（2）](images/09/v487.jpg)](images/09/v487.jpg)
+[![第 9 课图 05　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-09/09/v487.webp)](../../docs/assets/handouts/selling-09/09/v487.webp)
 
 *图 05　奇衡DK铁粉和爽身粉应知应会（2） · [回看 08:07](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=487)*
 
@@ -74,7 +74,7 @@
 
 我还有《以短线交易秘诀为生》，有二十七课加一个考试的，就整个视频都是考试，选择题。学什么呢？就理解一句话，就是如果你不UBW，又不矩，那么你就厚礼谢了。你看完之后不知道这句话什么意思的话，你就要去学习。
 
-[![第 9 课图 06　奇衡DK铁粉和爽身粉应知应会（3）](images/09/05.jpg)](images/09/05.jpg)
+[![第 9 课图 06　奇衡DK铁粉和爽身粉应知应会（3）](../../docs/assets/handouts/selling-09/09/05.webp)](../../docs/assets/handouts/selling-09/09/05.webp)
 
 *图 06　奇衡DK铁粉和爽身粉应知应会（3） · [回看 10:22](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=622)*
 
@@ -96,7 +96,7 @@
 
 ## 保险股中长期下行起点探讨
 
-[![第 9 课图 07　保险股中长期下行起点探讨](images/09/06.jpg)](images/09/06.jpg)
+[![第 9 课图 07　保险股中长期下行起点探讨](../../docs/assets/handouts/selling-09/09/06.webp)](../../docs/assets/handouts/selling-09/09/06.webp)
 
 *图 07　保险股中长期下行起点探讨 · [回看 14:41](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=881)*
 
@@ -128,7 +128,7 @@
 
 ## 新能源汽车指数
 
-[![第 9 课图 08　新能源汽车指数](images/09/07.jpg)](images/09/07.jpg)
+[![第 9 课图 08　新能源汽车指数](../../docs/assets/handouts/selling-09/09/07.webp)](../../docs/assets/handouts/selling-09/09/07.webp)
 
 *图 08　新能源汽车指数 · [回看 20:56](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=1256)*
 
@@ -158,7 +158,7 @@
 
 ## 中国平安H股交易复盘
 
-[![第 9 课图 09　中国平安H股交易复盘](images/09/08.jpg)](images/09/08.jpg)
+[![第 9 课图 09　中国平安H股交易复盘](../../docs/assets/handouts/selling-09/09/08.webp)](../../docs/assets/handouts/selling-09/09/08.webp)
 
 *图 09　中国平安H股交易复盘 · [回看 26:29](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=1589)*
 
@@ -250,7 +250,7 @@
 
 ## 中国平安H股与十年期国债收益率
 
-[![第 9 课图 10　中国平安H股与中债国债十年到期收益率叠加图](images/09/09.jpg)](images/09/09.jpg)
+[![第 9 课图 10　中国平安H股与中债国债十年到期收益率叠加图](../../docs/assets/handouts/selling-09/09/09.webp)](../../docs/assets/handouts/selling-09/09/09.webp)
 
 *图 10　中国平安H股与中债国债十年到期收益率叠加图 · [回看 45:41](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=2741)*
 
@@ -276,7 +276,7 @@
 
 当然很多人说，看不懂，信息量太大了。我是不接受这套说辞的，因为本身投资回报就来自于认知的变现。你都没认知，你何来回报呢，对吧？
 
-[![第 9 课图 11　做多中国的行动纲领（七）· 白马之战](images/09/10.jpg)](images/09/10.jpg)
+[![第 9 课图 11　做多中国的行动纲领（七）· 白马之战](../../docs/assets/handouts/selling-09/09/10.webp)](../../docs/assets/handouts/selling-09/09/10.webp)
 
 *图 11　做多中国的行动纲领（七）· 白马之战 · [回看 50:45](https://www.bilibili.com/video/BV1cq4y1U7Et/?t=3045)*
 

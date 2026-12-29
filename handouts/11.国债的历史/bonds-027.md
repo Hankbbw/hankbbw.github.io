@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.08.29 · [今日头条原视频 ↗](https://www.toutiao.com/video/7001861401161499166/)
 
-[![第 027 课图 01　原课件](images/027-01.jpg)](images/027-01.jpg)
+[![第 027 课图 01　原课件](../../docs/assets/handouts/bonds-027/027-01.webp)](../../docs/assets/handouts/bonds-027/027-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7001861401161499166/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那么第一课就是你知道永续债和优先股的祖先是谁吗？知道的话可以弹幕走一步。
 
-[![第 027 课图 02　原课件](images/027-02.jpg)](images/027-02.jpg)
+[![第 027 课图 02　原课件](../../docs/assets/handouts/bonds-027/027-02.webp)](../../docs/assets/handouts/bonds-027/027-02.webp)
 
 *图 02 · [回看 00:25](https://www.toutiao.com/video/7001861401161499166/?t=25)*
 
@@ -18,7 +18,7 @@
 
 泡沫不是债务处置的好办法，它只是没办法当中的权宜之计，是烂办法。那么制造金融泡沫和诱发资本主义经济危机，那本质上是全社会买单。这个会导致很多很多的问题会产生，所以不利于建立这个公债的信用。那么泡沫呢不应该作为公债循环的环节，这个是英国在国债的诞生过程当中遇到的考验。
 
-[![第 027 课图 03　原课件](images/027-03.jpg)](images/027-03.jpg)
+[![第 027 课图 03　原课件](../../docs/assets/handouts/bonds-027/027-03.webp)](../../docs/assets/handouts/bonds-027/027-03.webp)
 
 *图 03 · [回看 01:29](https://www.toutiao.com/video/7001861401161499166/?t=89)*
 

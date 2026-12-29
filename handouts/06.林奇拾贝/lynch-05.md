@@ -4,7 +4,7 @@
 
 ## 山姆牛肉卷，但山姆不卷
 
-[![第 5 课图 01](images/05/01.jpg)](images/05/01.jpg)
+[![第 5 课图 01](../../docs/assets/handouts/lynch-05/05/01.webp)](../../docs/assets/handouts/lynch-05/05/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=0)*
 
@@ -40,7 +40,7 @@
 
 ## 表层解读
 
-[![第 5 课图 02](images/05/02.jpg)](images/05/02.jpg)
+[![第 5 课图 02](../../docs/assets/handouts/lynch-05/05/02.webp)](../../docs/assets/handouts/lynch-05/05/02.webp)
 
 *图 02 · [回看 04:54](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=294)*
 
@@ -52,7 +52,7 @@
 
 还有就是连锁零售的这个业绩增长和承压的周期是什么呢？这些都是要去回答的。那么在这一课我们会给大家讲一讲。
 
-[![第 5 课图 03](images/05/03.jpg)](images/05/03.jpg)
+[![第 5 课图 03](../../docs/assets/handouts/lynch-05/05/03.webp)](../../docs/assets/handouts/lynch-05/05/03.webp)
 
 *图 03 · [回看 06:06](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=366)*
 
@@ -60,7 +60,7 @@
 
 所以他就把这个SKU，这个品类大幅下降，然后就定位这个中产，去开了这个山姆店。然后就，这个顺利过渡了，找到了新的一个方向。那么表层解读啊，我们看到这个山姆店呢，就是全球最大的会员制仓储商店之一。
 
-[![第 5 课图 04](images/05/04.jpg)](images/05/04.jpg)
+[![第 5 课图 04](../../docs/assets/handouts/lynch-05/05/04.webp)](../../docs/assets/handouts/lynch-05/05/04.webp)
 
 *图 04 · [回看 06:46](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=406)*
 
@@ -108,7 +108,7 @@
 
 ## 深层解读
 
-[![第 5 课图 05](images/05/05.jpg)](images/05/05.jpg)
+[![第 5 课图 05](../../docs/assets/handouts/lynch-05/05/05.webp)](../../docs/assets/handouts/lynch-05/05/05.webp)
 
 *图 05 · [回看 13:48](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=828)*
 
@@ -158,7 +158,7 @@
 
 这个就是为什么沃尔玛折扣店在1997年之后，它整个模式要转换一个增长曲线。如果再坚持原来增长曲线，它手上的店，折扣店，尾大不掉，天天在那里亏钱。把这段话抄一下给我，手抄啊，不用打在屏幕上，不用在留言区，手抄。
 
-[![第 5 课图 06](images/05/06.jpg)](images/05/06.jpg)
+[![第 5 课图 06](../../docs/assets/handouts/lynch-05/05/06.webp)](../../docs/assets/handouts/lynch-05/05/06.webp)
 
 *图 06 · [回看 20:59](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=1259)*
 
@@ -202,7 +202,7 @@
 
 ## 什么叫做消费者剩余？
 
-[![第 5 课图 07](images/05/07.jpg)](images/05/07.jpg)
+[![第 5 课图 07](../../docs/assets/handouts/lynch-05/05/07.webp)](../../docs/assets/handouts/lynch-05/05/07.webp)
 
 *图 07 · [回看 27:49](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=1669)*
 
@@ -238,7 +238,7 @@
 
 ## 超值感是如何营造的？
 
-[![第 5 课图 08](images/05/08.jpg)](images/05/08.jpg)
+[![第 5 课图 08](../../docs/assets/handouts/lynch-05/05/08.webp)](../../docs/assets/handouts/lynch-05/05/08.webp)
 
 *图 08 · [回看 33:05](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=1985)*
 
@@ -256,7 +256,7 @@
 
 ## 会员制零售卖的不是商品，而是一种超值的感觉
 
-[![第 5 课图 09](images/05/09.jpg)](images/05/09.jpg)
+[![第 5 课图 09](../../docs/assets/handouts/lynch-05/05/09.webp)](../../docs/assets/handouts/lynch-05/05/09.webp)
 
 *图 09 · [回看 35:35](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=2135)*
 
@@ -274,7 +274,7 @@
 
 这个物超所值搞来搞去，定位中产搞来搞去，就是为了什么？提高客单价，获取什么？消费者剩余。好了，我都说这是表层解读，就是你在那些其他视频上面看看，看，就是说你要获取消费者剩余。How？怎么做？就连经济学课本都没跟你讲清楚。
 
-[![第 5 课图 10](images/05/10.jpg)](images/05/10.jpg)
+[![第 5 课图 10](../../docs/assets/handouts/lynch-05/05/10.webp)](../../docs/assets/handouts/lynch-05/05/10.webp)
 
 *图 10 · [回看 38:40](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=2320)*
 
@@ -310,7 +310,7 @@
 
 ## 会员费的支付后博弈
 
-[![第 5 课图 11](images/05/11.jpg)](images/05/11.jpg)
+[![第 5 课图 11](../../docs/assets/handouts/lynch-05/05/11.webp)](../../docs/assets/handouts/lynch-05/05/11.webp)
 
 *图 11 · [回看 44:21](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=2661)*
 
@@ -332,7 +332,7 @@
 
 就像奇衡DK老师这种人，经常被家里领导去批评。支付了这个山姆店的会员年费之后，总在这个Olé超市里面去买东西，都没有老老实实在那山姆店里面买。你说我坏不坏？打在屏幕上。那个Olé超市是华润集团的。
 
-[![第 5 课图 12](images/05/12.jpg)](images/05/12.jpg)
+[![第 5 课图 12](../../docs/assets/handouts/lynch-05/05/12.webp)](../../docs/assets/handouts/lynch-05/05/12.webp)
 
 *图 12 · [回看 48:05](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=2885)*
 
@@ -364,7 +364,7 @@
 
 ## 用供应链在低通胀领域采购
 
-[![第 5 课图 13](images/05/13.jpg)](images/05/13.jpg)
+[![第 5 课图 13](../../docs/assets/handouts/lynch-05/05/13.webp)](../../docs/assets/handouts/lynch-05/05/13.webp)
 
 *图 13 · [回看 53:59](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=3239)*
 
@@ -386,7 +386,7 @@
 
 ## 二者建立了一个参照坐标系
 
-[![第 5 课图 14](images/05/14.jpg)](images/05/14.jpg)
+[![第 5 课图 14](../../docs/assets/handouts/lynch-05/05/14.webp)](../../docs/assets/handouts/lynch-05/05/14.webp)
 
 *图 14 · [回看 57:03](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=3423)*
 
@@ -400,7 +400,7 @@
 
 ## 零售价不涨，会员价涨
 
-[![第 5 课图 15](images/05/15.jpg)](images/05/15.jpg)
+[![第 5 课图 15](../../docs/assets/handouts/lynch-05/05/15.webp)](../../docs/assets/handouts/lynch-05/05/15.webp)
 
 *图 15 · [回看 59:00](https://www.bilibili.com/video/BV1wW4y1h7sG/?t=3540)*
 

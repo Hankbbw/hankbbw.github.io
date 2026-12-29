@@ -4,7 +4,7 @@
 
 ## 为什么1969年巴菲特萌生退意？
 
-[![第 18 课图 01](images/18/01.jpg)](images/18/01.jpg)
+[![第 18 课图 01](../../docs/assets/handouts/market-18/18/01.webp)](../../docs/assets/handouts/market-18/18/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV17T41157wx/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 布雷顿森林体系
 
-[![第 18 课图 02](images/18/02.jpg)](images/18/02.jpg)
+[![第 18 课图 02](../../docs/assets/handouts/market-18/18/02.webp)](../../docs/assets/handouts/market-18/18/02.webp)
 
 *图 02 · [回看 03:13](https://www.bilibili.com/video/BV17T41157wx/?t=193)*
 
@@ -40,7 +40,7 @@
 
 ## 黑暗森林悖论
 
-[![第 18 课图 03](images/18/03.jpg)](images/18/03.jpg)
+[![第 18 课图 03](../../docs/assets/handouts/market-18/18/03.webp)](../../docs/assets/handouts/market-18/18/03.webp)
 
 *图 03 · [回看 05:05](https://www.bilibili.com/video/BV17T41157wx/?t=305)*
 
@@ -48,7 +48,7 @@
 
 所以黑暗森林就是，所有的文明都处在黑暗森林里面，一旦有一个宇宙文明暴露了自己坐标，那遭受其他宇宙文明打击的概率就会非常高了。为什么讲到这个概念一定要你了解？这个是美国精英阶层，不知道为什么都在研究这个东西，所以小伙伴们一定要去知道，要去了解，了解它背后的一些思想是怎么回事。
 
-[![第 18 课图 04](images/18/04.jpg)](images/18/04.jpg)
+[![第 18 课图 04](../../docs/assets/handouts/market-18/18/04.webp)](../../docs/assets/handouts/market-18/18/04.webp)
 
 *图 04 · [回看 06:08](https://www.bilibili.com/video/BV17T41157wx/?t=368)*
 
@@ -66,13 +66,13 @@
 
 ## 散户渐退，机构崛起
 
-[![第 18 课图 05](images/18/05.jpg)](images/18/05.jpg)
+[![第 18 课图 05](../../docs/assets/handouts/market-18/18/05.webp)](../../docs/assets/handouts/market-18/18/05.webp)
 
 *图 05 · [回看 09:04](https://www.bilibili.com/video/BV17T41157wx/?t=544)*
 
 20世纪60年代的美国，散户渐退、机构崛起，背后的逻辑是从零售到批发，必然的。那些机构拿着个人投资者的钱就跑去跟市场里面庄家讨价还价。所以美国后来机构崛起之后，游资、大庄这些就慢慢被逐个消灭了，因为机构被散户抱团取暖，然后机构又抱团取暖。
 
-[![第 18 课图 06](images/18/06.jpg)](images/18/06.jpg)
+[![第 18 课图 06](../../docs/assets/handouts/market-18/18/06.webp)](../../docs/assets/handouts/market-18/18/06.webp)
 
 *图 06 · [回看 09:46](https://www.bilibili.com/video/BV17T41157wx/?t=586)*
 
@@ -88,7 +88,7 @@
 
 ## 明星基金经理
 
-[![第 18 课图 07](images/18/07.jpg)](images/18/07.jpg)
+[![第 18 课图 07](../../docs/assets/handouts/market-18/18/07.webp)](../../docs/assets/handouts/market-18/18/07.webp)
 
 *图 07 · [回看 11:39](https://www.bilibili.com/video/BV17T41157wx/?t=699)*
 
@@ -104,7 +104,7 @@
 
 弗雷德·卡尔的设计对白就是，“我在熊市中被清盘了，所以我连照片都没有。”真不好意思，连他照片都找不到。蔡志勇的设计对白是，“我妈妈是旧上海交易所的交易员，二战的时候在上海就买卖股票、债券和黄金。”你看，有投机倒把的家族的遗传。这些是要有家族的经验传授的，去继承的，才能够成功。
 
-[![第 18 课图 08](images/18/08.jpg)](images/18/08.jpg)
+[![第 18 课图 08](../../docs/assets/handouts/market-18/18/08.webp)](../../docs/assets/handouts/market-18/18/08.webp)
 
 *图 08 · [回看 14:01](https://www.bilibili.com/video/BV17T41157wx/?t=841)*
 
@@ -114,7 +114,7 @@
 
 在1969年的熊市当中，不可一世的弗雷德·卡尔销声匿迹了，被清盘了。所以你不要看到一个人两三年好厉害，然后你就觉得他很厉害，多看几轮牛熊，好吗？这里第二次出现了1969。
 
-[![第 18 课图 09](images/18/09.jpg)](images/18/09.jpg)
+[![第 18 课图 09](../../docs/assets/handouts/market-18/18/09.webp)](../../docs/assets/handouts/market-18/18/09.webp)
 
 *图 09 · [回看 15:23](https://www.bilibili.com/video/BV17T41157wx/?t=923)*
 
@@ -128,7 +128,7 @@
 
 ## 从合伙制到公众持股
 
-[![第 18 课图 10](images/18/10.jpg)](images/18/10.jpg)
+[![第 18 课图 10](../../docs/assets/handouts/market-18/18/10.webp)](../../docs/assets/handouts/market-18/18/10.webp)
 
 *图 10 · [回看 17:19](https://www.bilibili.com/video/BV17T41157wx/?t=1039)*
 
@@ -154,13 +154,13 @@
 
 ## 纳斯达克与柜台市场
 
-[![第 18 课图 11](images/18/11.jpg)](images/18/11.jpg)
+[![第 18 课图 11](../../docs/assets/handouts/market-18/18/11.webp)](../../docs/assets/handouts/market-18/18/11.webp)
 
 *图 11 · [回看 21:12](https://www.bilibili.com/video/BV17T41157wx/?t=1272)*
 
 1975年纽交所最终放弃了长达183年的固定最低佣金制，它的垄断地位也被这个柜台交易市场逐渐打破了。美国国会通过了证券修正案，强制建立全国性的市场体系，该体系将各个证券交易所和第三市场连接起来。你们知道这个柜台市场和第三市场是什么东西吗？请把你们的想法打在屏幕上，看你们知不知道。三、二、一，纳斯达克。
 
-[![第 18 课图 12](images/18/12.jpg)](images/18/12.jpg)
+[![第 18 课图 12](../../docs/assets/handouts/market-18/18/12.webp)](../../docs/assets/handouts/market-18/18/12.webp)
 
 *图 12 · [回看 21:58](https://www.bilibili.com/video/BV17T41157wx/?t=1318)*
 
@@ -178,7 +178,7 @@
 
 做市商、交易商对于这个市场影响非常巨大，非常大，基本上他们能够报出价，市场就有了价格的参考。建立一个市场一开始相当长的时间，有20几年，大家都不关注这个市场，觉得这个市场没什么前途的。但是在这个市场里面，时势造英雄，刚好美国跟苏联两个人在装备竞赛，美国就大量地投入了半导体。
 
-[![第 18 课图 13](images/18/13.jpg)](images/18/13.jpg)
+[![第 18 课图 13](../../docs/assets/handouts/market-18/18/13.webp)](../../docs/assets/handouts/market-18/18/13.webp)
 
 *图 13 · [回看 24:36](https://www.bilibili.com/video/BV17T41157wx/?t=1476)*
 
@@ -190,7 +190,7 @@
 
 ## 亨特兄弟逼空白银
 
-[![第 18 课图 14](images/18/14.jpg)](images/18/14.jpg)
+[![第 18 课图 14](../../docs/assets/handouts/market-18/18/14.webp)](../../docs/assets/handouts/market-18/18/14.webp)
 
 *图 14 · [回看 26:40](https://www.bilibili.com/video/BV17T41157wx/?t=1600)*
 
@@ -210,13 +210,13 @@
 
 那个时候散户的行为是怎么样的？面对这种没行情，大家都是存钱去了。美国当时是推行这个大额定期存单，哇，是不是大家好熟悉？是那个时候来的大额定期存单。当时美国股市持续走熊，高利率，当时投资者发现CD的回报高于其他的投资品种，当时共同基金举步维艰。共同基金举步维艰，孕育了那个时代的一个新的明星。
 
-[![第 18 课图 15](images/18/15.jpg)](images/18/15.jpg)
+[![第 18 课图 15](../../docs/assets/handouts/market-18/18/15.webp)](../../docs/assets/handouts/market-18/18/15.webp)
 
 *图 15 · [回看 29:58](https://www.bilibili.com/video/BV17T41157wx/?t=1798)*
 
 那个时候当然你不要说沃伦·巴菲特，沃伦·巴菲特不用说了，那是股神，不是明星的，是吧？同期在慢慢买，大众却蜂拥地存存存。请把这句话打在屏幕上，巴菲特同期在慢慢买，大众却在蜂拥地存存存。你们可以看一下新闻，大众存存存的时候，你们是不是要考虑一下今天你们学的这个知识？
 
-[![第 18 课图 16](images/18/16.jpg)](images/18/16.jpg)
+[![第 18 课图 16](../../docs/assets/handouts/market-18/18/16.webp)](../../docs/assets/handouts/market-18/18/16.webp)
 
 *图 16 · [回看 30:46](https://www.bilibili.com/video/BV17T41157wx/?t=1846)*
 

@@ -4,7 +4,7 @@
 
 ## 闷声发大财
 
-[![第 6 课图 01　什么是可预测的生意？](images/06/01.jpg)](images/06/01.jpg)
+[![第 6 课图 01　什么是可预测的生意？](../../docs/assets/handouts/neff-06/06/01.webp)](../../docs/assets/handouts/neff-06/06/01.webp)
 
 *图 01　什么是可预测的生意？ · [回看 00:00](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=0)*
 
@@ -34,7 +34,7 @@
 
 好，那么课程内容全部用于教学，不含任何的投资建议，请自主决策，自负盈亏。我们会讲一些商业的案例。
 
-[![第 6 课图 02　家国原则、息价原则、取舍原则和坐标原则](images/06/02.jpg)](images/06/02.jpg)
+[![第 6 课图 02　家国原则、息价原则、取舍原则和坐标原则](../../docs/assets/handouts/neff-06/06/02.webp)](../../docs/assets/handouts/neff-06/06/02.webp)
 
 *图 02　家国原则、息价原则、取舍原则和坐标原则 · [回看 06:28](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=388)*
 
@@ -44,7 +44,7 @@
 
 ## 价值观永远高于 KPI
 
-[![第 6 课图 03　真创新与伪创新](images/06/03.jpg)](images/06/03.jpg)
+[![第 6 课图 03　真创新与伪创新](../../docs/assets/handouts/neff-06/06/03.webp)](../../docs/assets/handouts/neff-06/06/03.webp)
 
 *图 03　真创新与伪创新 · [回看 07:16](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=436)*
 
@@ -68,7 +68,7 @@
 
 ## 从不可预测到可预测
 
-[![第 6 课图 04　英伟达发展历程](images/06/04.jpg)](images/06/04.jpg)
+[![第 6 课图 04　英伟达发展历程](../../docs/assets/handouts/neff-06/06/04.webp)](../../docs/assets/handouts/neff-06/06/04.webp)
 
 *图 04　英伟达发展历程 · [回看 11:54](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=714)*
 
@@ -108,7 +108,7 @@
 
 ## 及时切换赛道
 
-[![第 6 课图 05　销售岗最接近市场需求](images/06/05.jpg)](images/06/05.jpg)
+[![第 6 课图 05　销售岗最接近市场需求](../../docs/assets/handouts/neff-06/06/05.webp)](../../docs/assets/handouts/neff-06/06/05.webp)
 
 *图 05　销售岗最接近市场需求 · [回看 20:35](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=1235)*
 
@@ -138,7 +138,7 @@
 
 ## 设备的价值，取决于下游普及率
 
-[![第 6 课图 06　死磕性能，追求价廉物美](images/06/06.jpg)](images/06/06.jpg)
+[![第 6 课图 06　死磕性能，追求价廉物美](../../docs/assets/handouts/neff-06/06/06.webp)](../../docs/assets/handouts/neff-06/06/06.webp)
 
 *图 06　死磕性能，追求价廉物美 · [回看 25:51](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=1551)*
 
@@ -158,7 +158,7 @@
 
 正因为很多游戏开发商，他使用这个 GeForce 带有的技术，所以反过来 ATI 显卡的市场就被蚕食了。也就是说，你在竞争过程当中，很多公司整天在研究对手在做什么，然后就不断地去追赶人家，这样是不对的。你这个公司你应该研究使用你这个产品的人最广泛的需求，然后满足他，你就会发现市场就是你的。
 
-[![第 6 课图 07　产业变迁是可预测的](images/06/07.jpg)](images/06/07.jpg)
+[![第 6 课图 07　产业变迁是可预测的](../../docs/assets/handouts/neff-06/06/07.webp)](../../docs/assets/handouts/neff-06/06/07.webp)
 
 *图 07　产业变迁是可预测的 · [回看 29:52](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=1792)*
 
@@ -168,7 +168,7 @@
 
 ## 消费偏好和人群特征不可预测
 
-[![第 6 课图 08　全国学生行销](images/06/08.jpg)](images/06/08.jpg)
+[![第 6 课图 08　全国学生行销](../../docs/assets/handouts/neff-06/06/08.webp)](../../docs/assets/handouts/neff-06/06/08.webp)
 
 *图 08　全国学生行销 · [回看 31:13](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=1873)*
 
@@ -190,7 +190,7 @@
 
 所以消费偏好和人群特征是不可预测的，这样的生意你一听，你就保守一点、谨慎一点。你客户获取成本是实实在在投出去的，但是客户的终身价值究竟有多少归你，这个是不确定的。
 
-[![第 6 课图 09　胡乱拼凑起了一系列的生意业务](images/06/09.jpg)](images/06/09.jpg)
+[![第 6 课图 09　胡乱拼凑起了一系列的生意业务](../../docs/assets/handouts/neff-06/06/09.webp)](../../docs/assets/handouts/neff-06/06/09.webp)
 
 *图 09　胡乱拼凑起了一系列的生意业务 · [回看 35:27](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=2127)*
 
@@ -204,7 +204,7 @@
 
 ## 客群需求的潮流变迁和代际变迁
 
-[![第 6 课图 10　客户不对品牌忠诚，只对更高性价比忠诚](images/06/10.jpg)](images/06/10.jpg)
+[![第 6 课图 10　客户不对品牌忠诚，只对更高性价比忠诚](../../docs/assets/handouts/neff-06/06/10.webp)](../../docs/assets/handouts/neff-06/06/10.webp)
 
 *图 10　客户不对品牌忠诚，只对更高性价比忠诚 · [回看 38:15](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=2295)*
 
@@ -220,7 +220,7 @@
 
 ## 闷声发财和招摇撞骗
 
-[![第 6 课图 11　沉闷、乏味，同时有利可图](images/06/11.jpg)](images/06/11.jpg)
+[![第 6 课图 11　沉闷、乏味，同时有利可图](../../docs/assets/handouts/neff-06/06/11.webp)](../../docs/assets/handouts/neff-06/06/11.webp)
 
 *图 11　沉闷、乏味，同时有利可图 · [回看 40:24](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=2424)*
 
@@ -228,7 +228,7 @@
 
 然后买得好才能够卖得好，就你进货的时候把关，才能够在出货的时候做得好。然后你还要和这个经销商讨价还价，要砍价，讨价还价。
 
-[![第 6 课图 12　牌打得好的水手](images/06/12.jpg)](images/06/12.jpg)
+[![第 6 课图 12　牌打得好的水手](../../docs/assets/handouts/neff-06/06/12.webp)](../../docs/assets/handouts/neff-06/06/12.webp)
 
 *图 12　牌打得好的水手 · [回看 41:24](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=2484)*
 
@@ -238,13 +238,13 @@
 
 ## 广采各人所长
 
-[![第 6 课图 13　高手的大脑容得下相互矛盾又符合实际的观点](images/06/13.jpg)](images/06/13.jpg)
+[![第 6 课图 13　高手的大脑容得下相互矛盾又符合实际的观点](../../docs/assets/handouts/neff-06/06/13.webp)](../../docs/assets/handouts/neff-06/06/13.webp)
 
 *图 13　高手的大脑容得下相互矛盾又符合实际的观点 · [回看 42:10](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=2530)*
 
 那么高手呢，他的大脑是容得下相互矛盾又符合实际的观点的。所以你要广采各人所长，对吧？
 
-[![第 6 课图 14　约翰·聂夫的两个老师](images/06/14.jpg)](images/06/14.jpg)
+[![第 6 课图 14　约翰·聂夫的两个老师](../../docs/assets/handouts/neff-06/06/14.webp)](../../docs/assets/handouts/neff-06/06/14.webp)
 
 *图 14　约翰·聂夫的两个老师 · [回看 42:24](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=2544)*
 
@@ -270,7 +270,7 @@
 
 ## 衡量式参与
 
-[![第 6 课图 15　公司成长特征要清晰可辨](images/06/15.jpg)](images/06/15.jpg)
+[![第 6 课图 15　公司成长特征要清晰可辨](../../docs/assets/handouts/neff-06/06/15.webp)](../../docs/assets/handouts/neff-06/06/15.webp)
 
 *图 15　公司成长特征要清晰可辨 · [回看 46:58](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=2818)*
 
@@ -286,7 +286,7 @@
 
 好，今天讲到这里。To be continued。
 
-[![第 6 课图 16　To be continued](images/06/16.jpg)](images/06/16.jpg)
+[![第 6 课图 16　To be continued](../../docs/assets/handouts/neff-06/06/16.webp)](../../docs/assets/handouts/neff-06/06/16.webp)
 
 *图 16　To be continued · [回看 48:32](https://www.bilibili.com/video/BV1Eu4y1u7Eb/?t=2912)*
 

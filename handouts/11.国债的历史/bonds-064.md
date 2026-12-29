@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.14 · [今日头条原视频 ↗](https://www.toutiao.com/video/7030087411933643294/)
 
-[![第 064 课图 01　原课件](images/064-01.jpg)](images/064-01.jpg)
+[![第 064 课图 01　原课件](../../docs/assets/handouts/bonds-064/064-01.webp)](../../docs/assets/handouts/bonds-064/064-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7030087411933643294/?t=0)*
 
@@ -12,7 +12,7 @@
 
 那么第一节是林肯是罗斯柴尔德家族永远的痛。你们可能不知道吧，不知道这个情况吧。长按点赞，强烈推荐。
 
-[![第 064 课图 02　原课件](images/064-02.jpg)](images/064-02.jpg)
+[![第 064 课图 02　原课件](../../docs/assets/handouts/bonds-064/064-02.webp)](../../docs/assets/handouts/bonds-064/064-02.webp)
 
 *图 02 · [回看 00:40](https://www.toutiao.com/video/7030087411933643294/?t=40)*
 
@@ -24,7 +24,7 @@
 
 然后这个战争背后，我们都知道我们一定要有这样的一个意识，所有的战争背后都离不开一些金融家在里面去运作，因为战争对于他们来说是难得的发财机会。这个一定要知道这个残酷的真相。
 
-[![第 064 课图 03　原课件](images/064-03.jpg)](images/064-03.jpg)
+[![第 064 课图 03　原课件](../../docs/assets/handouts/bonds-064/064-03.webp)](../../docs/assets/handouts/bonds-064/064-03.webp)
 
 *图 03 · [回看 01:56](https://www.toutiao.com/video/7030087411933643294/?t=116)*
 
@@ -38,7 +38,7 @@
 
 那这个时候其实这个北方那边其实是比较缺乏这个战争经费的，南方他是兵强马壮又有钱。所以的话从一开始好像对林肯不利，但是呢，林肯那边手下还是猛将如云的。
 
-[![第 064 课图 04　原课件](images/064-04.jpg)](images/064-04.jpg)
+[![第 064 课图 04　原课件](../../docs/assets/handouts/bonds-064/064-04.webp)](../../docs/assets/handouts/bonds-064/064-04.webp)
 
 *图 04 · [回看 03:43](https://www.toutiao.com/video/7030087411933643294/?t=223)*
 
@@ -52,7 +52,7 @@
 
 那么他这个坚决反对国家分裂，那这一块就是谁搞事情就打谁，这个态度还是很值得这个认可，对吧，反对国家分裂。
 
-[![第 064 课图 05　原课件](images/064-05.jpg)](images/064-05.jpg)
+[![第 064 课图 05　原课件](../../docs/assets/handouts/bonds-064/064-05.webp)](../../docs/assets/handouts/bonds-064/064-05.webp)
 
 *图 05 · [回看 05:37](https://www.toutiao.com/video/7030087411933643294/?t=337)*
 

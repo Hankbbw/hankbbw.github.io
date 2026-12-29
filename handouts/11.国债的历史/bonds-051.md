@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.23 · [今日头条原视频 ↗](https://www.toutiao.com/video/7022254275468198414/)
 
-[![第 051 课图 01　原课件](images/051-01.jpg)](images/051-01.jpg)
+[![第 051 课图 01　原课件](../../docs/assets/handouts/bonds-051/051-01.webp)](../../docs/assets/handouts/bonds-051/051-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7022254275468198414/?t=0)*
 
@@ -12,7 +12,7 @@
 
 那么这一整章都是在探讨，就当一个国家崛起之后，它的公债、公信力，以及它的这个国债的一个价格波动，究竟受到什么因素的一个影响。长按点赞，强烈推荐。
 
-[![第 051 课图 02　原课件](images/051-02.jpg)](images/051-02.jpg)
+[![第 051 课图 02　原课件](../../docs/assets/handouts/bonds-051/051-02.webp)](../../docs/assets/handouts/bonds-051/051-02.webp)
 
 *图 02 · [回看 01:06](https://www.toutiao.com/video/7022254275468198414/?t=66)*
 

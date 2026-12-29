@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.05 · [今日头条原视频 ↗](https://www.toutiao.com/video/7038024267652563492/)
 
-[![第 076 课图 01　原课件](images/076-01.jpg)](images/076-01.jpg)
+[![第 076 课图 01　原课件](../../docs/assets/handouts/bonds-076/076-01.webp)](../../docs/assets/handouts/bonds-076/076-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7038024267652563492/?t=0)*
 
 哈喽，小伙伴们大家好，我是收盘之后最才华横溢的奇衡DK-Capital，DK跟Capital之间是有一小横的。继续讲这个奇衡涨知识的《国债历史》这本书啊，讲到了明治维新与国债的第二课，叫做幕府是被纸币推翻的。长按点赞，强烈推荐。
 
-[![第 076 课图 02　原课件](images/076-02.jpg)](images/076-02.jpg)
+[![第 076 课图 02　原课件](../../docs/assets/handouts/bonds-076/076-02.webp)](../../docs/assets/handouts/bonds-076/076-02.webp)
 
 *图 02 · [回看 00:19](https://www.toutiao.com/video/7038024267652563492/?t=19)*
 

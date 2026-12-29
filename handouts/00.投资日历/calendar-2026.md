@@ -4,7 +4,7 @@
 
 ## 今年的日历男孩是谁？
 
-[![2026 年课件 01　日历封面与年度人物](images/2026/01.png)](images/2026/01.png)
+[![2026 年课件 01　日历封面与年度人物](../../docs/assets/handouts/calendar-2026/2026/01.webp)](../../docs/assets/handouts/calendar-2026/2026/01.webp)
 
 *图 01　日历封面与年度人物 · [回看 00:00](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=0)*
 
@@ -16,7 +16,7 @@
 
 那么 2026 年，谁是我们的日历男孩呢？这个悬念很快就揭开。
 
-[![2026 年课件 02　学以致用](images/2026/02.png)](images/2026/02.png)
+[![2026 年课件 02　学以致用](../../docs/assets/handouts/calendar-2026/2026/02.webp)](../../docs/assets/handouts/calendar-2026/2026/02.webp)
 
 *图 02　学以致用 · [回看 01:15](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=75)*
 
@@ -28,7 +28,7 @@
 
 最重要的是什么？这个是女儿画的，马上有钱，2026！好，在这个欢快的氛围里面，我们准备开始了。先把“坚持学习”打在屏幕上，学习要有仪式感。
 
-[![2026 年课件 03　不同阶段的里昂](images/2026/03.png)](images/2026/03.png)
+[![2026 年课件 03　不同阶段的里昂](../../docs/assets/handouts/calendar-2026/2026/03.webp)](../../docs/assets/handouts/calendar-2026/2026/03.webp)
 
 *图 03　不同阶段的里昂 · [回看 02:24](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=144)*
 
@@ -36,13 +36,13 @@
 
 从《生化危机 2》到《生化危机 4》，“三光”，再到《生化危机 6》，再到明年我们要见到的《生化危机 9》，从左到右，见证了他的成长。
 
-[![2026 年课件 04　雨中的背影](images/2026/04.png)](images/2026/04.png)
+[![2026 年课件 04　雨中的背影](../../docs/assets/handouts/calendar-2026/2026/04.webp)](../../docs/assets/handouts/calendar-2026/2026/04.webp)
 
 *图 04　雨中的背影 · [回看 03:08](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=188)*
 
 我们的 2026 年，和里昂·肯尼迪一起共赴凶途。当然你不用太担心，待会儿的日历里面我会给你们看，原来贯穿整个 2026 年，每个月都有一个情人节。
 
-[![2026 年课件 05　里昂与艾达](images/2026/05.png)](images/2026/05.png)
+[![2026 年课件 05　里昂与艾达](../../docs/assets/handouts/calendar-2026/2026/05.webp)](../../docs/assets/handouts/calendar-2026/2026/05.webp)
 
 *图 05　里昂与艾达 · [回看 03:15](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=195)*
 
@@ -52,13 +52,13 @@
 
 ## 一月，打猎和种田有什么区别？
 
-[![2026 年课件 06　一月，蓝框的位置](images/2026/06.png)](images/2026/06.png)
+[![2026 年课件 06　一月，蓝框的位置](../../docs/assets/handouts/calendar-2026/2026/06.webp)](../../docs/assets/handouts/calendar-2026/2026/06.webp)
 
 *图 06　一月，蓝框的位置 · [回看 04:38](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=278)*
 
 好，到日历了。怎么样把握好人生的节奏？这是一门学问，我们一直在一起探讨。看了日历你就会发现，原来有很多很多的节日，有些节日你们都没听过。这个时候就要去学习一下，不然你每天的日子其实是某一天的重复，那就没有进步。
 
-[![2026 年课件 07　一月，日记情人节与腊八](images/2026/07.png)](images/2026/07.png)
+[![2026 年课件 07　一月，日记情人节与腊八](../../docs/assets/handouts/calendar-2026/2026/07.webp)](../../docs/assets/handouts/calendar-2026/2026/07.webp)
 
 *图 07　一月，日记情人节与腊八 · [回看 05:13](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=313)*
 
@@ -74,7 +74,7 @@
 
 ## 二月，从巴西的大豆想到家门口的水电站
 
-[![2026 年课件 08　二月，情人节与春节](images/2026/08.png)](images/2026/08.png)
+[![2026 年课件 08　二月，情人节与春节](../../docs/assets/handouts/calendar-2026/2026/08.webp)](../../docs/assets/handouts/calendar-2026/2026/08.webp)
 
 *图 08　二月，情人节与春节 · [回看 07:38](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=458)*
 
@@ -92,7 +92,7 @@
 
 顺星节又是怎么回事呢？有很多星君，你们打《黑神话：悟空》，有亢龙星君，各种星君。星君下凡的时候，人们要向星君祈求一年的顺利和安康。也是带着美好的愿望。
 
-[![2026 年课件 09　课件列出的拉尼娜影响](images/2026/09.png)](images/2026/09.png)
+[![2026 年课件 09　课件列出的拉尼娜影响](../../docs/assets/handouts/calendar-2026/2026/09.webp)](../../docs/assets/handouts/calendar-2026/2026/09.webp)
 
 *图 09　课件列出的拉尼娜影响 · [回看 11:02](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=662)*
 
@@ -110,7 +110,7 @@
 
 ## 三月，躲得过初一，躲不过十五
 
-[![2026 年课件 10　三月，天穿与填仓](images/2026/10.png)](images/2026/10.png)
+[![2026 年课件 10　三月，天穿与填仓](../../docs/assets/handouts/calendar-2026/2026/10.webp)](../../docs/assets/handouts/calendar-2026/2026/10.webp)
 
 *图 10　三月，天穿与填仓 · [回看 13:01](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=781)*
 
@@ -124,7 +124,7 @@
 
 我们来看，3 月 8 号过完天穿节，后面是什么？13 号，填仓节。哇，这个印象应该很深刻了吧？懂的都懂了吧。天穿节之后是填仓节，填仓是填满你的谷仓。但是我们肯定知道，不能光以字面意思去理解，对不对？
 
-[![2026 年课件 11　三月，回水与中和](images/2026/11.png)](images/2026/11.png)
+[![2026 年课件 11　三月，回水与中和](../../docs/assets/handouts/calendar-2026/2026/11.webp)](../../docs/assets/handouts/calendar-2026/2026/11.webp)
 
 *图 11　三月，回水与中和 · [回看 15:32](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=932)*
 
@@ -138,7 +138,7 @@
 
 ## 四月和五月，从踏青、送玫瑰到“我爱我”
 
-[![2026 年课件 12　四月，寒食和上巳](images/2026/12.png)](images/2026/12.png)
+[![2026 年课件 12　四月，寒食和上巳](../../docs/assets/handouts/calendar-2026/2026/12.webp)](../../docs/assets/handouts/calendar-2026/2026/12.webp)
 
 *图 12　四月，寒食和上巳 · [回看 16:16](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=976)*
 
@@ -154,7 +154,7 @@
 
 这个节日以前有道家文化在里面，这一天是什么？阴阳相合。请把“阴阳相合”打在屏幕上。这红红绿绿的是吧，相互交错就阴阳相合了。现在已经没有这个意思了，受儒家思想和理学的影响，这一天适合干吗？踏青游玩。出去走一走，不要老待在家里面。
 
-[![2026 年课件 13　五月，玫瑰与心理健康](images/2026/13.png)](images/2026/13.png)
+[![2026 年课件 13　五月，玫瑰与心理健康](../../docs/assets/handouts/calendar-2026/2026/13.webp)](../../docs/assets/handouts/calendar-2026/2026/13.webp)
 
 *图 13　五月，玫瑰与心理健康 · [回看 18:25](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1105)*
 
@@ -168,7 +168,7 @@
 
 ## 六月和七月，KISS 要简单，见家长得先打招呼
 
-[![2026 年课件 14　六月，端午和父亲节](images/2026/14.png)](images/2026/14.png)
+[![2026 年课件 14　六月，端午和父亲节](../../docs/assets/handouts/calendar-2026/2026/14.webp)](../../docs/assets/handouts/calendar-2026/2026/14.webp)
 
 *图 14　六月，端午和父亲节 · [回看 20:05](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1205)*
 
@@ -182,7 +182,7 @@
 
 为什么要简单点呢？因为后面你看到 6 月 19 号，端午节，吃粽子了，绿色的粽子叶，然后一起扒龙舟。到了 21 号，父亲节，“爹节”。所以你要怎么样？简单点，简单点。
 
-[![2026 年课件 15　七月，银色的礼物](images/2026/15.png)](images/2026/15.png)
+[![2026 年课件 15　七月，银色的礼物](../../docs/assets/handouts/calendar-2026/2026/15.webp)](../../docs/assets/handouts/calendar-2026/2026/15.webp)
 
 *图 15　七月，银色的礼物 · [回看 21:54](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1314)*
 
@@ -192,7 +192,7 @@
 
 银制戒指作为典型的赠礼，在传统中常被用作订婚信物，象征双方关系的正式确认。七月份见家长，六月份确认，是吧？
 
-[![2026 年课件 16　七月，见家长和节日的两种写法](images/2026/16.png)](images/2026/16.png)
+[![2026 年课件 16　七月，见家长和节日的两种写法](../../docs/assets/handouts/calendar-2026/2026/16.webp)](../../docs/assets/handouts/calendar-2026/2026/16.webp)
 
 *图 16　七月，见家长和节日的两种写法 · [回看 22:16](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1336)*
 
@@ -200,7 +200,7 @@
 
 ## 八月和九月，买东西、过七夕、拍张合影
 
-[![2026 年课件 17　八月，绿色出行与七夕](images/2026/17.png)](images/2026/17.png)
+[![2026 年课件 17　八月，绿色出行与七夕](../../docs/assets/handouts/calendar-2026/2026/17.webp)](../../docs/assets/handouts/calendar-2026/2026/17.webp)
 
 *图 17　八月，绿色出行与七夕 · [回看 23:32](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1412)*
 
@@ -210,7 +210,7 @@
 
 8 月 19 号，七夕节。七夕蕴含着对坚贞爱情的追求，宣扬了夫妻恩爱、家庭和睦的理念，促进社会的稳定和发展。这是我们一个很重要的传统节日，它有文化，有神话传说，还有具体的民间习俗。所以你要怎么样？不被世俗所约束，要纯真自我，敢爱敢恨。
 
-[![2026 年课件 18　九月，照片和音乐](images/2026/18.png)](images/2026/18.png)
+[![2026 年课件 18　九月，照片和音乐](../../docs/assets/handouts/calendar-2026/2026/18.webp)](../../docs/assets/handouts/calendar-2026/2026/18.webp)
 
 *图 18　九月，照片和音乐 · [回看 25:12](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1512)*
 
@@ -222,7 +222,7 @@
 
 ## 十至十二月，两场电影和年末的拥抱
 
-[![2026 年课件 19　十月，程序员节的两种日期](images/2026/19.png)](images/2026/19.png)
+[![2026 年课件 19　十月，程序员节的两种日期](../../docs/assets/handouts/calendar-2026/2026/19.webp)](../../docs/assets/handouts/calendar-2026/2026/19.webp)
 
 *图 19　十月，程序员节的两种日期 · [回看 26:14](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1574)*
 
@@ -232,7 +232,7 @@
 
 然后重阳节。再看程序员节，这个比较有趣，以前没怎么留意。俄罗斯的官方节日，每年的第 256 天。为什么是 256？八位二进制数的最大值 255，加 1，溢出。这是计算机。
 
-[![2026 年课件 20　十一月，寒衣节和电影](images/2026/20.png)](images/2026/20.png)
+[![2026 年课件 20　十一月，寒衣节和电影](../../docs/assets/handouts/calendar-2026/2026/20.webp)](../../docs/assets/handouts/calendar-2026/2026/20.webp)
 
 *图 20　十一月，寒衣节和电影 · [回看 27:30](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1650)*
 
@@ -246,7 +246,7 @@
 
 然后你看，这里还有什么？11 月 18 号，十成节。十成，就百分百，进度条百分百了！
 
-[![2026 年课件 21　十二月，拥抱与年末寄语](images/2026/21.png)](images/2026/21.png)
+[![2026 年课件 21　十二月，拥抱与年末寄语](../../docs/assets/handouts/calendar-2026/2026/21.webp)](../../docs/assets/handouts/calendar-2026/2026/21.webp)
 
 *图 21　十二月，拥抱与年末寄语 · [回看 29:02](https://www.bilibili.com/video/BV1v3vrBfE4n/?t=1742)*
 

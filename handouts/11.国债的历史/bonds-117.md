@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.05.02 · [今日头条原视频 ↗](https://www.toutiao.com/video/7093060741527241247/)
 
-[![第 117 课图 01　原课件](images/117-01.jpg)](images/117-01.jpg)
+[![第 117 课图 01　原课件](../../docs/assets/handouts/bonds-117/117-01.webp)](../../docs/assets/handouts/bonds-117/117-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7093060741527241247/?t=0)*
 
@@ -12,7 +12,7 @@
 
 长按点赞，强烈推荐。
 
-[![第 117 课图 02　原课件](images/117-02.jpg)](images/117-02.jpg)
+[![第 117 课图 02　原课件](../../docs/assets/handouts/bonds-117/117-02.webp)](../../docs/assets/handouts/bonds-117/117-02.webp)
 
 *图 02 · [回看 00:47](https://www.toutiao.com/video/7093060741527241247/?t=47)*
 
@@ -34,7 +34,7 @@
 
 但是呢你会看到，从沙俄本来是没有外债的，到最初有300万卢布的外债，到叶卡捷琳娜二世统治结束的时候已经有5500万卢布的这个外债了。
 
-[![第 117 课图 03　原课件](images/117-03.jpg)](images/117-03.jpg)
+[![第 117 课图 03　原课件](../../docs/assets/handouts/bonds-117/117-03.webp)](../../docs/assets/handouts/bonds-117/117-03.webp)
 
 *图 03 · [回看 05:15](https://www.toutiao.com/video/7093060741527241247/?t=315)*
 
@@ -44,7 +44,7 @@
 
 那么到1933年的时候，苏联曾经尝试向美国贷款10亿美元去搞工业化，但是美国拒绝了，就说你沙俄的债务没还哦，你怎么借新的债呀？那么1934年的时候呢斯大林就透露，这个1932年的时候苏联外债总额是14亿卢布。
 
-[![第 117 课图 04　原课件](images/117-04.jpg)](images/117-04.jpg)
+[![第 117 课图 04　原课件](../../docs/assets/handouts/bonds-117/117-04.webp)](../../docs/assets/handouts/bonds-117/117-04.webp)
 
 *图 04 · [回看 06:35](https://www.toutiao.com/video/7093060741527241247/?t=395)*
 

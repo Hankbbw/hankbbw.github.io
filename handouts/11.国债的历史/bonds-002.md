@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.12 · [今日头条原视频 ↗](https://www.toutiao.com/video/6972581110630842917/)
 
-[![第 002 课图 01　原课件](images/002-01.jpg)](images/002-01.jpg)
+[![第 002 课图 01　原课件](../../docs/assets/handouts/bonds-002/002-01.webp)](../../docs/assets/handouts/bonds-002/002-01.webp)
 
 *图 01 · [回看 00:05](https://www.toutiao.com/video/6972581110630842917/?t=5)*
 
@@ -14,7 +14,7 @@
 
 金融它分为投资跟融资两块，这两帮人的话一直都在博弈，一直都在打，互相想报一个价钱，收割对方。我是站在投资这方的，但是投资要成功的话呢，要对融资那方研究透。
 
-[![第 002 课图 02　原课件](images/002-02.jpg)](images/002-02.jpg)
+[![第 002 课图 02　原课件](../../docs/assets/handouts/bonds-002/002-02.webp)](../../docs/assets/handouts/bonds-002/002-02.webp)
 
 *图 02 · [回看 00:47](https://www.toutiao.com/video/6972581110630842917/?t=47)*
 
@@ -22,7 +22,7 @@
 
 先打好基础，一步步来。什么是国债呢？这PPT是做历史对比。
 
-[![第 002 课图 03　原课件](images/002-03.jpg)](images/002-03.jpg)
+[![第 002 课图 03　原课件](../../docs/assets/handouts/bonds-002/002-03.webp)](../../docs/assets/handouts/bonds-002/002-03.webp)
 
 *图 03 · [回看 01:20](https://www.toutiao.com/video/6972581110630842917/?t=80)*
 

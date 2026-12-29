@@ -4,7 +4,7 @@
 
 ## 可口、可乐，可复制吗？
 
-[![第 29 课图 01](images/29/01.jpg)](images/29/01.jpg)
+[![第 29 课图 01](../../docs/assets/handouts/lynch-29/29/01.webp)](../../docs/assets/handouts/lynch-29/29/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=0)*
 
@@ -28,7 +28,7 @@
 
 汉堡你不要小看它，很廉价，实际上它通过极致成本把这个毛利给维持住，你只要走量就能够赚钱。可口可乐也是一样，它不是说真的把那罐可乐卖给你，把那瓶可乐卖给你，不是的。它是卖可乐原浆，后来是打粉，提炼成粉，可乐粉，卖出来方便运输，然后送广告。它真正的下游是to B的这个装瓶厂，然后装瓶厂再卖可乐味的糖水给消费者，所以它真正的生意是卖水。
 
-[![第 29 课图 02](images/29/02.jpg)](images/29/02.jpg)
+[![第 29 课图 02](../../docs/assets/handouts/lynch-29/29/02.webp)](../../docs/assets/handouts/lynch-29/29/02.webp)
 
 *图 02 · [回看 04:38](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=278)*
 
@@ -52,27 +52,27 @@
 
 ## 坚持学习
 
-[![第 29 课图 03](images/29/03.jpg)](images/29/03.jpg)
+[![第 29 课图 03](../../docs/assets/handouts/lynch-29/29/03.webp)](../../docs/assets/handouts/lynch-29/29/03.webp)
 
 *图 03 · [回看 08:40](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=520)*
 
 这个是我们的系列，我们终于讲完了四个子系列，不容易啊，非常不容易。请把不容易打在屏幕上。反正我坚持更新，你们坚持学习，坚持学习打在屏幕上。因为小伙伴们投票先投了可口可乐，所以我就先更可口可乐。后面也会讲菲利普·莫里斯这些，还有这个宝洁跟联合利华一起，Unilever。最后压轴是通用电气。最难理解的就是通用电气，坦白讲，跟林奇有关的，最难理解的。
 
-[![第 29 课图 04](images/29/04.jpg)](images/29/04.jpg)
+[![第 29 课图 04](../../docs/assets/handouts/lynch-29/29/04.webp)](../../docs/assets/handouts/lynch-29/29/04.webp)
 
 *图 04 · [回看 09:18](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=558)*
 
-[![第 29 课图 05](images/29/05.jpg)](images/29/05.jpg)
+[![第 29 课图 05](../../docs/assets/handouts/lynch-29/29/05.webp)](../../docs/assets/handouts/lynch-29/29/05.webp)
 
 *图 05 · [回看 09:30](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=570)*
 
 这些是以前学过的一些模型，我们把每一课有可能提炼出来的内容都把它提炼出来，用来理解这个世界。那么可口可乐单一个就可以提炼出两个出来。其实全世界最复杂的商业模式就是消费品。为什么？因为它本身没有任何的独特性，但是为什么会产生巨头？这里面学问可大了。
 
-[![第 29 课图 06](images/29/06.jpg)](images/29/06.jpg)
+[![第 29 课图 06](../../docs/assets/handouts/lynch-29/29/06.webp)](../../docs/assets/handouts/lynch-29/29/06.webp)
 
 *图 06 · [回看 09:52](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=592)*
 
-[![第 29 课图 07](images/29/07.jpg)](images/29/07.jpg)
+[![第 29 课图 07](../../docs/assets/handouts/lynch-29/29/07.webp)](../../docs/assets/handouts/lynch-29/29/07.webp)
 
 *图 07 · [回看 09:58](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=598)*
 
@@ -80,7 +80,7 @@
 
 ## 巴菲特五六岁的时候
 
-[![第 29 课图 08](images/29/08.jpg)](images/29/08.jpg)
+[![第 29 课图 08](../../docs/assets/handouts/lynch-29/29/08.webp)](../../docs/assets/handouts/lynch-29/29/08.webp)
 
 *图 08 · [回看 10:28](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=628)*
 
@@ -88,7 +88,7 @@
 
 那我看到这个案例的时候，我第一时间反应到，我先想一想，我爷爷有没有开店，然后我想我这个可乐卖给谁。简单说就是如果我要做经销的话，我的上游是谁，我的下游是谁，我要搞清楚。他搞得很清楚，所以这个事情他可以做。
 
-[![第 29 课图 09](images/29/09.jpg)](images/29/09.jpg)
+[![第 29 课图 09](../../docs/assets/handouts/lynch-29/29/09.webp)](../../docs/assets/handouts/lynch-29/29/09.webp)
 
 *图 09 · [回看 11:18](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=678)*
 
@@ -100,7 +100,7 @@
 
 ## 批发零售模式
 
-[![第 29 课图 10](images/29/10.jpg)](images/29/10.jpg)
+[![第 29 课图 10](../../docs/assets/handouts/lynch-29/29/10.webp)](../../docs/assets/handouts/lynch-29/29/10.webp)
 
 *图 10 · [回看 12:54](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=774)*
 
@@ -118,7 +118,7 @@
 
 ## 可口可乐的发明者约翰·彭伯顿
 
-[![第 29 课图 11](images/29/11.jpg)](images/29/11.jpg)
+[![第 29 课图 11](../../docs/assets/handouts/lynch-29/29/11.webp)](../../docs/assets/handouts/lynch-29/29/11.webp)
 
 *图 11 · [回看 16:43](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=1003)*
 
@@ -136,7 +136,7 @@
 
 ## 可口可乐品牌之父
 
-[![第 29 课图 12](images/29/12.jpg)](images/29/12.jpg)
+[![第 29 课图 12](../../docs/assets/handouts/lynch-29/29/12.webp)](../../docs/assets/handouts/lynch-29/29/12.webp)
 
 *图 12 · [回看 19:32](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=1172)*
 
@@ -152,7 +152,7 @@
 
 ## 特许经销模式
 
-[![第 29 课图 13](images/29/13.jpg)](images/29/13.jpg)
+[![第 29 课图 13](../../docs/assets/handouts/lynch-29/29/13.webp)](../../docs/assets/handouts/lynch-29/29/13.webp)
 
 *图 13 · [回看 22:15](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=1335)*
 
@@ -172,7 +172,7 @@
 
 所以说可口可乐它自己有冷饮柜的一个渠道，然后防止窜货，让这个瓶装厂去开拓新渠道。当这个价格足够低，每一瓶可口可乐价格足够低的时候，它就可以去开拓哪里？你猜这些瓶装厂开拓什么市场？开拓什么市场？这种可乐味添加剂的生意，它开拓的是下沉市场。
 
-[![第 29 课图 14](images/29/14.jpg)](images/29/14.jpg)
+[![第 29 课图 14](../../docs/assets/handouts/lynch-29/29/14.webp)](../../docs/assets/handouts/lynch-29/29/14.webp)
 
 *图 14 · [回看 26:02](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=1562)*
 
@@ -180,7 +180,7 @@
 
 然后可口可乐也拿到了军需供应的一个合同，他有方方面面、点点滴滴、千丝万缕的关系在里面。然后它渡过了二战的时候美国国内经济低迷对食品饮料产业的一个打击，那百事可乐就没那么好彩了。
 
-[![第 29 课图 15](images/29/15.jpg)](images/29/15.jpg)
+[![第 29 课图 15](../../docs/assets/handouts/lynch-29/29/15.webp)](../../docs/assets/handouts/lynch-29/29/15.webp)
 
 *图 15 · [回看 27:02](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=1622)*
 
@@ -198,7 +198,7 @@
 
 ## 水加糖加故事
 
-[![第 29 课图 16](images/29/16.jpg)](images/29/16.jpg)
+[![第 29 课图 16](../../docs/assets/handouts/lynch-29/29/16.webp)](../../docs/assets/handouts/lynch-29/29/16.webp)
 
 *图 16 · [回看 29:52](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=1792)*
 
@@ -214,7 +214,7 @@
 
 ## 用可乐味添加剂来卖水
 
-[![第 29 课图 17](images/29/17.jpg)](images/29/17.jpg)
+[![第 29 课图 17](../../docs/assets/handouts/lynch-29/29/17.webp)](../../docs/assets/handouts/lynch-29/29/17.webp)
 
 *图 17 · [回看 32:44](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=1964)*
 
@@ -232,7 +232,7 @@
 
 ## 第二次易手
 
-[![第 29 课图 18](images/29/18.jpg)](images/29/18.jpg)
+[![第 29 课图 18](../../docs/assets/handouts/lynch-29/29/18.webp)](../../docs/assets/handouts/lynch-29/29/18.webp)
 
 *图 18 · [回看 35:38](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=2138)*
 
@@ -242,7 +242,7 @@
 
 然后他就开始炒作了，这个全球唯一的配方，存放在一个保险柜里面，然后又防止怎么样，一些高管一人拿一部分，然后这些高管又不能同时坐同一个车、同一个飞机，说得像那个什么，好像核按钮那样子。炒作，炒作，非常厉害的炒作，这个人。
 
-[![第 29 课图 19](images/29/19.jpg)](images/29/19.jpg)
+[![第 29 课图 19](../../docs/assets/handouts/lynch-29/29/19.webp)](../../docs/assets/handouts/lynch-29/29/19.webp)
 
 *图 19 · [回看 37:14](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=2234)*
 
@@ -262,7 +262,7 @@
 
 其他的都可以给出去，让别人赚到一部分的钱，最终把蛋糕做大了，你老板拿到最大的利益。
 
-[![第 29 课图 20](images/29/20.jpg)](images/29/20.jpg)
+[![第 29 课图 20](../../docs/assets/handouts/lynch-29/29/20.webp)](../../docs/assets/handouts/lynch-29/29/20.webp)
 
 *图 20 · [回看 40:32](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=2432)*
 
@@ -270,7 +270,7 @@
 
 ## 让别人为它开疆拓土
 
-[![第 29 课图 21](images/29/21.jpg)](images/29/21.jpg)
+[![第 29 课图 21](../../docs/assets/handouts/lynch-29/29/21.webp)](../../docs/assets/handouts/lynch-29/29/21.webp)
 
 *图 21 · [回看 41:18](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=2478)*
 
@@ -290,7 +290,7 @@
 
 ## 可乐粉的闭环
 
-[![第 29 课图 22](images/29/22.jpg)](images/29/22.jpg)
+[![第 29 课图 22](../../docs/assets/handouts/lynch-29/29/22.webp)](../../docs/assets/handouts/lynch-29/29/22.webp)
 
 *图 22 · [回看 45:02](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=2702)*
 
@@ -302,7 +302,7 @@
 
 ## 郭思达
 
-[![第 29 课图 23](images/29/23.jpg)](images/29/23.jpg)
+[![第 29 课图 23](../../docs/assets/handouts/lynch-29/29/23.webp)](../../docs/assets/handouts/lynch-29/29/23.webp)
 
 *图 23 · [回看 46:12](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=2772)*
 
@@ -320,7 +320,7 @@
 
 因为这个世界是一个回合制的游戏，你不能看某一个回合来判断，它就断章取义，是不是？你必须要把回合与回合之间的关系搞清楚，你才能够知道它是失败还是成功，这叫全貌。
 
-[![第 29 课图 24](images/29/24.jpg)](images/29/24.jpg)
+[![第 29 课图 24](../../docs/assets/handouts/lynch-29/29/24.webp)](../../docs/assets/handouts/lynch-29/29/24.webp)
 
 *图 24 · [回看 49:11](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=2951)*
 
@@ -332,7 +332,7 @@
 
 那郭思达发现，哎呀，原来这个事情人家是有数据支撑的，原来人家发大招了，不是卖广告了。所以他发现，再纠结于盲测，你不可能再组织一个盲测说可口可乐更好喝，这个时候人家就会说你可口可乐在做托了。所以你不能够纠结于盲测，尤其是不能纠结于百事可乐跟可口可乐之间的比较。
 
-[![第 29 课图 25](images/29/25.jpg)](images/29/25.jpg)
+[![第 29 课图 25](../../docs/assets/handouts/lynch-29/29/25.webp)](../../docs/assets/handouts/lynch-29/29/25.webp)
 
 *图 25 · [回看 51:04](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=3064)*
 
@@ -352,7 +352,7 @@
 
 当然我补充一句，那些说传统可乐更好喝的可能也是郭思达找的托，这个已经没有证据，没有办法知道了。所以这句话手抄给我，奇衡DK粉丝，你所见的所有，不是某些，是所有，消费品牌的大型舆论事件，都可以默认是这些品牌在做的事件营销，本质上是故意为你所见的广告。
 
-[![第 29 课图 26](images/29/26.jpg)](images/29/26.jpg)
+[![第 29 课图 26](../../docs/assets/handouts/lynch-29/29/26.webp)](../../docs/assets/handouts/lynch-29/29/26.webp)
 
 *图 26 · [回看 54:24](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=3264)*
 
@@ -364,7 +364,7 @@
 
 ## 营、销分开
 
-[![第 29 课图 27](images/29/27.jpg)](images/29/27.jpg)
+[![第 29 课图 27](../../docs/assets/handouts/lynch-29/29/27.webp)](../../docs/assets/handouts/lynch-29/29/27.webp)
 
 *图 27 · [回看 56:20](https://www.bilibili.com/video/BV1vz4y1h7YE/?t=3380)*
 

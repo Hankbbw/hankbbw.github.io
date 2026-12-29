@@ -4,7 +4,7 @@
 
 ## 一课治愈底部斩仓症
 
-[![第 14 课图 01　一课治愈底部斩仓症](images/14/01.jpg)](images/14/01.jpg)
+[![第 14 课图 01　一课治愈底部斩仓症](../../docs/assets/handouts/selling-14/14/01.webp)](../../docs/assets/handouts/selling-14/14/01.webp)
 
 *图 01　一课治愈底部斩仓症 · [回看 00:00](https://www.bilibili.com/video/BV1964y187WG/?t=0)*
 
@@ -44,7 +44,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 14 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/14/v384.jpg)](images/14/v384.jpg)
+[![第 14 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-14/14/v384.webp)](../../docs/assets/handouts/selling-14/14/v384.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 06:24](https://www.bilibili.com/video/BV1964y187WG/?t=384)*
 
@@ -58,7 +58,7 @@
 
 你把你的能力圈限制在这一句话里面，基本上，把这一句话反复琢磨透了，练好它，那么基本上你在这个市场上就没有那么容易被反复收割了。当你看不懂这句话的话，请你花点时间，耐心地去学习这27课加上一个考试。
 
-[![第 14 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/14/v490.jpg)](images/14/v490.jpg)
+[![第 14 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-14/14/v490.webp)](../../docs/assets/handouts/selling-14/14/v490.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 08:10](https://www.bilibili.com/video/BV1964y187WG/?t=490)*
 
@@ -82,7 +82,7 @@
 
 ## 顶底不对称
 
-[![第 14 课图 04　顶底不对称](images/14/02.jpg)](images/14/02.jpg)
+[![第 14 课图 04　顶底不对称](../../docs/assets/handouts/selling-14/14/02.webp)](../../docs/assets/handouts/selling-14/14/02.webp)
 
 *图 04　顶底不对称 · [回看 11:40](https://www.bilibili.com/video/BV1964y187WG/?t=700)*
 
@@ -124,7 +124,7 @@
 
 ## 什么时候卖出往往是底部斩仓？
 
-[![第 14 课图 05　以下哪个现象出现时卖出往往是底部斩仓？](images/14/03.jpg)](images/14/03.jpg)
+[![第 14 课图 05　以下哪个现象出现时卖出往往是底部斩仓？](../../docs/assets/handouts/selling-14/14/03.webp)](../../docs/assets/handouts/selling-14/14/03.webp)
 
 *图 05　以下哪个现象出现时卖出往往是底部斩仓？ · [回看 18:27](https://www.bilibili.com/video/BV1964y187WG/?t=1107)*
 
@@ -150,7 +150,7 @@ D，价格连续下跌后月线放量，也就是说连续下跌之后月线级�
 
 ## 多头不堪重负而缴械，放量
 
-[![第 14 课图 06　多头不堪重负而缴械，放量](images/14/04.jpg)](images/14/04.jpg)
+[![第 14 课图 06　多头不堪重负而缴械，放量](../../docs/assets/handouts/selling-14/14/04.webp)](../../docs/assets/handouts/selling-14/14/04.webp)
 
 *图 06　多头不堪重负而缴械，放量 · [回看 21:30](https://www.bilibili.com/video/BV1964y187WG/?t=1290)*
 
@@ -170,7 +170,7 @@ D，价格连续下跌后月线放量，也就是说连续下跌之后月线级�
 
 ## 超预期持续的左侧耗掉投机盘
 
-[![第 14 课图 07　超预期持续的左侧耗掉投机盘](images/14/05.jpg)](images/14/05.jpg)
+[![第 14 课图 07　超预期持续的左侧耗掉投机盘](../../docs/assets/handouts/selling-14/14/05.webp)](../../docs/assets/handouts/selling-14/14/05.webp)
 
 *图 07　超预期持续的左侧耗掉投机盘 · [回看 23:41](https://www.bilibili.com/video/BV1964y187WG/?t=1421)*
 
@@ -182,7 +182,7 @@ D，价格连续下跌后月线放量，也就是说连续下跌之后月线级�
 
 但是在月线级别的这个放量，起码它有一个信号，你可以回避了前面那些没有量的、不断地反复创新低，你可以回避了，这个你就过滤了一些风险，把你的本金的安全系数提高了一点点。
 
-[![第 14 课图 08　投机盘对跌幅产生抄底幻觉](images/14/06.jpg)](images/14/06.jpg)
+[![第 14 课图 08　投机盘对跌幅产生抄底幻觉](../../docs/assets/handouts/selling-14/14/06.webp)](../../docs/assets/handouts/selling-14/14/06.webp)
 
 *图 08　投机盘对跌幅产生抄底幻觉 · [回看 25:27](https://www.bilibili.com/video/BV1964y187WG/?t=1527)*
 
@@ -192,7 +192,7 @@ D，价格连续下跌后月线放量，也就是说连续下跌之后月线级�
 
 ## 底部不一定在左侧
 
-[![第 14 课图 09　底部不一定在左侧](images/14/07.jpg)](images/14/07.jpg)
+[![第 14 课图 09　底部不一定在左侧](../../docs/assets/handouts/selling-14/14/07.webp)](../../docs/assets/handouts/selling-14/14/07.webp)
 
 *图 09　底部不一定在左侧 · [回看 26:31](https://www.bilibili.com/video/BV1964y187WG/?t=1591)*
 
@@ -210,13 +210,13 @@ D，价格连续下跌后月线放量，也就是说连续下跌之后月线级�
 
 ## 日线放量不确定性大
 
-[![第 14 课图 10　日线放量不确定性大](images/14/08.jpg)](images/14/08.jpg)
+[![第 14 课图 10　日线放量不确定性大](../../docs/assets/handouts/selling-14/14/08.webp)](../../docs/assets/handouts/selling-14/14/08.webp)
 
 *图 10　日线放量不确定性大 · [回看 29:18](https://www.bilibili.com/video/BV1964y187WG/?t=1758)*
 
 第五个案例，展示给大家看，就是日线放量的不确定性很大。两个跌停打下来之后开始，第三个交易日放量，日线级别放量，后面还连续地、持续地创新低，这时间耗死人了。
 
-[![第 14 课图 11　日线放量，月线没有放量](images/14/09.jpg)](images/14/09.jpg)
+[![第 14 课图 11　日线放量，月线没有放量](../../docs/assets/handouts/selling-14/14/09.webp)](../../docs/assets/handouts/selling-14/14/09.webp)
 
 *图 11　日线放量，月线没有放量 · [回看 30:01](https://www.bilibili.com/video/BV1964y187WG/?t=1801)*
 
@@ -230,7 +230,7 @@ D，价格连续下跌后月线放量，也就是说连续下跌之后月线级�
 
 所以你通过这节课的学习，你既学到了一个知识，就是月线级别放量，同时你也知道这个知识使用过程当中它是有局限的。
 
-[![第 14 课图 12　收盘你不听，开盘嘤嘤嘤](images/14/10.jpg)](images/14/10.jpg)
+[![第 14 课图 12　收盘你不听，开盘嘤嘤嘤](../../docs/assets/handouts/selling-14/14/10.webp)](../../docs/assets/handouts/selling-14/14/10.webp)
 
 *图 12　收盘你不听，开盘嘤嘤嘤 · [回看 31:25](https://www.bilibili.com/video/BV1964y187WG/?t=1885)*
 

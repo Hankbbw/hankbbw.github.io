@@ -4,7 +4,7 @@
 
 ## 成本杀手，这个外乡人
 
-[![第 26 课图 01](images/26/01.jpg)](images/26/01.jpg)
+[![第 26 课图 01](../../docs/assets/handouts/lynch-26/26/01.webp)](../../docs/assets/handouts/lynch-26/26/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1yN411N7k7/?t=0)*
 
@@ -18,7 +18,7 @@
 
 那杰克·韦尔奇的小孩上学的时候也被人家打。为什么？因为他老爸是杰克·韦尔奇，把人家老爸给裁掉了。曾经是一种比较残酷的并购，然后裁员，然后降低成本、提升利润，企业起死回生的一波操作。曾经是这样子，现在的话就改良了。
 
-[![第 26 课图 02](images/26/02.jpg)](images/26/02.jpg)
+[![第 26 课图 02](../../docs/assets/handouts/lynch-26/26/02.webp)](../../docs/assets/handouts/lynch-26/26/02.webp)
 
 *图 02 · [回看 02:26](https://www.bilibili.com/video/BV1yN411N7k7/?t=146)*
 
@@ -32,7 +32,7 @@
 
 ## 揭开车类补完计划的真相
 
-[![第 26 课图 03](images/26/03.jpg)](images/26/03.jpg)
+[![第 26 课图 03](../../docs/assets/handouts/lynch-26/26/03.webp)](../../docs/assets/handouts/lynch-26/26/03.webp)
 
 *图 03 · [回看 04:20](https://www.bilibili.com/video/BV1yN411N7k7/?t=260)*
 
@@ -42,7 +42,7 @@
 
 不过这种补完计划都是没做成的，因为太逆天了。每个人都希望保留自己的独立个性，不一定希望整合成两三家企业的，对吧？所以这个就是市场博弈的过程，看最后历史选择了哪一种。课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 26 课图 04](images/26/04.jpg)](images/26/04.jpg)
+[![第 26 课图 04](../../docs/assets/handouts/lynch-26/26/04.webp)](../../docs/assets/handouts/lynch-26/26/04.webp)
 
 *图 04 · [回看 05:46](https://www.bilibili.com/video/BV1yN411N7k7/?t=346)*
 
@@ -50,7 +50,7 @@
 
 前面三个产业在2022年讲的，你们可以去收藏夹里面看，都是免费的公开课。然后汽车产业的话，从今年开始讲。然后这个是汽车产业开始，后面的内容是在B站独家连载。
 
-[![第 26 课图 05](images/26/05.jpg)](images/26/05.jpg)
+[![第 26 课图 05](../../docs/assets/handouts/lynch-26/26/05.webp)](../../docs/assets/handouts/lynch-26/26/05.webp)
 
 *图 05 · [回看 06:32](https://www.bilibili.com/video/BV1yN411N7k7/?t=392)*
 
@@ -62,13 +62,13 @@
 
 然后你不断地试错，希望能总结经验，但是人生可能只会给你一两次机会。但如果你提前学了，那么你就减少试错了。你走每一步都为后面三步做准备，拿着这个企业家闭环，你就知道怎么样把你的生意做大了。
 
-[![第 26 课图 06](images/26/06.jpg)](images/26/06.jpg)
+[![第 26 课图 06](../../docs/assets/handouts/lynch-26/26/06.webp)](../../docs/assets/handouts/lynch-26/26/06.webp)
 
 *图 06 · [回看 07:56](https://www.bilibili.com/video/BV1yN411N7k7/?t=476)*
 
 然后我收藏夹里面有“4+1”系列公开课，你要学招式的，一二三四，四本书，经典著作，我把内容提炼了。然后内功，就是《与弈》，《与市场先生的伟大博弈》。
 
-[![第 26 课图 07](images/26/07.jpg)](images/26/07.jpg)
+[![第 26 课图 07](../../docs/assets/handouts/lynch-26/26/07.webp)](../../docs/assets/handouts/lynch-26/26/07.webp)
 
 *图 07 · [回看 08:20](https://www.bilibili.com/video/BV1yN411N7k7/?t=500)*
 
@@ -78,7 +78,7 @@
 
 ## 每一个杀手都是有小时候的
 
-[![第 26 课图 08](images/26/08.jpg)](images/26/08.jpg)
+[![第 26 课图 08](../../docs/assets/handouts/lynch-26/26/08.webp)](../../docs/assets/handouts/lynch-26/26/08.webp)
 
 *图 08 · [回看 09:02](https://www.bilibili.com/video/BV1yN411N7k7/?t=542)*
 
@@ -94,7 +94,7 @@
 
 ## 他是怎么逃的？
 
-[![第 26 课图 09](images/26/09.jpg)](images/26/09.jpg)
+[![第 26 课图 09](../../docs/assets/handouts/lynch-26/26/09.webp)](../../docs/assets/handouts/lynch-26/26/09.webp)
 
 *图 09 · [回看 11:18](https://www.bilibili.com/video/BV1yN411N7k7/?t=678)*
 
@@ -104,7 +104,7 @@
 
 结果这个卡洛斯·戈恩，他是藏在了大提琴的盒子里面，然后在一个不起眼的小机场，坐了个私人飞机就飞走了。
 
-[![第 26 课图 10](images/26/10.jpg)](images/26/10.jpg)
+[![第 26 课图 10](../../docs/assets/handouts/lynch-26/26/10.webp)](../../docs/assets/handouts/lynch-26/26/10.webp)
 
 *图 10 · [回看 12:32](https://www.bilibili.com/video/BV1yN411N7k7/?t=752)*
 
@@ -120,7 +120,7 @@
 
 ## 变形金刚里面这种组合金刚
 
-[![第 26 课图 11](images/26/11.jpg)](images/26/11.jpg)
+[![第 26 课图 11](../../docs/assets/handouts/lynch-26/26/11.webp)](../../docs/assets/handouts/lynch-26/26/11.webp)
 
 *图 11 · [回看 15:06](https://www.bilibili.com/video/BV1yN411N7k7/?t=906)*
 
@@ -136,7 +136,7 @@
 
 但是世界上这个历史是没有如果的。这个联盟就因为卡洛斯·戈恩被捕，然后过两年马尔乔内也去世，这样子就停下来了。
 
-[![第 26 课图 12](images/26/12.jpg)](images/26/12.jpg)
+[![第 26 课图 12](../../docs/assets/handouts/lynch-26/26/12.webp)](../../docs/assets/handouts/lynch-26/26/12.webp)
 
 *图 12 · [回看 17:44](https://www.bilibili.com/video/BV1yN411N7k7/?t=1064)*
 
@@ -168,7 +168,7 @@
 
 ## 产业联盟有什么优点，有什么缺点？
 
-[![第 26 课图 13](images/26/13.jpg)](images/26/13.jpg)
+[![第 26 课图 13](../../docs/assets/handouts/lynch-26/26/13.webp)](../../docs/assets/handouts/lynch-26/26/13.webp)
 
 *图 13 · [回看 23:20](https://www.bilibili.com/video/BV1yN411N7k7/?t=1400)*
 
@@ -186,7 +186,7 @@
 
 ## 产业联盟有哪些种类？
 
-[![第 26 课图 14](images/26/14.jpg)](images/26/14.jpg)
+[![第 26 课图 14](../../docs/assets/handouts/lynch-26/26/14.webp)](../../docs/assets/handouts/lynch-26/26/14.webp)
 
 *图 14 · [回看 25:22](https://www.bilibili.com/video/BV1yN411N7k7/?t=1522)*
 
@@ -198,7 +198,7 @@
 
 那么这种创意产业的联盟，就是希望像毕加索那样子，他出道没多久，就通过开画展和新闻发布会，对每一个系列的创作进行充分地讲故事、营销。所以毕加索很早的时候就很富有。所以我这样结合一些案例解释，你就知道创意产业联盟怎么回事了，场景创造。
 
-[![第 26 课图 15](images/26/15.jpg)](images/26/15.jpg)
+[![第 26 课图 15](../../docs/assets/handouts/lynch-26/26/15.webp)](../../docs/assets/handouts/lynch-26/26/15.webp)
 
 *图 15 · [回看 27:06](https://www.bilibili.com/video/BV1yN411N7k7/?t=1626)*
 
@@ -208,7 +208,7 @@
 
 还有规模创造，规模创造的话，用我们之前讲过的连锁，你们就很容易理解了。连锁是用共同的品牌，但是市场合作联盟是不同的企业它聚在一起，比如说搞一个协会什么的，一起去采购，扩大采购规模来降低成本，形成规模效应，这个叫规模创造。
 
-[![第 26 课图 16](images/26/16.jpg)](images/26/16.jpg)
+[![第 26 课图 16](../../docs/assets/handouts/lynch-26/26/16.webp)](../../docs/assets/handouts/lynch-26/26/16.webp)
 
 *图 16 · [回看 28:40](https://www.bilibili.com/video/BV1yN411N7k7/?t=1720)*
 
@@ -220,7 +220,7 @@
 
 ## 市场配置资源好，还是企业配置资源好？
 
-[![第 26 课图 17](images/26/17.jpg)](images/26/17.jpg)
+[![第 26 课图 17](../../docs/assets/handouts/lynch-26/26/17.webp)](../../docs/assets/handouts/lynch-26/26/17.webp)
 
 *图 17 · [回看 29:44](https://www.bilibili.com/video/BV1yN411N7k7/?t=1784)*
 
@@ -238,7 +238,7 @@
 
 ## 以垄断打击垄断
 
-[![第 26 课图 18](images/26/18.jpg)](images/26/18.jpg)
+[![第 26 课图 18](../../docs/assets/handouts/lynch-26/26/18.webp)](../../docs/assets/handouts/lynch-26/26/18.webp)
 
 *图 18 · [回看 32:42](https://www.bilibili.com/video/BV1yN411N7k7/?t=1962)*
 
@@ -250,7 +250,7 @@
 
 ## 为什么那些汽车巨头有一帮人总想做一个产业联盟？
 
-[![第 26 课图 19](images/26/19.jpg)](images/26/19.jpg)
+[![第 26 课图 19](../../docs/assets/handouts/lynch-26/26/19.webp)](../../docs/assets/handouts/lynch-26/26/19.webp)
 
 *图 19 · [回看 34:26](https://www.bilibili.com/video/BV1yN411N7k7/?t=2066)*
 
@@ -260,7 +260,7 @@
 
 然后后来我们就知道了，随着卡洛斯·戈恩被捕，然后逃离，就阻断了这个事情的发生。阻断了这个事情的发生的话，我们从上节课我们讲过了，PSA跟FCA这两个汽车公司，汽车联盟吧，还是合并了，还是合并了。
 
-[![第 26 课图 20](images/26/20.jpg)](images/26/20.jpg)
+[![第 26 课图 20](../../docs/assets/handouts/lynch-26/26/20.webp)](../../docs/assets/handouts/lynch-26/26/20.webp)
 
 *图 20 · [回看 35:46](https://www.bilibili.com/video/BV1yN411N7k7/?t=2146)*
 
@@ -276,7 +276,7 @@
 
 所以你看到戴姆勒2000年的时候想跟克莱斯勒联盟，然后戴姆勒后来又跟其他的车企在搞联盟。它也在跟日产他们有搞联盟，但是联盟又是失败了。汽车的最终形态是智能载人机器人。可能真正再搞产业联盟的话，他们就会跟电动机研发的品牌去联盟，降低成本，搞规模化。
 
-[![第 26 课图 21](images/26/21.jpg)](images/26/21.jpg)
+[![第 26 课图 21](../../docs/assets/handouts/lynch-26/26/21.webp)](../../docs/assets/handouts/lynch-26/26/21.webp)
 
 *图 21 · [回看 38:30](https://www.bilibili.com/video/BV1yN411N7k7/?t=2310)*
 
@@ -284,7 +284,7 @@
 
 ## 雷诺日产联盟
 
-[![第 26 课图 22](images/26/22.jpg)](images/26/22.jpg)
+[![第 26 课图 22](../../docs/assets/handouts/lynch-26/26/22.webp)](../../docs/assets/handouts/lynch-26/26/22.webp)
 
 *图 22 · [回看 38:56](https://www.bilibili.com/video/BV1yN411N7k7/?t=2336)*
 
@@ -298,7 +298,7 @@
 
 所以从2021年戴姆勒和雷诺日产这个联盟分手之后，你就知道其实现在真的是进入这个电动机的时代。他们如果再结盟的话，可能会跟一些有电动机技术的公司去结盟，去研发更轻、更低能耗的电动机。
 
-[![第 26 课图 23](images/26/23.jpg)](images/26/23.jpg)
+[![第 26 课图 23](../../docs/assets/handouts/lynch-26/26/23.webp)](../../docs/assets/handouts/lynch-26/26/23.webp)
 
 *图 23 · [回看 41:24](https://www.bilibili.com/video/BV1yN411N7k7/?t=2484)*
 

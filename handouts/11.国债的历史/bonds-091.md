@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.25 · [今日头条原视频 ↗](https://www.toutiao.com/video/7045646411005690399/)
 
-[![第 091 课图 01　原课件](images/091-01.jpg)](images/091-01.jpg)
+[![第 091 课图 01　原课件](../../docs/assets/handouts/bonds-091/091-01.webp)](../../docs/assets/handouts/bonds-091/091-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7045646411005690399/?t=0)*
 
@@ -12,7 +12,7 @@
 
 那我们这节课的话讲这个金禄公债的处置，叫“出来混，迟早要还”，就是怎么处理通胀的问题、怎么样回收货币的问题。好，长按点赞，强烈推荐。
 
-[![第 091 课图 02　原课件](images/091-02.jpg)](images/091-02.jpg)
+[![第 091 课图 02　原课件](../../docs/assets/handouts/bonds-091/091-02.webp)](../../docs/assets/handouts/bonds-091/091-02.webp)
 
 *图 02 · [回看 00:36](https://www.toutiao.com/video/7045646411005690399/?t=36)*
 

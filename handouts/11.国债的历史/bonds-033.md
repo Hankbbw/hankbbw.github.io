@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.09.25 · [今日头条原视频 ↗](https://www.toutiao.com/video/7011786489843745287/)
 
-[![第 033 课图 01　原课件](images/033-01.jpg)](images/033-01.jpg)
+[![第 033 课图 01　原课件](../../docs/assets/handouts/bonds-033/033-01.webp)](../../docs/assets/handouts/bonds-033/033-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7011786489843745287/?t=0)*
 
@@ -10,7 +10,7 @@
 
 上节课我们讲了，为了把这个英国的国债再降低一点点的一个发行成本，就使用了这个承销商引进的这个概念。那么这个第七课继续讲这个统一公债，在上节课的基础上进一步降低这个发行利率。当时这个英国首相佩勒姆是怎么做的呢？好，大家这个长按点赞强烈推荐。
 
-[![第 033 课图 02　原课件](images/033-02.jpg)](images/033-02.jpg)
+[![第 033 课图 02　原课件](../../docs/assets/handouts/bonds-033/033-02.webp)](../../docs/assets/handouts/bonds-033/033-02.webp)
 
 *图 02 · [回看 00:43](https://www.toutiao.com/video/7011786489843745287/?t=43)*
 
@@ -22,7 +22,7 @@
 
 我们看到啊，这个佩勒姆的话还是比较阴的哈。那个面对一群人威胁这个沃波尔的时候呢，他会拔剑，比较有侠客精神——来吧先生们，谁愿意先倒下？躺平，是吧。然后所以的话你知道这个人，他不是一个怯懦的人，他比较强势的一个人。财政问题啊，只有比较强势的人才能够主持。就像家里面，老婆大人比较强势，她就能够主持这个财政的大权，一样的道理。
 
-[![第 033 课图 03　原课件](images/033-03.jpg)](images/033-03.jpg)
+[![第 033 课图 03　原课件](../../docs/assets/handouts/bonds-033/033-03.webp)](../../docs/assets/handouts/bonds-033/033-03.webp)
 
 *图 03 · [回看 02:28](https://www.toutiao.com/video/7011786489843745287/?t=148)*
 

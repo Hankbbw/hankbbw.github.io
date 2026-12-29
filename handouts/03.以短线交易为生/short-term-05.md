@@ -4,13 +4,13 @@
 
 ## 先讲一下基础
 
-[![第 5 课图 01　继续举例说明威廉分形](images/05/01.jpg)](images/05/01.jpg)
+[![第 5 课图 01　继续举例说明威廉分形](../../docs/assets/handouts/short-term-05/05/01.webp)](../../docs/assets/handouts/short-term-05/05/01.webp)
 
 *图 01　继续举例说明威廉分形 · [回看 00:00](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=0)*
 
 大家好，我是奇衡DK-Capital，DK跟Capital之间是有一小横的。今天晚上现在是凌晨一点半了，因为女儿病了，所以我要守夜值班，顺便把这个课程给录了。继续给大家讲这个《以短线交易秘诀为生》，融合两本书，《短线交易秘诀》和《以交易为生》。那么我个人认为，上节课讲这个威廉分形的话，应该很多小伙伴们呢是不知道怎么用的。所以的话这节课再详细举例讲一下。
 
-[![第 5 课图 02　公司资产与故事](images/05/02.jpg)](images/05/02.jpg)
+[![第 5 课图 02　公司资产与故事](../../docs/assets/handouts/short-term-05/05/02.webp)](../../docs/assets/handouts/short-term-05/05/02.webp)
 
 *图 02　公司资产与故事 · [回看 00:49](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=49)*
 
@@ -24,7 +24,7 @@
 
 第一块，你一个股票背后确实是一个公司，然后呢这个公司呢是有一定的资产的，这个是这个公司的家当。然后这个上市公司，它会对外有一个故事。为什么？如果它没有故事的话，就没有融资需求，也不会有投资人愿意去投它，对不对？
 
-[![第 5 课图 03　银行贷款和直接融资](images/05/03.jpg)](images/05/03.jpg)
+[![第 5 课图 03　银行贷款和直接融资](../../docs/assets/handouts/short-term-05/05/03.webp)](../../docs/assets/handouts/short-term-05/05/03.webp)
 
 *图 03　银行贷款和直接融资 · [回看 03:05](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=185)*
 
@@ -40,7 +40,7 @@
 
 好，那股票就更赤裸裸了。股票，直接就是没有还本付息约束的证券，知道吧？没有还本付息约束的证券，就是什么？依法不用还。你想拿回本金，可以。去二级市场里面找到那个愿意接盘的人，你就能收回本金。风险转嫁给市场，钱上市公司拿了。
 
-[![第 5 课图 04　你研究和买进的，往往只是个泡沫](images/05/04.jpg)](images/05/04.jpg)
+[![第 5 课图 04　你研究和买进的，往往只是个泡沫](../../docs/assets/handouts/short-term-05/05/04.webp)](../../docs/assets/handouts/short-term-05/05/04.webp)
 
 *图 04　你研究和买进的，往往只是个泡沫 · [回看 05:50](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=350)*
 
@@ -50,7 +50,7 @@
 
 ## 价格就是最大的笨蛋准备支付的对价
 
-[![第 5 课图 05　Singer 公司的股票](images/05/05.jpg)](images/05/05.jpg)
+[![第 5 课图 05　Singer 公司的股票](../../docs/assets/handouts/short-term-05/05/05.webp)](../../docs/assets/handouts/short-term-05/05/05.webp)
 
 *图 05　Singer 公司的股票 · [回看 06:46](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=406)*
 
@@ -72,7 +72,7 @@
 
 ## 市场的本质是什么呢？
 
-[![第 5 课图 06　入市之前必须明白](images/05/06.jpg)](images/05/06.jpg)
+[![第 5 课图 06　入市之前必须明白](../../docs/assets/handouts/short-term-05/05/06.webp)](../../docs/assets/handouts/short-term-05/05/06.webp)
 
 *图 06　入市之前必须明白 · [回看 10:43](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=643)*
 
@@ -98,7 +98,7 @@
 
 这节课你搞懂前面一两句就OK了。但我主要集中在讲这个威廉分形怎么用，用于识别哪一些垃圾，在哪一些时候它会上涨。我把它明细列出来。
 
-[![第 5 课图 07　头肩底](images/05/07.jpg)](images/05/07.jpg)
+[![第 5 课图 07　头肩底](../../docs/assets/handouts/short-term-05/05/07.webp)](../../docs/assets/handouts/short-term-05/05/07.webp)
 
 *图 07　头肩底 · [回看 15:08](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=908)*
 
@@ -108,7 +108,7 @@
 
 ## 先复习一下这个威廉分形的先进性
 
-[![第 5 课图 08　威廉分形的先进性](images/05/08.jpg)](images/05/08.jpg)
+[![第 5 课图 08　威廉分形的先进性](../../docs/assets/handouts/short-term-05/05/08.webp)](../../docs/assets/handouts/short-term-05/05/08.webp)
 
 *图 08　威廉分形的先进性 · [回看 15:52](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=952)*
 
@@ -124,7 +124,7 @@
 
 ## 你第一眼看什么？
 
-[![第 5 课图 09　哪些垃圾在什么时候会上涨？](images/05/09.jpg)](images/05/09.jpg)
+[![第 5 课图 09　哪些垃圾在什么时候会上涨？](../../docs/assets/handouts/short-term-05/05/09.webp)](../../docs/assets/handouts/short-term-05/05/09.webp)
 
 *图 09　哪些垃圾在什么时候会上涨？ · [回看 17:59](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=1079)*
 
@@ -150,7 +150,7 @@
 
 ## 第一个低点在第几根K线？
 
-[![第 5 课图 10　分形中的高低点](images/05/10.jpg)](images/05/10.jpg)
+[![第 5 课图 10　分形中的高低点](../../docs/assets/handouts/short-term-05/05/10.webp)](../../docs/assets/handouts/short-term-05/05/10.webp)
 
 *图 10　分形中的高低点 · [回看 22:21](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=1341)*
 
@@ -178,7 +178,7 @@
 
 只有谁不明白呢？只有那些在盘口玩短线想猎庄的那些自以为是的人，他们不明白。他们的最大的感受，就是我一买进就跌，一止损，只能够以更低的价格止损。止完之后，又涨回来。他们的感受就是这样。
 
-[![第 5 课图 11　后面的三根线](images/05/11.jpg)](images/05/11.jpg)
+[![第 5 课图 11　后面的三根线](../../docs/assets/handouts/short-term-05/05/11.webp)](../../docs/assets/handouts/short-term-05/05/11.webp)
 
 *图 11　后面的三根线 · [回看 28:20](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=1700)*
 
@@ -192,7 +192,7 @@
 
 然后很多人就会问，那你洗多久啊？你听过一个人叫做迪马克吗？听过没有？没听过，可以去搜一下迪马克。尽管他预测市场，也是一会儿准，一会儿不准的，但是呢他有一个理念，我挺认可的。他的迪马克指标是什么？是这种相似的分形结构，出现不超过13次。反正我没有超过13次，被涵盖在它的范围内了，知道吧？
 
-[![第 5 课图 12　长阳线](images/05/12.jpg)](images/05/12.jpg)
+[![第 5 课图 12　长阳线](../../docs/assets/handouts/short-term-05/05/12.webp)](../../docs/assets/handouts/short-term-05/05/12.webp)
 
 *图 12　长阳线 · [回看 30:50](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=1850)*
 
@@ -200,7 +200,7 @@
 
 你可能不知道我在讲什么。不知道我在讲什么的话，你就反复多看几遍吧。多看几遍都不知道我在讲什么，我觉得你不适合做短线，你就做定投吧，知道不？
 
-[![第 5 课图 13　两段价格走势](images/05/13.jpg)](images/05/13.jpg)
+[![第 5 课图 13　两段价格走势](../../docs/assets/handouts/short-term-05/05/13.webp)](../../docs/assets/handouts/short-term-05/05/13.webp)
 
 *图 13　两段价格走势 · [回看 31:17](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=1877)*
 
@@ -208,7 +208,7 @@
 
 ## 买还是不买？
 
-[![第 5 课图 14　六十分钟图](images/05/14.jpg)](images/05/14.jpg)
+[![第 5 课图 14　六十分钟图](../../docs/assets/handouts/short-term-05/05/14.webp)](../../docs/assets/handouts/short-term-05/05/14.webp)
 
 *图 14　六十分钟图 · [回看 31:44](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=1904)*
 
@@ -234,7 +234,7 @@
 
 ## 这个是给大家的一个作业
 
-[![第 5 课图 15　练习](images/05/15.jpg)](images/05/15.jpg)
+[![第 5 课图 15　练习](../../docs/assets/handouts/short-term-05/05/15.webp)](../../docs/assets/handouts/short-term-05/05/15.webp)
 
 *图 15　练习 · [回看 35:39](https://www.bilibili.com/video/BV1kt4y1e7pF/?t=2139)*
 

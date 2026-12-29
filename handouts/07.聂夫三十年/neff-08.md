@@ -4,7 +4,7 @@
 
 ## 公司的潜在风险
 
-[![第 8 课图 01　为什么有些人打工，而有些人做老板？](images/08/01.jpg)](images/08/01.jpg)
+[![第 8 课图 01　为什么有些人打工，而有些人做老板？](../../docs/assets/handouts/neff-08/08/01.webp)](../../docs/assets/handouts/neff-08/08/01.webp)
 
 *图 01　为什么有些人打工，而有些人做老板？ · [回看 00:00](https://www.bilibili.com/video/BV15K421t7wr/?t=0)*
 
@@ -22,7 +22,7 @@
 
 课程全部内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。你看懂了这节课，你就思想上面做好了从打工人升级到做老板的准备，起码是一种职业合伙人的准备。
 
-[![第 8 课图 02　家国、息价、取舍、坐标](images/08/02.jpg)](images/08/02.jpg)
+[![第 8 课图 02　家国、息价、取舍、坐标](../../docs/assets/handouts/neff-08/08/02.webp)](../../docs/assets/handouts/neff-08/08/02.webp)
 
 *图 02　家国、息价、取舍、坐标 · [回看 02:50](https://www.bilibili.com/video/BV15K421t7wr/?t=170)*
 
@@ -32,7 +32,7 @@
 
 ## 美国汽车工人联合会
 
-[![第 8 课图 03　美国汽车工人联合会](images/08/03.jpg)](images/08/03.jpg)
+[![第 8 课图 03　美国汽车工人联合会](../../docs/assets/handouts/neff-08/08/03.webp)](../../docs/assets/handouts/neff-08/08/03.webp)
 
 *图 03　美国汽车工人联合会 · [回看 03:46](https://www.bilibili.com/video/BV15K421t7wr/?t=226)*
 
@@ -52,7 +52,7 @@
 
 ## 打工人是如何与老板博弈的？
 
-[![第 8 课图 04　UAW 的做法与汽车三巨头的对策](images/08/04.jpg)](images/08/04.jpg)
+[![第 8 课图 04　UAW 的做法与汽车三巨头的对策](../../docs/assets/handouts/neff-08/08/04.webp)](../../docs/assets/handouts/neff-08/08/04.webp)
 
 *图 04　UAW 的做法与汽车三巨头的对策 · [回看 07:02](https://www.bilibili.com/video/BV15K421t7wr/?t=422)*
 
@@ -82,7 +82,7 @@
 
 ## 公司、资合性和人合性
 
-[![第 8 课图 05　资合性与人合性](images/08/05.jpg)](images/08/05.jpg)
+[![第 8 课图 05　资合性与人合性](../../docs/assets/handouts/neff-08/08/05.webp)](../../docs/assets/handouts/neff-08/08/05.webp)
 
 *图 05　资合性与人合性 · [回看 12:45](https://www.bilibili.com/video/BV15K421t7wr/?t=765)*
 
@@ -142,7 +142,7 @@
 
 ## 无形的流水线
 
-[![第 8 课图 06　公司的组织架构](images/08/06.jpg)](images/08/06.jpg)
+[![第 8 课图 06　公司的组织架构](../../docs/assets/handouts/neff-08/08/06.webp)](../../docs/assets/handouts/neff-08/08/06.webp)
 
 *图 06　公司的组织架构 · [回看 24:15](https://www.bilibili.com/video/BV15K421t7wr/?t=1455)*
 
@@ -184,7 +184,7 @@
 
 ## 公司模式存在“黑天鹅”
 
-[![第 8 课图 07　打工人的困境是什么？](images/08/07.jpg)](images/08/07.jpg)
+[![第 8 课图 07　打工人的困境是什么？](../../docs/assets/handouts/neff-08/08/07.webp)](../../docs/assets/handouts/neff-08/08/07.webp)
 
 *图 07　打工人的困境是什么？ · [回看 33:57](https://www.bilibili.com/video/BV15K421t7wr/?t=2037)*
 
@@ -240,7 +240,7 @@
 
 ## 打工人和老板
 
-[![第 8 课图 08　劳资良性博弈](images/08/08.jpg)](images/08/08.jpg)
+[![第 8 课图 08　劳资良性博弈](../../docs/assets/handouts/neff-08/08/08.webp)](../../docs/assets/handouts/neff-08/08/08.webp)
 
 *图 08　劳资良性博弈 · [回看 45:56](https://www.bilibili.com/video/BV15K421t7wr/?t=2756)*
 
@@ -290,7 +290,7 @@
 
 ## 劳资博弈的终局
 
-[![第 8 课图 09　人工智能＋](images/08/09.jpg)](images/08/09.jpg)
+[![第 8 课图 09　人工智能＋](../../docs/assets/handouts/neff-08/08/09.webp)](../../docs/assets/handouts/neff-08/08/09.webp)
 
 *图 09　人工智能＋ · [回看 55:09](https://www.bilibili.com/video/BV15K421t7wr/?t=3309)*
 
@@ -300,7 +300,7 @@
 
 我认为最重要的是什么？小学开始学编程就对了，小学开始学人工智能就对了。把它当做当年的这种外语的重要性去培养，从小培养就对了。培养出来的小朋友将来以一当十、以一当百。越早去做这个人工智能的教育越好。
 
-[![第 8 课图 10　数据要素×](images/08/10.jpg)](images/08/10.jpg)
+[![第 8 课图 10　数据要素×](../../docs/assets/handouts/neff-08/08/10.webp)](../../docs/assets/handouts/neff-08/08/10.webp)
 
 *图 10　数据要素× · [回看 56:14](https://www.bilibili.com/video/BV15K421t7wr/?t=3374)*
 
@@ -308,7 +308,7 @@
 
 数据要素乘以文化旅游是什么？数字文旅。医疗健康是促进基本医保与商业健康保险协同发展，然后应急管理是协同防灾应急，气象是支持新能源企业降本增效，城市治理是公共服务普惠化，然后绿色低碳是提升能源利用效率，节能减排。这些是我比较关注的点，不是全部，全部的话你们一定要看原文。鼓励你们要看原文，少主观猜测，多落实到原文，要了解，经世致用。
 
-[![第 8 课图 11　组织架构、数据和机器人](images/08/11.jpg)](images/08/11.jpg)
+[![第 8 课图 11　组织架构、数据和机器人](../../docs/assets/handouts/neff-08/08/11.webp)](../../docs/assets/handouts/neff-08/08/11.webp)
 
 *图 11　组织架构、数据和机器人 · [回看 57:27](https://www.bilibili.com/video/BV15K421t7wr/?t=3447)*
 
@@ -320,7 +320,7 @@
 
 那对打工人来说就比较麻烦。因为企业的人合，这种人合性依赖度会越来越低，所以他的讨价还价能力，如果你不能够随着这个他的企业的一个发展要求，你的数字化思维、数字化能力、数字资产的创造力这种跟不上，那么你的这个讨价还价的筹码就越来越少。
 
-[![第 8 课图 12　To be continued](images/08/12.jpg)](images/08/12.jpg)
+[![第 8 课图 12　To be continued](../../docs/assets/handouts/neff-08/08/12.webp)](../../docs/assets/handouts/neff-08/08/12.webp)
 
 *图 12　To be continued · [回看 59:17](https://www.bilibili.com/video/BV15K421t7wr/?t=3557)*
 

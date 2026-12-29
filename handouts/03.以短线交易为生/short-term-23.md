@@ -4,7 +4,7 @@
 
 ## 不懂编程的图表师不是一名合格的交易员
 
-[![第 23 课图 01　计算机化技术分析](images/23/01.jpg)](images/23/01.jpg)
+[![第 23 课图 01　计算机化技术分析](../../docs/assets/handouts/short-term-23/23/01.webp)](../../docs/assets/handouts/short-term-23/23/01.webp)
 
 *图 01　计算机化技术分析 · [回看 00:00](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=0)*
 
@@ -12,7 +12,7 @@
 
 就说你现在除了要懂交易规则之外，懂这个K线图之外，你还要懂编程。你如果不懂编程的话，实际上你在跟对手比拼的过程当中，你会相对落后，等于你拿着刀枪对别人机关枪。那么当年学英语，现在就要学编程，大家一定要有这个意识。
 
-[![第 23 课图 02　发明计算机的初衷是什么？](images/23/02.jpg)](images/23/02.jpg)
+[![第 23 课图 02　发明计算机的初衷是什么？](../../docs/assets/handouts/short-term-23/23/02.webp)](../../docs/assets/handouts/short-term-23/23/02.webp)
 
 *图 02　发明计算机的初衷是什么？ · [回看 00:49](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=49)*
 
@@ -40,7 +40,7 @@
 
 ## 苹果原型机
 
-[![第 23 课图 03　苹果原型机](images/23/03.jpg)](images/23/03.jpg)
+[![第 23 课图 03　苹果原型机](../../docs/assets/handouts/short-term-23/23/03.webp)](../../docs/assets/handouts/short-term-23/23/03.webp)
 
 *图 03　苹果原型机 · [回看 05:04](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=304)*
 
@@ -64,7 +64,7 @@
 
 ## 这是我的原型机
 
-[![第 23 课图 04　我自主研发的 Seraphim 的原型机](images/23/04.jpg)](images/23/04.jpg)
+[![第 23 课图 04　我自主研发的 Seraphim 的原型机](../../docs/assets/handouts/short-term-23/23/04.webp)](../../docs/assets/handouts/short-term-23/23/04.webp)
 
 *图 04　我自主研发的 Seraphim 的原型机 · [回看 09:28](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=568)*
 
@@ -94,7 +94,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 ## 何为成功呢？
 
-[![第 23 课图 05　原型机的测试结果](images/23/05.jpg)](images/23/05.jpg)
+[![第 23 课图 05　原型机的测试结果](../../docs/assets/handouts/short-term-23/23/05.webp)](../../docs/assets/handouts/short-term-23/23/05.webp)
 
 *图 05　原型机的测试结果 · [回看 13:51](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=831)*
 
@@ -118,13 +118,13 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 但是如果以这个没有加什么控制的一个前提来说，当时我就发现了之后，这个东西我就认为，我已经找到了这个，我已经面临了一个选择，就是我要去拿诺贝尔奖，还是要去拿诺贝尔奖金？然后我很理性地选择拿诺贝尔奖金，对吧？
 
-[![第 23 课图 06　Seraphim 组合](images/23/06.jpg)](images/23/06.jpg)
+[![第 23 课图 06　Seraphim 组合](../../docs/assets/handouts/short-term-23/23/06.webp)](../../docs/assets/handouts/short-term-23/23/06.webp)
 
 *图 06　Seraphim 组合 · [回看 17:04](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1024)*
 
 这个是Seraphim的组合，组合之后的情况。组合之后在原型机的基础上，然后有六种不同的逻辑，当然我这个真正跑我只使用了五种，另外还有一个藏着。
 
-[![第 23 课图 07　组合的测试结果](images/23/07.jpg)](images/23/07.jpg)
+[![第 23 课图 07　组合的测试结果](../../docs/assets/handouts/short-term-23/23/07.webp)](../../docs/assets/handouts/short-term-23/23/07.webp)
 
 *图 07　组合的测试结果 · [回看 17:30](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1050)*
 
@@ -138,7 +138,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 所以怎么说呢？你一定要去学编程。你学了图形，学了交易规则和里面的一些市场的一些博弈，有了经验之后，你要把这些东西要归纳起来，然后去粗取精。因为不能写成算法让计算机自动执行的盘感，都是自欺欺人。
 
-[![第 23 课图 08　算法和自动执行](images/23/08.jpg)](images/23/08.jpg)
+[![第 23 课图 08　算法和自动执行](../../docs/assets/handouts/short-term-23/23/08.webp)](../../docs/assets/handouts/short-term-23/23/08.webp)
 
 *图 08　算法和自动执行 · [回看 19:21](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1161)*
 
@@ -150,13 +150,13 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 ## 怎么样去把自己的一些想法变成算法呢？
 
-[![第 23 课图 09　冰冰陪我看盘](images/23/09.jpg)](images/23/09.jpg)
+[![第 23 课图 09　冰冰陪我看盘](../../docs/assets/handouts/short-term-23/23/09.webp)](../../docs/assets/handouts/short-term-23/23/09.webp)
 
 *图 09　冰冰陪我看盘 · [回看 20:52](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1252)*
 
 好，那怎么样去把自己的一些想法变成算法呢？我举个很简单通俗的例子，简单通俗的例子。比如说我要写一个“冰冰陪我看盘”的这样的一个公式，这个你拿最简单的、最通用的交易平台上面都会有公式管理器的，你自己去建立。然后里面会涉及到一些函数什么鬼的，自己慢慢学习一下。
 
-[![第 23 课图 10　你要求冰冰帮你看什么](images/23/10.jpg)](images/23/10.jpg)
+[![第 23 课图 10　你要求冰冰帮你看什么](../../docs/assets/handouts/short-term-23/23/10.webp)](../../docs/assets/handouts/short-term-23/23/10.webp)
 
 *图 10　你要求冰冰帮你看什么 · [回看 21:18](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1278)*
 
@@ -168,7 +168,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 ## 关键的指标定下来之后就不要调参数了
 
-[![第 23 课图 11　关键的指标定下来就别调参数](images/23/11.jpg)](images/23/11.jpg)
+[![第 23 课图 11　关键的指标定下来就别调参数](../../docs/assets/handouts/short-term-23/23/11.webp)](../../docs/assets/handouts/short-term-23/23/11.webp)
 
 *图 11　关键的指标定下来就别调参数 · [回看 22:41](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1361)*
 
@@ -180,7 +180,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 你这个参数无论是人手工调，还是说用什么机器学习，让人工智能来调，其实都一样。只要你调参数，问题就大了。所以一般你想好之后定好一个框架，就定好了一个框架。在编程里面这种是这个，比如说叫什么来着？变量声明，还有引入函数啊还是什么。没关系啦，我们不是要进大厂里面去打工啊。
 
-[![第 23 课图 12　这样写会有什么问题？](images/23/12.jpg)](images/23/12.jpg)
+[![第 23 课图 12　这样写会有什么问题？](../../docs/assets/handouts/short-term-23/23/12.webp)](../../docs/assets/handouts/short-term-23/23/12.webp)
 
 *图 12　这样写会有什么问题？ · [回看 24:26](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1466)*
 
@@ -194,7 +194,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 一般来说的话，我们要告诉计算机一个比较确定的东西，就是已经发生的、已经确定的，我们就让计算机记起来。然后还没有确定的东西，先不要让计算机记起来，否则的话你会有未来函数。
 
-[![第 23 课图 13　未来函数](images/23/13.jpg)](images/23/13.jpg)
+[![第 23 课图 13　未来函数](../../docs/assets/handouts/short-term-23/23/13.webp)](../../docs/assets/handouts/short-term-23/23/13.webp)
 
 *图 13　未来函数 · [回看 26:09](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1569)*
 
@@ -206,7 +206,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 那么如果你要写一个公式系统的话，对数据的运算是基于一系列的函数的，函数必须满足时序不变性，即时间靠后的数据不对时间靠前的结果产生影响。
 
-[![第 23 课图 14　避免未来函数的一种简单方法](images/23/14.jpg)](images/23/14.jpg)
+[![第 23 课图 14　避免未来函数的一种简单方法](../../docs/assets/handouts/short-term-23/23/14.webp)](../../docs/assets/handouts/short-term-23/23/14.webp)
 
 *图 14　避免未来函数的一种简单方法 · [回看 27:46](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1666)*
 
@@ -214,7 +214,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 这是一个点。这页PPT大约值620万。所有的美好的结果，所有的躺赢都是之前死出来的，知道吧？
 
-[![第 23 课图 15　中波均线系统](images/23/15.jpg)](images/23/15.jpg)
+[![第 23 课图 15　中波均线系统](../../docs/assets/handouts/short-term-23/23/15.webp)](../../docs/assets/handouts/short-term-23/23/15.webp)
 
 *图 15　中波均线系统 · [回看 28:30](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1710)*
 
@@ -224,7 +224,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 ## 躲不过2015年崩盘的系统有什么用啊？
 
-[![第 23 课图 16　2015 年崩盘](images/23/16.jpg)](images/23/16.jpg)
+[![第 23 课图 16　2015 年崩盘](../../docs/assets/handouts/short-term-23/23/16.webp)](../../docs/assets/handouts/short-term-23/23/16.webp)
 
 *图 16　2015 年崩盘 · [回看 29:25](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1765)*
 
@@ -232,7 +232,7 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 然后你会看到，这个这里还多出了一块出来，其实我们未必要看的，对吧？再慢慢完善，慢慢完善。那你看一下它，比如说这种操作有什么用啊？
 
-[![第 23 课图 17　2015 年股灾 2.0 和 2016 年 1 月熔断](images/23/17.jpg)](images/23/17.jpg)
+[![第 23 课图 17　2015 年股灾 2.0 和 2016 年 1 月熔断](../../docs/assets/handouts/short-term-23/23/17.webp)](../../docs/assets/handouts/short-term-23/23/17.webp)
 
 *图 17　2015 年股灾 2.0 和 2016 年 1 月熔断 · [回看 30:22](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1822)*
 
@@ -242,25 +242,25 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 然后这一块在哪里呢？这一块主要是什么问题呢？这一块主要是从这里开始，从这里开始已经运行在年线下方了。运行在年线下方的话也会自动把这个关闭，对吧？你会知道，哦，年线下方是空头了，你就不玩了，所以熔断这一下你就避开了。
 
-[![第 23 课图 18　把不想看到的东西隐藏起来](images/23/18.jpg)](images/23/18.jpg)
+[![第 23 课图 18　把不想看到的东西隐藏起来](../../docs/assets/handouts/short-term-23/23/18.webp)](../../docs/assets/handouts/short-term-23/23/18.webp)
 
 *图 18　把不想看到的东西隐藏起来 · [回看 31:45](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1905)*
 
 前提是你的那个股票能跑得掉，当然这里有两根反弹，你是可以跑得掉的。也就是说，没有东西是可以万能的，没有系统是可以万能的。然后不想看的这个，你要把它隐藏起来，加个等号，通常是这样，加个等号就把它隐藏起来。
 
-[![第 23 课图 19　一个粗糙的工具](images/23/19.jpg)](images/23/19.jpg)
+[![第 23 课图 19　一个粗糙的工具](../../docs/assets/handouts/short-term-23/23/19.webp)](../../docs/assets/handouts/short-term-23/23/19.webp)
 
 *图 19　一个粗糙的工具 · [回看 31:57](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1917)*
 
 然后你会看到一个粗糙的工具就做好了。你说，哇，这粗糙工具看起来好迷糊啊，电脑看懂了我反而看不懂了，对不对？
 
-[![第 23 课图 20　公式编辑窗口](images/23/20.jpg)](images/23/20.jpg)
+[![第 23 课图 20　公式编辑窗口](../../docs/assets/handouts/short-term-23/23/20.webp)](../../docs/assets/handouts/short-term-23/23/20.webp)
 
 *图 20　公式编辑窗口 · [回看 32:09](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1929)*
 
 你可以再把它进行简化，再把它进行简化，比如说把1跟2这两个把它合并到一起，用“且”的关系，比如说多空判断等于1且后面这一块等于2。
 
-[![第 23 课图 21　副图紫色线为零的时候](images/23/21.jpg)](images/23/21.jpg)
+[![第 23 课图 21　副图紫色线为零的时候](../../docs/assets/handouts/short-term-23/23/21.webp)](../../docs/assets/handouts/short-term-23/23/21.webp)
 
 *图 21　副图紫色线为零的时候 · [回看 32:29](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=1949)*
 
@@ -278,19 +278,19 @@ Robustness，稳健性就不行，就不够强韧，遇到什么事情一下就�
 
 那买就讲了一点点了，卖怎么弄呢？
 
-[![第 23 课图 22　跟你说了怎么买，就差怎么卖了](images/23/22.jpg)](images/23/22.jpg)
+[![第 23 课图 22　跟你说了怎么买，就差怎么卖了](../../docs/assets/handouts/short-term-23/23/22.webp)](../../docs/assets/handouts/short-term-23/23/22.webp)
 
 *图 22　跟你说了怎么买，就差怎么卖了 · [回看 34:29](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=2069)*
 
 跟你说了怎么买了，就差怎么卖了，是不是？
 
-[![第 23 课图 23　《卖艺》](images/23/23.jpg)](images/23/23.jpg)
+[![第 23 课图 23　《卖艺》](../../docs/assets/handouts/short-term-23/23/23.webp)](../../docs/assets/handouts/short-term-23/23/23.webp)
 
 *图 23　《卖艺》 · [回看 34:36](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=2076)*
 
 那剧透一下吧，等到这个《以短线交易秘诀为生》本系列讲完之后，我就会连载这个同样是亚历山大·埃尔德的《以交易为生》的续集《卖出的艺术》，简称“卖艺”。此处有掌声，此处有掌声，应该有掌声的。
 
-[![第 23 课图 24　被忽视的要素](images/23/24.jpg)](images/23/24.jpg)
+[![第 23 课图 24　被忽视的要素](../../docs/assets/handouts/short-term-23/23/24.webp)](../../docs/assets/handouts/short-term-23/23/24.webp)
 
 *图 24　被忽视的要素 · [回看 34:57](https://www.bilibili.com/video/BV1Eq4y1J7vp/?t=2097)*
 

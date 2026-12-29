@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.14 · [今日头条原视频 ↗](https://www.toutiao.com/video/6984451057422172702/)
 
-[![第 020 课图 01　原课件](images/020-01.jpg)](images/020-01.jpg)
+[![第 020 课图 01　原课件](../../docs/assets/handouts/bonds-020/020-01.webp)](../../docs/assets/handouts/bonds-020/020-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6984451057422172702/?t=0)*
 
@@ -12,7 +12,7 @@
 
 好，我们来讲。
 
-[![第 020 课图 02　原课件](images/020-02.jpg)](images/020-02.jpg)
+[![第 020 课图 02　原课件](../../docs/assets/handouts/bonds-020/020-02.webp)](../../docs/assets/handouts/bonds-020/020-02.webp)
 
 *图 02 · [回看 00:46](https://www.toutiao.com/video/6984451057422172702/?t=46)*
 
@@ -32,7 +32,7 @@
 
 它是这样的。所以你说，稍微有点理性分析能力的人来说怎么会买呢？所以当时英国国债的1.0它没有完成它的募资的任务。
 
-[![第 020 课图 03　原课件](images/020-03.jpg)](images/020-03.jpg)
+[![第 020 课图 03　原课件](../../docs/assets/handouts/bonds-020/020-03.webp)](../../docs/assets/handouts/bonds-020/020-03.webp)
 
 *图 03 · [回看 04:41](https://www.toutiao.com/video/6984451057422172702/?t=281)*
 
@@ -52,7 +52,7 @@
 
 所以直接融资就会有这个问题。所以间接融资是大规模低成本募资的更好的选择。
 
-[![第 020 课图 04　原课件](images/020-04.jpg)](images/020-04.jpg)
+[![第 020 课图 04　原课件](../../docs/assets/handouts/bonds-020/020-04.webp)](../../docs/assets/handouts/bonds-020/020-04.webp)
 
 *图 04 · [回看 08:04](https://www.toutiao.com/video/6984451057422172702/?t=484)*
 

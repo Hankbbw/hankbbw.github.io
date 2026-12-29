@@ -4,7 +4,7 @@
 
 ## 克莱斯勒的陨落
 
-[![第 24 课图 01](images/24/01.jpg)](images/24/01.jpg)
+[![第 24 课图 01](../../docs/assets/handouts/lynch-24/24/01.webp)](../../docs/assets/handouts/lynch-24/24/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1dP411f7K1/?t=0)*
 
@@ -30,7 +30,7 @@
 
 ## 学历史，学案例，学商业模式
 
-[![第 24 课图 02](images/24/02.jpg)](images/24/02.jpg)
+[![第 24 课图 02](../../docs/assets/handouts/lynch-24/24/02.webp)](../../docs/assets/handouts/lynch-24/24/02.webp)
 
 *图 02 · [回看 05:09](https://www.bilibili.com/video/BV1dP411f7K1/?t=309)*
 
@@ -46,7 +46,7 @@
 
 那么当我们讲完林奇13年，我们就会开下半部分叫做聂夫30年。John Neff，跟彼得·林奇齐名的。彼得·林奇是兔子，聂夫是乌龟，龟兔赛跑，是这样两个人。当然这个是上个时代的，上个时代的金融强者。然后这个时代的金融强者，因为他们还在位，所以很难讲谁是真正的强者，所以我们不评论了。
 
-[![第 24 课图 03](images/24/03.jpg)](images/24/03.jpg)
+[![第 24 课图 03](../../docs/assets/handouts/lynch-24/24/03.webp)](../../docs/assets/handouts/lynch-24/24/03.webp)
 
 *图 03 · [回看 08:30](https://www.bilibili.com/video/BV1dP411f7K1/?t=510)*
 
@@ -54,7 +54,7 @@
 
 那么有些小伙伴他是没有看过，那么可能你提问，又不带粉丝牌，甚至没学过4加1他又不带粉丝牌的，这个我在留言区我就不回了。
 
-[![第 24 课图 04](images/24/04.jpg)](images/24/04.jpg)
+[![第 24 课图 04](../../docs/assets/handouts/lynch-24/24/04.webp)](../../docs/assets/handouts/lynch-24/24/04.webp)
 
 *图 04 · [回看 09:10](https://www.bilibili.com/video/BV1dP411f7K1/?t=550)*
 
@@ -64,7 +64,7 @@
 
 ## 美国汽车市场它是有两个品类的车分庭抗礼的
 
-[![第 24 课图 05](images/24/05.jpg)](images/24/05.jpg)
+[![第 24 课图 05](../../docs/assets/handouts/lynch-24/24/05.webp)](../../docs/assets/handouts/lynch-24/24/05.webp)
 
 *图 05 · [回看 10:29](https://www.bilibili.com/video/BV1dP411f7K1/?t=629)*
 
@@ -76,7 +76,7 @@
 
 那这个丰田这个车，就无敌了，在美国市场上面，是吧？其实日系车，你不要看现在特斯拉牛，卖得好，你看那个市场份额的排名，日系车还是排在前列的。这个才是现在燃油车市场的真相，知道吧？
 
-[![第 24 课图 06](images/24/06.jpg)](images/24/06.jpg)
+[![第 24 课图 06](../../docs/assets/handouts/lynch-24/24/06.webp)](../../docs/assets/handouts/lynch-24/24/06.webp)
 
 *图 06 · [回看 12:26](https://www.bilibili.com/video/BV1dP411f7K1/?t=746)*
 
@@ -88,7 +88,7 @@
 
 ## 美国融资租赁的模式
 
-[![第 24 课图 07](images/24/07.jpg)](images/24/07.jpg)
+[![第 24 课图 07](../../docs/assets/handouts/lynch-24/24/07.webp)](../../docs/assets/handouts/lynch-24/24/07.webp)
 
 *图 07 · [回看 14:17](https://www.bilibili.com/video/BV1dP411f7K1/?t=857)*
 
@@ -112,7 +112,7 @@
 
 ## 金融业不可能三角
 
-[![第 24 课图 08](images/24/08.jpg)](images/24/08.jpg)
+[![第 24 课图 08](../../docs/assets/handouts/lynch-24/24/08.webp)](../../docs/assets/handouts/lynch-24/24/08.webp)
 
 *图 08 · [回看 18:52](https://www.bilibili.com/video/BV1dP411f7K1/?t=1132)*
 
@@ -128,7 +128,7 @@
 
 ## 千人汽车保有量
 
-[![第 24 课图 09](images/24/09.jpg)](images/24/09.jpg)
+[![第 24 课图 09](../../docs/assets/handouts/lynch-24/24/09.webp)](../../docs/assets/handouts/lynch-24/24/09.webp)
 
 *图 09 · [回看 21:12](https://www.bilibili.com/video/BV1dP411f7K1/?t=1272)*
 
@@ -160,7 +160,7 @@
 
 当时克莱斯勒之所以有救，是因为什么？一个是千人汽车保有量未饱和，第二个每隔五到七年以旧换新，第三个是石油危机分化用车场景，所以才能够设计一些MPV这些车，是吧？还有这个流水线生产还有改进的空间，比如说这个克莱斯勒福特化就OK了。所以它说的就是有救。
 
-[![第 24 课图 10](images/24/10.jpg)](images/24/10.jpg)
+[![第 24 课图 10](../../docs/assets/handouts/lynch-24/24/10.webp)](../../docs/assets/handouts/lynch-24/24/10.webp)
 
 *图 10 · [回看 28:16](https://www.bilibili.com/video/BV1dP411f7K1/?t=1696)*
 
@@ -168,13 +168,13 @@
 
 ## 重新认识艾柯卡拯救克莱斯勒的故事
 
-[![第 24 课图 11](images/24/11.jpg)](images/24/11.jpg)
+[![第 24 课图 11](../../docs/assets/handouts/lynch-24/24/11.webp)](../../docs/assets/handouts/lynch-24/24/11.webp)
 
 *图 11 · [回看 28:54](https://www.bilibili.com/video/BV1dP411f7K1/?t=1734)*
 
 好，重新认识艾柯卡拯救克莱斯勒的故事。我们上节课看到一个很燃的一个故事、一个过程，天降大神，对吧？好，时代背景因素，冷战还没有结束。上节课讲过，克莱斯勒一家坦克产量等于二战的时候整个德国的坦克产量，当时冷战还没有结束的话，卡特他破例救助了克莱斯勒。
 
-[![第 24 课图 12](images/24/12.jpg)](images/24/12.jpg)
+[![第 24 课图 12](../../docs/assets/handouts/lynch-24/24/12.webp)](../../docs/assets/handouts/lynch-24/24/12.webp)
 
 *图 12 · [回看 29:19](https://www.bilibili.com/video/BV1dP411f7K1/?t=1759)*
 
@@ -182,7 +182,7 @@
 
 还有就是什么？极致成本。克莱斯勒福特化，他这个李·艾柯卡直接把福特的团队拉过来，把他在福特做的研究、他的产品线也搬过来，改了个名字。然后通过追求极致成本，把降低的成本回馈给用户，这样子就是他的一个营销策略。
 
-[![第 24 课图 13](images/24/13.jpg)](images/24/13.jpg)
+[![第 24 课图 13](../../docs/assets/handouts/lynch-24/24/13.webp)](../../docs/assets/handouts/lynch-24/24/13.webp)
 
 *图 13 · [回看 30:53](https://www.bilibili.com/video/BV1dP411f7K1/?t=1853)*
 
@@ -200,13 +200,13 @@
 
 好，那么结合这个极致成本的一个模型，我们来看一下，克莱斯勒它通过开发细分市场提升平均售价，但是这种做法是没有护城河的。你会做MPV，别人不会做MPV吗？把你车拿过来拆掉，然后全行业都懂得做MPV了。上节课说过了，日本汽车工业它每年都有这样一个活动，就是产业界的人聚在一起，拆解竞争对手的车。
 
-[![第 24 课图 14](images/24/14.jpg)](images/24/14.jpg)
+[![第 24 课图 14](../../docs/assets/handouts/lynch-24/24/14.webp)](../../docs/assets/handouts/lynch-24/24/14.webp)
 
 *图 14 · [回看 33:46](https://www.bilibili.com/video/BV1dP411f7K1/?t=2026)*
 
 然后克莱斯勒福特化，就把福特的流水线引到克莱斯勒那里去，减少制作的环节，减少零件的使用，降低成本。它的局限性是什么？流水线毕竟还是要用人的，它自动化程度低，低效而且成本高。
 
-[![第 24 课图 15](images/24/15.jpg)](images/24/15.jpg)
+[![第 24 课图 15](../../docs/assets/handouts/lynch-24/24/15.webp)](../../docs/assets/handouts/lynch-24/24/15.webp)
 
 *图 15 · [回看 34:10](https://www.bilibili.com/video/BV1dP411f7K1/?t=2050)*
 
@@ -214,13 +214,13 @@
 
 然后赚息差的话会落入金融业不可能三角的约束，它放弃了流动性。在流动性正常的时候它没事，没事，有事的时候考验银行的是什么？祖传银两。请把祖传银两打在屏幕上。因为三巨头，克莱斯勒是里面没有祖传银两的，它本身就缺钱。然后美国军工复合体，它选择袖手旁观，不管它。所以克莱斯勒只能够卖给意大利小兄弟塞尔吉奥·马尔乔内。
 
-[![第 24 课图 16](images/24/16.jpg)](images/24/16.jpg)
+[![第 24 课图 16](../../docs/assets/handouts/lynch-24/24/16.webp)](../../docs/assets/handouts/lynch-24/24/16.webp)
 
 *图 16 · [回看 35:38](https://www.bilibili.com/video/BV1dP411f7K1/?t=2138)*
 
 这里引出了未来三节课的内容。这个最近20年，全球汽车业就只有三个人成功拯救了三家车企，史诗系列。这个塞尔吉奥·马尔乔内是菲亚特，因为讲到克莱斯勒，我们自然就过渡到了他的故事。
 
-[![第 24 课图 17](images/24/17.jpg)](images/24/17.jpg)
+[![第 24 课图 17](../../docs/assets/handouts/lynch-24/24/17.webp)](../../docs/assets/handouts/lynch-24/24/17.webp)
 
 *图 17 · [回看 36:00](https://www.bilibili.com/video/BV1dP411f7K1/?t=2160)*
 
@@ -228,7 +228,7 @@
 
 ## 史诗系列，三大英雄
 
-[![第 24 课图 18](images/24/18.jpg)](images/24/18.jpg)
+[![第 24 课图 18](../../docs/assets/handouts/lynch-24/24/18.webp)](../../docs/assets/handouts/lynch-24/24/18.webp)
 
 *图 18 · [回看 36:24](https://www.bilibili.com/video/BV1dP411f7K1/?t=2184)*
 
@@ -236,13 +236,13 @@
 
 然后这个，这位是福特的艾伦·穆拉利。听到艾伦我觉得是艾伦·耶格尔，艾伦·穆拉利。福特，又回应到我们会讲这个汽车三巨头，好吧？所以一键三连，务必一键三连，让更多的人能够看到我的课程，好吧？免费课程。
 
-[![第 24 课图 19](images/24/19.jpg)](images/24/19.jpg)
+[![第 24 课图 19](../../docs/assets/handouts/lynch-24/24/19.webp)](../../docs/assets/handouts/lynch-24/24/19.webp)
 
 *图 19 · [回看 37:20](https://www.bilibili.com/video/BV1dP411f7K1/?t=2240)*
 
 最后还是复习一下之前讲过的一些模型。今天鼻塞得好厉害，感冒了，本来想早点休息，但是小伙伴们很明确要求更新，所以我就把它更完了再去睡觉。好，坚持学习，坚持学习。
 
-[![第 24 课图 20](images/24/20.jpg)](images/24/20.jpg)
+[![第 24 课图 20](../../docs/assets/handouts/lynch-24/24/20.webp)](../../docs/assets/handouts/lynch-24/24/20.webp)
 
 *图 20 · [回看 37:30](https://www.bilibili.com/video/BV1dP411f7K1/?t=2250)*
 

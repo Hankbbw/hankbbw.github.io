@@ -4,7 +4,7 @@
 
 ## 高预期引爆认知失调
 
-[![第 12 课图 01　Price Objections](images/12/01.jpg)](images/12/01.jpg)
+[![第 12 课图 01　Price Objections](../../docs/assets/handouts/qiandao-12/12/01.webp)](../../docs/assets/handouts/qiandao-12/12/01.webp)
 
 *图 01　Price Objections · [回看 00:00](https://www.bilibili.com/video/BV1XHG76NEgg/?t=0)*
 
@@ -36,13 +36,13 @@
 
 那么在讲这个课之前的话，我们要先讲清楚，课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 12 课图 02　反直觉的常识](images/12/02.jpg)](images/12/02.jpg)
+[![第 12 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-12/12/02.webp)](../../docs/assets/handouts/qiandao-12/12/02.webp)
 
 *图 02　反直觉的常识 · [回看 04:37](https://www.bilibili.com/video/BV1XHG76NEgg/?t=277)*
 
 如果你不储备反直觉的常识，那么你将困于反常识的直觉。这种认知失调，或者说被你的对手，被卖方引爆的认知失调，就是这种反常识的直觉，高频率发生的地方。这种反常识的直觉，会让你做一些，你事后后悔不已的事情。所以的话，我们现在要积累一些，反直觉的常识。
 
-[![第 12 课图 03　四大原则](images/12/03.jpg)](images/12/03.jpg)
+[![第 12 课图 03　四大原则](../../docs/assets/handouts/qiandao-12/12/03.webp)](../../docs/assets/handouts/qiandao-12/12/03.webp)
 
 *图 03　四大原则 · [回看 05:10](https://www.bilibili.com/video/BV1XHG76NEgg/?t=310)*
 
@@ -50,7 +50,7 @@
 
 原则是用来应对不确定性的，就是当你遇到新情况、新问题，面对不确定性的时候，你没有现成的手段或者方法，去解决或者做一个判断，这个时候原则就会让你知道怎么样去面对不确定性，你要有原则。
 
-[![第 12 课图 04　Selling](images/12/04.jpg)](images/12/04.jpg)
+[![第 12 课图 04　Selling](../../docs/assets/handouts/qiandao-12/12/04.webp)](../../docs/assets/handouts/qiandao-12/12/04.webp)
 
 *图 04　Selling · [回看 05:57](https://www.bilibili.com/video/BV1XHG76NEgg/?t=357)*
 
@@ -58,7 +58,7 @@
 
 ## 价格异议
 
-[![第 12 课图 05　折价与物超所值](images/12/05.jpg)](images/12/05.jpg)
+[![第 12 课图 05　折价与物超所值](../../docs/assets/handouts/qiandao-12/12/05.webp)](../../docs/assets/handouts/qiandao-12/12/05.webp)
 
 *图 05　折价与物超所值 · [回看 06:21](https://www.bilibili.com/video/BV1XHG76NEgg/?t=381)*
 
@@ -96,7 +96,7 @@
 
 ## 切肉机
 
-[![第 12 课图 06　切肉机](images/12/06.jpg)](images/12/06.jpg)
+[![第 12 课图 06　切肉机](../../docs/assets/handouts/qiandao-12/12/06.webp)](../../docs/assets/handouts/qiandao-12/12/06.webp)
 
 *图 06　切肉机 · [回看 13:51](https://www.bilibili.com/video/BV1XHG76NEgg/?t=831)*
 
@@ -112,7 +112,7 @@
 
 ## 价格与价值
 
-[![第 12 课图 07　价格与价值](images/12/07.jpg)](images/12/07.jpg)
+[![第 12 课图 07　价格与价值](../../docs/assets/handouts/qiandao-12/12/07.webp)](../../docs/assets/handouts/qiandao-12/12/07.webp)
 
 *图 07　价格与价值 · [回看 15:56](https://www.bilibili.com/video/BV1XHG76NEgg/?t=956)*
 
@@ -144,7 +144,7 @@
 
 ## 先讲价值，再讲价格
 
-[![第 12 课图 08　价格异议](images/12/08.jpg)](images/12/08.jpg)
+[![第 12 课图 08　价格异议](../../docs/assets/handouts/qiandao-12/12/08.webp)](../../docs/assets/handouts/qiandao-12/12/08.webp)
 
 *图 08　价格异议 · [回看 20:45](https://www.bilibili.com/video/BV1XHG76NEgg/?t=1245)*
 
@@ -180,7 +180,7 @@
 
 ## 试用与预算
 
-[![第 12 课图 09　试用与预算](images/12/09.jpg)](images/12/09.jpg)
+[![第 12 课图 09　试用与预算](../../docs/assets/handouts/qiandao-12/12/09.webp)](../../docs/assets/handouts/qiandao-12/12/09.webp)
 
 *图 09　试用与预算 · [回看 27:20](https://www.bilibili.com/video/BV1XHG76NEgg/?t=1640)*
 
@@ -202,7 +202,7 @@
 
 ## 物超所值
 
-[![第 12 课图 10　物超所值与认知失调](images/12/10.jpg)](images/12/10.jpg)
+[![第 12 课图 10　物超所值与认知失调](../../docs/assets/handouts/qiandao-12/12/10.webp)](../../docs/assets/handouts/qiandao-12/12/10.webp)
 
 *图 10　物超所值与认知失调 · [回看 30:47](https://www.bilibili.com/video/BV1XHG76NEgg/?t=1847)*
 

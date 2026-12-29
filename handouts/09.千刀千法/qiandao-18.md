@@ -4,7 +4,7 @@
 
 ## 酒店作为分销渠道
 
-[![第 18 课图 01　酒店作为分销渠道](images/18/01.jpg)](images/18/01.jpg)
+[![第 18 课图 01　酒店作为分销渠道](../../docs/assets/handouts/qiandao-18/18/01.webp)](../../docs/assets/handouts/qiandao-18/18/01.webp)
 
 *图 01　酒店作为分销渠道 · [回看 00:00](https://www.bilibili.com/video/BV18HJB63ERD/?t=0)*
 
@@ -26,7 +26,7 @@
 
 如果你不储备反直觉的常识，那么你将困于反常识的直觉。
 
-[![第 18 课图 02　反直觉的常识](images/18/02.jpg)](images/18/02.jpg)
+[![第 18 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-18/18/02.webp)](../../docs/assets/handouts/qiandao-18/18/02.webp)
 
 *图 02　反直觉的常识 · [回看 02:59](https://www.bilibili.com/video/BV18HJB63ERD/?t=179)*
 
@@ -38,7 +38,7 @@
 
 所以我才加强这一块，要一个一个案例去更新这个《千刀千法》，希望小伙伴们不要忽视对于这个基本面，对于生意，对于商业的学习和掌握，好吧，不要忽视，不然的话，你会付出惨重的代价，相信很多小伙伴已经体验过了，在三季度。
 
-[![第 18 课图 03　《千刀千法》课程目录](images/18/03.jpg)](images/18/03.jpg)
+[![第 18 课图 03　《千刀千法》课程目录](../../docs/assets/handouts/qiandao-18/18/03.webp)](../../docs/assets/handouts/qiandao-18/18/03.webp)
 
 *图 03　《千刀千法》课程目录 · [回看 04:48](https://www.bilibili.com/video/BV18HJB63ERD/?t=288)*
 
@@ -50,7 +50,7 @@
 
 在开始之前必须要讲四大原则。
 
-[![第 18 课图 04　四大原则](images/18/04.jpg)](images/18/04.jpg)
+[![第 18 课图 04　四大原则](../../docs/assets/handouts/qiandao-18/18/04.webp)](../../docs/assets/handouts/qiandao-18/18/04.webp)
 
 *图 04　四大原则 · [回看 06:37](https://www.bilibili.com/video/BV18HJB63ERD/?t=397)*
 
@@ -60,7 +60,7 @@
 
 ## Billy B. Van
 
-[![第 18 课图 05　Billy B. Van 与 Pine Tree Products](images/18/05.jpg)](images/18/05.jpg)
+[![第 18 课图 05　Billy B. Van 与 Pine Tree Products](../../docs/assets/handouts/qiandao-18/18/05.webp)](../../docs/assets/handouts/qiandao-18/18/05.webp)
 
 *图 05　Billy B. Van 与 Pine Tree Products · [回看 07:23](https://www.bilibili.com/video/BV18HJB63ERD/?t=443)*
 
@@ -76,7 +76,7 @@
 
 ## 松树肥皂
 
-[![第 18 课图 06　松树肥皂](images/18/06.jpg)](images/18/06.jpg)
+[![第 18 课图 06　松树肥皂](../../docs/assets/handouts/qiandao-18/18/06.webp)](../../docs/assets/handouts/qiandao-18/18/06.webp)
 
 *图 06　松树肥皂 · [回看 10:10](https://www.bilibili.com/video/BV18HJB63ERD/?t=610)*
 
@@ -124,7 +124,7 @@
 
 ## 酒店与优惠券
 
-[![第 18 课图 07　酒店与优惠券](images/18/07.jpg)](images/18/07.jpg)
+[![第 18 课图 07　酒店与优惠券](../../docs/assets/handouts/qiandao-18/18/07.webp)](../../docs/assets/handouts/qiandao-18/18/07.webp)
 
 *图 07　酒店与优惠券 · [回看 18:57](https://www.bilibili.com/video/BV18HJB63ERD/?t=1137)*
 
@@ -178,7 +178,7 @@
 
 ## 酒店的数量与连锁化
 
-[![第 18 课图 08　酒店的数量与连锁化](images/18/08.jpg)](images/18/08.jpg)
+[![第 18 课图 08　酒店的数量与连锁化](../../docs/assets/handouts/qiandao-18/18/08.webp)](../../docs/assets/handouts/qiandao-18/18/08.webp)
 
 *图 08　酒店的数量与连锁化 · [回看 29:11](https://www.bilibili.com/video/BV18HJB63ERD/?t=1751)*
 
@@ -206,7 +206,7 @@
 
 但是呢，连锁品牌赚到了，具体的每个店有人赚有人亏，这是加盟的最近几年的结果，都不说那些被这个虚假搞加盟的那些去骗了，不说那些亏了，我们说正经的加盟品牌，也有可能在不同的地段有不同的经营结果，这酒店也是这样，连锁化率在提升。
 
-[![第 18 课图 09　酒店集团与品牌市占率](images/18/09.jpg)](images/18/09.jpg)
+[![第 18 课图 09　酒店集团与品牌市占率](../../docs/assets/handouts/qiandao-18/18/09.webp)](../../docs/assets/handouts/qiandao-18/18/09.webp)
 
 *图 09　酒店集团与品牌市占率 · [回看 35:26](https://www.bilibili.com/video/BV18HJB63ERD/?t=2126)*
 
@@ -216,7 +216,7 @@
 
 ## 亚朵
 
-[![第 18 课图 10　亚朵与睡眠消费](images/18/10.jpg)](images/18/10.jpg)
+[![第 18 课图 10　亚朵与睡眠消费](../../docs/assets/handouts/qiandao-18/18/10.webp)](../../docs/assets/handouts/qiandao-18/18/10.webp)
 
 *图 10　亚朵与睡眠消费 · [回看 35:57](https://www.bilibili.com/video/BV18HJB63ERD/?t=2157)*
 
@@ -232,7 +232,7 @@
 
 ## 渠道与媒体
 
-[![第 18 课图 11　酒店与商流链](images/18/11.jpg)](images/18/11.jpg)
+[![第 18 课图 11　酒店与商流链](../../docs/assets/handouts/qiandao-18/18/11.webp)](../../docs/assets/handouts/qiandao-18/18/11.webp)
 
 *图 11　酒店与商流链 · [回看 38:29](https://www.bilibili.com/video/BV18HJB63ERD/?t=2309)*
 
@@ -246,7 +246,7 @@
 
 所以我一直认为，这一课是被低估了，才1.2万观看，这个10万观看，也不足为奇，我认为，但是可能很多小伙伴，他没有想过，要建立自己的生意，但是到今天，你们应该重新考虑，人生是不是需要重新建立一门生意，给自己留一个退路。
 
-[![第 18 课图 12　Pine Tree Soap](images/18/12.jpg)](images/18/12.jpg)
+[![第 18 课图 12　Pine Tree Soap](../../docs/assets/handouts/qiandao-18/18/12.webp)](../../docs/assets/handouts/qiandao-18/18/12.webp)
 
 *图 12　Pine Tree Soap · [回看 40:23](https://www.bilibili.com/video/BV18HJB63ERD/?t=2423)*
 

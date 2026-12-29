@@ -4,7 +4,7 @@
 
 ## 行情一般有四个阶段
 
-[![第 13 课图 01　行情一般有四个阶段](images/13/01.jpg)](images/13/01.jpg)
+[![第 13 课图 01　行情一般有四个阶段](../../docs/assets/handouts/trader-vic-13/13/01.webp)](../../docs/assets/handouts/trader-vic-13/13/01.webp)
 
 *图 01　行情一般有四个阶段 · [回看 00:00](https://www.bilibili.com/video/BV13K4y1a7ED/?t=0)*
 
@@ -16,7 +16,7 @@
 
 不知道什么意思，你看到最后一页就知道了。
 
-[![第 13 课图 02　5月底的四个阶段](images/13/02.jpg)](images/13/02.jpg)
+[![第 13 课图 02　5月底的四个阶段](../../docs/assets/handouts/trader-vic-13/13/02.webp)](../../docs/assets/handouts/trader-vic-13/13/02.webp)
 
 *图 02　5月底的四个阶段 · [回看 01:07](https://www.bilibili.com/video/BV13K4y1a7ED/?t=67)*
 
@@ -52,7 +52,7 @@
 
 ## 风险与不确定性
 
-[![第 13 课图 03　风险与不确定性](images/13/03.jpg)](images/13/03.jpg)
+[![第 13 课图 03　风险与不确定性](../../docs/assets/handouts/trader-vic-13/13/03.webp)](../../docs/assets/handouts/trader-vic-13/13/03.webp)
 
 *图 03　风险与不确定性 · [回看 06:16](https://www.bilibili.com/video/BV13K4y1a7ED/?t=376)*
 
@@ -70,7 +70,7 @@
 
 当时这个大家都猜克林顿上台之后这个医药股会大涨，那实际上他上台之后的话传统的医药股下跌了，高新技术的这个生化股反而是上涨了。所以市场很难猜最终的一个走势，这个叫不确定性。
 
-[![第 13 课图 04　行情不好的时候，先杀高市盈率的](images/13/04.jpg)](images/13/04.jpg)
+[![第 13 课图 04　行情不好的时候，先杀高市盈率的](../../docs/assets/handouts/trader-vic-13/13/04.webp)](../../docs/assets/handouts/trader-vic-13/13/04.webp)
 
 *图 04　行情不好的时候，先杀高市盈率的 · [回看 09:24](https://www.bilibili.com/video/BV13K4y1a7ED/?t=564)*
 
@@ -84,7 +84,7 @@
 
 ## 不是树在动，是你的心在动
 
-[![第 13 课图 05　不是树在动，是你的心在动](images/13/05.jpg)](images/13/05.jpg)
+[![第 13 课图 05　不是树在动，是你的心在动](../../docs/assets/handouts/trader-vic-13/13/05.webp)](../../docs/assets/handouts/trader-vic-13/13/05.webp)
 
 *图 05　不是树在动，是你的心在动 · [回看 10:39](https://www.bilibili.com/video/BV13K4y1a7ED/?t=639)*
 
@@ -94,7 +94,7 @@
 
 所以你知道1928年的时候它有多高估。你不想短期之内承受大亏损，你不要去买高市盈率的股票、高估的股票就OK了。这个是可以把握的。
 
-[![第 13 课图 06　价值与市场](images/13/06.jpg)](images/13/06.jpg)
+[![第 13 课图 06　价值与市场](../../docs/assets/handouts/trader-vic-13/13/06.webp)](../../docs/assets/handouts/trader-vic-13/13/06.webp)
 
 *图 06　价值与市场 · [回看 11:50](https://www.bilibili.com/video/BV13K4y1a7ED/?t=710)*
 
@@ -112,7 +112,7 @@
 
 ## 我的心法
 
-[![第 13 课图 07　我的心法](images/13/07.jpg)](images/13/07.jpg)
+[![第 13 课图 07　我的心法](../../docs/assets/handouts/trader-vic-13/13/07.webp)](../../docs/assets/handouts/trader-vic-13/13/07.webp)
 
 *图 07　我的心法 · [回看 14:26](https://www.bilibili.com/video/BV13K4y1a7ED/?t=866)*
 

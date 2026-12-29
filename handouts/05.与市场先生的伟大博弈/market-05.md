@@ -4,7 +4,7 @@
 
 ## 铁路送货，电报送信，快递送钱
 
-[![第 5 课图 01](images/05/01.jpg)](images/05/01.jpg)
+[![第 5 课图 01](../../docs/assets/handouts/market-05/05/01.webp)](../../docs/assets/handouts/market-05/05/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV11a411C7nk/?t=0)*
 
@@ -26,23 +26,23 @@
 
 我们具体来复盘一下当年的情况。提示一下，课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。我们来了解金融史。你的想法不会改变你的人生，改变你的人生的是你的做法，所以大家一定要坚持学习。
 
-[![第 5 课图 02](images/05/02.jpg)](images/05/02.jpg)
+[![第 5 课图 02](../../docs/assets/handouts/market-05/05/02.webp)](../../docs/assets/handouts/market-05/05/02.webp)
 
 *图 02 · [回看 04:17](https://www.bilibili.com/video/BV11a411C7nk/?t=257)*
 
-[![第 5 课图 03](images/05/03.jpg)](images/05/03.jpg)
+[![第 5 课图 03](../../docs/assets/handouts/market-05/05/03.webp)](../../docs/assets/handouts/market-05/05/03.webp)
 
 *图 03 · [回看 04:25](https://www.bilibili.com/video/BV11a411C7nk/?t=265)*
 
 学招式就去我的收藏夹里面四个系列的公开课去学招式。你把里面招式学习了，你已经很厉害了。再学本课，是学内功的，《与弈》是学内功的。
 
-[![第 5 课图 04](images/05/04.jpg)](images/05/04.jpg)
+[![第 5 课图 04](../../docs/assets/handouts/market-05/05/04.webp)](../../docs/assets/handouts/market-05/05/04.webp)
 
 *图 04 · [回看 04:45](https://www.bilibili.com/video/BV11a411C7nk/?t=285)*
 
 四大基本原则，讲课前一定会给大家讲的。第一个是家国原则，你学了这些东西，你的净持仓方向要与国家利益相一致，你不要给国家添麻烦。第二个是息价原则，低利率周期做多股权，高利率周期做多债权。然后取舍原则，愿意通过主动放弃潜在利润来回避潜在风险。最后是坐标原则，建立坐标参照系，对价差下注，而不是对价格下注。四个基本原则，你无论学什么都要回到这里来去指导你的实践。
 
-[![第 5 课图 05](images/05/05.jpg)](images/05/05.jpg)
+[![第 5 课图 05](../../docs/assets/handouts/market-05/05/05.webp)](../../docs/assets/handouts/market-05/05/05.webp)
 
 *图 05 · [回看 05:24](https://www.bilibili.com/video/BV11a411C7nk/?t=324)*
 
@@ -50,7 +50,7 @@
 
 ## 加利福尼亚州是怎么来的？
 
-[![第 5 课图 06](images/05/06.jpg)](images/05/06.jpg)
+[![第 5 课图 06](../../docs/assets/handouts/market-05/05/06.webp)](../../docs/assets/handouts/market-05/05/06.webp)
 
 *图 06 · [回看 05:48](https://www.bilibili.com/video/BV11a411C7nk/?t=348)*
 
@@ -58,13 +58,13 @@
 
 但问题来了，加利福尼亚州是怎么来的呢？你看一下，美国建国的时候是十三个州，你在十三个州里面是找不到加利福尼亚州的。小伙伴你们知道这个加利福尼亚州是怎么来的吗？打在屏幕上，打在屏幕上。建国的时候没有的，但是为什么后来淘金热出现的这个州又在美国呢？
 
-[![第 5 课图 07](images/05/07.jpg)](images/05/07.jpg)
+[![第 5 课图 07](../../docs/assets/handouts/market-05/05/07.webp)](../../docs/assets/handouts/market-05/05/07.webp)
 
 *图 07 · [回看 06:37](https://www.bilibili.com/video/BV11a411C7nk/?t=397)*
 
 马克思对于美国，尤其是美国的南方，或者说美国的有一帮人，譬如说以杰斐逊为代表这帮人，他们的思想是理解很透彻的，看透了这帮人。马克思说，不断扩张领土，不断扩展奴隶制度到旧有界限之外，却是美国联邦各蓄奴州的生存规律。杰斐逊主义者，炒地皮的那群人，他们是很有扩张的冲动的，马克思早就看透了。
 
-[![第 5 课图 08](images/05/08.jpg)](images/05/08.jpg)
+[![第 5 课图 08](../../docs/assets/handouts/market-05/05/08.webp)](../../docs/assets/handouts/market-05/05/08.webp)
 
 *图 08 · [回看 07:15](https://www.bilibili.com/video/BV11a411C7nk/?t=435)*
 
@@ -78,7 +78,7 @@
 
 这个人在位的时候，他主导了美墨战争，美国和墨西哥的战争，然后得到了这几个州，这几个州占了今天美国25%的领土。这个就是一个血腥的扩张，血腥的扩张。这三个人。
 
-[![第 5 课图 09](images/05/09.jpg)](images/05/09.jpg)
+[![第 5 课图 09](../../docs/assets/handouts/market-05/05/09.webp)](../../docs/assets/handouts/market-05/05/09.webp)
 
 *图 09 · [回看 09:44](https://www.bilibili.com/video/BV11a411C7nk/?t=584)*
 
@@ -92,7 +92,7 @@
 
 所以我们为什么每一课讲每一轮的这个美国建国以来每一轮的资本泡沫都会提到一个总统？跟他的主义，跟他的策略密切相关。
 
-[![第 5 课图 10](images/05/10.jpg)](images/05/10.jpg)
+[![第 5 课图 10](../../docs/assets/handouts/market-05/05/10.webp)](../../docs/assets/handouts/market-05/05/10.webp)
 
 *图 10 · [回看 12:10](https://www.bilibili.com/video/BV11a411C7nk/?t=730)*
 
@@ -100,7 +100,7 @@
 
 然后他是美国第四任总统詹姆斯·麦迪逊的表亲。你会发现这一群总统都是几个家族，一家人这样子的，早期美国的总统。这个是美墨战争一个简单的过程，我们就不展开了。美墨战争的结果是美国通过这场战争夺取了墨西哥230万平方公里的土地，一跃成为地跨大西洋和太平洋的大国，美国从此获得在美洲的主宰地位。最重要的是什么呢？美国得到了加利福尼亚州，从而得到了世界金融中心的入场券。
 
-[![第 5 课图 11](images/05/11.jpg)](images/05/11.jpg)
+[![第 5 课图 11](../../docs/assets/handouts/market-05/05/11.webp)](../../docs/assets/handouts/market-05/05/11.webp)
 
 *图 11 · [回看 12:59](https://www.bilibili.com/video/BV11a411C7nk/?t=779)*
 
@@ -110,7 +110,7 @@
 
 ## 波尔克与淘金热
 
-[![第 5 课图 12](images/05/12.jpg)](images/05/12.jpg)
+[![第 5 课图 12](../../docs/assets/handouts/market-05/05/12.webp)](../../docs/assets/handouts/market-05/05/12.webp)
 
 *图 12 · [回看 14:23](https://www.bilibili.com/video/BV11a411C7nk/?t=863)*
 
@@ -126,13 +126,13 @@
 
 所以我们学习这个内容不会单纯地讲教科书的内容，我们会抓住当时的一些很重要的点，大家记住这些点，然后来理解今天的一些事情，然后不要被忽悠。你读书的主要目的是不要被忽悠。只要你不被忽悠，你就不容易把你劳动所得，或者说辛辛苦苦赚来的钱吐回去。
 
-[![第 5 课图 13](images/05/13.jpg)](images/05/13.jpg)
+[![第 5 课图 13](../../docs/assets/handouts/market-05/05/13.webp)](../../docs/assets/handouts/market-05/05/13.webp)
 
 *图 13 · [回看 17:09](https://www.bilibili.com/video/BV11a411C7nk/?t=1029)*
 
 他这个行为艺术很快就传遍了全球。19世纪世界各地黄金的发现都引发了人口、物资与金融的流动浪潮。然后加利福尼亚州的非印第安人口本来是1.4万的，到了1849年，过了一年就飙升了10万，过五年飙升到30万。全球的人都跑去淘金，金山。这个行为艺术影响大了。
 
-[![第 5 课图 14](images/05/14.jpg)](images/05/14.jpg)
+[![第 5 课图 14](../../docs/assets/handouts/market-05/05/14.webp)](../../docs/assets/handouts/market-05/05/14.webp)
 
 *图 14 · [回看 17:53](https://www.bilibili.com/video/BV11a411C7nk/?t=1073)*
 
@@ -146,13 +146,13 @@
 
 ## 为什么开发金矿会带来经济繁荣？
 
-[![第 5 课图 15](images/05/15.jpg)](images/05/15.jpg)
+[![第 5 课图 15](../../docs/assets/handouts/market-05/05/15.webp)](../../docs/assets/handouts/market-05/05/15.webp)
 
 *图 15 · [回看 19:37](https://www.bilibili.com/video/BV11a411C7nk/?t=1177)*
 
 为什么开发金矿会带来经济繁荣？有没有小伙伴知道？你学了四课你应该知道的。为什么开发金矿会带来经济繁荣？打在屏幕上。其实四个字可以表达清楚的，如果你没有办法用四个字来表达清楚的话，表明你前面几课没学好。开发金矿为什么会带来经济繁荣？
 
-[![第 5 课图 16](images/05/16.jpg)](images/05/16.jpg)
+[![第 5 课图 16](../../docs/assets/handouts/market-05/05/16.webp)](../../docs/assets/handouts/market-05/05/16.webp)
 
 *图 16 · [回看 20:08](https://www.bilibili.com/video/BV11a411C7nk/?t=1208)*
 
@@ -176,11 +176,11 @@
 
 这个就是所谓硬通货，它的货币本位的一个 bug。只要你能够生产这种硬通货，你就掌握了印钞权。为什么开发金矿会带来经济繁荣？因为在金本位下淘金就是印钞票，货币扩张。答对了没有？答不对要重新回去刷课，复习一下，这是最基本的理念。
 
-[![第 5 课图 17](images/05/17.jpg)](images/05/17.jpg)
+[![第 5 课图 17](../../docs/assets/handouts/market-05/05/17.webp)](../../docs/assets/handouts/market-05/05/17.webp)
 
 *图 17 · [回看 24:22](https://www.bilibili.com/video/BV11a411C7nk/?t=1462)*
 
-[![第 5 课图 18](images/05/18.jpg)](images/05/18.jpg)
+[![第 5 课图 18](../../docs/assets/handouts/market-05/05/18.webp)](../../docs/assets/handouts/market-05/05/18.webp)
 
 *图 18 · [回看 24:36](https://www.bilibili.com/video/BV11a411C7nk/?t=1476)*
 
@@ -188,7 +188,7 @@
 
 ## 铁路证券的热潮
 
-[![第 5 课图 19](images/05/19.jpg)](images/05/19.jpg)
+[![第 5 课图 19](../../docs/assets/handouts/market-05/05/19.webp)](../../docs/assets/handouts/market-05/05/19.webp)
 
 *图 19 · [回看 25:10](https://www.bilibili.com/video/BV11a411C7nk/?t=1510)*
 
@@ -196,7 +196,7 @@
 
 你看铁路证券数量不断地增加，不断地增加。在数量不断增加、投机不断地爆发繁荣的过程当中，美国的铁路网从无到有，然后到1913年的时候，这是顶峰了。下面这幅图是1913年时候美国的一个顶峰，铁路网络的一个顶峰，就是这样。所以它是华尔街的证券的发行来融资来支撑的，不是靠美国政府，也不是靠单一的家庭或者某一个公司可以扛得住这样的一个开支的。
 
-[![第 5 课图 20](images/05/20.jpg)](images/05/20.jpg)
+[![第 5 课图 20](../../docs/assets/handouts/market-05/05/20.webp)](../../docs/assets/handouts/market-05/05/20.webp)
 
 *图 20 · [回看 26:17](https://www.bilibili.com/video/BV11a411C7nk/?t=1577)*
 
@@ -206,7 +206,7 @@
 
 这个是整个发生的一个链条。你可以比照一下《伟大的博弈》这本书里面每一轮资产泡沫，它整个过程有没有一些交点，有没有相似的地方？你找到一种通用的模式，才能够增进你对这个时代的理解，才能够增进你对你账户上面的财富、口袋里面的钱的一个理解，才会对你一生、你的命运走向有更深刻的一个理解。
 
-[![第 5 课图 21](images/05/21.jpg)](images/05/21.jpg)
+[![第 5 课图 21](../../docs/assets/handouts/market-05/05/21.webp)](../../docs/assets/handouts/market-05/05/21.webp)
 
 *图 21 · [回看 27:52](https://www.bilibili.com/video/BV11a411C7nk/?t=1672)*
 
@@ -220,7 +220,7 @@
 
 ## 铁路证券泡沫与掺水股
 
-[![第 5 课图 22](images/05/22.jpg)](images/05/22.jpg)
+[![第 5 课图 22](../../docs/assets/handouts/market-05/05/22.webp)](../../docs/assets/handouts/market-05/05/22.webp)
 
 *图 22 · [回看 29:44](https://www.bilibili.com/video/BV11a411C7nk/?t=1784)*
 
@@ -228,7 +228,7 @@
 
 1857年的华尔街有首打油诗是这样描绘的，周一白手起家买房产，周二债台高筑数百万，周三琼楼金碧筑雕栏，周四劳苦半生终见欢，周五霓裳舞会意阑珊，周六一朝破产褴褛还。就是这个，泡沫、危机，最后剩下价值。你本身是怎么样的，你的基础扎不扎实，就看你在危机过后剩下什么。
 
-[![第 5 课图 23](images/05/23.jpg)](images/05/23.jpg)
+[![第 5 课图 23](../../docs/assets/handouts/market-05/05/23.webp)](../../docs/assets/handouts/market-05/05/23.webp)
 
 *图 23 · [回看 31:03](https://www.bilibili.com/video/BV11a411C7nk/?t=1863)*
 
@@ -242,7 +242,7 @@
 
 这个主人公就给这些牛吃大量的盐，然后把它们赶到路上，去到这个小河的时候，快到集市了，那些牛看到河水就拼命地喝，每只牛都喝上几斤水。然后喝得饱饱的就跑到集市那里去，一称，这样子就多赚了人家10%到20%的一个重量，历史书是这样记的。当然这一招我相信不是这个人自己发明的，应该是当时一个普遍的做法。
 
-[![第 5 课图 24](images/05/24.jpg)](images/05/24.jpg)
+[![第 5 课图 24](../../docs/assets/handouts/market-05/05/24.webp)](../../docs/assets/handouts/market-05/05/24.webp)
 
 *图 24 · [回看 33:46](https://www.bilibili.com/video/BV11a411C7nk/?t=2026)*
 
@@ -260,7 +260,7 @@
 
 ## 范德比尔特与伊利铁路
 
-[![第 5 课图 25](images/05/25.jpg)](images/05/25.jpg)
+[![第 5 课图 25](../../docs/assets/handouts/market-05/05/25.webp)](../../docs/assets/handouts/market-05/05/25.webp)
 
 *图 25 · [回看 36:11](https://www.bilibili.com/video/BV11a411C7nk/?t=2171)*
 
@@ -280,7 +280,7 @@
 
 问题来了，做大股东怎么大发横财？做大股东理论来说应该是很惨的，他手上拿着一堆股票，然后手上没什么钱。你在饭局上你见到他，其实大部分的上市公司的一些说自己是大股东、控股股东，其实都不是太有意思，因为他也不方便卖，那些都是纸上财富。
 
-[![第 5 课图 26](images/05/26.jpg)](images/05/26.jpg)
+[![第 5 课图 26](../../docs/assets/handouts/market-05/05/26.webp)](../../docs/assets/handouts/market-05/05/26.webp)
 
 *图 26 · [回看 39:56](https://www.bilibili.com/video/BV11a411C7nk/?t=2396)*
 
@@ -298,7 +298,7 @@
 
 所以你知道美国这个司法，表面上好像很公正，但是实际上背后从两百年前开始，它就有纠缠了那么多的一些利益在里面。多空双方各收买一位大法官，来制定一些对自己有利的交易规则。表面它的程序一定是公平公正的，但是你要知道资本本身就是嗜血的，只要有暴利它什么都做得出来。这个在美国当年体现得淋漓尽致，大家一定要搞清楚，它的财富怎么积累的，它怎么起家的。
 
-[![第 5 课图 27](images/05/27.jpg)](images/05/27.jpg)
+[![第 5 课图 27](../../docs/assets/handouts/market-05/05/27.webp)](../../docs/assets/handouts/market-05/05/27.webp)
 
 *图 27 · [回看 43:47](https://www.bilibili.com/video/BV11a411C7nk/?t=2627)*
 
@@ -314,7 +314,7 @@
 
 ## 丹尼尔·德鲁的破产
 
-[![第 5 课图 28](images/05/28.jpg)](images/05/28.jpg)
+[![第 5 课图 28](../../docs/assets/handouts/market-05/05/28.webp)](../../docs/assets/handouts/market-05/05/28.webp)
 
 *图 28 · [回看 46:24](https://www.bilibili.com/video/BV11a411C7nk/?t=2784)*
 
@@ -326,7 +326,7 @@
 
 刚才已经说了，二级市场是无利可图的，除非你能够发现这个市场的一个规则的漏洞。但是当这个规则漏洞补上的时候，就是你破产的那一天。如果你做持续的一个投机者，不断地投机倒把，当这个规则被补上的时候就是你破产的那一天。这是金融历史告诉我们的。我把这个东西概括好之后打包送给大家，大家收好，然后好好思考一下自己要怎么做。
 
-[![第 5 课图 29](images/05/29.jpg)](images/05/29.jpg)
+[![第 5 课图 29](../../docs/assets/handouts/market-05/05/29.webp)](../../docs/assets/handouts/market-05/05/29.webp)
 
 *图 29 · [回看 48:13](https://www.bilibili.com/video/BV11a411C7nk/?t=2893)*
 
@@ -342,11 +342,11 @@
 
 ## 周期性繁荣的尾声
 
-[![第 5 课图 30](images/05/30.jpg)](images/05/30.jpg)
+[![第 5 课图 30](../../docs/assets/handouts/market-05/05/30.webp)](../../docs/assets/handouts/market-05/05/30.webp)
 
 *图 30 · [回看 49:24](https://www.bilibili.com/video/BV11a411C7nk/?t=2964)*
 
-[![第 5 课图 31](images/05/31.jpg)](images/05/31.jpg)
+[![第 5 课图 31](../../docs/assets/handouts/market-05/05/31.webp)](../../docs/assets/handouts/market-05/05/31.webp)
 
 *图 31 · [回看 49:32](https://www.bilibili.com/video/BV11a411C7nk/?t=2972)*
 
@@ -356,7 +356,7 @@
 
 这个就是泡沫过程当中的一些现象。这是几年前在互联网上出现的，我看到之后我人都惊呆了，没见过这样的场面，一个回形针1500块钱，没见过这样的场面。不是说买不起，而是觉得这个有点考验我的智商，我没想通。
 
-[![第 5 课图 32](images/05/32.jpg)](images/05/32.jpg)
+[![第 5 课图 32](../../docs/assets/handouts/market-05/05/32.webp)](../../docs/assets/handouts/market-05/05/32.webp)
 
 *图 32 · [回看 50:52](https://www.bilibili.com/video/BV11a411C7nk/?t=3052)*
 
@@ -366,7 +366,7 @@
 
 第三个，码头上停满了船，大部分没活干，有活干的报酬也低得可怜。这今天叫什么？内卷，内卷。还有六千架棉纺机只能闲置，这叫什么？产能过剩，产能过剩。内卷不代表产能过剩，内卷大家还在拼命地干活。你要清楚地看到，大家努力赚不到钱，然后很多的产能是闲置的，没有订单，这种才叫作产能过剩。你不要搞错了。
 
-[![第 5 课图 33](images/05/33.jpg)](images/05/33.jpg)
+[![第 5 课图 33](../../docs/assets/handouts/market-05/05/33.webp)](../../docs/assets/handouts/market-05/05/33.webp)
 
 *图 33 · [回看 51:53](https://www.bilibili.com/video/BV11a411C7nk/?t=3113)*
 
@@ -378,7 +378,7 @@
 
 出现储户在银行外面排成长队，挤兑。今天很难看到这个情况了，大家都是用网上银行的。储户在银行外面排队，挤兑。
 
-[![第 5 课图 34](images/05/34.jpg)](images/05/34.jpg)
+[![第 5 课图 34](../../docs/assets/handouts/market-05/05/34.webp)](../../docs/assets/handouts/market-05/05/34.webp)
 
 *图 34 · [回看 53:11](https://www.bilibili.com/video/BV11a411C7nk/?t=3191)*
 
@@ -388,7 +388,7 @@
 
 还有伦敦和巴黎知道了纽约的困境，停止为纽约提供流动性，就不再借钱给纽约的银行了。然后欧洲市场利率飙升，你纽约的人想去欧洲那里借钱，很贵。然后欧洲投资者立刻从纽约抽逃资金。你会看到外资抽逃，离岸市场资金紧张，是真正的风险。你记住这三个是真正的风险。
 
-[![第 5 课图 35](images/05/35.jpg)](images/05/35.jpg)
+[![第 5 课图 35](../../docs/assets/handouts/market-05/05/35.webp)](../../docs/assets/handouts/market-05/05/35.webp)
 
 *图 35 · [回看 54:29](https://www.bilibili.com/video/BV11a411C7nk/?t=3269)*
 
@@ -396,7 +396,7 @@
 
 ## 联合太平洋铁路与奥马哈的百货店
 
-[![第 5 课图 36](images/05/36.jpg)](images/05/36.jpg)
+[![第 5 课图 36](../../docs/assets/handouts/market-05/05/36.webp)](../../docs/assets/handouts/market-05/05/36.webp)
 
 *图 36 · [回看 54:43](https://www.bilibili.com/video/BV11a411C7nk/?t=3283)*
 
@@ -412,7 +412,7 @@
 
 你要理解，人家不是杂货店店主，不是开士多店的，他是开电商平台的，用今天的话来讲。这个彩蛋，大家很多人对巴菲特不是太了解，我这里讲到铁路网就给大家补充一下这些知识。大家学得越多，然后被人忽悠的概率就越低。
 
-[![第 5 课图 37](images/05/37.jpg)](images/05/37.jpg)
+[![第 5 课图 37](../../docs/assets/handouts/market-05/05/37.webp)](../../docs/assets/handouts/market-05/05/37.webp)
 
 *图 37 · [回看 57:31](https://www.bilibili.com/video/BV11a411C7nk/?t=3451)*
 

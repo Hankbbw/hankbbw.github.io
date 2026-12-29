@@ -4,7 +4,7 @@
 
 ## 究竟什么是成长性？
 
-[![第 3 课图 01　究竟什么是成长性？](images/03/01.jpg)](images/03/01.jpg)
+[![第 3 课图 01　究竟什么是成长性？](../../docs/assets/handouts/neff-03/03/01.webp)](../../docs/assets/handouts/neff-03/03/01.webp)
 
 *图 01　究竟什么是成长性？ · [回看 00:00](https://www.bilibili.com/video/BV1LV411c7HN/?t=0)*
 
@@ -20,7 +20,7 @@
 
 看了这一课就想爬楼学习上一课，并且对下一课充满期待。那么你可能会觉得怎么，没有那么严重吧？来，做道题，看你是不是真的那么理解。
 
-[![第 3 课图 02　本金的投入产出比还是回收本金所需时间？](images/03/02.jpg)](images/03/02.jpg)
+[![第 3 课图 02　本金的投入产出比还是回收本金所需时间？](../../docs/assets/handouts/neff-03/03/02.webp)](../../docs/assets/handouts/neff-03/03/02.webp)
 
 *图 02　本金的投入产出比还是回收本金所需时间？ · [回看 01:56](https://www.bilibili.com/video/BV1LV411c7HN/?t=116)*
 
@@ -44,7 +44,7 @@ B，回收本金所需要的时间。
 
 ## 没有成长性的便宜就是坑
 
-[![第 3 课图 03　没有成长性的便宜就是坑](images/03/03.jpg)](images/03/03.jpg)
+[![第 3 课图 03　没有成长性的便宜就是坑](../../docs/assets/handouts/neff-03/03/03.webp)](../../docs/assets/handouts/neff-03/03/03.webp)
 
 *图 03　没有成长性的便宜就是坑 · [回看 03:26](https://www.bilibili.com/video/BV1LV411c7HN/?t=206)*
 
@@ -70,7 +70,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 好，本课内容全部用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 3 课图 04　约翰·聂夫的秘密](images/03/04.jpg)](images/03/04.jpg)
+[![第 3 课图 04　约翰·聂夫的秘密](../../docs/assets/handouts/neff-03/03/04.webp)](../../docs/assets/handouts/neff-03/03/04.webp)
 
 *图 04　约翰·聂夫的秘密 · [回看 06:08](https://www.bilibili.com/video/BV1LV411c7HN/?t=368)*
 
@@ -80,7 +80,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 要埋头学习，每周抽一个下午就行了。你不要说周一到周天都在坚持学习，那你还用生活的，是吧？每周抽一个时间学习吧。
 
-[![第 3 课图 05　家国原则、息价原则、取舍原则、坐标原则](images/03/05.jpg)](images/03/05.jpg)
+[![第 3 课图 05　家国原则、息价原则、取舍原则、坐标原则](../../docs/assets/handouts/neff-03/03/05.webp)](../../docs/assets/handouts/neff-03/03/05.webp)
 
 *图 05　家国原则、息价原则、取舍原则、坐标原则 · [回看 06:53](https://www.bilibili.com/video/BV1LV411c7HN/?t=413)*
 
@@ -98,19 +98,19 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 温故知新
 
-[![第 3 课图 06　温故知新](images/03/06.jpg)](images/03/06.jpg)
+[![第 3 课图 06　温故知新](../../docs/assets/handouts/neff-03/03/06.webp)](../../docs/assets/handouts/neff-03/03/06.webp)
 
 *图 06　温故知新 · [回看 08:50](https://www.bilibili.com/video/BV1LV411c7HN/?t=530)*
 
 好，温故知新呢，我们讲了前两课，第一课，第一课其实就是第一步取舍。做生意，不做什么比做什么更重要。
 
-[![第 3 课图 07　先找买家，否则你就是买家](images/03/07.jpg)](images/03/07.jpg)
+[![第 3 课图 07　先找买家，否则你就是买家](../../docs/assets/handouts/neff-03/03/07.webp)](../../docs/assets/handouts/neff-03/03/07.webp)
 
 *图 07　先找买家，否则你就是买家 · [回看 09:01](https://www.bilibili.com/video/BV1LV411c7HN/?t=541)*
 
 第一个取舍就是你要先找到买家，不然你就不要干了。你不要说我先去拿货，先去开拓渠道，然后就等着躺赢。然后你等着等着就变成咸鱼了。因为这个时代你是要先找到买家才去根据买家的需求去拿货的，根据市场的需求去拿货的。你没发现买家，你就不要做了，这叫第一步取舍。
 
-[![第 3 课图 08　价格 A 与成本优势](images/03/08.jpg)](images/03/08.jpg)
+[![第 3 课图 08　价格 A 与成本优势](../../docs/assets/handouts/neff-03/03/08.webp)](../../docs/assets/handouts/neff-03/03/08.webp)
 
 *图 08　价格 A 与成本优势 · [回看 09:32](https://www.bilibili.com/video/BV1LV411c7HN/?t=572)*
 
@@ -118,7 +118,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 那你就是最大的买家，最后货都砸在你手上。
 
-[![第 3 课图 09　可比单价与零整比](images/03/09.jpg)](images/03/09.jpg)
+[![第 3 课图 09　可比单价与零整比](../../docs/assets/handouts/neff-03/03/09.webp)](../../docs/assets/handouts/neff-03/03/09.webp)
 
 *图 09　可比单价与零整比 · [回看 10:07](https://www.bilibili.com/video/BV1LV411c7HN/?t=607)*
 
@@ -134,7 +134,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 价格 B
 
-[![第 3 课图 10　价格 B](images/03/10.jpg)](images/03/10.jpg)
+[![第 3 课图 10　价格 B](../../docs/assets/handouts/neff-03/03/10.webp)](../../docs/assets/handouts/neff-03/03/10.webp)
 
 *图 10　价格 B · [回看 11:26](https://www.bilibili.com/video/BV1LV411c7HN/?t=686)*
 
@@ -156,7 +156,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 这个铺转出去了，好了，7 月份转出去的时候又有新的一轮接手。有很多人还是有创业的心的，又去接手，接手，最快的三天就想转让，通常是七天到 14 天转让。为什么？为什么？因为就是这个三步取舍他们没做好。
 
-[![第 3 课图 11　奇衡 DK 三步取舍](images/03/11.jpg)](images/03/11.jpg)
+[![第 3 课图 11　奇衡 DK 三步取舍](../../docs/assets/handouts/neff-03/03/11.webp)](../../docs/assets/handouts/neff-03/03/11.webp)
 
 *图 11　奇衡 DK 三步取舍 · [回看 13:54](https://www.bilibili.com/video/BV1LV411c7HN/?t=834)*
 
@@ -168,7 +168,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 第三步是什么者取、什么者舍呢？就要听今天的课了啊。
 
-[![第 3 课图 12　市场会报出价格 B1，这取决于竞争](images/03/12.jpg)](images/03/12.jpg)
+[![第 3 课图 12　市场会报出价格 B1，这取决于竞争](../../docs/assets/handouts/neff-03/03/12.webp)](../../docs/assets/handouts/neff-03/03/12.webp)
 
 *图 12　市场会报出价格 B1，这取决于竞争 · [回看 14:55](https://www.bilibili.com/video/BV1LV411c7HN/?t=895)*
 
@@ -182,7 +182,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 胡雪岩与生丝
 
-[![第 3 课图 13　垄断生丝，看似一本万利的生意](images/03/13.jpg)](images/03/13.jpg)
+[![第 3 课图 13　垄断生丝，看似一本万利的生意](../../docs/assets/handouts/neff-03/03/13.webp)](../../docs/assets/handouts/neff-03/03/13.webp)
 
 *图 13　垄断生丝，看似一本万利的生意 · [回看 15:50](https://www.bilibili.com/video/BV1LV411c7HN/?t=950)*
 
@@ -198,7 +198,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 我们在商言商，看看他错在哪里。你如果第三步取舍没做好，就算你是胡雪岩这样的顶级商业高手，也会失败，一败涂地。
 
-[![第 3 课图 14　胡雪岩的银号与生丝生意](images/03/14.jpg)](images/03/14.jpg)
+[![第 3 课图 14　胡雪岩的银号与生丝生意](../../docs/assets/handouts/neff-03/03/14.webp)](../../docs/assets/handouts/neff-03/03/14.webp)
 
 *图 14　胡雪岩的银号与生丝生意 · [回看 17:46](https://www.bilibili.com/video/BV1LV411c7HN/?t=1066)*
 
@@ -234,7 +234,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 成长性与租金累积
 
-[![第 3 课图 15　成长性不是增长速度，而是租金累积](images/03/15.jpg)](images/03/15.jpg)
+[![第 3 课图 15　成长性不是增长速度，而是租金累积](../../docs/assets/handouts/neff-03/03/15.webp)](../../docs/assets/handouts/neff-03/03/15.webp)
 
 *图 15　成长性不是增长速度，而是租金累积 · [回看 21:28](https://www.bilibili.com/video/BV1LV411c7HN/?t=1288)*
 
@@ -274,7 +274,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 租和准租
 
-[![第 3 课图 16　租、经济租、准租、寻租](images/03/16.jpg)](images/03/16.jpg)
+[![第 3 课图 16　租、经济租、准租、寻租](../../docs/assets/handouts/neff-03/03/16.webp)](../../docs/assets/handouts/neff-03/03/16.webp)
 
 *图 16　租、经济租、准租、寻租 · [回看 25:45](https://www.bilibili.com/video/BV1LV411c7HN/?t=1545)*
 
@@ -324,7 +324,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 租，这页 PPT 的概念价值连城。
 
-[![第 3 课图 17　总供给固定期间的服务价格](images/03/17.jpg)](images/03/17.jpg)
+[![第 3 课图 17　总供给固定期间的服务价格](../../docs/assets/handouts/neff-03/03/17.webp)](../../docs/assets/handouts/neff-03/03/17.webp)
 
 *图 17　总供给固定期间的服务价格 · [回看 31:13](https://www.bilibili.com/video/BV1LV411c7HN/?t=1873)*
 
@@ -362,7 +362,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 致富靠的是租
 
-[![第 3 课图 18　跟风囤积紧俏物资](images/03/18.jpg)](images/03/18.jpg)
+[![第 3 课图 18　跟风囤积紧俏物资](../../docs/assets/handouts/neff-03/03/18.webp)](../../docs/assets/handouts/neff-03/03/18.webp)
 
 *图 18　跟风囤积紧俏物资 · [回看 36:45](https://www.bilibili.com/video/BV1LV411c7HN/?t=2205)*
 
@@ -374,7 +374,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 理解吗？这节课的重要作用在这里，我不知道你听到这一课的这一页 PPT 没有？
 
-[![第 3 课图 19　回收本金所需时间](images/03/19.jpg)](images/03/19.jpg)
+[![第 3 课图 19　回收本金所需时间](../../docs/assets/handouts/neff-03/03/19.webp)](../../docs/assets/handouts/neff-03/03/19.webp)
 
 *图 19　回收本金所需时间 · [回看 38:52](https://www.bilibili.com/video/BV1LV411c7HN/?t=2332)*
 
@@ -384,7 +384,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 所以为什么有那么多小伙伴我 400 多个视频他们都在爬楼看？因为他知道我是真正用心在分享的。而且都是免费的公开课，一定要支持，一定要免费分享给大家。帮助大家。减少这个试错的成本。那么你可能又会说我难道我就不算投入产出比吗？不是不算，你先搞清楚产出是怎么来的，再去算投入产出比。对吧，你没搞清楚产出怎么来的，你认为准租就是唯一的产出，你算投入产出比这个算不出来的。
 
-[![第 3 课图 20　找到买家、成本优势、租、投入产出](images/03/20.jpg)](images/03/20.jpg)
+[![第 3 课图 20　找到买家、成本优势、租、投入产出](../../docs/assets/handouts/neff-03/03/20.webp)](../../docs/assets/handouts/neff-03/03/20.webp)
 
 *图 20　找到买家、成本优势、租、投入产出 · [回看 40:54](https://www.bilibili.com/video/BV1LV411c7HN/?t=2454)*
 
@@ -396,7 +396,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 奇衡 DK 三步取舍
 
-[![第 3 课图 21　有市无价者取，边际安全者取，有租者取](images/03/21.jpg)](images/03/21.jpg)
+[![第 3 课图 21　有市无价者取，边际安全者取，有租者取](../../docs/assets/handouts/neff-03/03/21.webp)](../../docs/assets/handouts/neff-03/03/21.webp)
 
 *图 21　有市无价者取，边际安全者取，有租者取 · [回看 42:40](https://www.bilibili.com/video/BV1LV411c7HN/?t=2560)*
 
@@ -410,7 +410,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 投入产出取决于什么？
 
-[![第 3 课图 22　不可胜在己，可胜在敌](images/03/22.jpg)](images/03/22.jpg)
+[![第 3 课图 22　不可胜在己，可胜在敌](../../docs/assets/handouts/neff-03/03/22.webp)](../../docs/assets/handouts/neff-03/03/22.webp)
 
 *图 22　不可胜在己，可胜在敌 · [回看 44:25](https://www.bilibili.com/video/BV1LV411c7HN/?t=2665)*
 
@@ -422,7 +422,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 这叫可胜在敌，请把“可胜在敌”打在屏幕上。不可胜在己，可胜在敌。不要整天觉得在一种追求准租的过程当中，你自己有多厉害。你这是妄想。投入产出比分为准租投产比和租金投产比。租金投产比，这个刚才已经讲过租金概念了，自己会算了。准租投产比才是你们真正要了解的一个很重要的知识点。它是取决于什么呢？
 
-[![第 3 课图 23　抖音与 TikTok](images/03/23.jpg)](images/03/23.jpg)
+[![第 3 课图 23　抖音与 TikTok](../../docs/assets/handouts/neff-03/03/23.webp)](../../docs/assets/handouts/neff-03/03/23.webp)
 
 *图 23　抖音与 TikTok · [回看 46:50](https://www.bilibili.com/video/BV1LV411c7HN/?t=2810)*
 
@@ -432,7 +432,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 用租来回本需要熬多少时间？
 
-[![第 3 课图 24　准租投产比](images/03/24.jpg)](images/03/24.jpg)
+[![第 3 课图 24　准租投产比](../../docs/assets/handouts/neff-03/03/24.webp)](../../docs/assets/handouts/neff-03/03/24.webp)
 
 *图 24　准租投产比 · [回看 48:37](https://www.bilibili.com/video/BV1LV411c7HN/?t=2917)*
 
@@ -446,7 +446,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 营运资金周转率
 
-[![第 3 课图 25　商品库存管理与资金效率管理](images/03/25.jpg)](images/03/25.jpg)
+[![第 3 课图 25　商品库存管理与资金效率管理](../../docs/assets/handouts/neff-03/03/25.webp)](../../docs/assets/handouts/neff-03/03/25.webp)
 
 *图 25　商品库存管理与资金效率管理 · [回看 51:02](https://www.bilibili.com/video/BV1LV411c7HN/?t=3062)*
 
@@ -462,7 +462,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 所以，对于成长性，我们应该把注意力放在各种生意用租来回本需要熬多少时间。你知道熬多少时间，你才是真正的长期主义者。
 
-[![第 3 课图 26　保持充足流动性去收租](images/03/26.jpg)](images/03/26.jpg)
+[![第 3 课图 26　保持充足流动性去收租](../../docs/assets/handouts/neff-03/03/26.webp)](../../docs/assets/handouts/neff-03/03/26.webp)
 
 *图 26　保持充足流动性去收租 · [回看 53:54](https://www.bilibili.com/video/BV1LV411c7HN/?t=3234)*
 
@@ -472,7 +472,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 ## 唯天下至拙，能胜天下至巧
 
-[![第 3 课图 27　唯天下至拙，能胜天下至巧](images/03/27.jpg)](images/03/27.jpg)
+[![第 3 课图 27　唯天下至拙，能胜天下至巧](../../docs/assets/handouts/neff-03/03/27.webp)](../../docs/assets/handouts/neff-03/03/27.webp)
 
 *图 27　唯天下至拙，能胜天下至巧 · [回看 54:51](https://www.bilibili.com/video/BV1LV411c7HN/?t=3291)*
 
@@ -480,7 +480,7 @@ The commodity arrives at currency is an alarmingly dangerous saltation. Saltatio
 
 唯天下至拙，能胜天下至巧。扎扎实实地去熬。熬什么？有租金的模式。好吧，期待下一课吧，这一课讲到这里了。
 
-[![第 3 课图 28　To be continued](images/03/28.jpg)](images/03/28.jpg)
+[![第 3 课图 28　To be continued](../../docs/assets/handouts/neff-03/03/28.webp)](../../docs/assets/handouts/neff-03/03/28.webp)
 
 *图 28　To be continued · [回看 55:38](https://www.bilibili.com/video/BV1LV411c7HN/?t=3338)*
 

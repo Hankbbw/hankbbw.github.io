@@ -4,7 +4,7 @@
 
 ## 行情105度，为何你连瓶水都没拿走？
 
-[![第 6 课图 01　行情105度，为何你连瓶水都没拿走？](images/06/01.jpg)](images/06/01.jpg)
+[![第 6 课图 01　行情105度，为何你连瓶水都没拿走？](../../docs/assets/handouts/selling-06/06/01.webp)](../../docs/assets/handouts/selling-06/06/01.webp)
 
 *图 01　行情105度，为何你连瓶水都没拿走？ · [回看 00:00](https://www.bilibili.com/video/BV1sU4y1H771/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 科创50与创业板50
 
-[![第 6 课图 02　科创50与创业板50](images/06/02.jpg)](images/06/02.jpg)
+[![第 6 课图 02　科创50与创业板50](../../docs/assets/handouts/selling-06/06/02.webp)](../../docs/assets/handouts/selling-06/06/02.webp)
 
 *图 02　科创50与创业板50 · [回看 02:49](https://www.bilibili.com/video/BV1sU4y1H771/?t=169)*
 
@@ -50,7 +50,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 6 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](images/06/v365.jpg)](images/06/v365.jpg)
+[![第 6 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-06/06/v365.webp)](../../docs/assets/handouts/selling-06/06/v365.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（1） · [回看 06:05](https://www.bilibili.com/video/BV1sU4y1H771/?t=365)*
 
@@ -70,7 +70,7 @@
 
 然后“以短线交易秘诀为生”，整堂课二十七小课加一个考试，就为了讲解一句话，如果你不UBW又不矩，那你就厚礼谢了。
 
-[![第 6 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](images/06/v568.jpg)](images/06/v568.jpg)
+[![第 6 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-06/06/v568.webp)](../../docs/assets/handouts/selling-06/06/v568.webp)
 
 *图 04　奇衡DK铁粉和爽身粉应知应会（2） · [回看 09:28](https://www.bilibili.com/video/BV1sU4y1H771/?t=568)*
 
@@ -102,7 +102,7 @@
 
 ## 房地产指数与沪深300
 
-[![第 6 课图 05　房地产指数与沪深300](images/06/03.jpg)](images/06/03.jpg)
+[![第 6 课图 05　房地产指数与沪深300](../../docs/assets/handouts/selling-06/06/03.webp)](../../docs/assets/handouts/selling-06/06/03.webp)
 
 *图 05　房地产指数与沪深300 · [回看 14:28](https://www.bilibili.com/video/BV1sU4y1H771/?t=868)*
 
@@ -122,7 +122,7 @@
 
 ## 亚历山大埃尔德的建议
 
-[![第 6 课图 06　亚历山大埃尔德的建议](images/06/04.jpg)](images/06/04.jpg)
+[![第 6 课图 06　亚历山大埃尔德的建议](../../docs/assets/handouts/selling-06/06/04.webp)](../../docs/assets/handouts/selling-06/06/04.webp)
 
 *图 06　亚历山大埃尔德的建议 · [回看 16:55](https://www.bilibili.com/video/BV1sU4y1H771/?t=1015)*
 
@@ -164,7 +164,7 @@
 
 你这个交易其实是自己跟自己斗争。自己跟自己斗争的话，你如果对自己不坦白，自欺欺人的话，市场先生会把你按在地上摩擦的。你只有和自己达成一致，你才能够一致对外去跟市场先生单挑。你不要自欺欺人，好吧？
 
-[![第 6 课图 07　做练习前必学](images/06/05.jpg)](images/06/05.jpg)
+[![第 6 课图 07　做练习前必学](../../docs/assets/handouts/selling-06/06/05.webp)](../../docs/assets/handouts/selling-06/06/05.webp)
 
 *图 07　做练习前必学 · [回看 24:21](https://www.bilibili.com/video/BV1sU4y1H771/?t=1461)*
 
@@ -178,7 +178,7 @@
 
 ## 练习一 · 止盈价、止损与期望损益比
 
-[![第 6 课图 08　练习一 · 止盈价、止损与期望损益比](images/06/06.jpg)](images/06/06.jpg)
+[![第 6 课图 08　练习一 · 止盈价、止损与期望损益比](../../docs/assets/handouts/selling-06/06/06.webp)](../../docs/assets/handouts/selling-06/06/06.webp)
 
 *图 08　练习一 · 止盈价、止损与期望损益比 · [回看 25:40](https://www.bilibili.com/video/BV1sU4y1H771/?t=1540)*
 
@@ -196,7 +196,7 @@
 
 就是比如说，你可以使用年线作为止损，你也可以使用矩形，两者取最适合你的。然后第三个，这个股票的期望损益比是多少？冒一单位风险换几单位的回报？
 
-[![第 6 课图 09　练习一 · 年线和矩形下沿](images/06/07.jpg)](images/06/07.jpg)
+[![第 6 课图 09　练习一 · 年线和矩形下沿](../../docs/assets/handouts/selling-06/06/07.webp)](../../docs/assets/handouts/selling-06/06/07.webp)
 
 *图 09　练习一 · 年线和矩形下沿 · [回看 28:34](https://www.bilibili.com/video/BV1sU4y1H771/?t=1714)*
 
@@ -222,7 +222,7 @@
 
 ## 练习二 · 最高点与最低点
 
-[![第 6 课图 10　练习二 · 最高点与最低点](images/06/08.jpg)](images/06/08.jpg)
+[![第 6 课图 10　练习二 · 最高点与最低点](../../docs/assets/handouts/selling-06/06/08.webp)](../../docs/assets/handouts/selling-06/06/08.webp)
 
 *图 10　练习二 · 最高点与最低点 · [回看 32:11](https://www.bilibili.com/video/BV1sU4y1H771/?t=1931)*
 
@@ -234,7 +234,7 @@
 
 ## 练习二 · 止盈价与年线下方的矩形
 
-[![第 6 课图 11　练习二 · 止盈价与年线下方的矩形](images/06/09.jpg)](images/06/09.jpg)
+[![第 6 课图 11　练习二 · 止盈价与年线下方的矩形](../../docs/assets/handouts/selling-06/06/09.webp)](../../docs/assets/handouts/selling-06/06/09.webp)
 
 *图 11　练习二 · 止盈价与年线下方的矩形 · [回看 33:22](https://www.bilibili.com/video/BV1sU4y1H771/?t=2002)*
 
@@ -262,7 +262,7 @@
 
 如果你学过上一课“一课学会优雅地卖出”，你在六块钱的基础上找到一个比六块钱更适合的一个止损位，这是市场告诉我们的，不是我们拍脑袋的。你当然说，我七块九毛九，相对八块钱，我止损更窄，哈哈哈。你两下又被洗出来了，然后反复一分钱，洗了几十遍之后，其实也是五毛钱，也是爱，对不对？
 
-[![第 6 课图 12　练习二 · 六元、七元与期望损益比](images/06/10.jpg)](images/06/10.jpg)
+[![第 6 课图 12　练习二 · 六元、七元与期望损益比](../../docs/assets/handouts/selling-06/06/10.webp)](../../docs/assets/handouts/selling-06/06/10.webp)
 
 *图 12　练习二 · 六元、七元与期望损益比 · [回看 38:41](https://www.bilibili.com/video/BV1sU4y1H771/?t=2321)*
 
@@ -292,7 +292,7 @@
 
 ## 练习三 · 区间与止盈价
 
-[![第 6 课图 13　练习三 · 区间与止盈价](images/06/11.jpg)](images/06/11.jpg)
+[![第 6 课图 13　练习三 · 区间与止盈价](../../docs/assets/handouts/selling-06/06/11.webp)](../../docs/assets/handouts/selling-06/06/11.webp)
 
 *图 13　练习三 · 区间与止盈价 · [回看 42:57](https://www.bilibili.com/video/BV1sU4y1H771/?t=2577)*
 
@@ -306,7 +306,7 @@
 
 你用这个前期高点，矩形的高点来止损的话，一定洗你，洗你没商量。洗过一遍之后，好，现在的止损就来到这里了。股票跌多少你会相信买入决策错误？刚才已经说了，6800这个位置，6800这个位置。
 
-[![第 6 课图 14　练习三 · 何时止损？](images/06/12.jpg)](images/06/12.jpg)
+[![第 6 课图 14　练习三 · 何时止损？](../../docs/assets/handouts/selling-06/06/12.webp)](../../docs/assets/handouts/selling-06/06/12.webp)
 
 *图 14　练习三 · 何时止损？ · [回看 44:29](https://www.bilibili.com/video/BV1sU4y1H771/?t=2669)*
 
@@ -316,7 +316,7 @@
 
 你不要说，老师做什么你做什么，无脑跟，我是很反对这种的。因为这个“学我者生，像我者死”，这个是齐老先生告诫他所有学生的经典对白啊。我是一直都记住了，就一定要有个人的风格，要有创新。
 
-[![第 6 课图 15　练习三 · 期望损益比](images/06/13.jpg)](images/06/13.jpg)
+[![第 6 课图 15　练习三 · 期望损益比](../../docs/assets/handouts/selling-06/06/13.webp)](../../docs/assets/handouts/selling-06/06/13.webp)
 
 *图 15　练习三 · 期望损益比 · [回看 45:58](https://www.bilibili.com/video/BV1sU4y1H771/?t=2758)*
 

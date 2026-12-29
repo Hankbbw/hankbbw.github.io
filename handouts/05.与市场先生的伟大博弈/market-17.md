@@ -4,7 +4,7 @@
 
 ## 内在价值与能力圈
 
-[![第 17 课图 01](images/17/01.jpg)](images/17/01.jpg)
+[![第 17 课图 01](../../docs/assets/handouts/market-17/17/01.webp)](../../docs/assets/handouts/market-17/17/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1D5411D7B4/?t=0)*
 
@@ -22,7 +22,7 @@
 
 要求同步爬楼学习我收藏夹里面的《作手术录》《砖头》《以短线交易秘诀为生》和《卖艺》四个系列，全系列免费。课程内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。我们来讲历史。
 
-[![第 17 课图 02](images/17/02.jpg)](images/17/02.jpg)
+[![第 17 课图 02](../../docs/assets/handouts/market-17/17/02.webp)](../../docs/assets/handouts/market-17/17/02.webp)
 
 *图 02 · [回看 03:19](https://www.bilibili.com/video/BV1D5411D7B4/?t=199)*
 
@@ -34,13 +34,13 @@
 
 ## 美国运通与色拉油骗局
 
-[![第 17 课图 03](images/17/03.jpg)](images/17/03.jpg)
+[![第 17 课图 03](../../docs/assets/handouts/market-17/17/03.webp)](../../docs/assets/handouts/market-17/17/03.webp)
 
 *图 03 · [回看 05:10](https://www.bilibili.com/video/BV1D5411D7B4/?t=310)*
 
 这个美国运钞，为什么今天叫它美国运钞呢？后面你就知道了。1869年的时候，在《与弈》第八集已经出现过这个名词了，美国运通。它创始人之一就是当时和格兰特一起对付古尔德的一个人，丹尼尔·巴特菲尔德。注意不是巴菲特，巴菲特是Buffett，但是他是Butterfield，是不一样的，两个人、两个家族是不一样的。你要知道，这个人曾经做过纽约的部长助理，财政部驻纽约的部长助理。
 
-[![第 17 课图 04](images/17/04.jpg)](images/17/04.jpg)
+[![第 17 课图 04](../../docs/assets/handouts/market-17/17/04.webp)](../../docs/assets/handouts/market-17/17/04.webp)
 
 *图 04 · [回看 06:05](https://www.bilibili.com/video/BV1D5411D7B4/?t=365)*
 
@@ -62,7 +62,7 @@
 
 这个人他本身不是粮商来的，但是他到处去收豆油，到处收大豆，最终就发生了这个事情。你看我设计对白，这个人活到了2009年，一生都在诈骗。他最后还是终于被判刑了，所以天网恢恢，疏而不漏。所以你做的事情你可能会赚大钱，但是如果你跟这个家国原则是违背的，你最终没有什么好的结果的。
 
-[![第 17 课图 05](images/17/05.jpg)](images/17/05.jpg)
+[![第 17 课图 05](../../docs/assets/handouts/market-17/17/05.webp)](../../docs/assets/handouts/market-17/17/05.webp)
 
 *图 05 · [回看 11:01](https://www.bilibili.com/video/BV1D5411D7B4/?t=661)*
 
@@ -76,7 +76,7 @@
 
 ## 烧钱开路
 
-[![第 17 课图 06](images/17/06.jpg)](images/17/06.jpg)
+[![第 17 课图 06](../../docs/assets/handouts/market-17/17/06.webp)](../../docs/assets/handouts/market-17/17/06.webp)
 
 *图 06 · [回看 13:04](https://www.bilibili.com/video/BV1D5411D7B4/?t=784)*
 
@@ -92,7 +92,7 @@
 
 他一开始就打算垄断市场，走别人的路，让别人无路可走。所以他需要一个源源不断的资金的来源，只要他能够找到足够的钱，不断融资，哪怕到最后骗。所以为什么会有骗局？融不到的时候只能骗了。他通过高买低卖，通过融资来撑过去，让其他竞争对手纷纷破产，他就是最终的赢家了，这种是操纵市场。
 
-[![第 17 课图 07](images/17/07.jpg)](images/17/07.jpg)
+[![第 17 课图 07](../../docs/assets/handouts/market-17/17/07.webp)](../../docs/assets/handouts/market-17/17/07.webp)
 
 *图 07 · [回看 16:29](https://www.bilibili.com/video/BV1D5411D7B4/?t=989)*
 
@@ -108,7 +108,7 @@
 
 ## 囤货归边与仓单质押
 
-[![第 17 课图 08](images/17/08.jpg)](images/17/08.jpg)
+[![第 17 课图 08](../../docs/assets/handouts/market-17/17/08.webp)](../../docs/assets/handouts/market-17/17/08.webp)
 
 *图 08 · [回看 18:58](https://www.bilibili.com/video/BV1D5411D7B4/?t=1138)*
 
@@ -118,7 +118,7 @@
 
 他其实是去租现金来扛过去，来操纵这个市场。为什么银行愿意借钱给他？那是因为他手上有货作为兑付的担保，然后这个色拉油它有市场。只要他能够控制这个市场的价格，他就能够控制这批货的价值，控制这批货的价值，他就能够控制他能融出多少钱出来，因为都是一个比例关系。
 
-[![第 17 课图 09](images/17/09.jpg)](images/17/09.jpg)
+[![第 17 课图 09](../../docs/assets/handouts/market-17/17/09.webp)](../../docs/assets/handouts/market-17/17/09.webp)
 
 *图 09 · [回看 20:43](https://www.bilibili.com/video/BV1D5411D7B4/?t=1243)*
 
@@ -130,7 +130,7 @@
 
 但是因为蒂诺当时是美国运通的大客户，所以给了他一些特别的优待。但是你要知道，满足客户特殊需求的同时，就是给自己挖坑的过程。
 
-[![第 17 课图 10](images/17/10.jpg)](images/17/10.jpg)
+[![第 17 课图 10](../../docs/assets/handouts/market-17/17/10.webp)](../../docs/assets/handouts/market-17/17/10.webp)
 
 *图 10 · [回看 22:54](https://www.bilibili.com/video/BV1D5411D7B4/?t=1374)*
 
@@ -140,7 +140,7 @@
 
 虽然几次抽查发现油槽里面有水，但是稽查员干嘛？把那个样本给到蒂诺自家的这个公司里面去检验，而不是去第三方检验。所以你看到整个过程其实是漏洞百出的。
 
-[![第 17 课图 11](images/17/11.jpg)](images/17/11.jpg)
+[![第 17 课图 11](../../docs/assets/handouts/market-17/17/11.webp)](../../docs/assets/handouts/market-17/17/11.webp)
 
 *图 11 · [回看 24:22](https://www.bilibili.com/video/BV1D5411D7B4/?t=1462)*
 
@@ -150,7 +150,7 @@
 
 ## 巴菲特第一次买进美国运通
 
-[![第 17 课图 12](images/17/12.jpg)](images/17/12.jpg)
+[![第 17 课图 12](../../docs/assets/handouts/market-17/17/12.webp)](../../docs/assets/handouts/market-17/17/12.webp)
 
 *图 12 · [回看 26:02](https://www.bilibili.com/video/BV1D5411D7B4/?t=1562)*
 
@@ -158,7 +158,7 @@
 
 他认为，美国运通客户有存入了8.37亿美元的旅行支票，什么信用证、现金，怎么样，之后美国运通的净资产怎么样怎么样。美国运通的CEO极具正直的品质和卓越的经营能力。由于巴菲特列出了三个理由，所以他就去买了。大家看到他最终是赚钱的，所以就只能够围观、吃瓜、鼓掌。
 
-[![第 17 课图 13](images/17/13.jpg)](images/17/13.jpg)
+[![第 17 课图 13](../../docs/assets/handouts/market-17/17/13.webp)](../../docs/assets/handouts/market-17/17/13.webp)
 
 *图 13 · [回看 27:17](https://www.bilibili.com/video/BV1D5411D7B4/?t=1637)*
 
@@ -188,7 +188,7 @@
 
 第二个疑点，第二个疑点直接说明他根本不是根据自己以往一直操作的方法，来操作这笔交易的。因为他以往操作的时候是这样的。在1961年给股东的信里面，巴菲特是这么介绍的。
 
-[![第 17 课图 14](images/17/14.jpg)](images/17/14.jpg)
+[![第 17 课图 14](../../docs/assets/handouts/market-17/17/14.webp)](../../docs/assets/handouts/market-17/17/14.webp)
 
 *图 14 · [回看 33:02](https://www.bilibili.com/video/BV1D5411D7B4/?t=1982)*
 
@@ -200,7 +200,7 @@
 
 ## 美国运通、富国银行与巴菲特家族
 
-[![第 17 课图 15](images/17/15.jpg)](images/17/15.jpg)
+[![第 17 课图 15](../../docs/assets/handouts/market-17/17/15.webp)](../../docs/assets/handouts/market-17/17/15.webp)
 
 *图 15 · [回看 34:53](https://www.bilibili.com/video/BV1D5411D7B4/?t=2093)*
 
@@ -228,7 +228,7 @@
 
 巴菲特家族商而优则政，第三代巴菲特就去华尔街投行做事情，开了投行，还在国会做议员。第四代巴菲特就是开了基金公司，后来就收购了一个上市公司，把这个上市公司变成保险公司。这个公司在1956年正式与美国运通产生了直接的关系，就是买下了5%的总股本。
 
-[![第 17 课图 16](images/17/16.jpg)](images/17/16.jpg)
+[![第 17 课图 16](../../docs/assets/handouts/market-17/17/16.webp)](../../docs/assets/handouts/market-17/17/16.webp)
 
 *图 16 · [回看 40:46](https://www.bilibili.com/video/BV1D5411D7B4/?t=2446)*
 
@@ -256,13 +256,13 @@
 
 总结一下，本杰明·格雷厄姆所说的价值投资是找两个相互参照的东西，下注它们的价差回归正常，内在价值是不需要计算的。巴菲特所说的价值投资，是趁一些大而不能倒的公司遭遇困境的时候，大举买入，下注股价回归业绩变化方向。但是也是内在价值是不需要计算的，没有人能算得出来。
 
-[![第 17 课图 17](images/17/17.jpg)](images/17/17.jpg)
+[![第 17 课图 17](../../docs/assets/handouts/market-17/17/17.webp)](../../docs/assets/handouts/market-17/17/17.webp)
 
 *图 17 · [回看 46:01](https://www.bilibili.com/video/BV1D5411D7B4/?t=2761)*
 
 设计对白就是，在熊市中都无法幸免。还有就是，“人人都想学我，但大家没有发现我买来买去都是那几十只票吗？”为什么有些票也符合他的原则？符合，亚马逊，微软，都符合他的原则，他都没买。不是因为他什么不熟不做，而是因为他不熟不做。好好品这句话，不是因为他不熟不做，而是因为他不熟不做。
 
-[![第 17 课图 18](images/17/18.jpg)](images/17/18.jpg)
+[![第 17 课图 18](../../docs/assets/handouts/market-17/17/18.webp)](../../docs/assets/handouts/market-17/17/18.webp)
 
 *图 18 · [回看 46:35](https://www.bilibili.com/video/BV1D5411D7B4/?t=2795)*
 
@@ -270,7 +270,7 @@
 
 什么意思？对于操盘来说，一，你要看市价。市场没有报出一个对你有利的价格，你怎么做都不行的。二，要分散。为什么分散？你看这个《浪姐3》，你提前知道王心凌会红吗？你不知道，人家也不知道，电视台也不知道。但是因为他整个组合，30个姐姐都在，然后其中一个红了，所以要分散。如果你押注某一个姐姐，你很可能就会没有捕捉到这个人气、流量。但你做一个组合，其中一个红了就行了，对不对？所以要分散。
 
-[![第 17 课图 19](images/17/19.jpg)](images/17/19.jpg)
+[![第 17 课图 19](../../docs/assets/handouts/market-17/17/19.webp)](../../docs/assets/handouts/market-17/17/19.webp)
 
 *图 19 · [回看 47:53](https://www.bilibili.com/video/BV1D5411D7B4/?t=2873)*
 

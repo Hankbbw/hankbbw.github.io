@@ -4,7 +4,7 @@
 
 ## 究竟这个锅谁来背？
 
-[![第 20 课图 01](images/20/01.jpg)](images/20/01.jpg)
+[![第 20 课图 01](../../docs/assets/handouts/market-20/20/01.webp)](../../docs/assets/handouts/market-20/20/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=0)*
 
@@ -40,7 +40,7 @@
 
 ## 又有仓又有钱
 
-[![第 20 课图 02](images/20/02.jpg)](images/20/02.jpg)
+[![第 20 课图 02](../../docs/assets/handouts/market-20/20/02.webp)](../../docs/assets/handouts/market-20/20/02.webp)
 
 *图 02 · [回看 07:33](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=453)*
 
@@ -58,7 +58,7 @@
 
 ## 居者有其屋的美国梦
 
-[![第 20 课图 03](images/20/03.jpg)](images/20/03.jpg)
+[![第 20 课图 03](../../docs/assets/handouts/market-20/20/03.webp)](../../docs/assets/handouts/market-20/20/03.webp)
 
 *图 03 · [回看 11:02](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=662)*
 
@@ -140,7 +140,7 @@
 
 所以我们知道一句话，就是没有任何方法能把一开始就存在的烂水果还原成新鲜水果。风险只能够转嫁，是无法消除的，没有任何方法能够消除风险。
 
-[![第 20 课图 04](images/20/04.jpg)](images/20/04.jpg)
+[![第 20 课图 04](../../docs/assets/handouts/market-20/20/04.webp)](../../docs/assets/handouts/market-20/20/04.webp)
 
 *图 04 · [回看 29:00](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=1740)*
 
@@ -162,7 +162,7 @@
 
 他一开始是低息借钱，然后去把银行手上面无法流转的抵押贷款买掉，让银行拿到一笔钱，继续去放贷。这个贷款协会把资产证券化的产品卖给投资者。
 
-[![第 20 课图 05](images/20/05.jpg)](images/20/05.jpg)
+[![第 20 课图 05](../../docs/assets/handouts/market-20/20/05.webp)](../../docs/assets/handouts/market-20/20/05.webp)
 
 *图 05 · [回看 33:00](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=1980)*
 
@@ -178,7 +178,7 @@
 
 他怎么样减少自己的债务？他直接把房利美声称不再作为政府机构了，直接划到预算外，减债。掌声响起来！这个操作是神操作，直接不认。他又不是违约，这个债务还在，但是不再记在政府的账上。我认为是神操作，这样都行。
 
-[![第 20 课图 06](images/20/06.jpg)](images/20/06.jpg)
+[![第 20 课图 06](../../docs/assets/handouts/market-20/20/06.webp)](../../docs/assets/handouts/market-20/20/06.webp)
 
 *图 06 · [回看 36:57](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=2217)*
 
@@ -200,7 +200,7 @@
 
 这个群体，收入不稳定、信用不足的群体，代表了选票，非常非常重要的选票。房利美跟房地美它是被民主党的职业政客把持的，记住了，这两家公司的管理者不是搞金融的，是美国的职业政客，而且都是以民主党为主。
 
-[![第 20 课图 07](images/20/07.jpg)](images/20/07.jpg)
+[![第 20 课图 07](../../docs/assets/handouts/market-20/20/07.webp)](../../docs/assets/handouts/market-20/20/07.webp)
 
 *图 07 · [回看 40:25](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=2425)*
 
@@ -216,7 +216,7 @@
 
 ## 浮动利率贷款
 
-[![第 20 课图 08](images/20/08.jpg)](images/20/08.jpg)
+[![第 20 课图 08](../../docs/assets/handouts/market-20/20/08.webp)](../../docs/assets/handouts/market-20/20/08.webp)
 
 *图 08 · [回看 43:02](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=2582)*
 
@@ -232,7 +232,7 @@
 
 这些人用的是浮动利率贷款，浮动利率开始往上走，他们就还不起了，连每个月的月供都还不起了。他们直接干嘛？直接把这个钥匙一丢，赶紧开溜，把问题留给了银行。于是烂水果循环就开始了。所以浮动利率贷款是整个问题的另一个关键。
 
-[![第 20 课图 09](images/20/09.jpg)](images/20/09.jpg)
+[![第 20 课图 09](../../docs/assets/handouts/market-20/20/09.webp)](../../docs/assets/handouts/market-20/20/09.webp)
 
 *图 09 · [回看 46:22](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=2782)*
 
@@ -242,7 +242,7 @@
 
 风险高度集中，就变成了什么？灰犀牛。你都看到它有可能会爆发了，它最终在某一个时候就爆发了。黑天鹅跟灰犀牛的最大区别就是，灰犀牛是你已经看到它在那里了，知道某一个时候会爆发。黑天鹅是你看不到任何迹象，无从观察的，它突然间就爆发，这个区别你们要知道。
 
-[![第 20 课图 10](images/20/10.jpg)](images/20/10.jpg)
+[![第 20 课图 10](../../docs/assets/handouts/market-20/20/10.webp)](../../docs/assets/handouts/market-20/20/10.webp)
 
 *图 10 · [回看 47:21](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=2841)*
 
@@ -272,7 +272,7 @@
 
 垃圾最终你说希望它变成有利的东西，它是有很低的概率，很低很低的概率，不符合普通人的处事的原则。普通人处事最重要的是什么？要找高概率的东西。
 
-[![第 20 课图 11](images/20/11.jpg)](images/20/11.jpg)
+[![第 20 课图 11](../../docs/assets/handouts/market-20/20/11.webp)](../../docs/assets/handouts/market-20/20/11.webp)
 
 *图 11 · [回看 52:59](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=3179)*
 
@@ -304,7 +304,7 @@
 
 ## 击鼓传花，鼓声停下来了
 
-[![第 20 课图 12](images/20/12.jpg)](images/20/12.jpg)
+[![第 20 课图 12](../../docs/assets/handouts/market-20/20/12.webp)](../../docs/assets/handouts/market-20/20/12.webp)
 
 *图 12 · [回看 59:23](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=3563)*
 
@@ -320,7 +320,7 @@
 
 你成为银行才能够怎么样？这里插一个知识点，你成为银行才能够在美联储的贴现窗口里面随时可以借到钱，就不会发生挤兑，或者说别人就不会怕你没钱还，所以银行间的一个拆借就不会把你排除在外。
 
-[![第 20 课图 13](images/20/13.jpg)](images/20/13.jpg)
+[![第 20 课图 13](../../docs/assets/handouts/market-20/20/13.webp)](../../docs/assets/handouts/market-20/20/13.webp)
 
 *图 13 · [回看 62:28](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=3748)*
 
@@ -330,7 +330,7 @@
 
 这些都不是真正的解决方案，因为借钱就是要还的。问题是谁还呢？只要债务存续，风险就未被转嫁，伟大的博弈就会一直击鼓传花进行下去。
 
-[![第 20 课图 14](images/20/14.jpg)](images/20/14.jpg)
+[![第 20 课图 14](../../docs/assets/handouts/market-20/20/14.webp)](../../docs/assets/handouts/market-20/20/14.webp)
 
 *图 14 · [回看 63:38](https://www.bilibili.com/video/BV1CZ4y1Y7bF/?t=3818)*
 

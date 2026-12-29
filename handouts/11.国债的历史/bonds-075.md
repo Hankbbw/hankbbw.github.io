@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.05 · [今日头条原视频 ↗](https://www.toutiao.com/video/7038023516578382343/)
 
-[![第 075 课图 01　原课件](images/075-01.jpg)](images/075-01.jpg)
+[![第 075 课图 01　原课件](../../docs/assets/handouts/bonds-075/075-01.webp)](../../docs/assets/handouts/bonds-075/075-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7038023516578382343/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那么第一课的话呢叫做：维新派与幕府其实是英法之争。先讲一下这个明治维新之前呢打了一仗啊，这怎么回事？长按点赞，强烈推荐。
 
-[![第 075 课图 02　原课件](images/075-02.jpg)](images/075-02.jpg)
+[![第 075 课图 02　原课件](../../docs/assets/handouts/bonds-075/075-02.webp)](../../docs/assets/handouts/bonds-075/075-02.webp)
 
 *图 02 · [回看 00:43](https://www.toutiao.com/video/7038023516578382343/?t=43)*
 
@@ -36,7 +36,7 @@
 
 好，我们讲一讲这个历史过程。
 
-[![第 075 课图 03　原课件](images/075-03.jpg)](images/075-03.jpg)
+[![第 075 课图 03　原课件](../../docs/assets/handouts/bonds-075/075-03.webp)](../../docs/assets/handouts/bonds-075/075-03.webp)
 
 *图 03 · [回看 06:08](https://www.toutiao.com/video/7038023516578382343/?t=368)*
 
@@ -84,7 +84,7 @@
 
 因为他搞这个现代化、工业化，但是呢他本身国内的市场没办法承载他的一个生产力，因为当时这个贫富悬殊太厉害了啊，日本境内啊一大群这个落魄破产的武士啊，处于这个贫困线。所以的话他国内的市场是没办法消化他的新的生产力的，所以他就对外扩张了啊。这个就是，也是马克思看到的资本主义最恶劣的地方。
 
-[![第 075 课图 04　原课件](images/075-04.jpg)](images/075-04.jpg)
+[![第 075 课图 04　原课件](../../docs/assets/handouts/bonds-075/075-04.webp)](../../docs/assets/handouts/bonds-075/075-04.webp)
 
 *图 04 · [回看 17:08](https://www.toutiao.com/video/7038023516578382343/?t=1028)*
 
@@ -106,7 +106,7 @@
 
 那么在现代武器的使用上呢，当时幕府军共配备了94门大炮啊，新政府军呢他是有583门大炮。你看到没？这就是一支英军啊。双方呢还各向这个美国购买了一门加特林机关枪，就是那种突突突啊。但是呢武器的数量差异啊，最终步枪战胜了武士刀。
 
-[![第 075 课图 05　原课件](images/075-05.jpg)](images/075-05.jpg)
+[![第 075 课图 05　原课件](../../docs/assets/handouts/bonds-075/075-05.webp)](../../docs/assets/handouts/bonds-075/075-05.webp)
 
 *图 05 · [回看 21:06](https://www.toutiao.com/video/7038023516578382343/?t=1266)*
 

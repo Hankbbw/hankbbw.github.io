@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.04.04 · [今日头条原视频 ↗](https://www.toutiao.com/video/7082413159222346276/)
 
-[![第 110 课图 01　原课件](images/110-01.jpg)](images/110-01.jpg)
+[![第 110 课图 01　原课件](../../docs/assets/handouts/bonds-110/110-01.webp)](../../docs/assets/handouts/bonds-110/110-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7082413159222346276/?t=0)*
 
@@ -10,7 +10,7 @@
 
 长按点赞，强烈推荐。
 
-[![第 110 课图 02　原课件](images/110-02.jpg)](images/110-02.jpg)
+[![第 110 课图 02　原课件](../../docs/assets/handouts/bonds-110/110-02.webp)](../../docs/assets/handouts/bonds-110/110-02.webp)
 
 *图 02 · [回看 00:23](https://www.toutiao.com/video/7082413159222346276/?t=23)*
 
@@ -30,7 +30,7 @@
 
 也就是说呢，只要你印钞票然后呢把那个钱投到了没有产出的地方，只要你越投越多，恶性通胀最终就会来的。
 
-[![第 110 课图 03　原课件](images/110-03.jpg)](images/110-03.jpg)
+[![第 110 课图 03　原课件](../../docs/assets/handouts/bonds-110/110-03.webp)](../../docs/assets/handouts/bonds-110/110-03.webp)
 
 *图 03 · [回看 03:22](https://www.toutiao.com/video/7082413159222346276/?t=202)*
 

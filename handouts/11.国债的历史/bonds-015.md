@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.03 · [今日头条原视频 ↗](https://www.toutiao.com/video/6980639711278826015/)
 
-[![第 015 课图 01　原课件](images/015-01.jpg)](images/015-01.jpg)
+[![第 015 课图 01　原课件](../../docs/assets/handouts/bonds-015/015-01.webp)](../../docs/assets/handouts/bonds-015/015-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6980639711278826015/?t=0)*
 
 好，大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK跟Capital之间是有一小横的。这节课讲如何理解高储蓄率。长按点赞就是强烈推荐。
 
-[![第 015 课图 02　原课件](images/015-02.jpg)](images/015-02.jpg)
+[![第 015 课图 02　原课件](../../docs/assets/handouts/bonds-015/015-02.webp)](../../docs/assets/handouts/bonds-015/015-02.webp)
 
 *图 02 · [回看 00:17](https://www.toutiao.com/video/6980639711278826015/?t=17)*
 
@@ -20,7 +20,7 @@
 
 那第十五课呢，叫做如何理解高储蓄率。
 
-[![第 015 课图 03　原课件](images/015-03.jpg)](images/015-03.jpg)
+[![第 015 课图 03　原课件](../../docs/assets/handouts/bonds-015/015-03.webp)](../../docs/assets/handouts/bonds-015/015-03.webp)
 
 *图 03 · [回看 01:08](https://www.toutiao.com/video/6980639711278826015/?t=68)*
 
@@ -36,7 +36,7 @@
 
 那么当一个银行体系里面囤积着大量不能外流的这个资本的时候，那么它国内利率就会一直保持相对低的水平。保持低的水平的话呢，银行就会统一处理这些储蓄。那么银行拿这些储蓄来干嘛呢？还是买国债，还是买国债。所以间接金融的话就多了银行这一道中间吃利差的一个环节。所以高储蓄率形成了间接金融主导的金融体系，大家记住这个点。
 
-[![第 015 课图 04　原课件](images/015-04.jpg)](images/015-04.jpg)
+[![第 015 课图 04　原课件](../../docs/assets/handouts/bonds-015/015-04.webp)](../../docs/assets/handouts/bonds-015/015-04.webp)
 
 *图 04 · [回看 03:59](https://www.toutiao.com/video/6980639711278826015/?t=239)*
 

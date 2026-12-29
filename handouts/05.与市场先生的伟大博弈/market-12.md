@@ -4,7 +4,7 @@
 
 ## 《股票作手回忆录》第八章和第九章
 
-[![第 12 课图 01](images/12/01.jpg)](images/12/01.jpg)
+[![第 12 课图 01](../../docs/assets/handouts/market-12/12/01.webp)](../../docs/assets/handouts/market-12/12/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=0)*
 
@@ -36,7 +36,7 @@
 
 ## 1907年10月24日的纽交所
 
-[![第 12 课图 02](images/12/02.jpg)](images/12/02.jpg)
+[![第 12 课图 02](../../docs/assets/handouts/market-12/12/02.webp)](../../docs/assets/handouts/market-12/12/02.webp)
 
 *图 02 · [回看 04:45](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=285)*
 
@@ -56,7 +56,7 @@
 
 ## 杰西·利维摩尔
 
-[![第 12 课图 03](images/12/03.jpg)](images/12/03.jpg)
+[![第 12 课图 03](../../docs/assets/handouts/market-12/12/03.webp)](../../docs/assets/handouts/market-12/12/03.webp)
 
 *图 03 · [回看 07:36](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=456)*
 
@@ -80,13 +80,13 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 你会看到，在去年，尤其是去年，你会发现，你看我的《做多中国的行动纲领》这个系列的长文，在最近一年的几篇里面，你会发现有这种转变，有这种转变。
 
-[![第 12 课图 04](images/12/04.jpg)](images/12/04.jpg)
+[![第 12 课图 04](../../docs/assets/handouts/market-12/12/04.webp)](../../docs/assets/handouts/market-12/12/04.webp)
 
 *图 04 · [回看 11:32](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=692)*
 
 然后对于某些股票，做空总发行量一定比例的股数是危险的。持多少比例算是危险，要根据这只股票的主力持有方式与持有地点而定。内线人士会在市场上细心营造对大洗盘的恐惧，周期性地从股民那里赚大钱。这段话也联动这幅图，仅献给2022年一季度然并卵的厚礼谢小队成员。
 
-[![第 12 课图 05](images/12/05.jpg)](images/12/05.jpg)
+[![第 12 课图 05](../../docs/assets/handouts/market-12/12/05.webp)](../../docs/assets/handouts/market-12/12/05.webp)
 
 *图 05 · [回看 12:08](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=728)*
 
@@ -96,7 +96,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 ## 1906年的繁荣
 
-[![第 12 课图 06](images/12/06.jpg)](images/12/06.jpg)
+[![第 12 课图 06](../../docs/assets/handouts/market-12/12/06.webp)](../../docs/assets/handouts/market-12/12/06.webp)
 
 *图 06 · [回看 12:50](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=770)*
 
@@ -106,7 +106,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 所以你千万不要说，有一个危机，你是人人都在讨论危机，它会发生这个危机，你千万不要想。一个真正的危机，它发生的背景，在1907年的时候就发生了危机了，但是它发生危机之前你是看不出来它有危机的，反而是高度的繁荣。
 
-[![第 12 课图 07](images/12/07.jpg)](images/12/07.jpg)
+[![第 12 课图 07](../../docs/assets/handouts/market-12/12/07.webp)](../../docs/assets/handouts/market-12/12/07.webp)
 
 *图 07 · [回看 14:02](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=842)*
 
@@ -124,7 +124,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 1906年，华尔街谨慎派的警告。如果这个国家的货币状况不能有根本的改变，那么你们很快就会在这个国家看到一场恐慌。与之相比，此前所有的恐慌看上去只是小儿科。《伟大的博弈》原文。
 
-[![第 12 课图 08](images/12/08.jpg)](images/12/08.jpg)
+[![第 12 课图 08](../../docs/assets/handouts/market-12/12/08.webp)](../../docs/assets/handouts/market-12/12/08.webp)
 
 *图 08 · [回看 16:31](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=991)*
 
@@ -138,13 +138,13 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 ## 太早做空的代价
 
-[![第 12 课图 09](images/12/09.jpg)](images/12/09.jpg)
+[![第 12 课图 09](../../docs/assets/handouts/market-12/12/09.webp)](../../docs/assets/handouts/market-12/12/09.webp)
 
 *图 09 · [回看 18:25](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=1105)*
 
 联动第八章。杰西·利维摩尔认为，一切都在劫难逃了，不能幸免，在这种情况下面唯一正确可行的就是做空股票。他当时一整天脑子里面都是空，但是他没有戴那个金刚圈，还没有紧箍咒。后来他经历了所有的挫折之后，他就会戴上了紧箍咒，所以才迎来了他后面有一段时间的，有将近20年的一个人生的辉煌。
 
-[![第 12 课图 10](images/12/10.jpg)](images/12/10.jpg)
+[![第 12 课图 10](../../docs/assets/handouts/market-12/12/10.webp)](../../docs/assets/handouts/market-12/12/10.webp)
 
 *图 10 · [回看 19:13](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=1153)*
 
@@ -164,7 +164,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 然后他说，市场似乎一直在和我作对，持续的反弹几乎把我的保证金全耗光了。这是杰西·利维摩尔当时的情况。
 
-[![第 12 课图 11](images/12/11.jpg)](images/12/11.jpg)
+[![第 12 课图 11](../../docs/assets/handouts/market-12/12/11.webp)](../../docs/assets/handouts/market-12/12/11.webp)
 
 *图 11 · [回看 22:13](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=1333)*
 
@@ -172,7 +172,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 请把你的答案打在屏幕上。杰西·利维摩尔究竟错在哪里？打在屏幕上。这页PPT也是比较经典的，大家可以截图下来经常研究一下。答案是全选，全选。你知道什么叫做你看对没做对了？你其实就没看对，因为有多层次的东西需要考虑。
 
-[![第 12 课图 12](images/12/12.jpg)](images/12/12.jpg)
+[![第 12 课图 12](../../docs/assets/handouts/market-12/12/12.webp)](../../docs/assets/handouts/market-12/12/12.webp)
 
 *图 12 · [回看 23:10](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=1390)*
 
@@ -188,7 +188,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 即使看准了大盘走势，也要确定时机成熟才行动。删掉前面部分，他看不准，他根本没看准，他根本没看准。你只需要知道，要确定时机成熟才行动，就OK了。
 
-[![第 12 课图 13](images/12/13.jpg)](images/12/13.jpg)
+[![第 12 课图 13](../../docs/assets/handouts/market-12/12/13.webp)](../../docs/assets/handouts/market-12/12/13.webp)
 
 *图 13 · [回看 25:05](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=1505)*
 
@@ -198,7 +198,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 当货币市场不景气的时候，杰西·利维摩尔说，机会终于来了。抡起一把王大锤。
 
-[![第 12 课图 14](images/12/14.jpg)](images/12/14.jpg)
+[![第 12 课图 14](../../docs/assets/handouts/market-12/12/14.webp)](../../docs/assets/handouts/market-12/12/14.webp)
 
 *图 14 · [回看 26:11](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=1571)*
 
@@ -212,7 +212,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 ## 海因兹和联合铜业
 
-[![第 12 课图 15](images/12/15.jpg)](images/12/15.jpg)
+[![第 12 课图 15](../../docs/assets/handouts/market-12/12/15.webp)](../../docs/assets/handouts/market-12/12/15.webp)
 
 *图 15 · [回看 27:46](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=1666)*
 
@@ -248,7 +248,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 然后在铜业股下跌的时候，挪用银行的钱推高联合铜业的股价，逼空。就是大家都知道它是假的，然后去做空它。但是谁去做空它？因为他有银行的钱去推升这个股价，做空他的人钱不够，就被打败。
 
-[![第 12 课图 16](images/12/16.jpg)](images/12/16.jpg)
+[![第 12 课图 16](../../docs/assets/handouts/market-12/12/16.webp)](../../docs/assets/handouts/market-12/12/16.webp)
 
 *图 16 · [回看 33:50](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2030)*
 
@@ -260,7 +260,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 然后随着这些关键点越来越多被破，他就会观察到整个市场正在反转，可能它的涨势就会慢慢地改变。他是这样一个思路。
 
-[![第 12 课图 17](images/12/17.jpg)](images/12/17.jpg)
+[![第 12 课图 17](../../docs/assets/handouts/market-12/12/17.webp)](../../docs/assets/handouts/market-12/12/17.webp)
 
 *图 17 · [回看 34:41](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2081)*
 
@@ -270,7 +270,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 然后他抛出了之后，经常有人来嘲笑他，认为他会以更高的价格买回来，说这个300的东西要需要500。所以你听到有这样一个说法的那些人，你赶紧跑。这个就是什么？地狱里面有石油。请把答案打在屏幕上，把“地狱里面有石油”打在屏幕上。真的有人相信，然后就跑去地狱去了。他没发现，石油不是重点，地狱才是。
 
-[![第 12 课图 18](images/12/18.jpg)](images/12/18.jpg)
+[![第 12 课图 18](../../docs/assets/handouts/market-12/12/18.webp)](../../docs/assets/handouts/market-12/12/18.webp)
 
 *图 18 · [回看 35:51](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2151)*
 
@@ -288,7 +288,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 很多人说推荐好书，推荐几本好书。我心想，推荐你一本，你像我一样把这个《回忆录》看14遍，我现在在做这个课可能已经看第15遍了。把它看透了，理解清楚了，好过你看100本，好过你看14本。
 
-[![第 12 课图 19](images/12/19.jpg)](images/12/19.jpg)
+[![第 12 课图 19](../../docs/assets/handouts/market-12/12/19.webp)](../../docs/assets/handouts/market-12/12/19.webp)
 
 *图 19 · [回看 38:49](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2329)*
 
@@ -298,7 +298,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 当时的情况，给出了一个经典的描述。你听说过把老鼠放进玻璃钟罩，然后抽干里面的空气的实验吗？你会看到那个老鼠缺氧，喘息，奄奄一息，这样来形容市场缺钱。现在哪都没钱，做空也没法套现，因为没有人会买。当时华尔街已经崩溃了。
 
-[![第 12 课图 20](images/12/20.jpg)](images/12/20.jpg)
+[![第 12 课图 20](../../docs/assets/handouts/market-12/12/20.webp)](../../docs/assets/handouts/market-12/12/20.webp)
 
 *图 20 · [回看 39:36](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2376)*
 
@@ -324,7 +324,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 ## 人生第一个百万美元
 
-[![第 12 课图 21](images/12/21.jpg)](images/12/21.jpg)
+[![第 12 课图 21](../../docs/assets/handouts/market-12/12/21.webp)](../../docs/assets/handouts/market-12/12/21.webp)
 
 *图 21 · [回看 43:35](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2615)*
 
@@ -334,7 +334,7 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 ## 从摩根去世到一战爆发
 
-[![第 12 课图 22](images/12/22.jpg)](images/12/22.jpg)
+[![第 12 课图 22](../../docs/assets/handouts/market-12/12/22.webp)](../../docs/assets/handouts/market-12/12/22.webp)
 
 *图 22 · [回看 44:33](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2673)*
 
@@ -342,13 +342,13 @@ Second, it is the change in the major trend. Major trend是什么，你要搞清
 
 1914年6月28号，奥匈帝国斐迪南大公遇刺，一战爆发。但是一战的爆发反而使得杰西·利维摩尔进入了全盛时期。全盛时期就是指他在1906年跟JP摩根混熟了，然后20年代全盛时期。
 
-[![第 12 课图 23](images/12/23.jpg)](images/12/23.jpg)
+[![第 12 课图 23](../../docs/assets/handouts/market-12/12/23.webp)](../../docs/assets/handouts/market-12/12/23.webp)
 
 *图 23 · [回看 45:22](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2722)*
 
 在他全盛时期开端有一波，就是他破产了，想东山再起。然后他只有一枪的机会去做一个事情，然后他成功了。这个就是下一节课，继续联动《股票作手回忆录》的《与市场先生的伟大博弈》，叫决战伯利恒钢铁。
 
-[![第 12 课图 24](images/12/24.jpg)](images/12/24.jpg)
+[![第 12 课图 24](../../docs/assets/handouts/market-12/12/24.webp)](../../docs/assets/handouts/market-12/12/24.webp)
 
 *图 24 · [回看 45:52](https://www.bilibili.com/video/BV1RT4y1a7MW/?t=2752)*
 

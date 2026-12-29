@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.01.22 · [今日头条原视频 ↗](https://www.toutiao.com/video/7055961804861604359/)
 
-[![第 093 课图 01　原课件](images/093-01.jpg)](images/093-01.jpg)
+[![第 093 课图 01　原课件](../../docs/assets/handouts/bonds-093/093-01.webp)](../../docs/assets/handouts/bonds-093/093-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7055961804861604359/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那这样子的话，就会涉及到这段历史。那我们讲起这段历史的话，主要的目的是为了了解我们的对手，然后呢，以后在对付他的时候呢有的放矢。长按点赞，强烈推荐。
 
-[![第 093 课图 02　原课件](images/093-02.jpg)](images/093-02.jpg)
+[![第 093 课图 02　原课件](../../docs/assets/handouts/bonds-093/093-02.webp)](../../docs/assets/handouts/bonds-093/093-02.webp)
 
 *图 02 · [回看 00:51](https://www.toutiao.com/video/7055961804861604359/?t=51)*
 
@@ -20,7 +20,7 @@
 
 那么我们主要聚焦的是他1880年的时候刚刚成立的时候它的作用，就是如何通过成立这家银行来处置通货膨胀。这些内容呢，对于这个金融教科书来说的话，因为金融教科书呢它通常都是西方那套，尤其是美国那套，但是呢它在案例以及这些金融理论如何结合实践，它是很缺乏的。那我们讲金融史，金融史的话其实就是更加具体地去了解这些理论，去粗取精，去伪存真。
 
-[![第 093 课图 03　原课件](images/093-03.jpg)](images/093-03.jpg)
+[![第 093 课图 03　原课件](../../docs/assets/handouts/bonds-093/093-03.webp)](../../docs/assets/handouts/bonds-093/093-03.webp)
 
 *图 03 · [回看 02:06](https://www.toutiao.com/video/7055961804861604359/?t=126)*
 
@@ -32,7 +32,7 @@
 
 那这个过程当中，他首先做的第一步，是各地的税收啊直接进入到国库去统筹，发行这个大藏省证券来周转，着手削减这个纸币。大藏省证券的话，你可以理解成国库券，对了没错，国库券。他就不是说再增加存量的纸币流通来解决问题，然后国库券的话他是会有期限的，到期他就要还，然后呢达到一定的程度之后呢就会注销，偿还之后不再发就OK了。
 
-[![第 093 课图 04　原课件](images/093-04.jpg)](images/093-04.jpg)
+[![第 093 课图 04　原课件](../../docs/assets/handouts/bonds-093/093-04.webp)](../../docs/assets/handouts/bonds-093/093-04.webp)
 
 *图 04 · [回看 04:39](https://www.toutiao.com/video/7055961804861604359/?t=279)*
 
@@ -44,7 +44,7 @@
 
 那么松方他是发现了这个日本外贸当中的一个什么样的问题，从而想到了解决方法？
 
-[![第 093 课图 05　原课件](images/093-05.jpg)](images/093-05.jpg)
+[![第 093 课图 05　原课件](../../docs/assets/handouts/bonds-093/093-05.webp)](../../docs/assets/handouts/bonds-093/093-05.webp)
 
 *图 05 · [回看 06:12](https://www.toutiao.com/video/7055961804861604359/?t=372)*
 
@@ -64,7 +64,7 @@
 
 那么1945年日本战败之后，横滨正金银行就被这个解散了，46年到47年期间解散。那么我们主要关注的是他最初成立的时候他的一个作用。
 
-[![第 093 课图 06　原课件](images/093-06.jpg)](images/093-06.jpg)
+[![第 093 课图 06　原课件](../../docs/assets/handouts/bonds-093/093-06.webp)](../../docs/assets/handouts/bonds-093/093-06.webp)
 
 *图 06 · [回看 10:24](https://www.toutiao.com/video/7055961804861604359/?t=624)*
 

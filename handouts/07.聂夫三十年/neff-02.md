@@ -4,13 +4,13 @@
 
 ## 如何通过知识来以弱胜强？
 
-[![第 2 课图 01　从不确定性中，寻找确定性](images/02/01.jpg)](images/02/01.jpg)
+[![第 2 课图 01　从不确定性中，寻找确定性](../../docs/assets/handouts/neff-02/02/01.webp)](../../docs/assets/handouts/neff-02/02/01.webp)
 
 *图 01　从不确定性中，寻找确定性 · [回看 00:00](https://www.bilibili.com/video/BV18p4y1w7sU/?t=0)*
 
 好，小伙伴们，我们又更新了，千呼万唤始出来了。奇衡 DK 免费公开课系列，学什么呢？从不确定性中寻找确定性，从偶然性中发现必然性。学习如何通过知识来以弱胜强。请把“以弱胜强”打在屏幕上。
 
-[![第 2 课图 02　《国产凌凌漆》与要你命 3000](images/02/02.jpg)](images/02/02.jpg)
+[![第 2 课图 02　《国产凌凌漆》与要你命 3000](../../docs/assets/handouts/neff-02/02/02.webp)](../../docs/assets/handouts/neff-02/02/02.webp)
 
 *图 02　《国产凌凌漆》与要你命 3000 · [回看 00:30](https://www.bilibili.com/video/BV18p4y1w7sU/?t=30)*
 
@@ -28,7 +28,7 @@
 
 然后在这个二手市场里面呢，还会出现这种逆向选择。我们学习《聂夫三十年》衡量式参与这个知识就是为了应对这种强势的卖家。
 
-[![第 2 课图 03　二手市场进货的第一要义](images/02/03.jpg)](images/02/03.jpg)
+[![第 2 课图 03　二手市场进货的第一要义](../../docs/assets/handouts/neff-02/02/03.webp)](../../docs/assets/handouts/neff-02/02/03.webp)
 
 *图 03　二手市场进货的第一要义 · [回看 02:13](https://www.bilibili.com/video/BV18p4y1w7sU/?t=133)*
 
@@ -48,7 +48,7 @@
 
 课程全部内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。
 
-[![第 2 课图 04　约翰·聂夫的秘密](images/02/04.jpg)](images/02/04.jpg)
+[![第 2 课图 04　约翰·聂夫的秘密](../../docs/assets/handouts/neff-02/02/04.webp)](../../docs/assets/handouts/neff-02/02/04.webp)
 
 *图 04　约翰·聂夫的秘密 · [回看 03:48](https://www.bilibili.com/video/BV18p4y1w7sU/?t=228)*
 
@@ -60,7 +60,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 你们自己选 A 还是 B？
 
-[![第 2 课图 05　家国原则、息价原则、取舍原则、坐标原则](images/02/05.jpg)](images/02/05.jpg)
+[![第 2 课图 05　家国原则、息价原则、取舍原则、坐标原则](../../docs/assets/handouts/neff-02/02/05.webp)](../../docs/assets/handouts/neff-02/02/05.webp)
 
 *图 05　家国原则、息价原则、取舍原则、坐标原则 · [回看 04:10](https://www.bilibili.com/video/BV18p4y1w7sU/?t=250)*
 
@@ -72,13 +72,13 @@ B，他一字不落地学习了《华尔街日报》。
 
 ## 温故知新
 
-[![第 2 课图 06　温故知新](images/02/06.jpg)](images/02/06.jpg)
+[![第 2 课图 06　温故知新](../../docs/assets/handouts/neff-02/02/06.webp)](../../docs/assets/handouts/neff-02/02/06.webp)
 
 *图 06　温故知新 · [回看 05:02](https://www.bilibili.com/video/BV18p4y1w7sU/?t=302)*
 
 温故知新，复习一下第一课。第一课我们用了一个二手车生意的一个场景，来给大家讲一些基本的概念。
 
-[![第 2 课图 07　商业模式与盈利模式](images/02/07.jpg)](images/02/07.jpg)
+[![第 2 课图 07　商业模式与盈利模式](../../docs/assets/handouts/neff-02/02/07.webp)](../../docs/assets/handouts/neff-02/02/07.webp)
 
 *图 07　商业模式与盈利模式 · [回看 05:12](https://www.bilibili.com/video/BV18p4y1w7sU/?t=312)*
 
@@ -88,7 +88,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 这可乐你自己喝了。这个叫做商业模式跟盈利模式之间不契合。归根结底是你拿货的价格没有优势。那么我们第二课主要就是要研究，怎么样才能够拿到这个有优势的拿货价格，价格 A。
 
-[![第 2 课图 08　产品、价格、推广、渠道](images/02/08.jpg)](images/02/08.jpg)
+[![第 2 课图 08　产品、价格、推广、渠道](../../docs/assets/handouts/neff-02/02/08.webp)](../../docs/assets/handouts/neff-02/02/08.webp)
 
 *图 08　产品、价格、推广、渠道 · [回看 06:04](https://www.bilibili.com/video/BV18p4y1w7sU/?t=364)*
 
@@ -108,7 +108,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 当然你认为渠道很重要，渠道确实很重要，不过在特定的场景之下，有时候你在渠道铺了货，转化率是不可控的，不要以为铺了货之后就在躺赢。所以渠道合作有成本，投入未必有产出，或者说未必能够覆盖这个投入。于是说作为经销商，作为商人，你首先应该去了解市场。这是知易行难的，为什么呢？你了解市场，不是说去逛一逛，去打听一下，做一下调研，而是要真正地找到买家在哪里，评估一下这个买家的群体够不够，有没有形成一个购买的趋势？有购买的趋势，你进货才好脱手。这个是第一课讲的内容。
 
-[![第 2 课图 09　输家看货，赢家看人](images/02/09.jpg)](images/02/09.jpg)
+[![第 2 课图 09　输家看货，赢家看人](../../docs/assets/handouts/neff-02/02/09.webp)](../../docs/assets/handouts/neff-02/02/09.webp)
 
 *图 09　输家看货，赢家看人 · [回看 08:45](https://www.bilibili.com/video/BV18p4y1w7sU/?t=525)*
 
@@ -116,7 +116,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 ## 便宜才是硬道理
 
-[![第 2 课图 10　便宜，特指价格小于价值](images/02/10.jpg)](images/02/10.jpg)
+[![第 2 课图 10　便宜，特指价格小于价值](../../docs/assets/handouts/neff-02/02/10.webp)](../../docs/assets/handouts/neff-02/02/10.webp)
 
 *图 10　便宜，特指价格小于价值 · [回看 08:51](https://www.bilibili.com/video/BV18p4y1w7sU/?t=531)*
 
@@ -130,7 +130,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 这个才是我们高阶课程要去研究的东西。而高阶课程研究的东西不是说越来越脱离实际而理论化，而是越来越接近实战。请把“期待”打在屏幕上。期待吧？
 
-[![第 2 课图 11　价值看不见摸不着，价值大小见仁见智](images/02/11.jpg)](images/02/11.jpg)
+[![第 2 课图 11　价值看不见摸不着，价值大小见仁见智](../../docs/assets/handouts/neff-02/02/11.webp)](../../docs/assets/handouts/neff-02/02/11.webp)
 
 *图 11　价值看不见摸不着，价值大小见仁见智 · [回看 10:49](https://www.bilibili.com/video/BV18p4y1w7sU/?t=649)*
 
@@ -146,7 +146,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 ## 价格 A
 
-[![第 2 课图 12　价格 A](images/02/12.jpg)](images/02/12.jpg)
+[![第 2 课图 12　价格 A](../../docs/assets/handouts/neff-02/02/12.webp)](../../docs/assets/handouts/neff-02/02/12.webp)
 
 *图 12　价格 A · [回看 12:28](https://www.bilibili.com/video/BV18p4y1w7sU/?t=748)*
 
@@ -162,7 +162,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 我们还是聚焦在价格 A，把这个琢磨透。这个价格 A 究竟你要怎么样去感知，怎么样去决定接受还是不接受啊？
 
-[![第 2 课图 13　第一课与第二课之间的关系](images/02/13.jpg)](images/02/13.jpg)
+[![第 2 课图 13　第一课与第二课之间的关系](../../docs/assets/handouts/neff-02/02/13.webp)](../../docs/assets/handouts/neff-02/02/13.webp)
 
 *图 13　第一课与第二课之间的关系 · [回看 14:21](https://www.bilibili.com/video/BV18p4y1w7sU/?t=861)*
 
@@ -178,7 +178,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 ## 可比单价
 
-[![第 2 课图 14　总价、单价和可比单价](images/02/14.jpg)](images/02/14.jpg)
+[![第 2 课图 14　总价、单价和可比单价](../../docs/assets/handouts/neff-02/02/14.webp)](../../docs/assets/handouts/neff-02/02/14.webp)
 
 *图 14　总价、单价和可比单价 · [回看 15:36](https://www.bilibili.com/video/BV18p4y1w7sU/?t=936)*
 
@@ -188,7 +188,7 @@ B，他一字不落地学习了《华尔街日报》。
 
 这些是我自己思考的精华，然后分享给大家的。希望能够大家少走一点弯路，不要像我以前那样子。
 
-[![第 2 课图 15　以某品牌卷纸为例](images/02/15.jpg)](images/02/15.jpg)
+[![第 2 课图 15　以某品牌卷纸为例](../../docs/assets/handouts/neff-02/02/15.webp)](../../docs/assets/handouts/neff-02/02/15.webp)
 
 *图 15　以某品牌卷纸为例 · [回看 16:22](https://www.bilibili.com/video/BV18p4y1w7sU/?t=982)*
 
@@ -224,7 +224,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 ## 一支眉笔 79 元
 
-[![第 2 课图 16　一支眉笔 79 元，贵还是不贵？](images/02/16.jpg)](images/02/16.jpg)
+[![第 2 课图 16　一支眉笔 79 元，贵还是不贵？](../../docs/assets/handouts/neff-02/02/16.webp)](../../docs/assets/handouts/neff-02/02/16.webp)
 
 *图 16　一支眉笔 79 元，贵还是不贵？ · [回看 20:15](https://www.bilibili.com/video/BV18p4y1w7sU/?t=1215)*
 
@@ -232,7 +232,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 核心问题是仅知道单价是没有办法判断贵还是不贵的。我们真正要判断它贵还是不贵，要用什么方法？要用可比单价，不能用它的单价，也不能用总价，比如说一箱眉笔多少钱。
 
-[![第 2 课图 17　哪个是首选的比较单位？](images/02/17.jpg)](images/02/17.jpg)
+[![第 2 课图 17　哪个是首选的比较单位？](../../docs/assets/handouts/neff-02/02/17.webp)](../../docs/assets/handouts/neff-02/02/17.webp)
 
 *图 17　哪个是首选的比较单位？ · [回看 20:55](https://www.bilibili.com/video/BV18p4y1w7sU/?t=1255)*
 
@@ -248,7 +248,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 所以你要判断贵还是便宜，你要用可比单价。当你用可比单价把它的一个可比范围一下子拓展之后，你就很清晰地感知到它贵还是便宜了。
 
-[![第 2 课图 18　一支眉笔 985 元一克，不如拿金粉画眉](images/02/18.jpg)](images/02/18.jpg)
+[![第 2 课图 18　一支眉笔 985 元一克，不如拿金粉画眉](../../docs/assets/handouts/neff-02/02/18.webp)](../../docs/assets/handouts/neff-02/02/18.webp)
 
 *图 18　一支眉笔 985 元一克，不如拿金粉画眉 · [回看 23:13](https://www.bilibili.com/video/BV18p4y1w7sU/?t=1393)*
 
@@ -256,7 +256,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 这个时候你一下子用可比单价就知道哦，这个东西贵了。没什么好争议了。火眼金睛，金粉画眉。
 
-[![第 2 课图 19　约翰·聂夫是“可比单价”大师](images/02/19.jpg)](images/02/19.jpg)
+[![第 2 课图 19　约翰·聂夫是“可比单价”大师](../../docs/assets/handouts/neff-02/02/19.webp)](../../docs/assets/handouts/neff-02/02/19.webp)
 
 *图 19　约翰·聂夫是“可比单价”大师 · [回看 23:42](https://www.bilibili.com/video/BV18p4y1w7sU/?t=1422)*
 
@@ -270,7 +270,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 ## 为什么我们需要对二手商品进行比价？
 
-[![第 2 课图 20　酸柠檬效应与逆向选择](images/02/20.jpg)](images/02/20.jpg)
+[![第 2 课图 20　酸柠檬效应与逆向选择](../../docs/assets/handouts/neff-02/02/20.webp)](../../docs/assets/handouts/neff-02/02/20.webp)
 
 *图 20　酸柠檬效应与逆向选择 · [回看 24:38](https://www.bilibili.com/video/BV18p4y1w7sU/?t=1478)*
 
@@ -286,7 +286,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 ## 卖家的潜台词
 
-[![第 2 课图 21　二手市场卖家经典强势形象](images/02/21.jpg)](images/02/21.jpg)
+[![第 2 课图 21　二手市场卖家经典强势形象](../../docs/assets/handouts/neff-02/02/21.webp)](../../docs/assets/handouts/neff-02/02/21.webp)
 
 *图 21　二手市场卖家经典强势形象 · [回看 26:32](https://www.bilibili.com/video/BV18p4y1w7sU/?t=1592)*
 
@@ -308,7 +308,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 这个天平通常就是对约翰·聂夫这种角色，你二手市场里面的商人是不利的。
 
-[![第 2 课图 22　乔治·阿克尔洛夫和《摸鱼的经济学原理》](images/02/22.jpg)](images/02/22.jpg)
+[![第 2 课图 22　乔治·阿克尔洛夫和《摸鱼的经济学原理》](../../docs/assets/handouts/neff-02/02/22.webp)](../../docs/assets/handouts/neff-02/02/22.webp)
 
 *图 22　乔治·阿克尔洛夫和《摸鱼的经济学原理》 · [回看 29:05](https://www.bilibili.com/video/BV18p4y1w7sU/?t=1745)*
 
@@ -334,7 +334,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 因为你不坚持的话，你就会怎么样？你拿不到诺贝尔经济学奖，拿不到你想要的结果，你永远都是一直在忙碌，在碌碌无为。所以要为自己认为正确的事情不断地坚持，坚持到底，对吧？坚持到底。
 
-[![第 2 课图 23　卖的人往往比买的人更懂](images/02/23.jpg)](images/02/23.jpg)
+[![第 2 课图 23　卖的人往往比买的人更懂](../../docs/assets/handouts/neff-02/02/23.webp)](../../docs/assets/handouts/neff-02/02/23.webp)
 
 *图 23　卖的人往往比买的人更懂 · [回看 32:18](https://www.bilibili.com/video/BV18p4y1w7sU/?t=1938)*
 
@@ -350,7 +350,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 ## 压价和清仓
 
-[![第 2 课图 24　二手市场里，必须懂压价](images/02/24.jpg)](images/02/24.jpg)
+[![第 2 课图 24　二手市场里，必须懂压价](../../docs/assets/handouts/neff-02/02/24.webp)](../../docs/assets/handouts/neff-02/02/24.webp)
 
 *图 24　二手市场里，必须懂压价 · [回看 34:01](https://www.bilibili.com/video/BV18p4y1w7sU/?t=2041)*
 
@@ -378,7 +378,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 看货会输，是因为你过分强调这个货，认为它怎么好怎么好，用自己的标准，而不是用有没有市场、有没有买家的标准来衡量这个货好不好。
 
-[![第 2 课图 25　货比三家](images/02/25.jpg)](images/02/25.jpg)
+[![第 2 课图 25　货比三家](../../docs/assets/handouts/neff-02/02/25.webp)](../../docs/assets/handouts/neff-02/02/25.webp)
 
 *图 25　货比三家 · [回看 37:05](https://www.bilibili.com/video/BV18p4y1w7sU/?t=2225)*
 
@@ -386,7 +386,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 ## 选美博弈
 
-[![第 2 课图 26　凯恩斯的选美博弈](images/02/26.jpg)](images/02/26.jpg)
+[![第 2 课图 26　凯恩斯的选美博弈](../../docs/assets/handouts/neff-02/02/26.webp)](../../docs/assets/handouts/neff-02/02/26.webp)
 
 *图 26　凯恩斯的选美博弈 · [回看 37:28](https://www.bilibili.com/video/BV18p4y1w7sU/?t=2248)*
 
@@ -404,7 +404,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 很多人把这个虚构的报纸选美大赛当成了事实，说这个事实，现实生活当中人们也是这样来做决策的。不是！如果没有引导，人们不会这样做决策的。
 
-[![第 2 课图 27　“最”和“美”](images/02/27.jpg)](images/02/27.jpg)
+[![第 2 课图 27　“最”和“美”](../../docs/assets/handouts/neff-02/02/27.webp)](../../docs/assets/handouts/neff-02/02/27.webp)
 
 *图 27　“最”和“美” · [回看 39:55](https://www.bilibili.com/video/BV18p4y1w7sU/?t=2395)*
 
@@ -424,7 +424,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 在这种选美博弈 Beauty Contest 里面，大众没有办法判断谁美。只要谁先打响第一枪，然后有人附和，大众往往就会产生跟风。因为大众要的不是知道谁美，而是要知道平均观点之下谁美。那么他发现越来越多人判断这六张面孔是美的，他们就会跟风，而不会真正地判断美不美。这个才是凯恩斯的诡计最核心的点。
 
-[![第 2 课图 28　模糊的标准与大众跟风](images/02/28.jpg)](images/02/28.jpg)
+[![第 2 课图 28　模糊的标准与大众跟风](../../docs/assets/handouts/neff-02/02/28.webp)](../../docs/assets/handouts/neff-02/02/28.webp)
 
 *图 28　模糊的标准与大众跟风 · [回看 42:39](https://www.bilibili.com/video/BV18p4y1w7sU/?t=2559)*
 
@@ -444,7 +444,7 @@ A 品牌是 52 块四毛一，一箱，B 品牌是 50 块一箱。
 
 ## 投票机和称重机
 
-[![第 2 课图 29　称重机还是投票机？](images/02/29.jpg)](images/02/29.jpg)
+[![第 2 课图 29　称重机还是投票机？](../../docs/assets/handouts/neff-02/02/29.webp)](../../docs/assets/handouts/neff-02/02/29.webp)
 
 *图 29　称重机还是投票机？ · [回看 44:44](https://www.bilibili.com/video/BV18p4y1w7sU/?t=2684)*
 
@@ -460,7 +460,7 @@ The market is a weighing machine? No, it’s a voting machine. 市场是一个�
 
 ## 盯着特定市场的最大受益者
 
-[![第 2 课图 30　怎样在二手市场把“选美博弈”扭转为“博弈选美”？](images/02/30.jpg)](images/02/30.jpg)
+[![第 2 课图 30　怎样在二手市场把“选美博弈”扭转为“博弈选美”？](../../docs/assets/handouts/neff-02/02/30.webp)](../../docs/assets/handouts/neff-02/02/30.webp)
 
 *图 30　怎样在二手市场把“选美博弈”扭转为“博弈选美”？ · [回看 46:09](https://www.bilibili.com/video/BV18p4y1w7sU/?t=2769)*
 
@@ -474,7 +474,7 @@ The market is a weighing machine? No, it’s a voting machine. 市场是一个�
 
 如何判断最大受益者现在是买家还是卖家？甚至更直接一点，如何判断谁是特定市场的最大受益者？
 
-[![第 2 课图 31　下一课](images/02/31.jpg)](images/02/31.jpg)
+[![第 2 课图 31　下一课](../../docs/assets/handouts/neff-02/02/31.webp)](../../docs/assets/handouts/neff-02/02/31.webp)
 
 *图 31　下一课 · [回看 47:37](https://www.bilibili.com/video/BV18p4y1w7sU/?t=2857)*
 

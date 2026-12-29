@@ -4,7 +4,7 @@
 
 ## 高手翻车的原因有哪些？
 
-[![第 13 课图 01　高手翻车的原因有哪些？](images/13/01.jpg)](images/13/01.jpg)
+[![第 13 课图 01　高手翻车的原因有哪些？](../../docs/assets/handouts/selling-13/13/01.webp)](../../docs/assets/handouts/selling-13/13/01.webp)
 
 *图 01　高手翻车的原因有哪些？ · [回看 00:00](https://www.bilibili.com/video/BV1464y187qR/?t=0)*
 
@@ -18,7 +18,7 @@
 
 在二级市场里面，有大量的高手翻车，种种原因，种种原因。但是我们把一些常人可以回避的讲一下，分享一下。本课内容仅用于教学案例，不含任何投资建议，请自主决策，自负盈亏，也不谈合作。
 
-[![第 13 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/13/v106.jpg)](images/13/v106.jpg)
+[![第 13 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-13/13/v106.webp)](../../docs/assets/handouts/selling-13/13/v106.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 01:46](https://www.bilibili.com/video/BV1464y187qR/?t=106)*
 
@@ -34,7 +34,7 @@
 
 这个是选择来的，就是你可以UBW，你也可以利用矩形。把所有的技术分析形态全部都归结成为矩形或者非矩形，这个是我这个系列课程里面一个很重要的一个贡献。你如果两者都不做的话，那么你就只能够厚礼谢市场了，学费非常贵。
 
-[![第 13 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/13/v225.jpg)](images/13/v225.jpg)
+[![第 13 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-13/13/v225.webp)](../../docs/assets/handouts/selling-13/13/v225.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 03:45](https://www.bilibili.com/video/BV1464y187qR/?t=225)*
 
@@ -56,7 +56,7 @@
 
 ## 高手翻车的原因（一）· 贝塔收益率和阿尔法收益率
 
-[![第 13 课图 04　高手翻车的原因（一）· 贝塔收益率和阿尔法收益率](images/13/02.jpg)](images/13/02.jpg)
+[![第 13 课图 04　高手翻车的原因（一）· 贝塔收益率和阿尔法收益率](../../docs/assets/handouts/selling-13/13/02.webp)](../../docs/assets/handouts/selling-13/13/02.webp)
 
 *图 04　高手翻车的原因（一）· 贝塔收益率和阿尔法收益率 · [回看 06:13](https://www.bilibili.com/video/BV1464y187qR/?t=373)*
 
@@ -78,7 +78,7 @@
 
 ## 标普500指数与表现最好、最差的十个交易日
 
-[![第 13 课图 05　标普500指数与表现最好、最差的十个交易日](images/13/03.jpg)](images/13/03.jpg)
+[![第 13 课图 05　标普500指数与表现最好、最差的十个交易日](../../docs/assets/handouts/selling-13/13/03.webp)](../../docs/assets/handouts/selling-13/13/03.webp)
 
 *图 05　标普500指数与表现最好、最差的十个交易日 · [回看 08:26](https://www.bilibili.com/video/BV1464y187qR/?t=506)*
 
@@ -100,7 +100,7 @@
 
 ## 《做多中国的行动纲领》前三波示意图
 
-[![第 13 课图 06　《做多中国的行动纲领》前三波示意图](images/13/04.jpg)](images/13/04.jpg)
+[![第 13 课图 06　《做多中国的行动纲领》前三波示意图](../../docs/assets/handouts/selling-13/13/04.webp)](../../docs/assets/handouts/selling-13/13/04.webp)
 
 *图 06　《做多中国的行动纲领》前三波示意图 · [回看 12:16](https://www.bilibili.com/video/BV1464y187qR/?t=736)*
 
@@ -116,7 +116,7 @@
 
 ## 高手翻车的原因（二）· 明知山有虎，偏向虎山行
 
-[![第 13 课图 07　高手翻车的原因（二）· 明知山有虎，偏向虎山行](images/13/05.jpg)](images/13/05.jpg)
+[![第 13 课图 07　高手翻车的原因（二）· 明知山有虎，偏向虎山行](../../docs/assets/handouts/selling-13/13/05.webp)](../../docs/assets/handouts/selling-13/13/05.webp)
 
 *图 07　高手翻车的原因（二）· 明知山有虎，偏向虎山行 · [回看 13:57](https://www.bilibili.com/video/BV1464y187qR/?t=837)*
 
@@ -126,7 +126,7 @@
 
 大家打在屏幕上，你平A流O不OK？打在屏幕上。我个人是，平A流是很OK的。我用一个轻拳、一个重拳能把对手打趴下的话，我绝对不会用一个回旋踢。那多费力，是不是？
 
-[![第 13 课图 08　两张个股走势图](images/13/06.jpg)](images/13/06.jpg)
+[![第 13 课图 08　两张个股走势图](../../docs/assets/handouts/selling-13/13/06.webp)](../../docs/assets/handouts/selling-13/13/06.webp)
 
 *图 08　两张个股走势图 · [回看 14:47](https://www.bilibili.com/video/BV1464y187qR/?t=887)*
 
@@ -140,7 +140,7 @@
 
 ## 高手翻车的原因（三）· 胜率周期
 
-[![第 13 课图 09　高手翻车的原因（三）· 胜率周期](images/13/07.jpg)](images/13/07.jpg)
+[![第 13 课图 09　高手翻车的原因（三）· 胜率周期](../../docs/assets/handouts/selling-13/13/07.webp)](../../docs/assets/handouts/selling-13/13/07.webp)
 
 *图 09　高手翻车的原因（三）· 胜率周期 · [回看 16:04](https://www.bilibili.com/video/BV1464y187qR/?t=964)*
 
@@ -164,7 +164,7 @@
 
 ## 美国联邦基金有效利率减去CPI同比涨幅
 
-[![第 13 课图 10　美国联邦基金有效利率减去CPI同比涨幅](images/13/08.jpg)](images/13/08.jpg)
+[![第 13 课图 10　美国联邦基金有效利率减去CPI同比涨幅](../../docs/assets/handouts/selling-13/13/08.webp)](../../docs/assets/handouts/selling-13/13/08.webp)
 
 *图 10　美国联邦基金有效利率减去CPI同比涨幅 · [回看 19:10](https://www.bilibili.com/video/BV1464y187qR/?t=1150)*
 

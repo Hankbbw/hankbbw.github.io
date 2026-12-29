@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.14 · [今日头条原视频 ↗](https://www.toutiao.com/video/7030086854267372046/)
 
-[![第 063 课图 01　原课件](images/063-01.jpg)](images/063-01.jpg)
+[![第 063 课图 01　原课件](../../docs/assets/handouts/bonds-063/063-01.webp)](../../docs/assets/handouts/bonds-063/063-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7030086854267372046/?t=0)*
 
@@ -12,7 +12,7 @@
 
 那么吉布森发现了什么呢？
 
-[![第 063 课图 02　原课件](images/063-02.jpg)](images/063-02.jpg)
+[![第 063 课图 02　原课件](../../docs/assets/handouts/bonds-063/063-02.webp)](../../docs/assets/handouts/bonds-063/063-02.webp)
 
 *图 02 · [回看 00:50](https://www.toutiao.com/video/7030086854267372046/?t=50)*
 
@@ -20,7 +20,7 @@
 
 具体来说呢，吉布森发现的是什么呢？他发现的是长期利率与产成品的PPI正相关。记住了啊，是长期利率与产成品的PPI正相关，这个有限制啊，它不是完整的一个这个PPI啊，产成品。
 
-[![第 063 课图 03　原课件](images/063-03.jpg)](images/063-03.jpg)
+[![第 063 课图 03　原课件](../../docs/assets/handouts/bonds-063/063-03.webp)](../../docs/assets/handouts/bonds-063/063-03.webp)
 
 *图 03 · [回看 01:31](https://www.toutiao.com/video/7030086854267372046/?t=91)*
 
@@ -40,7 +40,7 @@
 
 大家一定要记住啊，你借了100块钱，这100块钱记在账上就是100块钱，不会因为通货膨胀它变成80块钱的。一定要记住啊，所以千万不要被这个西方经济学理论误导了你们的资产负债表的一个设计啊。通货膨胀是不会减少你的负债的，你的负债在那里就是在那里，不会减少就不会减少，就像数学，不会就是不会啊。
 
-[![第 063 课图 04　原课件](images/063-04.jpg)](images/063-04.jpg)
+[![第 063 课图 04　原课件](../../docs/assets/handouts/bonds-063/063-04.webp)](../../docs/assets/handouts/bonds-063/063-04.webp)
 
 *图 04 · [回看 04:29](https://www.toutiao.com/video/7030086854267372046/?t=269)*
 
@@ -50,7 +50,7 @@
 
 所以结合以前我对这个吉芬商品的研究啊，我从此带着这个批判的思维去学习这个西方的宏观和微观的经济学。
 
-[![第 063 课图 05　原课件](images/063-05.jpg)](images/063-05.jpg)
+[![第 063 课图 05　原课件](../../docs/assets/handouts/bonds-063/063-05.webp)](../../docs/assets/handouts/bonds-063/063-05.webp)
 
 *图 05 · [回看 05:26](https://www.toutiao.com/video/7030086854267372046/?t=326)*
 

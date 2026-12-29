@@ -4,7 +4,7 @@
 
 ## 二级市场里面没有大神，只有幸存者
 
-[![第 16 课图 01　没有买卖就没有伤害](images/16/01.jpg)](images/16/01.jpg)
+[![第 16 课图 01　没有买卖就没有伤害](../../docs/assets/handouts/short-term-16/16/01.webp)](../../docs/assets/handouts/short-term-16/16/01.webp)
 
 *图 01　没有买卖就没有伤害 · [回看 00:00](https://www.bilibili.com/video/BV1xb4y1R7ge/?t=0)*
 
@@ -48,7 +48,7 @@
 
 ## 成交主要来自于迫切性
 
-[![第 16 课图 02　迫切性](images/16/02.jpg)](images/16/02.jpg)
+[![第 16 课图 02　迫切性](../../docs/assets/handouts/short-term-16/16/02.webp)](../../docs/assets/handouts/short-term-16/16/02.webp)
 
 *图 02　迫切性 · [回看 06:16](https://www.bilibili.com/video/BV1xb4y1R7ge/?t=376)*
 
@@ -86,7 +86,7 @@
 
 ## 我不赞成投资者在大横盘突破的时候做假突破
 
-[![第 16 课图 03　我对第 116 至 122 页持不同意见](images/16/03.jpg)](images/16/03.jpg)
+[![第 16 课图 03　我对第 116 至 122 页持不同意见](../../docs/assets/handouts/short-term-16/16/03.webp)](../../docs/assets/handouts/short-term-16/16/03.webp)
 
 *图 03　我对第 116 至 122 页持不同意见 · [回看 11:47](https://www.bilibili.com/video/BV1xb4y1R7ge/?t=707)*
 
@@ -114,7 +114,7 @@
 
 当时是这种情况。但是如果那个品种真的出现爆发性突破的时候，那他那一笔单就会止损出来，这是最好的结果了。你如果遇到不好的结果是什么呢？这个就是之前说机构被散户逼爆仓的那个票，不点名了。
 
-[![第 16 课图 04　急涨急跌](images/16/04.jpg)](images/16/04.jpg)
+[![第 16 课图 04　急涨急跌](../../docs/assets/handouts/short-term-16/16/04.webp)](../../docs/assets/handouts/short-term-16/16/04.webp)
 
 *图 04　急涨急跌 · [回看 15:38](https://www.bilibili.com/video/BV1xb4y1R7ge/?t=938)*
 

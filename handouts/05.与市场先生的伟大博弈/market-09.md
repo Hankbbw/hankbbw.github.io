@@ -4,7 +4,7 @@
 
 ## 这是一个分水岭
 
-[![第 9 课图 01](images/09/01.jpg)](images/09/01.jpg)
+[![第 9 课图 01](../../docs/assets/handouts/market-09/09/01.webp)](../../docs/assets/handouts/market-09/09/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=0)*
 
@@ -16,19 +16,19 @@
 
 这个课程的全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。这个是一个分水岭的一课，不长，但是它把《与弈》第六课到第八课的内容全部串起来了，因为前面几课其实都是J.P.摩根崛起的过程。
 
-[![第 9 课图 02](images/09/02.jpg)](images/09/02.jpg)
+[![第 9 课图 02](../../docs/assets/handouts/market-09/09/02.webp)](../../docs/assets/handouts/market-09/09/02.webp)
 
 *图 02 · [回看 01:32](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=92)*
 
 我的课从任何一课看起，你都会好奇前一课，并对下一课充满期待。所以我和我的粉丝们说得最多的一句话就是“坚持学习”。只有不断地学习，你才会进步。
 
-[![第 9 课图 03](images/09/03.jpg)](images/09/03.jpg)
+[![第 9 课图 03](../../docs/assets/handouts/market-09/09/03.webp)](../../docs/assets/handouts/market-09/09/03.webp)
 
 *图 03 · [回看 01:47](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=107)*
 
 学招式的话，如果你们要学招式，你们就翻我收藏夹，里面有四个系列的公开课已经完结了，是怎么样进场，怎样抗干扰，怎样调整站位，怎样出场。遇到长假或者说我暂时停更的时候，你们就可以反复地去学习，结合实践。每一次学习，你们都会有新的理解，以往看不懂的，实践之后可能就慢慢就看懂了。
 
-[![第 9 课图 04](images/09/04.jpg)](images/09/04.jpg)
+[![第 9 课图 04](../../docs/assets/handouts/market-09/09/04.webp)](../../docs/assets/handouts/market-09/09/04.webp)
 
 *图 04 · [回看 02:16](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=136)*
 
@@ -36,7 +36,7 @@
 
 ## J.P.摩根初出茅庐
 
-[![第 9 课图 05](images/09/05.jpg)](images/09/05.jpg)
+[![第 9 课图 05](../../docs/assets/handouts/market-09/09/05.webp)](../../docs/assets/handouts/market-09/09/05.webp)
 
 *图 05 · [回看 02:50](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=170)*
 
@@ -58,7 +58,7 @@ J.P.摩根做的事情，其实你说对美国来说，他跟美国的利益很�
 
 ## 皮博迪和伦敦的商号
 
-[![第 9 课图 06](images/09/06.jpg)](images/09/06.jpg)
+[![第 9 课图 06](../../docs/assets/handouts/market-09/09/06.webp)](../../docs/assets/handouts/market-09/09/06.webp)
 
 *图 06 · [回看 06:25](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=385)*
 
@@ -86,7 +86,7 @@ J.P.摩根做的事情，其实你说对美国来说，他跟美国的利益很�
 
 ## 1869年的黄金操纵案
 
-[![第 9 课图 07](images/09/07.jpg)](images/09/07.jpg)
+[![第 9 课图 07](../../docs/assets/handouts/market-09/09/07.webp)](../../docs/assets/handouts/market-09/09/07.webp)
 
 *图 07 · [回看 11:03](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=663)*
 
@@ -118,7 +118,7 @@ J.P.摩根做的事情，其实你说对美国来说，他跟美国的利益很�
 
 ## 摩根最大的对手杰伊·库克
 
-[![第 9 课图 08](images/09/08.jpg)](images/09/08.jpg)
+[![第 9 课图 08](../../docs/assets/handouts/market-09/09/08.webp)](../../docs/assets/handouts/market-09/09/08.webp)
 
 *图 08 · [回看 16:28](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=988)*
 
@@ -152,7 +152,7 @@ J.P.摩根做的事情，其实你说对美国来说，他跟美国的利益很�
 
 ## 小范德比尔特的铁路股份
 
-[![第 9 课图 09](images/09/09.jpg)](images/09/09.jpg)
+[![第 9 课图 09](../../docs/assets/handouts/market-09/09/09.webp)](../../docs/assets/handouts/market-09/09/09.webp)
 
 *图 09 · [回看 21:32](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=1292)*
 
@@ -166,7 +166,7 @@ J.P.摩根做的事情，其实你说对美国来说，他跟美国的利益很�
 
 ## 格兰特的结局
 
-[![第 9 课图 10](images/09/10.jpg)](images/09/10.jpg)
+[![第 9 课图 10](../../docs/assets/handouts/market-09/09/10.webp)](../../docs/assets/handouts/market-09/09/10.webp)
 
 *图 10 · [回看 23:15](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=1395)*
 
@@ -192,7 +192,7 @@ J.P.摩根做的事情，其实你说对美国来说，他跟美国的利益很�
 
 ## 英美关系的五个回合
 
-[![第 9 课图 11](images/09/11.jpg)](images/09/11.jpg)
+[![第 9 课图 11](../../docs/assets/handouts/market-09/09/11.webp)](../../docs/assets/handouts/market-09/09/11.webp)
 
 *图 11 · [回看 27:43](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=1663)*
 
@@ -206,13 +206,13 @@ J.P.摩根做的事情，其实你说对美国来说，他跟美国的利益很�
 
 大家单纯买了这本书看，看完之后可能就像看一个小说一样，没有去结合所有信息深度去思考的。但是我把所有的信息重构了之后，可能帮助、启发大家有更多的一个认知。
 
-[![第 9 课图 12](images/09/12.jpg)](images/09/12.jpg)
+[![第 9 课图 12](../../docs/assets/handouts/market-09/09/12.webp)](../../docs/assets/handouts/market-09/09/12.webp)
 
 *图 12 · [回看 29:16](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=1756)*
 
 我也说一下自己的小说，在更新，《铸剑几星霜》。这个“止火流明篇”很快就会写完了，下一篇马上是“化妆舞会篇”。老粉都知道，一直在追更的小伙伴都知道，这个就是本作里面目前最大，未来是第二大的反派组织。这一篇直接它的场景会去到伦敦。所以你看完这一课你就理解为什么“化妆舞会篇”会在伦敦。
 
-[![第 9 课图 13](images/09/13.jpg)](images/09/13.jpg)
+[![第 9 课图 13](../../docs/assets/handouts/market-09/09/13.webp)](../../docs/assets/handouts/market-09/09/13.webp)
 
 *图 13 · [回看 29:51](https://www.bilibili.com/video/BV1c94y1Z7rG/?t=1791)*
 

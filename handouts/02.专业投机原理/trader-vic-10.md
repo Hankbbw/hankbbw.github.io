@@ -4,7 +4,7 @@
 
 ## 一开盘，祖先给的本能都丢了
 
-[![第 10 课图 01　一开盘，祖先给的本能都丢了](images/10/01.jpg)](images/10/01.jpg)
+[![第 10 课图 01　一开盘，祖先给的本能都丢了](../../docs/assets/handouts/trader-vic-10/10/01.webp)](../../docs/assets/handouts/trader-vic-10/10/01.webp)
 
 *图 01　一开盘，祖先给的本能都丢了 · [回看 00:00](https://www.bilibili.com/video/BV17A411n7ZC/?t=0)*
 
@@ -20,7 +20,7 @@
 
 什么意思？如果你对自身的一个完整的理解，对市场的一个完整理解，都已经成体系了，那你已经无敌了，你是不是等于全知全能了？是吧？如果要等到全知全能，执行才容易的话，那么这个课程是没有任何意义的，这本书也没有任何意义。看完你这本书也不代表你能够全知全能，也就是说，你不代表可以执行，对吧？所以里面有一些内容是不讲逻辑的。
 
-[![第 10 课图 02　如何在不具备完整的知识的前提下执行交易？](images/10/02.jpg)](images/10/02.jpg)
+[![第 10 课图 02　如何在不具备完整的知识的前提下执行交易？](../../docs/assets/handouts/trader-vic-10/10/02.webp)](../../docs/assets/handouts/trader-vic-10/10/02.webp)
 
 *图 02　如何在不具备完整的知识的前提下执行交易？ · [回看 02:24](https://www.bilibili.com/video/BV17A411n7ZC/?t=144)*
 
@@ -34,7 +34,7 @@
 
 ## 方法一　减法
 
-[![第 10 课图 03　方法一　减法](images/10/03.jpg)](images/10/03.jpg)
+[![第 10 课图 03　方法一　减法](../../docs/assets/handouts/trader-vic-10/10/03.webp)](../../docs/assets/handouts/trader-vic-10/10/03.webp)
 
 *图 03　方法一　减法 · [回看 04:01](https://www.bilibili.com/video/BV17A411n7ZC/?t=241)*
 
@@ -58,7 +58,7 @@
 
 所以第一个方法就是减法。你没有办法证明现在是熊市的时候，请你把它当做牛市来做。你没有办法证明现在是牛市的时候，你就把它当做熊市来做。
 
-[![第 10 课图 04　反复确认是牛是熊](images/10/04.jpg)](images/10/04.jpg)
+[![第 10 课图 04　反复确认是牛是熊](../../docs/assets/handouts/trader-vic-10/10/04.webp)](../../docs/assets/handouts/trader-vic-10/10/04.webp)
 
 *图 04　反复确认是牛是熊 · [回看 08:07](https://www.bilibili.com/video/BV17A411n7ZC/?t=487)*
 
@@ -76,7 +76,7 @@
 
 ## 方法二　校验
 
-[![第 10 课图 05　方法二　校验](images/10/05.jpg)](images/10/05.jpg)
+[![第 10 课图 05　方法二　校验](../../docs/assets/handouts/trader-vic-10/10/05.webp)](../../docs/assets/handouts/trader-vic-10/10/05.webp)
 
 *图 05　方法二　校验 · [回看 10:09](https://www.bilibili.com/video/BV17A411n7ZC/?t=609)*
 
@@ -94,7 +94,7 @@
 
 所以对于我来说，很多那些拿着个上证指数或者拿着个股票，它的走势，又研究它不同周期怎么样子，然后又煞有介事地通过这种不同周期来预测未来的，其实在我眼里他都是抓着一只蟑螂，说“小强啊小强，我把你看得清清楚楚啊”。大概是这样子的。
 
-[![第 10 课图 06　多品种联动观察](images/10/06.jpg)](images/10/06.jpg)
+[![第 10 课图 06　多品种联动观察](../../docs/assets/handouts/trader-vic-10/10/06.webp)](../../docs/assets/handouts/trader-vic-10/10/06.webp)
 
 *图 06　多品种联动观察 · [回看 12:49](https://www.bilibili.com/video/BV17A411n7ZC/?t=769)*
 
@@ -106,13 +106,13 @@
 
 ## 方法三　底线
 
-[![第 10 课图 07　方法三　底线](images/10/07.jpg)](images/10/07.jpg)
+[![第 10 课图 07　方法三　底线](../../docs/assets/handouts/trader-vic-10/10/07.webp)](../../docs/assets/handouts/trader-vic-10/10/07.webp)
 
 *图 07　方法三　底线 · [回看 13:59](https://www.bilibili.com/video/BV17A411n7ZC/?t=839)*
 
 好，第三个，设底线。你没有办法预测市场怎么走，你只能够给自己定一个底线，这样子的话你进退有据。然后常见误区就是持仓没底线的，常见的误区就是持仓直到自己忍无可忍，扛不住。
 
-[![第 10 课图 08　把我要怎样动转化成我要怎样不动](images/10/08.jpg)](images/10/08.jpg)
+[![第 10 课图 08　把我要怎样动转化成我要怎样不动](../../docs/assets/handouts/trader-vic-10/10/08.webp)](../../docs/assets/handouts/trader-vic-10/10/08.webp)
 
 *图 08　把我要怎样动转化成我要怎样不动 · [回看 14:29](https://www.bilibili.com/video/BV17A411n7ZC/?t=869)*
 
@@ -124,7 +124,7 @@
 
 ## 以少胜多、以全克偏、以静制动
 
-[![第 10 课图 09　以少胜多、以全克偏、以静制动](images/10/09.jpg)](images/10/09.jpg)
+[![第 10 课图 09　以少胜多、以全克偏、以静制动](../../docs/assets/handouts/trader-vic-10/10/09.webp)](../../docs/assets/handouts/trader-vic-10/10/09.webp)
 
 *图 09　以少胜多、以全克偏、以静制动 · [回看 15:29](https://www.bilibili.com/video/BV17A411n7ZC/?t=929)*
 
@@ -136,7 +136,7 @@
 
 那么很多人他都是想动态地捕捉机会，但是我更倾向于设一个底线，没有越过这个底线，我就不动。这叫以静制动。
 
-[![第 10 课图 10　结语](images/10/10.jpg)](images/10/10.jpg)
+[![第 10 课图 10　结语](../../docs/assets/handouts/trader-vic-10/10/10.webp)](../../docs/assets/handouts/trader-vic-10/10/10.webp)
 
 *图 10　结语 · [回看 17:10](https://www.bilibili.com/video/BV17A411n7ZC/?t=1030)*
 

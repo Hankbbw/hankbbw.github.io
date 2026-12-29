@@ -4,7 +4,7 @@
 
 ## 交易守则
 
-[![第 7 课图 01　交易守则](images/07/01.jpg)](images/07/01.jpg)
+[![第 7 课图 01　交易守则](../../docs/assets/handouts/trader-vic-07/07/01.webp)](../../docs/assets/handouts/trader-vic-07/07/01.webp)
 
 *图 01　交易守则 · [回看 00:00](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=0)*
 
@@ -22,7 +22,7 @@
 
 ## 复习2B结构
 
-[![第 7 课图 02　复习2B结构](images/07/02.jpg)](images/07/02.jpg)
+[![第 7 课图 02　复习2B结构](../../docs/assets/handouts/trader-vic-07/07/02.webp)](../../docs/assets/handouts/trader-vic-07/07/02.webp)
 
 *图 02　复习2B结构 · [回看 02:30](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=150)*
 
@@ -46,7 +46,7 @@
 
 所以我一直都在怀疑，我还在研究那个K线图的起源，所以一直都怀疑究竟K线图是哪一种这个原理在里面，怎么样产生幻术的。
 
-[![第 7 课图 03　自从我讲了第六课《2B法则》](images/07/03.jpg)](images/07/03.jpg)
+[![第 7 课图 03　自从我讲了第六课《2B法则》](../../docs/assets/handouts/trader-vic-07/07/03.webp)](../../docs/assets/handouts/trader-vic-07/07/03.webp)
 
 *图 03　自从我讲了第六课《2B法则》 · [回看 05:58](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=358)*
 
@@ -58,7 +58,7 @@
 
 ## 市场波动是一场群体幻觉
 
-[![第 7 课图 04　市场波动是一场群体幻觉](images/07/04.jpg)](images/07/04.jpg)
+[![第 7 课图 04　市场波动是一场群体幻觉](../../docs/assets/handouts/trader-vic-07/07/04.webp)](../../docs/assets/handouts/trader-vic-07/07/04.webp)
 
 *图 04　市场波动是一场群体幻觉 · [回看 07:04](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=424)*
 
@@ -72,7 +72,7 @@
 
 ## 六翼天使系统
 
-[![第 7 课图 05　六翼天使系统](images/07/05.jpg)](images/07/05.jpg)
+[![第 7 课图 05　六翼天使系统](../../docs/assets/handouts/trader-vic-07/07/05.webp)](../../docs/assets/handouts/trader-vic-07/07/05.webp)
 
 *图 05　六翼天使系统 · [回看 08:26](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=506)*
 
@@ -96,7 +96,7 @@
 
 所以绝对不含商业推广成分，它是不卖的。
 
-[![第 7 课图 06　交易记录](images/07/06.jpg)](images/07/06.jpg)
+[![第 7 课图 06　交易记录](../../docs/assets/handouts/trader-vic-07/07/06.webp)](../../docs/assets/handouts/trader-vic-07/07/06.webp)
 
 *图 06　交易记录 · [回看 11:26](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=686)*
 
@@ -110,7 +110,7 @@
 
 ## 守则一　根据计划进行交易
 
-[![第 7 课图 07　守则一　根据计划进行交易](images/07/07.jpg)](images/07/07.jpg)
+[![第 7 课图 07　守则一　根据计划进行交易](../../docs/assets/handouts/trader-vic-07/07/07.webp)](../../docs/assets/handouts/trader-vic-07/07/07.webp)
 
 *图 07　守则一　根据计划进行交易 · [回看 12:24](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=744)*
 
@@ -126,7 +126,7 @@
 
 因为很多人问，“哎，为什么有些股票好像没有卖在高点，也没有买在低点？”是这样的。当你处理大量的股票的时候，你就要这样做。我手上处理大量的股票，所以我不可能每一支都很精细地去做，所以交给电脑去整体判断就OK了。所以有些卖出并不是代表我不看好某一个股票，而是在调整整个投资组合的风险。
 
-[![第 7 课图 08　日线和月线](images/07/08.jpg)](images/07/08.jpg)
+[![第 7 课图 08　日线和月线](../../docs/assets/handouts/trader-vic-07/07/08.webp)](../../docs/assets/handouts/trader-vic-07/07/08.webp)
 
 *图 08　日线和月线 · [回看 14:31](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=871)*
 
@@ -144,7 +144,7 @@
 
 ## 守则二　顺势交易
 
-[![第 7 课图 09　守则二　顺势交易](images/07/09.jpg)](images/07/09.jpg)
+[![第 7 课图 09　守则二　顺势交易](../../docs/assets/handouts/trader-vic-07/07/09.webp)](../../docs/assets/handouts/trader-vic-07/07/09.webp)
 
 *图 09　守则二　顺势交易 · [回看 16:40](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1000)*
 
@@ -154,7 +154,7 @@
 
 但是不同的逻辑、不同的策略在相同的趋势里面，它是有相同的反应的。所以我是通过不同逻辑之间的相互校验来确定这是不是一个上涨趋势的。
 
-[![第 7 课图 10　守则三　停损单](images/07/10.jpg)](images/07/10.jpg)
+[![第 7 课图 10　守则三　停损单](../../docs/assets/handouts/trader-vic-07/07/10.webp)](../../docs/assets/handouts/trader-vic-07/07/10.webp)
 
 *图 10　守则三　停损单 · [回看 17:47](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1067)*
 
@@ -166,7 +166,7 @@
 
 你很多人的平时小赚小亏的小波动里面死命地想方设法去赚钱，然后在一个大波动里面他就做反了。因为通常他已经习惯了逢高做空，逢高做空，他一个创新高的时候他就做空。啊一个创新高，他卖股票。然后真正涨上去的时候没你份，反正做空的更惨，被按在地上摩擦。
 
-[![第 7 课图 11　守则四、五　出场与耐心](images/07/11.jpg)](images/07/11.jpg)
+[![第 7 课图 11　守则四、五　出场与耐心](../../docs/assets/handouts/trader-vic-07/07/11.webp)](../../docs/assets/handouts/trader-vic-07/07/11.webp)
 
 *图 11　守则四、五　出场与耐心 · [回看 19:19](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1159)*
 
@@ -178,7 +178,7 @@
 
 ## 守则六　迅速认赔，让获利头寸持续发展
 
-[![第 7 课图 12　守则六　迅速认赔，让获利头寸持续发展](images/07/12.jpg)](images/07/12.jpg)
+[![第 7 课图 12　守则六　迅速认赔，让获利头寸持续发展](../../docs/assets/handouts/trader-vic-07/07/12.webp)](../../docs/assets/handouts/trader-vic-07/07/12.webp)
 
 *图 12　守则六　迅速认赔，让获利头寸持续发展 · [回看 20:20](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1220)*
 
@@ -186,7 +186,7 @@
 
 换月。那么让获利的头寸持续发展，你才能够赚到钱，所以很多人哎呀，赚一点钱就走了。然后亏钱的时候有他份，最终是不赚钱的，你概率上都可以算出来的。
 
-[![第 7 课图 13　守则七　不可让获利头寸演变为亏损](images/07/13.jpg)](images/07/13.jpg)
+[![第 7 课图 13　守则七　不可让获利头寸演变为亏损](../../docs/assets/handouts/trader-vic-07/07/13.webp)](../../docs/assets/handouts/trader-vic-07/07/13.webp)
 
 *图 13　守则七　不可让获利头寸演变为亏损 · [回看 21:03](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1263)*
 
@@ -198,7 +198,7 @@
 
 ## 守则八至十　买卖时机与摊平
 
-[![第 7 课图 14　守则八至十　买卖时机与摊平](images/07/14.jpg)](images/07/14.jpg)
+[![第 7 课图 14　守则八至十　买卖时机与摊平](../../docs/assets/handouts/trader-vic-07/07/14.webp)](../../docs/assets/handouts/trader-vic-07/07/14.webp)
 
 *图 14　守则八至十　买卖时机与摊平 · [回看 21:57](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1317)*
 
@@ -220,7 +220,7 @@
 
 但是如果你在空头市场里面越跌越买，保持重仓甚至放杠杆，那就完蛋了。
 
-[![第 7 课图 15　守则十一　价格的高低](images/07/15.jpg)](images/07/15.jpg)
+[![第 7 课图 15　守则十一　价格的高低](../../docs/assets/handouts/trader-vic-07/07/15.webp)](../../docs/assets/handouts/trader-vic-07/07/15.webp)
 
 *图 15　守则十一　价格的高低 · [回看 25:03](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1503)*
 
@@ -236,7 +236,7 @@
 
 ## 守则十三、十四　价格变动与特殊情报
 
-[![第 7 课图 16　守则十三、十四　价格变动与特殊情报](images/07/16.jpg)](images/07/16.jpg)
+[![第 7 课图 16　守则十三、十四　价格变动与特殊情报](../../docs/assets/handouts/trader-vic-07/07/16.webp)](../../docs/assets/handouts/trader-vic-07/07/16.webp)
 
 *图 16　守则十三、十四　价格变动与特殊情报 · [回看 26:42](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1602)*
 
@@ -256,7 +256,7 @@
 
 你不要选股。你选股的话，你往往买了一个之后，你就神神经经地、念念叨叨地，“为什么不涨啊？这个股票那么好，为什么不涨呢？”到你卖的时候它就涨了。记住了哈，你卖的时候就涨了。
 
-[![第 7 课图 17　守则十五至十七　分析自己的错误](images/07/17.jpg)](images/07/17.jpg)
+[![第 7 课图 17　守则十五至十七　分析自己的错误](../../docs/assets/handouts/trader-vic-07/07/17.webp)](../../docs/assets/handouts/trader-vic-07/07/17.webp)
 
 *图 17　守则十五至十七　分析自己的错误 · [回看 29:06](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1746)*
 
@@ -270,7 +270,7 @@
 
 但我相信你们的单应该没有那么大，所以守则十七不关你们事。
 
-[![第 7 课图 18　守则十八、十九　交易记录与法则](images/07/18.jpg)](images/07/18.jpg)
+[![第 7 课图 18　守则十八、十九　交易记录与法则](../../docs/assets/handouts/trader-vic-07/07/18.webp)](../../docs/assets/handouts/trader-vic-07/07/18.webp)
 
 *图 18　守则十八、十九　交易记录与法则 · [回看 30:32](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1832)*
 
@@ -282,7 +282,7 @@
 
 坚守这些守则就能够防止你在大概率的地方亏钱。
 
-[![第 7 课图 19　下一集](images/07/19.jpg)](images/07/19.jpg)
+[![第 7 课图 19　下一集](../../docs/assets/handouts/trader-vic-07/07/19.webp)](../../docs/assets/handouts/trader-vic-07/07/19.webp)
 
 *图 19　下一集 · [回看 31:51](https://www.bilibili.com/video/BV1VD4y1D7rL/?t=1911)*
 

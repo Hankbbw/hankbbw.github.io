@@ -4,7 +4,7 @@
 
 ## 手作番茄汁
 
-[![第 4 课图 01　Morning Glory](images/04/01.jpg)](images/04/01.jpg)
+[![第 4 课图 01　Morning Glory](../../docs/assets/handouts/qiandao-04/04/01.webp)](../../docs/assets/handouts/qiandao-04/04/01.webp)
 
 *图 01　Morning Glory · [回看 00:00](https://www.bilibili.com/video/BV129ZEB3ETk/?t=0)*
 
@@ -18,7 +18,7 @@
 
 我们在讲商业，在讲这本书。然后建议大家是买这个原版书去看。因为这个英文版已经失传了。然后我讲这个系列，会根据英文原版，然后里面内容是我自己的翻译。
 
-[![第 4 课图 02　反直觉的常识](images/04/02.jpg)](images/04/02.jpg)
+[![第 4 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-04/04/02.webp)](../../docs/assets/handouts/qiandao-04/04/02.webp)
 
 *图 02　反直觉的常识 · [回看 02:02](https://www.bilibili.com/video/BV129ZEB3ETk/?t=122)*
 
@@ -26,13 +26,13 @@
 
 你不学这个系列，你去搞什么估值，搞什么基本面，这些都是你自己忽悠自己的。你都没有扎实的基础。
 
-[![第 4 课图 03　四大原则](images/04/03.jpg)](images/04/03.jpg)
+[![第 4 课图 03　四大原则](../../docs/assets/handouts/qiandao-04/04/03.webp)](../../docs/assets/handouts/qiandao-04/04/03.webp)
 
 *图 03　四大原则 · [回看 02:56](https://www.bilibili.com/video/BV129ZEB3ETk/?t=176)*
 
 在开讲之前，依然要强调我们四个基本原则。家国原则排第一位。然后息价、取舍、坐标，是我们在“4+1”加三的收藏夹里面有的。大家可以去看，去学。然后师夷长技以自强，师夷长技以制夷，是我们学习人家先进经验的重要的一个初衷和一个动机。
 
-[![第 4 课图 04　Morning Glory Tomato Juice](images/04/04.jpg)](images/04/04.jpg)
+[![第 4 课图 04　Morning Glory Tomato Juice](../../docs/assets/handouts/qiandao-04/04/04.webp)](../../docs/assets/handouts/qiandao-04/04/04.webp)
 
 *图 04　Morning Glory Tomato Juice · [回看 03:23](https://www.bilibili.com/video/BV129ZEB3ETk/?t=203)*
 
@@ -42,7 +42,7 @@
 
 ## 大萧条初期
 
-[![第 4 课图 05　大萧条初期](images/04/05.jpg)](images/04/05.jpg)
+[![第 4 课图 05　大萧条初期](../../docs/assets/handouts/qiandao-04/04/05.webp)](../../docs/assets/handouts/qiandao-04/04/05.webp)
 
 *图 05　大萧条初期 · [回看 04:17](https://www.bilibili.com/video/BV129ZEB3ETk/?t=257)*
 
@@ -70,7 +70,7 @@
 
 ## 代理
 
-[![第 4 课图 06　代理与富人市场](images/04/06.jpg)](images/04/06.jpg)
+[![第 4 课图 06　代理与富人市场](../../docs/assets/handouts/qiandao-04/04/06.webp)](../../docs/assets/handouts/qiandao-04/04/06.webp)
 
 *图 06　代理与富人市场 · [回看 09:40](https://www.bilibili.com/video/BV129ZEB3ETk/?t=580)*
 
@@ -106,7 +106,7 @@
 
 所以你卖的尽可能是一个解决方案和一个终端产品，或者融合在解决方案里面的终端产品。你不要卖原材料。你卖原材料的话，你要么就卖不动，要么就是周期性很强。我觉得这个知识密度很高的，这个系列知识密度很高的。我不知道你们能不能感受到。
 
-[![第 4 课图 07　客户资源](images/04/07.jpg)](images/04/07.jpg)
+[![第 4 课图 07　客户资源](../../docs/assets/handouts/qiandao-04/04/07.webp)](../../docs/assets/handouts/qiandao-04/04/07.webp)
 
 *图 07　客户资源 · [回看 17:02](https://www.bilibili.com/video/BV129ZEB3ETk/?t=1022)*
 
@@ -114,7 +114,7 @@
 
 ## 市场调查
 
-[![第 4 课图 08　市场调查与品牌](images/04/08.jpg)](images/04/08.jpg)
+[![第 4 课图 08　市场调查与品牌](../../docs/assets/handouts/qiandao-04/04/08.webp)](../../docs/assets/handouts/qiandao-04/04/08.webp)
 
 *图 08　市场调查与品牌 · [回看 17:28](https://www.bilibili.com/video/BV129ZEB3ETk/?t=1048)*
 
@@ -142,7 +142,7 @@ Morning Glory，有了品牌，会讲故事了。它让你感觉到容光焕发�
 
 ## 控制上游
 
-[![第 4 课图 09　品种、成本与渠道](images/04/09.jpg)](images/04/09.jpg)
+[![第 4 课图 09　品种、成本与渠道](../../docs/assets/handouts/qiandao-04/04/09.webp)](../../docs/assets/handouts/qiandao-04/04/09.webp)
 
 *图 09　品种、成本与渠道 · [回看 22:48](https://www.bilibili.com/video/BV129ZEB3ETk/?t=1368)*
 
@@ -174,7 +174,7 @@ Morning Glory，有了品牌，会讲故事了。它让你感觉到容光焕发�
 
 ## 渠道选择
 
-[![第 4 课图 10　扩张与渠道选择](images/04/10.jpg)](images/04/10.jpg)
+[![第 4 课图 10　扩张与渠道选择](../../docs/assets/handouts/qiandao-04/04/10.webp)](../../docs/assets/handouts/qiandao-04/04/10.webp)
 
 *图 10　扩张与渠道选择 · [回看 29:32](https://www.bilibili.com/video/BV129ZEB3ETk/?t=1772)*
 
@@ -196,7 +196,7 @@ Morning Glory，有了品牌，会讲故事了。它让你感觉到容光焕发�
 
 尤其是这种一开始售价高，又还没有打开市场的产品。你去异地扩张，你去招这些推销员、兼职推销员，它不像牛奶、报纸，或者说怎么样那些必需品。这种相当于消费升级的高价品，所以成本很高。都不是最佳选择。那什么是最佳选择呢？
 
-[![第 4 课图 11　名人、酒店与口碑](images/04/11.jpg)](images/04/11.jpg)
+[![第 4 课图 11　名人、酒店与口碑](../../docs/assets/handouts/qiandao-04/04/11.webp)](../../docs/assets/handouts/qiandao-04/04/11.webp)
 
 *图 11　名人、酒店与口碑 · [回看 33:25](https://www.bilibili.com/video/BV129ZEB3ETk/?t=2005)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.18 · [今日头条原视频 ↗](https://www.toutiao.com/video/7043057589374222862/)
 
-[![第 085 课图 01　原课件](images/085-01.jpg)](images/085-01.jpg)
+[![第 085 课图 01　原课件](../../docs/assets/handouts/bonds-085/085-01.webp)](../../docs/assets/handouts/bonds-085/085-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7043057589374222862/?t=0)*
 
@@ -12,7 +12,7 @@
 
 我们继续研究这个来龙去脉。
 
-[![第 085 课图 02　原课件](images/085-02.jpg)](images/085-02.jpg)
+[![第 085 课图 02　原课件](../../docs/assets/handouts/bonds-085/085-02.webp)](../../docs/assets/handouts/bonds-085/085-02.webp)
 
 *图 02 · [回看 00:39](https://www.toutiao.com/video/7043057589374222862/?t=39)*
 
@@ -32,7 +32,7 @@
 
 然后这个第一国立银行是由三井和小野两个兑换店共同出资设立的。大家千万不要以为兑换店就是街头的那种兑换外币的那种店，在国外，不是的。兑换店你理解，真正在我们的词汇里面的对标的是什么？是票号、钱庄。你不要看到一些书本翻译说是兑换店你就以为它就是一个小店。
 
-[![第 085 课图 03　原课件](images/085-03.jpg)](images/085-03.jpg)
+[![第 085 课图 03　原课件](../../docs/assets/handouts/bonds-085/085-03.webp)](../../docs/assets/handouts/bonds-085/085-03.webp)
 
 *图 03 · [回看 04:27](https://www.toutiao.com/video/7043057589374222862/?t=267)*
 
@@ -42,7 +42,7 @@
 
 所以你要知道，这些作为银行来说，最初它是类似一个央行的作用，类似央行的作用。它是国立，但是呢它是National Bank，但是它不是国营，它是民间银行，它背后还是这些财阀的势力来把控。它充当的是类似这个华尔街的旋转门计划的一个角色，回收旧币、发行新币，然后用新币去买新债。
 
-[![第 085 课图 04　原课件](images/085-04.jpg)](images/085-04.jpg)
+[![第 085 课图 04　原课件](../../docs/assets/handouts/bonds-085/085-04.webp)](../../docs/assets/handouts/bonds-085/085-04.webp)
 
 *图 04 · [回看 06:13](https://www.toutiao.com/video/7043057589374222862/?t=373)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.18 · [今日头条原视频 ↗](https://www.toutiao.com/video/6974797729104921119/)
 
-[![第 007 课图 01　原课件](images/007-01.jpg)](images/007-01.jpg)
+[![第 007 课图 01　原课件](../../docs/assets/handouts/bonds-007/007-01.webp)](../../docs/assets/handouts/bonds-007/007-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6974797729104921119/?t=0)*
 
@@ -10,13 +10,13 @@
 
 今天继续讲这个《国债的历史》，今天题目是罗斯柴尔德如何做空拿破仑。这两个人在历史上也比较有名了吧，大家应该很清楚了，不需要多解释。关键点是怎么做空，什么叫做空拿破仑。
 
-[![第 007 课图 02　原课件](images/007-02.jpg)](images/007-02.jpg)
+[![第 007 课图 02　原课件](../../docs/assets/handouts/bonds-007/007-02.webp)](../../docs/assets/handouts/bonds-007/007-02.webp)
 
 *图 02 · [回看 00:29](https://www.toutiao.com/video/6974797729104921119/?t=29)*
 
 奇衡 DK 读书会，每课学点金融史。上节课我们讲了瓦格纳法则，这节课我们讲一讲这个公债的价格在二级市场里面的变动究竟是怎么回事。
 
-[![第 007 课图 03　原课件](images/007-03.jpg)](images/007-03.jpg)
+[![第 007 课图 03　原课件](../../docs/assets/handouts/bonds-007/007-03.webp)](../../docs/assets/handouts/bonds-007/007-03.webp)
 
 *图 03 · [回看 00:44](https://www.toutiao.com/video/6974797729104921119/?t=44)*
 
@@ -36,7 +36,7 @@
 
 所以的话呢，我们就要回忆一下。
 
-[![第 007 课图 04　原课件](images/007-04.jpg)](images/007-04.jpg)
+[![第 007 课图 04　原课件](../../docs/assets/handouts/bonds-007/007-04.webp)](../../docs/assets/handouts/bonds-007/007-04.webp)
 
 *图 04 · [回看 04:03](https://www.toutiao.com/video/6974797729104921119/?t=243)*
 

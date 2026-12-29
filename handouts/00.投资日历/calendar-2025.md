@@ -4,7 +4,7 @@
 
 ## 元旦老人带来的绝世好女孩
 
-[![2025 年课件 01　日历封面与年度人物](images/2025/01.jpg)](images/2025/01.jpg)
+[![2025 年课件 01　日历封面与年度人物](../../docs/assets/handouts/calendar-2025/2025/01.webp)](../../docs/assets/handouts/calendar-2025/2025/01.webp)
 
 *图 01　日历封面与年度人物 · [回看 00:00](https://www.bilibili.com/video/BV1zr6DYEERH/?t=0)*
 
@@ -20,7 +20,7 @@
 
 一个宅男，一个宅女，两个孤独的灵魂互相救赎。非常好的一个动漫。但是你不能只看它的剧情，剧情很荒诞的。就像我们面对纷繁复杂的现实生活，要怎么样透过现象看本质？
 
-[![2025 年课件 02　小桃与认真恋爱](images/2025/02.jpg)](images/2025/02.jpg)
+[![2025 年课件 02　小桃与认真恋爱](../../docs/assets/handouts/calendar-2025/2025/02.webp)](../../docs/assets/handouts/calendar-2025/2025/02.webp)
 
 *图 02　小桃与认真恋爱 · [回看 02:39](https://www.bilibili.com/video/BV1zr6DYEERH/?t=159)*
 
@@ -46,7 +46,7 @@
 
 最初我觉得这是一个花瓶角色。可能和很多小伙伴一样，都会误以为一护跟露琪亚是一对。后来剧情慢慢发展，才发现一护和织姬才是人啊，对吧？露琪亚和那个谁，阿散井恋次，他们才是死神那一对。
 
-[![2025 年课件 03　织姬的告白与小说里的致敬](images/2025/03.jpg)](images/2025/03.jpg)
+[![2025 年课件 03　织姬的告白与小说里的致敬](../../docs/assets/handouts/calendar-2025/2025/03.webp)](../../docs/assets/handouts/calendar-2025/2025/03.webp)
 
 *图 03　织姬的告白与小说里的致敬 · [回看 06:29](https://www.bilibili.com/video/BV1zr6DYEERH/?t=389)*
 
@@ -72,7 +72,7 @@
 
 ## 一月，穿越周期，把握幸福
 
-[![2025 年课件 04　年度寄语和 U 形图](images/2025/04.jpg)](images/2025/04.jpg)
+[![2025 年课件 04　年度寄语和 U 形图](../../docs/assets/handouts/calendar-2025/2025/04.webp)](../../docs/assets/handouts/calendar-2025/2025/04.webp)
 
 *图 04　年度寄语和 U 形图 · [回看 10:51](https://www.bilibili.com/video/BV1zr6DYEERH/?t=651)*
 
@@ -80,7 +80,7 @@
 
 具体来说，prepare for the worst 是要干吗呢？穿越周期。Hope for the best 是要干吗呢？把握幸福。遇到绝世好女孩要怎么样？胆要大。你遇到一个女生，她的偶像是高仓健，那你要不要重视她？人家喜欢银幕硬汉，你自己要有男子气概，不能退缩。
 
-[![2025 年课件 05　一月，新年与能源法](images/2025/05.jpg)](images/2025/05.jpg)
+[![2025 年课件 05　一月，新年与能源法](../../docs/assets/handouts/calendar-2025/2025/05.webp)](../../docs/assets/handouts/calendar-2025/2025/05.webp)
 
 *图 05　一月，新年与能源法 · [回看 12:18](https://www.bilibili.com/video/BV1zr6DYEERH/?t=738)*
 
@@ -100,7 +100,7 @@
 
 ## 二月和三月，尔滨的赞助商和惊蛰的春雷
 
-[![2025 年课件 06　二月，哈尔滨亚冬会](images/2025/06.jpg)](images/2025/06.jpg)
+[![2025 年课件 06　二月，哈尔滨亚冬会](../../docs/assets/handouts/calendar-2025/2025/06.webp)](../../docs/assets/handouts/calendar-2025/2025/06.webp)
 
 *图 06　二月，哈尔滨亚冬会 · [回看 15:39](https://www.bilibili.com/video/BV1zr6DYEERH/?t=939)*
 
@@ -110,7 +110,7 @@
 
 二月份比较大的一个事情，就是尔滨。哈尔滨搞冬运会了，亚洲冬季运动会。2025 年，年初跟年末各有一个大的运动会。我会比较关注它的赞助品牌。我很好奇，到时候会不会突然弹出一个广告，盖中盖？二月份主要是这个事情。
 
-[![2025 年课件 07　三月，开会与惊蛰](images/2025/07.jpg)](images/2025/07.jpg)
+[![2025 年课件 07　三月，开会与惊蛰](../../docs/assets/handouts/calendar-2025/2025/07.webp)](../../docs/assets/handouts/calendar-2025/2025/07.webp)
 
 *图 07　三月，开会与惊蛰 · [回看 17:15](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1035)*
 
@@ -120,7 +120,7 @@
 
 ## 四月和五月，从航天日看到旅游日
 
-[![2025 年课件 08　四月，低空经济与航天日](images/2025/08.jpg)](images/2025/08.jpg)
+[![2025 年课件 08　四月，低空经济与航天日](../../docs/assets/handouts/calendar-2025/2025/08.webp)](../../docs/assets/handouts/calendar-2025/2025/08.webp)
 
 *图 08　四月，低空经济与航天日 · [回看 18:14](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1094)*
 
@@ -132,7 +132,7 @@
 
 2025 年也是航天大年。航天既是尖端科技，也涉及军工。比如马斯克在全球推广什么？卫星互联网。可能用基站这种技术，美国已经打不过我们了。我们在依托基站和光纤的技术上已经非常先进了，所以美国可能就搞卫星互联网跟我们竞争。幸好我们的航天事业也发展得非常迅速和稳健，能够和美国在太空领域进行竞争，这个我们要非常自豪。
 
-[![2025 年课件 09　五月，劳动节与中国旅游日](images/2025/09.jpg)](images/2025/09.jpg)
+[![2025 年课件 09　五月，劳动节与中国旅游日](../../docs/assets/handouts/calendar-2025/2025/09.webp)](../../docs/assets/handouts/calendar-2025/2025/09.webp)
 
 *图 09　五月，劳动节与中国旅游日 · [回看 20:23](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1223)*
 
@@ -148,7 +148,7 @@
 
 ## 六月，从一杯牛奶讲到算力和土地
 
-[![2025 年课件 10　六月，牛奶日、父亲节与土地日](images/2025/10.jpg)](images/2025/10.jpg)
+[![2025 年课件 10　六月，牛奶日、父亲节与土地日](../../docs/assets/handouts/calendar-2025/2025/10.webp)](../../docs/assets/handouts/calendar-2025/2025/10.webp)
 
 *图 10　六月，牛奶日、父亲节与土地日 · [回看 22:36](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1356)*
 
@@ -168,27 +168,27 @@
 
 ## 七至十二月，双十一先放一放，看看全运会
 
-[![2025 年课件 11　七月，两个黄圈](images/2025/11.jpg)](images/2025/11.jpg)
+[![2025 年课件 11　七月，两个黄圈](../../docs/assets/handouts/calendar-2025/2025/11.webp)](../../docs/assets/handouts/calendar-2025/2025/11.webp)
 
 *图 11　七月，两个黄圈 · [回看 25:33](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1533)*
 
-[![2025 年课件 12　八月，立秋](images/2025/12.jpg)](images/2025/12.jpg)
+[![2025 年课件 12　八月，立秋](../../docs/assets/handouts/calendar-2025/2025/12.webp)](../../docs/assets/handouts/calendar-2025/2025/12.webp)
 
 *图 12　八月，立秋 · [回看 25:40](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1540)*
 
-[![2025 年课件 13　九月，开学和节日](images/2025/13.jpg)](images/2025/13.jpg)
+[![2025 年课件 13　九月，开学和节日](../../docs/assets/handouts/calendar-2025/2025/13.webp)](../../docs/assets/handouts/calendar-2025/2025/13.webp)
 
 *图 13　九月，开学和节日 · [回看 25:45](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1545)*
 
 七月份，八月份，九月份，都没有什么特别的。
 
-[![2025 年课件 14　十月，全国高血压日](images/2025/14.jpg)](images/2025/14.jpg)
+[![2025 年课件 14　十月，全国高血压日](../../docs/assets/handouts/calendar-2025/2025/14.webp)](../../docs/assets/handouts/calendar-2025/2025/14.webp)
 
 *图 14　十月，全国高血压日 · [回看 25:49](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1549)*
 
 十月份，还是 10 月 8 号，全国高血压日。依然要重视身体健康。血压有波动的不单是老年人，青年、中年人血压波动也会大。主要是大家平时吃得太多，运动太少，所以还是要加强运动。
 
-[![2025 年课件 15　十一月，粤港澳全运会](images/2025/15.jpg)](images/2025/15.jpg)
+[![2025 年课件 15　十一月，粤港澳全运会](../../docs/assets/handouts/calendar-2025/2025/15.webp)](../../docs/assets/handouts/calendar-2025/2025/15.webp)
 
 *图 15　十一月，粤港澳全运会 · [回看 26:17](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1577)*
 
@@ -198,13 +198,13 @@
 
 万圣节是西方的鬼节，但人家这个鬼就要求个糖果而已。11 月 20 号是世界问候日，27 号是感恩节。
 
-[![2025 年课件 16　十二月，回看这一年](images/2025/16.jpg)](images/2025/16.jpg)
+[![2025 年课件 16　十二月，回看这一年](../../docs/assets/handouts/calendar-2025/2025/16.webp)](../../docs/assets/handouts/calendar-2025/2025/16.webp)
 
 *图 16　十二月，回看这一年 · [回看 27:17](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1637)*
 
 十二月又没有什么特别的。2025 年关于日历的一些常识，主要就是这么多。
 
-[![2025 年课件 17　蛇年文章预告](images/2025/17.jpg)](images/2025/17.jpg)
+[![2025 年课件 17　蛇年文章预告](../../docs/assets/handouts/calendar-2025/2025/17.webp)](../../docs/assets/handouts/calendar-2025/2025/17.webp)
 
 *图 17　蛇年文章预告 · [回看 27:27](https://www.bilibili.com/video/BV1zr6DYEERH/?t=1647)*
 

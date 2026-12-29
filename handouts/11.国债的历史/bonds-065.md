@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.14 · [今日头条原视频 ↗](https://www.toutiao.com/video/7030088159698354702/)
 
-[![第 065 课图 01　原课件](images/065-01.jpg)](images/065-01.jpg)
+[![第 065 课图 01　原课件](../../docs/assets/handouts/bonds-065/065-01.webp)](../../docs/assets/handouts/bonds-065/065-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7030088159698354702/?t=0)*
 
 好，小伙伴们大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK 跟 Capital 之间是有一个小横的。继续讲这个奇衡涨知识的国债历史部分，南北战争，绿币和灰币，这个很重要的一个章节。第二节，美国绿币不是银行印的钞。长按点赞，强烈推荐。
 
-[![第 065 课图 02　原课件](images/065-02.jpg)](images/065-02.jpg)
+[![第 065 课图 02　原课件](../../docs/assets/handouts/bonds-065/065-02.webp)](../../docs/assets/handouts/bonds-065/065-02.webp)
 
 *图 02 · [回看 00:24](https://www.toutiao.com/video/7030088159698354702/?t=24)*
 
@@ -16,7 +16,7 @@
 
 我们看到这个是与黄金的比价，与黄金比价，大家都看到都是在相对黄金的不断的贬值，在战争期间呢这两种。但是呢，你会发现这个绿底纸币啊，没有这个灰币贬的那么厉害、那么快，这个就是金融市场对战争结果的一个很重要的一个预测。
 
-[![第 065 课图 03　原课件](images/065-03.jpg)](images/065-03.jpg)
+[![第 065 课图 03　原课件](../../docs/assets/handouts/bonds-065/065-03.webp)](../../docs/assets/handouts/bonds-065/065-03.webp)
 
 *图 03 · [回看 01:07](https://www.toutiao.com/video/7030088159698354702/?t=67)*
 

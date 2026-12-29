@@ -4,7 +4,7 @@
 
 ## 我们身边的炸鸡店们，都是在做炸鸡生意吗
 
-[![第 13 课图 01](images/13/01.jpg)](images/13/01.jpg)
+[![第 13 课图 01](../../docs/assets/handouts/lynch-13/13/01.webp)](../../docs/assets/handouts/lynch-13/13/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=0)*
 
@@ -28,13 +28,13 @@
 
 ## 爷爷的逆袭
 
-[![第 13 课图 02](images/13/02.jpg)](images/13/02.jpg)
+[![第 13 课图 02](../../docs/assets/handouts/lynch-13/13/02.webp)](../../docs/assets/handouts/lynch-13/13/02.webp)
 
 *图 02 · [回看 03:47](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=227)*
 
 那么我们的案例课的话呢，会直接进入内容的。那么第一张叫做爷爷的逆袭。有没有没有吃过吮指原味鸡啊？我是吮指原味鸡的粉丝，这个确实是好吃。那么你说到炸鸡这个细分市场的话呢，你肯定绕不开这个品牌的，开封菜。请把开封菜打在屏幕上。
 
-[![第 13 课图 03](images/13/03.jpg)](images/13/03.jpg)
+[![第 13 课图 03](../../docs/assets/handouts/lynch-13/13/03.webp)](../../docs/assets/handouts/lynch-13/13/03.webp)
 
 *图 03 · [回看 04:21](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=261)*
 
@@ -64,7 +64,7 @@
 
 ## 山德士上校
 
-[![第 13 课图 04](images/13/04.jpg)](images/13/04.jpg)
+[![第 13 课图 04](../../docs/assets/handouts/lynch-13/13/04.webp)](../../docs/assets/handouts/lynch-13/13/04.webp)
 
 *图 04 · [回看 09:42](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=582)*
 
@@ -114,7 +114,7 @@
 
 ## 提高开店胜率的操作顺序是什么
 
-[![第 13 课图 05](images/13/05.jpg)](images/13/05.jpg)
+[![第 13 课图 05](../../docs/assets/handouts/lynch-13/13/05.webp)](../../docs/assets/handouts/lynch-13/13/05.webp)
 
 *图 05 · [回看 18:26](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=1106)*
 
@@ -176,7 +176,7 @@
 
 ## 肯德基是如何东山再起的
 
-[![第 13 课图 06](images/13/06.jpg)](images/13/06.jpg)
+[![第 13 课图 06](../../docs/assets/handouts/lynch-13/13/06.webp)](../../docs/assets/handouts/lynch-13/13/06.webp)
 
 *图 06 · [回看 29:44](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=1784)*
 
@@ -186,7 +186,7 @@
 
 开店是为了不开店。我不知道你们能不能理解这么哲学化的东西。开店是为了不开店，正如打工是为了将来不打工。打在屏幕上，你今天开店是为了将来不开店，你今天打工是为了将来不用打工，是一个逻辑。
 
-[![第 13 课图 07](images/13/07.jpg)](images/13/07.jpg)
+[![第 13 课图 07](../../docs/assets/handouts/lynch-13/13/07.webp)](../../docs/assets/handouts/lynch-13/13/07.webp)
 
 *图 07 · [回看 31:34](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=1894)*
 
@@ -198,7 +198,7 @@
 
 然后到他74岁的时候，有一个投资集团就把他这个肯德基给买掉了。虽然秘方加特许经营等于轻资产扩张，但是它终究会有一个尽头的。然后这个哈兰·山德士也知道了，他自己也老了，然后呢，他为了拿一个比较稳定的一个回报，他就把整个公司卖了，拿了一笔钱。
 
-[![第 13 课图 08](images/13/08.jpg)](images/13/08.jpg)
+[![第 13 课图 08](../../docs/assets/handouts/lynch-13/13/08.webp)](../../docs/assets/handouts/lynch-13/13/08.webp)
 
 *图 08 · [回看 33:32](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2012)*
 
@@ -208,7 +208,7 @@
 
 ## 卖的是炸鸡还是其他什么呢
 
-[![第 13 课图 09](images/13/09.jpg)](images/13/09.jpg)
+[![第 13 课图 09](../../docs/assets/handouts/lynch-13/13/09.webp)](../../docs/assets/handouts/lynch-13/13/09.webp)
 
 *图 09 · [回看 34:34](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2074)*
 
@@ -232,13 +232,13 @@
 
 ## 好赚钱的生意，不等于你能赚到钱
 
-[![第 13 课图 10](images/13/10.jpg)](images/13/10.jpg)
+[![第 13 课图 10](../../docs/assets/handouts/lynch-13/13/10.webp)](../../docs/assets/handouts/lynch-13/13/10.webp)
 
 *图 10 · [回看 38:28](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2308)*
 
 所以好赚钱的生意，不等于你能赚到钱。你看到别人赚钱，不等于你做的时候能赚到钱，就是这个原理了。这个是你创业之前，你一定要知道的。你看好赚钱的生意，人都想赚的结果，就是十年间，多少人去做炸鸡啊？炸鸡没有门槛啊，你买不到油吗？你买不到鸡肉吗？你没有门槛。
 
-[![第 13 课图 11](images/13/11.jpg)](images/13/11.jpg)
+[![第 13 课图 11](../../docs/assets/handouts/lynch-13/13/11.webp)](../../docs/assets/handouts/lynch-13/13/11.webp)
 
 *图 11 · [回看 38:49](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2329)*
 
@@ -256,7 +256,7 @@
 
 因为多开店你不用成本吗？知道吧？所以低成本同时高毛利是存在于什么？一个比较小众的市场，竞争没那么激烈的，没多少人关注，没多少人知道，或者说大家厌恶不想做的，才有可能低成本高毛利。所以你们真正创业或者说开店要找的是，低毛利且成本可控的高周转。打在屏幕上，低毛利且成本可控的高周转。
 
-[![第 13 课图 12](images/13/12.jpg)](images/13/12.jpg)
+[![第 13 课图 12](../../docs/assets/handouts/lynch-13/13/12.webp)](../../docs/assets/handouts/lynch-13/13/12.webp)
 
 *图 12 · [回看 42:05](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2525)*
 
@@ -274,7 +274,7 @@
 
 所以呢，在十年前出现一种模式叫做合作联营。这是一个比较新一点的知识，在整个课程里面，因为我们会沿着历史来讲。之前没讲过叫新知识，但是它对今天的商业社会来说不新。
 
-[![第 13 课图 13](images/13/13.jpg)](images/13/13.jpg)
+[![第 13 课图 13](../../docs/assets/handouts/lynch-13/13/13.webp)](../../docs/assets/handouts/lynch-13/13/13.webp)
 
 *图 13 · [回看 44:11](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2651)*
 
@@ -282,7 +282,7 @@
 
 那么当年的话是这样，有一些这样的一些参数，有一些数据，但是截图的内容是历史资料，现在已经完全不同了，这个一定要说明白。我们都是为了作为案例来说明一下我们要表达的东西。所以的话呢，他发现多开炸鸡店，它的根源要怎么做？要多培养炸鸡店的员工。
 
-[![第 13 课图 14](images/13/14.jpg)](images/13/14.jpg)
+[![第 13 课图 14](../../docs/assets/handouts/lynch-13/13/14.webp)](../../docs/assets/handouts/lynch-13/13/14.webp)
 
 *图 14 · [回看 45:19](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2719)*
 
@@ -290,7 +290,7 @@
 
 所以它的一个优化是什么呢？门店众筹、员工合伙、直营管理，优化了。但是，你听完之后总觉得哪里不对劲，这不就是传说中带资上班吗？自己出钱，创造一个岗位，店长，然后上班。创造一个新店的岗位，然后上班。
 
-[![第 13 课图 15](images/13/15.jpg)](images/13/15.jpg)
+[![第 13 课图 15](../../docs/assets/handouts/lynch-13/13/15.webp)](../../docs/assets/handouts/lynch-13/13/15.webp)
 
 *图 15 · [回看 46:12](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2772)*
 
@@ -300,7 +300,7 @@
 
 所以你要知道，你身边的那家炸鸡店，可能炸鸡只是吸引你过去的一个产品，然后这家店，总部赚钱是靠什么？是靠那块炸鸡两边的那两块面包，做成一个汉堡那两块面包来赚你的钱。以及你用了纸巾。人家也是专门开一家店来提供纸巾来赚钱。开店的，他的利润率是相当相当的低。因为它是标准化的，炸鸡谁不会啊？
 
-[![第 13 课图 16](images/13/16.jpg)](images/13/16.jpg)
+[![第 13 课图 16](../../docs/assets/handouts/lynch-13/13/16.webp)](../../docs/assets/handouts/lynch-13/13/16.webp)
 
 *图 16 · [回看 47:33](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=2853)*
 
@@ -320,7 +320,7 @@
 
 ## 卖鸡肉不如卖炸鸡排
 
-[![第 13 课图 17](images/13/17.jpg)](images/13/17.jpg)
+[![第 13 课图 17](../../docs/assets/handouts/lynch-13/13/17.webp)](../../docs/assets/handouts/lynch-13/13/17.webp)
 
 *图 17 · [回看 50:02](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=3002)*
 
@@ -330,7 +330,7 @@
 
 市场就是那么残酷了。然后你又不敢赊账销售，那你库存积压了。你要人家现付，人家不愿意，那积压了。然后他决定，开这个鸡排的这个小食摊，小店，然后他成功了。
 
-[![第 13 课图 18](images/13/18.jpg)](images/13/18.jpg)
+[![第 13 课图 18](../../docs/assets/handouts/lynch-13/13/18.webp)](../../docs/assets/handouts/lynch-13/13/18.webp)
 
 *图 18 · [回看 51:29](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=3089)*
 
@@ -356,7 +356,7 @@
 
 但是呢，它这个模式上面呢，确实可圈可点。它不是宣传一些炸鸡好赚钱拿去割韭菜，不是。而是实实在在地为加盟商和消费者创造价值。我列出了12345点。啊，五点。没错。你们可以参考一下。然后你们如果自己做生意的话，这些点你要自己考虑一下。能不能通过一个小店提高坪效，尽可能低的加盟费，是吧？然后足够便宜吸引更大的一个客群，然后能选一个流量大的地址，最好还是能够做外卖。
 
-[![第 13 课图 19](images/13/19.jpg)](images/13/19.jpg)
+[![第 13 课图 19](../../docs/assets/handouts/lynch-13/13/19.webp)](../../docs/assets/handouts/lynch-13/13/19.webp)
 
 *图 19 · [回看 55:49](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=3349)*
 
@@ -366,7 +366,7 @@
 
 ## 加盟节省的是显性成本
 
-[![第 13 课图 20](images/13/20.jpg)](images/13/20.jpg)
+[![第 13 课图 20](../../docs/assets/handouts/lynch-13/13/20.webp)](../../docs/assets/handouts/lynch-13/13/20.webp)
 
 *图 20 · [回看 56:29](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=3389)*
 
@@ -376,7 +376,7 @@
 
 最后是讲一下情怀的问题，就是你看到现在做炸鸡的，基本上他的初心都不是去做炸鸡的。所以我一开始为什么说，有点想穿越去品尝一下山德士上校的这个最初版本的十一道香料的那种山德士上校炸鸡？你说如果有一个品牌，它的初心就是为了做好一款炸鸡或者做好一款什么产品，那么我是很有兴趣去调研它和想方设法去支持它。
 
-[![第 13 课图 21](images/13/21.jpg)](images/13/21.jpg)
+[![第 13 课图 21](../../docs/assets/handouts/lynch-13/13/21.webp)](../../docs/assets/handouts/lynch-13/13/21.webp)
 
 *图 21 · [回看 57:52](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=3472)*
 
@@ -386,7 +386,7 @@
 
 它有品控，标准化品控，卖第三空间，然后有足够大的一个店的密度，还有优惠活动，以及它的口味的一个本土化，都是它没有消失反而越做越大的一个很重要的点。
 
-[![第 13 课图 22](images/13/22.jpg)](images/13/22.jpg)
+[![第 13 课图 22](../../docs/assets/handouts/lynch-13/13/22.webp)](../../docs/assets/handouts/lynch-13/13/22.webp)
 
 *图 22 · [回看 59:15](https://www.bilibili.com/video/BV1Sm4y1A7iA/?t=3555)*
 

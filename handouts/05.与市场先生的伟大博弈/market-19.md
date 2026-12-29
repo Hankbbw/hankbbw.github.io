@@ -4,7 +4,7 @@
 
 ## 1987年，美联储主席的交替
 
-[![第 19 课图 01](images/19/01.jpg)](images/19/01.jpg)
+[![第 19 课图 01](../../docs/assets/handouts/market-19/19/01.webp)](../../docs/assets/handouts/market-19/19/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=0)*
 
@@ -24,7 +24,7 @@
 
 ## 美苏争霸白热化的时候
 
-[![第 19 课图 02](images/19/02.jpg)](images/19/02.jpg)
+[![第 19 课图 02](../../docs/assets/handouts/market-19/19/02.webp)](../../docs/assets/handouts/market-19/19/02.webp)
 
 *图 02 · [回看 04:30](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=270)*
 
@@ -32,7 +32,7 @@
 
 美苏争霸白热化的时候，他这个争霸是从比如说肯尼迪开始，然后尼克松，慢慢一步一步一步一步到了里根，就给前苏联致命的一击。
 
-[![第 19 课图 03](images/19/03.jpg)](images/19/03.jpg)
+[![第 19 课图 03](../../docs/assets/handouts/market-19/19/03.webp)](../../docs/assets/handouts/market-19/19/03.webp)
 
 *图 03 · [回看 05:31](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=331)*
 
@@ -52,7 +52,7 @@
 
 这个是我们表面上知道的，但是很少人注意到一个细节，就是他在1943年到1947年期间曾担任联邦调查局的情报员，代号T-10，是不是有点像《终结者》里面那种机器人的代号？有点像，觉得像请扣一下1。是做卧底，去发现里面的一些，工会里面一些某某分子，挺反动的他这个人。所以你们要知道历史，不要被西方的宣传骗了，整天说他是个演员，凭借他的个人魅力当总统。
 
-[![第 19 课图 04](images/19/04.jpg)](images/19/04.jpg)
+[![第 19 课图 04](../../docs/assets/handouts/market-19/19/04.webp)](../../docs/assets/handouts/market-19/19/04.webp)
 
 *图 04 · [回看 10:24](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=624)*
 
@@ -66,7 +66,7 @@
 
 ## 保罗·沃尔克和格林斯潘
 
-[![第 19 课图 05](images/19/05.jpg)](images/19/05.jpg)
+[![第 19 课图 05](../../docs/assets/handouts/market-19/19/05.webp)](../../docs/assets/handouts/market-19/19/05.webp)
 
 *图 05 · [回看 12:27](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=747)*
 
@@ -88,7 +88,7 @@
 
 格林斯潘也经历了“You either die a hero, or live long enough to become a villain”这个过程。就是他在任的时候，华尔街有一句经典的对白，就是谁做总统没关系，格林斯潘坐镇美联储就行了。当他卸任之后，08年次贷危机爆发了，整个舆论就变成格林斯潘没能阻止次贷危机，是彻底失败。为什么会这样子呢？
 
-[![第 19 课图 06](images/19/06.jpg)](images/19/06.jpg)
+[![第 19 课图 06](../../docs/assets/handouts/market-19/19/06.webp)](../../docs/assets/handouts/market-19/19/06.webp)
 
 *图 06 · [回看 17:27](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=1047)*
 
@@ -114,7 +114,7 @@
 
 80年代中期中情局测算，石油价格每下跌1美元，前苏联的年度财政收入就减少10亿美元，最后他破产。
 
-[![第 19 课图 07](images/19/07.jpg)](images/19/07.jpg)
+[![第 19 课图 07](../../docs/assets/handouts/market-19/19/07.webp)](../../docs/assets/handouts/market-19/19/07.webp)
 
 *图 07 · [回看 22:22](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=1342)*
 
@@ -126,7 +126,7 @@
 
 ## 1987年的黑色星期一
 
-[![第 19 课图 08](images/19/08.jpg)](images/19/08.jpg)
+[![第 19 课图 08](../../docs/assets/handouts/market-19/19/08.webp)](../../docs/assets/handouts/market-19/19/08.webp)
 
 *图 08 · [回看 23:34](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=1414)*
 
@@ -144,7 +144,7 @@
 
 60多家小公司倒闭，其中一家就是乔丹·贝尔福特所在的公司。本来这个小年轻是个相对来说还比较正直的小伙子，毕业之后创业失败，背了2.4万美元的债务，跑到华尔街的一家小券商里面去工作。刚刚转正，遇到了1987年10月16号这一天，他公司就倒闭了，他就失业了。这个人就是电影《华尔街之狼》的原型。
 
-[![第 19 课图 09](images/19/09.jpg)](images/19/09.jpg)
+[![第 19 课图 09](../../docs/assets/handouts/market-19/19/09.webp)](../../docs/assets/handouts/market-19/19/09.webp)
 
 *图 09 · [回看 26:37](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=1597)*
 
@@ -172,7 +172,7 @@
 
 ## 格林斯潘的创举
 
-[![第 19 课图 10](images/19/10.jpg)](images/19/10.jpg)
+[![第 19 课图 10](../../docs/assets/handouts/market-19/19/10.webp)](../../docs/assets/handouts/market-19/19/10.webp)
 
 *图 10 · [回看 32:16](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=1936)*
 
@@ -186,7 +186,7 @@
 
 ## 恐怖的伊万
 
-[![第 19 课图 11](images/19/11.jpg)](images/19/11.jpg)
+[![第 19 课图 11](../../docs/assets/handouts/market-19/19/11.webp)](../../docs/assets/handouts/market-19/19/11.webp)
 
 *图 11 · [回看 34:17](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=2057)*
 
@@ -204,7 +204,7 @@
 
 ## 垃圾债之王迈克尔·米尔肯
 
-[![第 19 课图 12](images/19/12.jpg)](images/19/12.jpg)
+[![第 19 课图 12](../../docs/assets/handouts/market-19/19/12.webp)](../../docs/assets/handouts/market-19/19/12.webp)
 
 *图 12 · [回看 38:11](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=2291)*
 
@@ -226,7 +226,7 @@
 
 ## 垃圾债泡沫破灭之后
 
-[![第 19 课图 13](images/19/13.jpg)](images/19/13.jpg)
+[![第 19 课图 13](../../docs/assets/handouts/market-19/19/13.webp)](../../docs/assets/handouts/market-19/19/13.webp)
 
 *图 13 · [回看 43:09](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=2589)*
 
@@ -240,7 +240,7 @@
 
 同时你要知道这家公司，贝恩资本，现在还依然活跃在整个资本市场，贝恩资本。它是共和党，美国共和党大佬罗姆尼在80年代创立的。创立的时候这个米尔肯就提供了三亿美元的融资。所以他们之间是有千丝万缕的关系的。你不要脱离这些大的背景，来看待美国的金融问题。
 
-[![第 19 课图 14](images/19/14.jpg)](images/19/14.jpg)
+[![第 19 课图 14](../../docs/assets/handouts/market-19/19/14.webp)](../../docs/assets/handouts/market-19/19/14.webp)
 
 *图 14 · [回看 45:57](https://www.bilibili.com/video/BV1TW4y1z7CF/?t=2757)*
 

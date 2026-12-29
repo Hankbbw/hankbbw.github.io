@@ -4,7 +4,7 @@
 
 ## 市场看不见你
 
-[![第 6 课图 01　沃纳梅克](images/06/01.jpg)](images/06/01.jpg)
+[![第 6 课图 01　沃纳梅克](../../docs/assets/handouts/qiandao-06/06/01.webp)](../../docs/assets/handouts/qiandao-06/06/01.webp)
 
 *图 01　沃纳梅克 · [回看 00:00](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=0)*
 
@@ -28,13 +28,13 @@
 
 然后这个小闪电，黄色小闪电，佩戴的攻略在动态置顶帖。现在再看一看，能不能解锁这个万电UP，万电超凡UP。然后课程全部内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。
 
-[![第 6 课图 02　反直觉的常识](images/06/02.jpg)](images/06/02.jpg)
+[![第 6 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-06/06/02.webp)](../../docs/assets/handouts/qiandao-06/06/02.webp)
 
 *图 02　反直觉的常识 · [回看 04:05](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=245)*
 
 还是这句话开头，如果你不储备反直觉的常识，那么你将困于反常识的直觉。在生活当中你会遇到很多这样的例子，你事后看，觉得自己当时为什么那么傻？但是你在过程当中，觉得自己每一步的判断都很理性。
 
-[![第 6 课图 03　四大原则](images/06/03.jpg)](images/06/03.jpg)
+[![第 6 课图 03　四大原则](../../docs/assets/handouts/qiandao-06/06/03.webp)](../../docs/assets/handouts/qiandao-06/06/03.webp)
 
 *图 03　四大原则 · [回看 04:25](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=265)*
 
@@ -42,7 +42,7 @@
 
 ## 沃纳梅克
 
-[![第 6 课图 04　John Wanamaker](images/06/04.jpg)](images/06/04.jpg)
+[![第 6 课图 04　John Wanamaker](../../docs/assets/handouts/qiandao-06/06/04.webp)](../../docs/assets/handouts/qiandao-06/06/04.webp)
 
 *图 04　John Wanamaker · [回看 04:47](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=287)*
 
@@ -56,7 +56,7 @@
 
 为什么呢？因为人家开拓了这种战术。在他之前没有人用这种战术，在他之后，开拓了这种战术，然后整个零售业沿用至今，沿用至今。
 
-[![第 6 课图 05　沃纳梅克生平](images/06/05.jpg)](images/06/05.jpg)
+[![第 6 课图 05　沃纳梅克生平](../../docs/assets/handouts/qiandao-06/06/05.webp)](../../docs/assets/handouts/qiandao-06/06/05.webp)
 
 *图 05　沃纳梅克生平 · [回看 06:35](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=395)*
 
@@ -66,7 +66,7 @@
 
 ## 广告战胜资金
 
-[![第 6 课图 06　广告战胜资金](images/06/06.jpg)](images/06/06.jpg)
+[![第 6 课图 06　广告战胜资金](../../docs/assets/handouts/qiandao-06/06/06.webp)](../../docs/assets/handouts/qiandao-06/06/06.webp)
 
 *图 06　广告战胜资金 · [回看 07:32](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=452)*
 
@@ -90,7 +90,7 @@
 
 它是有这样的一个打法在里面的。所以为什么这个人那么经典，放在《千刀千法》里面我要拿出来讲。
 
-[![第 6 课图 07　广告投放](images/06/07.jpg)](images/06/07.jpg)
+[![第 6 课图 07　广告投放](../../docs/assets/handouts/qiandao-06/06/07.webp)](../../docs/assets/handouts/qiandao-06/06/07.webp)
 
 *图 07　广告投放 · [回看 11:47](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=707)*
 
@@ -104,7 +104,7 @@
 
 ## Stock
 
-[![第 6 课图 08　Stock](images/06/08.jpg)](images/06/08.jpg)
+[![第 6 课图 08　Stock](../../docs/assets/handouts/qiandao-06/06/08.webp)](../../docs/assets/handouts/qiandao-06/06/08.webp)
 
 *图 08　Stock · [回看 13:17](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=797)*
 
@@ -120,7 +120,7 @@
 
 他有出货的渠道，他吃下了一家担心战争会影响他生意的服装制造商的全部的存货。知道吧？为什么花30天？后面给你讲，这是账期，他赊账。
 
-[![第 6 课图 09　早期的生意](images/06/09.jpg)](images/06/09.jpg)
+[![第 6 课图 09　早期的生意](../../docs/assets/handouts/qiandao-06/06/09.webp)](../../docs/assets/handouts/qiandao-06/06/09.webp)
 
 *图 09　早期的生意 · [回看 15:12](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=912)*
 
@@ -160,7 +160,7 @@
 
 ## 莫里尔法案
 
-[![第 6 课图 10　莫里尔法案](images/06/10.jpg)](images/06/10.jpg)
+[![第 6 课图 10　莫里尔法案](../../docs/assets/handouts/qiandao-06/06/10.webp)](../../docs/assets/handouts/qiandao-06/06/10.webp)
 
 *图 10　莫里尔法案 · [回看 21:42](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=1302)*
 
@@ -172,7 +172,7 @@
 
 那现在的话，它相应的一些关注度，这方面的一些投入，就比以前更重视了。为什么？因为它在国内面对的非常激烈的一个竞争。供应越多，那么进入买方市场的概率就越高，是这样的，所以才需要广告。
 
-[![第 6 课图 11　消费与现金](images/06/11.jpg)](images/06/11.jpg)
+[![第 6 课图 11　消费与现金](../../docs/assets/handouts/qiandao-06/06/11.webp)](../../docs/assets/handouts/qiandao-06/06/11.webp)
 
 *图 11　消费与现金 · [回看 23:07](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=1387)*
 
@@ -196,7 +196,7 @@
 
 ## 广告、陈列与交付
 
-[![第 6 课图 12　广告、陈列与交付](images/06/12.jpg)](images/06/12.jpg)
+[![第 6 课图 12　广告、陈列与交付](../../docs/assets/handouts/qiandao-06/06/12.webp)](../../docs/assets/handouts/qiandao-06/06/12.webp)
 
 *图 12　广告、陈列与交付 · [回看 26:33](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=1593)*
 
@@ -224,7 +224,7 @@
 
 好，但是这个造势是很难的。
 
-[![第 6 课图 13　付款与保证制度](images/06/13.jpg)](images/06/13.jpg)
+[![第 6 课图 13　付款与保证制度](../../docs/assets/handouts/qiandao-06/06/13.webp)](../../docs/assets/handouts/qiandao-06/06/13.webp)
 
 *图 13　付款与保证制度 · [回看 30:44](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=1844)*
 
@@ -246,7 +246,7 @@
 
 ## 联合经营
 
-[![第 6 课图 14　联合经营](images/06/14.jpg)](images/06/14.jpg)
+[![第 6 课图 14　联合经营](../../docs/assets/handouts/qiandao-06/06/14.webp)](../../docs/assets/handouts/qiandao-06/06/14.webp)
 
 *图 14　联合经营 · [回看 33:20](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=2000)*
 
@@ -280,7 +280,7 @@
 
 那经济下行这个过程当中，逆势增加广告投入，来布局复苏，来抢夺市场。别人退出的时候、收缩的时候，他扩张。然后他也能熬过低谷，那他就赢咯，对不对？
 
-[![第 6 课图 15　广告与商流链](images/06/15.jpg)](images/06/15.jpg)
+[![第 6 课图 15　广告与商流链](../../docs/assets/handouts/qiandao-06/06/15.webp)](../../docs/assets/handouts/qiandao-06/06/15.webp)
 
 *图 15　广告与商流链 · [回看 38:55](https://www.bilibili.com/video/BV1fUNMzJEHH/?t=2335)*
 

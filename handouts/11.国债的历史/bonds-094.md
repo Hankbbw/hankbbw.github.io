@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.02.02 · [今日头条原视频 ↗](https://www.toutiao.com/video/7059996379615068702/)
 
-[![第 094 课图 01　原课件](images/094-01.jpg)](images/094-01.jpg)
+[![第 094 课图 01　原课件](../../docs/assets/handouts/bonds-094/094-01.webp)](../../docs/assets/handouts/bonds-094/094-01.webp)
 
 *图 01 · [回看 00:01](https://www.toutiao.com/video/7059996379615068702/?t=1)*
 
@@ -10,7 +10,7 @@
 
 周期的尾声，纸币整理。我会把整个模式总结给大家，好吧？长按点赞，强烈推荐。
 
-[![第 094 课图 02　原课件](images/094-02.jpg)](images/094-02.jpg)
+[![第 094 课图 02　原课件](../../docs/assets/handouts/bonds-094/094-02.webp)](../../docs/assets/handouts/bonds-094/094-02.webp)
 
 *图 02 · [回看 00:35](https://www.toutiao.com/video/7059996379615068702/?t=35)*
 
@@ -38,7 +38,7 @@
 
 所以我们要知道这段屈辱历史，我们知道他来龙去脉，然后就是说我们要客观理性地去看待啊他的一个发展的一个过程，然后呢啊学习该学习的地方，然后有些东西该记住的还要记住。
 
-[![第 094 课图 03　原课件](images/094-03.jpg)](images/094-03.jpg)
+[![第 094 课图 03　原课件](../../docs/assets/handouts/bonds-094/094-03.webp)](../../docs/assets/handouts/bonds-094/094-03.webp)
 
 *图 03 · [回看 06:44](https://www.toutiao.com/video/7059996379615068702/?t=404)*
 
@@ -74,7 +74,7 @@
 
 那3.0，所以这个是很精华的一个总结，是对这个《国债的历史》前250页的一个总结。
 
-[![第 094 课图 04　原课件](images/094-04.jpg)](images/094-04.jpg)
+[![第 094 课图 04　原课件](../../docs/assets/handouts/bonds-094/094-04.webp)](../../docs/assets/handouts/bonds-094/094-04.webp)
 
 *图 04 · [回看 14:43](https://www.toutiao.com/video/7059996379615068702/?t=883)*
 

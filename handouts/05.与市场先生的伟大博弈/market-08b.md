@@ -4,7 +4,7 @@
 
 ## 格兰特视角
 
-[![第 8 课（下）图 01](images/08b/01.jpg)](images/08b/01.jpg)
+[![第 8 课（下）图 01](../../docs/assets/handouts/market-08b/08b/01.webp)](../../docs/assets/handouts/market-08b/08b/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=0)*
 
@@ -12,7 +12,7 @@
 
 ## 皮革
 
-[![第 8 课（下）图 02](images/08b/02.jpg)](images/08b/02.jpg)
+[![第 8 课（下）图 02](../../docs/assets/handouts/market-08b/08b/02.webp)](../../docs/assets/handouts/market-08b/08b/02.webp)
 
 *图 02 · [回看 00:48](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=48)*
 
@@ -30,7 +30,7 @@
 
 ## 南北战争
 
-[![第 8 课（下）图 03](images/08b/03.jpg)](images/08b/03.jpg)
+[![第 8 课（下）图 03](../../docs/assets/handouts/market-08b/08b/03.webp)](../../docs/assets/handouts/market-08b/08b/03.webp)
 
 *图 03 · [回看 03:09](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=189)*
 
@@ -38,7 +38,7 @@
 
 因为我财力雄厚，所以征兵效率奇高。有人给个连长我当，我也拒绝了，因为我知道我起码是个营长。但我没想到，我一路开挂，最后从营长升到了总司令。
 
-[![第 8 课（下）图 04](images/08b/04.jpg)](images/08b/04.jpg)
+[![第 8 课（下）图 04](../../docs/assets/handouts/market-08b/08b/04.webp)](../../docs/assets/handouts/market-08b/08b/04.webp)
 
 *图 04 · [回看 03:50](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=230)*
 
@@ -48,7 +48,7 @@
 
 只要宣誓永不拿起武器反对合众国后，就可以获释回家，而且允许他们保留战马。因为当时正值春耕，南方需要马匹耕耘荒芜已久的土地。我的宽宏大量赢得了南北方人民的尊敬，这也为之后南北双方的财团支持我入主白宫打下了基础。
 
-[![第 8 课（下）图 05](images/08b/05.jpg)](images/08b/05.jpg)
+[![第 8 课（下）图 05](../../docs/assets/handouts/market-08b/08b/05.webp)](../../docs/assets/handouts/market-08b/08b/05.webp)
 
 *图 05 · [回看 05:02](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=302)*
 
@@ -58,7 +58,7 @@ Holy shit，美国国库那捉襟见肘的黄金，既要用来还债，又要�
 
 ## 只收钱，不办事
 
-[![第 8 课（下）图 06](images/08b/06.jpg)](images/08b/06.jpg)
+[![第 8 课（下）图 06](../../docs/assets/handouts/market-08b/08b/06.webp)](../../docs/assets/handouts/market-08b/08b/06.webp)
 
 *图 06 · [回看 05:52](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=352)*
 
@@ -66,7 +66,7 @@ Holy shit，美国国库那捉襟见肘的黄金，既要用来还债，又要�
 
 我知道，华尔街的投机集团一定会想方设法接近我。因为无论谁坐庄，只要我不点头，谁也不敢拉升。我控制着全美国超过一半的黄金。他们以为只要收买我，就能去收割其他空头。
 
-[![第 8 课（下）图 07](images/08b/07.jpg)](images/08b/07.jpg)
+[![第 8 课（下）图 07](../../docs/assets/handouts/market-08b/08b/07.webp)](../../docs/assets/handouts/market-08b/08b/07.webp)
 
 *图 07 · [回看 06:36](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=396)*
 
@@ -84,7 +84,7 @@ Holy shit，美国国库那捉襟见肘的黄金，既要用来还债，又要�
 
 ## 信已送达，一切正常
 
-[![第 8 课（下）图 08](images/08b/08.jpg)](images/08b/08.jpg)
+[![第 8 课（下）图 08](../../docs/assets/handouts/market-08b/08b/08.webp)](../../docs/assets/handouts/market-08b/08b/08.webp)
 
 *图 08 · [回看 08:15](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=495)*
 
@@ -92,7 +92,7 @@ Holy shit，美国国库那捉襟见肘的黄金，既要用来还债，又要�
 
 我的手下问，要不要收网？我说没到时候。回复古尔德，信已送达，一切正常。我要把古尔德的同伙也一网打尽。请把“信已送达，一切正常”打在屏幕上。
 
-[![第 8 课（下）图 09](images/08b/09.jpg)](images/08b/09.jpg)
+[![第 8 课（下）图 09](../../docs/assets/handouts/market-08b/08b/09.webp)](../../docs/assets/handouts/market-08b/08b/09.webp)
 
 *图 09 · [回看 08:58](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=538)*
 
@@ -104,13 +104,13 @@ Holy shit，美国国库那捉襟见肘的黄金，既要用来还债，又要�
 
 我知道，财政部的对手已经全部集结到了交易所。他们幻想着黄金只涨不跌，他们以为我和古尔德合作，代表了我们心虚，代表了黄金储备不足。很好，要你们灭亡，先让你们疯狂。
 
-[![第 8 课（下）图 10](images/08b/10.jpg)](images/08b/10.jpg)
+[![第 8 课（下）图 10](../../docs/assets/handouts/market-08b/08b/10.webp)](../../docs/assets/handouts/market-08b/08b/10.webp)
 
 *图 10 · [回看 09:58](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=598)*
 
 这时候巴特菲尔德报告说金价到160了，而我的人报告，他们的空单已经全部成交了。也就是说我一直在卖。于是我下令出售国库400万美元的黄金。没错，用国库的400万美元给我抬轿子。
 
-[![第 8 课（下）图 11](images/08b/11.jpg)](images/08b/11.jpg)
+[![第 8 课（下）图 11](../../docs/assets/handouts/market-08b/08b/11.webp)](../../docs/assets/handouts/market-08b/08b/11.webp)
 
 *图 11 · [回看 10:31](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=631)*
 
@@ -118,7 +118,7 @@ Holy shit，美国国库那捉襟见肘的黄金，既要用来还债，又要�
 
 ## 摩根时代
 
-[![第 8 课（下）图 12](images/08b/12.jpg)](images/08b/12.jpg)
+[![第 8 课（下）图 12](../../docs/assets/handouts/market-08b/08b/12.webp)](../../docs/assets/handouts/market-08b/08b/12.webp)
 
 *图 12 · [回看 11:03](https://www.bilibili.com/video/BV1yS4y1U7UA/?t=663)*
 

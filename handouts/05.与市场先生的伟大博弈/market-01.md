@@ -4,7 +4,7 @@
 
 ## 坚持学习
 
-[![第 1 课图 01](images/01/01.jpg)](images/01/01.jpg)
+[![第 1 课图 01](../../docs/assets/handouts/market-01/01/01.webp)](../../docs/assets/handouts/market-01/01/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1cu41117Q9/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 应知应会
 
-[![第 1 课图 02](images/01/02.jpg)](images/01/02.jpg)
+[![第 1 课图 02](../../docs/assets/handouts/market-01/01/02.webp)](../../docs/assets/handouts/market-01/01/02.webp)
 
 *图 02 · [回看 04:23](https://www.bilibili.com/video/BV1cu41117Q9/?t=263)*
 
@@ -42,7 +42,7 @@
 
 ## 四大基本原则
 
-[![第 1 课图 03](images/01/03.jpg)](images/01/03.jpg)
+[![第 1 课图 03](../../docs/assets/handouts/market-01/01/03.webp)](../../docs/assets/handouts/market-01/01/03.webp)
 
 *图 03 · [回看 06:18](https://www.bilibili.com/video/BV1cu41117Q9/?t=378)*
 
@@ -62,7 +62,7 @@
 
 ## 为什么要分享这本书？
 
-[![第 1 课图 04](images/01/04.jpg)](images/01/04.jpg)
+[![第 1 课图 04](../../docs/assets/handouts/market-01/01/04.webp)](../../docs/assets/handouts/market-01/01/04.webp)
 
 *图 04 · [回看 10:22](https://www.bilibili.com/video/BV1cu41117Q9/?t=622)*
 
@@ -84,7 +84,7 @@
 
 所以无论怎么样，我都要给大家分享这个东西。希望有更多的人能够通过互联网，能够接触到这些知识，然后打开自己认知的一个新的一页，好不好？
 
-[![第 1 课图 05](images/01/05.jpg)](images/01/05.jpg)
+[![第 1 课图 05](../../docs/assets/handouts/market-01/01/05.webp)](../../docs/assets/handouts/market-01/01/05.webp)
 
 *图 05 · [回看 14:31](https://www.bilibili.com/video/BV1cu41117Q9/?t=871)*
 
@@ -100,7 +100,7 @@
 
 ## 马克思眼中的交易所
 
-[![第 1 课图 06](images/01/06.jpg)](images/01/06.jpg)
+[![第 1 课图 06](../../docs/assets/handouts/market-01/01/06.webp)](../../docs/assets/handouts/market-01/01/06.webp)
 
 *图 06 · [回看 16:34](https://www.bilibili.com/video/BV1cu41117Q9/?t=994)*
 
@@ -130,7 +130,7 @@
 
 ## 格雷厄姆的市场先生
 
-[![第 1 课图 07](images/01/07.jpg)](images/01/07.jpg)
+[![第 1 课图 07](../../docs/assets/handouts/market-01/01/07.webp)](../../docs/assets/handouts/market-01/01/07.webp)
 
 *图 07 · [回看 22:30](https://www.bilibili.com/video/BV1cu41117Q9/?t=1350)*
 
@@ -146,7 +146,7 @@
 
 ## 我所说的市场先生
 
-[![第 1 课图 08](images/01/08.jpg)](images/01/08.jpg)
+[![第 1 课图 08](../../docs/assets/handouts/market-01/01/08.webp)](../../docs/assets/handouts/market-01/01/08.webp)
 
 *图 08 · [回看 24:42](https://www.bilibili.com/video/BV1cu41117Q9/?t=1482)*
 
@@ -162,7 +162,7 @@
 
 因为市场本身就是一个通过持续波动让你无利可图的机制。所以你如果不懂得卖出，你不能够及时收手，你的结局就是无利可图。当然你说，难道我就不能成为垄断，不能够得到垄断利润吗？《反垄断法》学习一下好不好？《证券法》学习一下好不好？《刑法》学习一下好不好？
 
-[![第 1 课图 09](images/01/09.jpg)](images/01/09.jpg)
+[![第 1 课图 09](../../docs/assets/handouts/market-01/01/09.webp)](../../docs/assets/handouts/market-01/01/09.webp)
 
 *图 09 · [回看 28:29](https://www.bilibili.com/video/BV1cu41117Q9/?t=1709)*
 
@@ -172,7 +172,7 @@
 
 ## 交易所与集中资本
 
-[![第 1 课图 10](images/01/10.jpg)](images/01/10.jpg)
+[![第 1 课图 10](../../docs/assets/handouts/market-01/01/10.webp)](../../docs/assets/handouts/market-01/01/10.webp)
 
 *图 10 · [回看 29:27](https://www.bilibili.com/video/BV1cu41117Q9/?t=1767)*
 
@@ -188,7 +188,7 @@
 
 然后更加显示出开外挂的地方，就在1941年的时候，日本偷袭了珍珠港，当时美国全国有七艘航母，当然其中有一些是大型商船改造过来的，反正它东拼西凑，凑了七艘航母出来。但是通过集中资本，1942年的时候美国有五十艘航母。你可以理解了。所以交易所是豺狼，但是没有交易所的话，很多东西造不出来呀。
 
-[![第 1 课图 11](images/01/11.jpg)](images/01/11.jpg)
+[![第 1 课图 11](../../docs/assets/handouts/market-01/01/11.webp)](../../docs/assets/handouts/market-01/01/11.webp)
 
 *图 11 · [回看 32:17](https://www.bilibili.com/video/BV1cu41117Q9/?t=1937)*
 
@@ -202,7 +202,7 @@
 
 ## 如何理解人性？
 
-[![第 1 课图 12](images/01/12.jpg)](images/01/12.jpg)
+[![第 1 课图 12](../../docs/assets/handouts/market-01/01/12.webp)](../../docs/assets/handouts/market-01/01/12.webp)
 
 *图 12 · [回看 33:43](https://www.bilibili.com/video/BV1cu41117Q9/?t=2023)*
 
@@ -210,7 +210,7 @@
 
 所以这门课程最重要的点就在于，你学一遍之后，你就能够理解这个事情，它不会千变万化，不会日新月异的，周而复始都是长这样子的。
 
-[![第 1 课图 13](images/01/13.jpg)](images/01/13.jpg)
+[![第 1 课图 13](../../docs/assets/handouts/market-01/01/13.webp)](../../docs/assets/handouts/market-01/01/13.webp)
 
 *图 13 · [回看 34:31](https://www.bilibili.com/video/BV1cu41117Q9/?t=2071)*
 
@@ -222,7 +222,7 @@
 
 这个市场是由谋求自身利益的人组成的，它就像一个微信群，持续没有人发红包，这个群自然而然就变成死群。所以你看一看这个盘口，盘口，哇，有好多单，这个单怎么来的？为什么会有那么多单？为什么每天都有那么多人在派红包？自己思考一下。
 
-[![第 1 课图 14](images/01/14.jpg)](images/01/14.jpg)
+[![第 1 课图 14](../../docs/assets/handouts/market-01/01/14.webp)](../../docs/assets/handouts/market-01/01/14.webp)
 
 *图 14 · [回看 36:29](https://www.bilibili.com/video/BV1cu41117Q9/?t=2189)*
 
@@ -242,7 +242,7 @@
 
 ## 历史上英美金融的区别
 
-[![第 1 课图 15](images/01/15.jpg)](images/01/15.jpg)
+[![第 1 课图 15](../../docs/assets/handouts/market-01/01/15.webp)](../../docs/assets/handouts/market-01/01/15.webp)
 
 *图 15 · [回看 39:20](https://www.bilibili.com/video/BV1cu41117Q9/?t=2360)*
 
@@ -260,7 +260,7 @@
 
 那怎么办呢？跌到30元的时候，美国才跑出来，用更多的钱，用30块钱买，然后持有，等到你100块钱兑付。这个利息是不是远高于一开始定的票面利率一个点？就是这个意思。你说怎么收割？你去看一下97亚洲金融风暴相关历史，索罗斯了解一下。剧烈的市场动荡就是美国赚取价差、赚取利息的根本手段。
 
-[![第 1 课图 16](images/01/16.jpg)](images/01/16.jpg)
+[![第 1 课图 16](../../docs/assets/handouts/market-01/01/16.webp)](../../docs/assets/handouts/market-01/01/16.webp)
 
 *图 16 · [回看 42:55](https://www.bilibili.com/video/BV1cu41117Q9/?t=2575)*
 
@@ -268,7 +268,7 @@
 
 最后美国人既借到了钱去修铁路、建工厂，又拿回了这些重要资产、基础设施的所有权。所以它的模式一句话，就是一个 swing 白嫖英国，这个就是美国。一个 swing，这是很重要的一个概念，就是一个波动，一次波动。但是具体定义你可以看一下我短线，不是，看一下《砖头》那个系列，一个 swing。《砖头》还是《短线交易秘诀为生》？都去看一下，看完总能找到的。
 
-[![第 1 课图 17](images/01/17.jpg)](images/01/17.jpg)
+[![第 1 课图 17](../../docs/assets/handouts/market-01/01/17.webp)](../../docs/assets/handouts/market-01/01/17.webp)
 
 *图 17 · [回看 44:24](https://www.bilibili.com/video/BV1cu41117Q9/?t=2664)*
 

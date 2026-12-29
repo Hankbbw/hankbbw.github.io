@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.31 · [今日头条原视频 ↗](https://www.toutiao.com/video/7024896118332850719/)
 
-[![第 058 课图 01　原课件](images/058-01.jpg)](images/058-01.jpg)
+[![第 058 课图 01　原课件](../../docs/assets/handouts/bonds-058/058-01.webp)](../../docs/assets/handouts/bonds-058/058-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7024896118332850719/?t=0)*
 
@@ -12,7 +12,7 @@
 
 这个在英国当年就发生过，然后这种情况呢，一直对现在也很有参考意义。
 
-[![第 058 课图 02　原课件](images/058-02.jpg)](images/058-02.jpg)
+[![第 058 课图 02　原课件](../../docs/assets/handouts/bonds-058/058-02.webp)](../../docs/assets/handouts/bonds-058/058-02.webp)
 
 *图 02 · [回看 00:35](https://www.toutiao.com/video/7024896118332850719/?t=35)*
 

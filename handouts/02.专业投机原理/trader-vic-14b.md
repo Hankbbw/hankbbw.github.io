@@ -4,7 +4,7 @@
 
 ## 货币、信用与经济循环（下）
 
-[![第 14 课（下）图 01　货币、信用与经济循环（下）](images/14b/01.jpg)](images/14b/01.jpg)
+[![第 14 课（下）图 01　货币、信用与经济循环（下）](../../docs/assets/handouts/trader-vic-14b/14b/01.webp)](../../docs/assets/handouts/trader-vic-14b/14b/01.webp)
 
 *图 01　货币、信用与经济循环（下） · [回看 00:00](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=0)*
 
@@ -14,7 +14,7 @@
 
 ## 货币是一种经济管理工具
 
-[![第 14 课（下）图 02　货币是一种经济管理工具](images/14b/02.jpg)](images/14b/02.jpg)
+[![第 14 课（下）图 02　货币是一种经济管理工具](../../docs/assets/handouts/trader-vic-14b/14b/02.webp)](../../docs/assets/handouts/trader-vic-14b/14b/02.webp)
 
 *图 02　货币是一种经济管理工具 · [回看 01:01](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=61)*
 
@@ -32,7 +32,7 @@
 
 它意思就是你用美元来我的期货交易所，你要多少黄金，我可以给多少黄金给你。如果我不够的话，我还可以去伦敦那边给你买黄金过来这边交割给你。这个就是美元背后的小金本位。这我在我自己的专栏上面清晰写过的。这个文章叫做《黄金、中证500与H股》，但是一半的篇幅是讲黄金。这篇文章可以去看一看。
 
-[![第 14 课（下）图 03　放松银根与收紧银根](images/14b/03.jpg)](images/14b/03.jpg)
+[![第 14 课（下）图 03　放松银根与收紧银根](../../docs/assets/handouts/trader-vic-14b/14b/03.webp)](../../docs/assets/handouts/trader-vic-14b/14b/03.webp)
 
 *图 03　放松银根与收紧银根 · [回看 03:27](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=207)*
 
@@ -54,7 +54,7 @@
 
 ## 齐国与邻国
 
-[![第 14 课（下）图 04　齐国与邻国](images/14b/04.jpg)](images/14b/04.jpg)
+[![第 14 课（下）图 04　齐国与邻国](../../docs/assets/handouts/trader-vic-14b/14b/04.webp)](../../docs/assets/handouts/trader-vic-14b/14b/04.webp)
 
 *图 04　齐国与邻国 · [回看 05:46](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=346)*
 
@@ -68,7 +68,7 @@
 
 那这个邻国就会陷入一种它生产的东西完全失去了市场的一种被动的局面。然后它又没有其他的工业生产，甚至农业生产都被荒废了。这样子的话就基本上整个国家就废掉了。这个是齐国的故事。
 
-[![第 14 课（下）图 05　谁拿到了新发的货币](images/14b/05.jpg)](images/14b/05.jpg)
+[![第 14 课（下）图 05　谁拿到了新发的货币](../../docs/assets/handouts/trader-vic-14b/14b/05.webp)](../../docs/assets/handouts/trader-vic-14b/14b/05.webp)
 
 *图 05　谁拿到了新发的货币 · [回看 07:38](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=458)*
 
@@ -78,7 +78,7 @@
 
 ## 如何理解利率？
 
-[![第 14 课（下）图 06　如何理解利率？](images/14b/06.jpg)](images/14b/06.jpg)
+[![第 14 课（下）图 06　如何理解利率？](../../docs/assets/handouts/trader-vic-14b/14b/06.webp)](../../docs/assets/handouts/trader-vic-14b/14b/06.webp)
 
 *图 06　如何理解利率？ · [回看 08:38](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=518)*
 
@@ -100,7 +100,7 @@
 
 什么是市场毛利率呢？有粉丝问我了。其实是这个中文翻译的问题。你就把它理解成贷款利率就行了，贷款市场利率就行了。它那个原文里面的重点是这个斯波朗迪怎么样把这个市场利率给分解了，他的观点。
 
-[![第 14 课（下）图 07　利率是如何定的？](images/14b/07.jpg)](images/14b/07.jpg)
+[![第 14 课（下）图 07　利率是如何定的？](../../docs/assets/handouts/trader-vic-14b/14b/07.webp)](../../docs/assets/handouts/trader-vic-14b/14b/07.webp)
 
 *图 07　利率是如何定的？ · [回看 12:04](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=724)*
 
@@ -108,7 +108,7 @@
 
 ## 卖方利率与买方利率
 
-[![第 14 课（下）图 08　卖方利率与买方利率](images/14b/08.jpg)](images/14b/08.jpg)
+[![第 14 课（下）图 08　卖方利率与买方利率](../../docs/assets/handouts/trader-vic-14b/14b/08.webp)](../../docs/assets/handouts/trader-vic-14b/14b/08.webp)
 
 *图 08　卖方利率与买方利率 · [回看 12:11](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=731)*
 
@@ -130,7 +130,7 @@
 
 ## 如何理解经济循环？
 
-[![第 14 课（下）图 09　如何理解经济循环？](images/14b/09.jpg)](images/14b/09.jpg)
+[![第 14 课（下）图 09　如何理解经济循环？](../../docs/assets/handouts/trader-vic-14b/14b/09.webp)](../../docs/assets/handouts/trader-vic-14b/14b/09.webp)
 
 *图 09　如何理解经济循环？ · [回看 14:54](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=894)*
 
@@ -140,7 +140,7 @@
 
 所以的话，这个随着这批婴儿潮的人，他是一个从幼年到青年到壮年到老年到暮年。这个过程财富是不断的产生，也不断的被消费、还不断的损耗。消费跟损耗大量的部分之后，才会积蓄在少数人的手上。为什么会积蓄在少数人的手上？以下两句话就每句话值一个亿了，看完之后同意的也扣个“1”。
 
-[![第 14 课（下）图 10　银根紧缩与清算价](images/14b/10.jpg)](images/14b/10.jpg)
+[![第 14 课（下）图 10　银根紧缩与清算价](../../docs/assets/handouts/trader-vic-14b/14b/10.webp)](../../docs/assets/handouts/trader-vic-14b/14b/10.webp)
 
 *图 10　银根紧缩与清算价 · [回看 16:18](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=978)*
 
@@ -154,7 +154,7 @@
 
 所以这个勤劳致富——勤劳跟致富之间缺了这句话，我给你补上：你一定要勤劳，你不要说懒，然后等到有这句话我会富。开玩笑。你懒的话你是不可能致富的。勤劳，然后有道，致富。
 
-[![第 14 课（下）图 11　银根放松与扩张信用](images/14b/11.jpg)](images/14b/11.jpg)
+[![第 14 课（下）图 11　银根放松与扩张信用](../../docs/assets/handouts/trader-vic-14b/14b/11.webp)](../../docs/assets/handouts/trader-vic-14b/14b/11.webp)
 
 *图 11　银根放松与扩张信用 · [回看 17:46](https://www.bilibili.com/video/BV1ny4y1k7q6/?t=1066)*
 

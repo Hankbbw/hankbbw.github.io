@@ -4,7 +4,7 @@
 
 ## 以为不懂，其实不信
 
-[![第 10 课图 01](images/10/01.jpg)](images/10/01.jpg)
+[![第 10 课图 01](../../docs/assets/handouts/market-10/10/01.webp)](../../docs/assets/handouts/market-10/10/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=0)*
 
@@ -24,13 +24,13 @@
 
 究竟当时发生了一个什么事情呢？今天这节课会给大家剖析一下的。要求同步爬楼学习我收藏夹里面的《作手术录》《砖头》《以短线交易秘诀为生》和《卖艺》四个系列，全系列免费。课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 10 课图 02](images/10/02.jpg)](images/10/02.jpg)
+[![第 10 课图 02](../../docs/assets/handouts/market-10/10/02.webp)](../../docs/assets/handouts/market-10/10/02.webp)
 
 *图 02 · [回看 04:00](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=240)*
 
 我的课你从任何一课看起，都会很好奇前一课是什么东西，并对下一课有什么内容充满期待。所以我说得最多的一句话就是坚持学习，一定要坚持学习。
 
-[![第 10 课图 03](images/10/03.jpg)](images/10/03.jpg)
+[![第 10 课图 03](../../docs/assets/handouts/market-10/10/03.webp)](../../docs/assets/handouts/market-10/10/03.webp)
 
 *图 03 · [回看 04:21](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=261)*
 
@@ -38,7 +38,7 @@
 
 你看《与弈》这个课程里面，我这个插图都比平时要精美很多，比这四个系列精美很多。但是这四个系列的图会在很多小伙伴心目中会精彩很多。同意的请扣一下1，那四个系列里面的图都很精彩，尤其是你回过头去看的时候，你发现这些图特别精彩。
 
-[![第 10 课图 04](images/10/04.jpg)](images/10/04.jpg)
+[![第 10 课图 04](../../docs/assets/handouts/market-10/10/04.webp)](../../docs/assets/handouts/market-10/10/04.webp)
 
 *图 04 · [回看 05:23](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=323)*
 
@@ -48,7 +48,7 @@
 
 ## 克利夫兰总统会见摩根
 
-[![第 10 课图 05](images/10/05.jpg)](images/10/05.jpg)
+[![第 10 课图 05](../../docs/assets/handouts/market-10/10/05.webp)](../../docs/assets/handouts/market-10/10/05.webp)
 
 *图 05 · [回看 06:04](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=364)*
 
@@ -72,7 +72,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 所以你知道这个历史上面一些细节的话，你会觉得美国历史书上记载摩根他很爱国，这简直就是很矛盾，不是很理解。就是这些细节跟历史书里面对他的评价很矛盾。当然他客观上确实是力挽狂澜，拯救了美国。
 
-[![第 10 课图 06](images/10/06.jpg)](images/10/06.jpg)
+[![第 10 课图 06](../../docs/assets/handouts/market-10/10/06.webp)](../../docs/assets/handouts/market-10/10/06.webp)
 
 *图 06 · [回看 10:29](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=629)*
 
@@ -80,7 +80,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 ## 1873年的罪恶
 
-[![第 10 课图 07](images/10/07.jpg)](images/10/07.jpg)
+[![第 10 课图 07](../../docs/assets/handouts/market-10/10/07.webp)](../../docs/assets/handouts/market-10/10/07.webp)
 
 *图 07 · [回看 10:49](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=649)*
 
@@ -106,7 +106,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 ## 贵金属本位
 
-[![第 10 课图 08](images/10/08.jpg)](images/10/08.jpg)
+[![第 10 课图 08](../../docs/assets/handouts/market-10/10/08.webp)](../../docs/assets/handouts/market-10/10/08.webp)
 
 *图 08 · [回看 15:24](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=924)*
 
@@ -118,7 +118,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 但是这些投票权肯定不愿意放弃，所以他们搞了什么东西呢？这东西叫作自由银币运动，待会儿讲。
 
-[![第 10 课图 09](images/10/09.jpg)](images/10/09.jpg)
+[![第 10 课图 09](../../docs/assets/handouts/market-10/10/09.webp)](../../docs/assets/handouts/market-10/10/09.webp)
 
 *图 09 · [回看 17:01](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1021)*
 
@@ -134,7 +134,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 ## 自由银币运动
 
-[![第 10 课图 10](images/10/10.jpg)](images/10/10.jpg)
+[![第 10 课图 10](../../docs/assets/handouts/market-10/10/10.webp)](../../docs/assets/handouts/market-10/10/10.webp)
 
 *图 10 · [回看 19:17](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1157)*
 
@@ -148,7 +148,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 可能你会想，花钱去游说有什么用？我举个现实一点的例子，比如现在一些制药公司，每年花重金在国会去游说，这个有什么帮助？出现不少案例，就是能通过这个游说，能够缩短他的新药的上市的时间。哇，这个真是比较逆天，不在这里展开。
 
-[![第 10 课图 11](images/10/11.jpg)](images/10/11.jpg)
+[![第 10 课图 11](../../docs/assets/handouts/market-10/10/11.webp)](../../docs/assets/handouts/market-10/10/11.webp)
 
 *图 11 · [回看 21:58](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1318)*
 
@@ -172,7 +172,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 ## 英格兰银行迅速加息
 
-[![第 10 课图 12](images/10/12.jpg)](images/10/12.jpg)
+[![第 10 课图 12](../../docs/assets/handouts/market-10/10/12.webp)](../../docs/assets/handouts/market-10/10/12.webp)
 
 *图 12 · [回看 25:37](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1537)*
 
@@ -184,7 +184,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 1889年，英格兰银行的黄金储备也只有900万英镑，在危机最高峰的时候也不到1100万英镑。但是巴林兄弟家族要求英格兰银行立即提供400万英镑的融资，唯有这样才可以避免破产。英格兰银行预计，发生这样的事情的话，西班牙银行跟俄国银行会撤回储备在英格兰银行的黄金。
 
-[![第 10 课图 13](images/10/13.jpg)](images/10/13.jpg)
+[![第 10 课图 13](../../docs/assets/handouts/market-10/10/13.webp)](../../docs/assets/handouts/market-10/10/13.webp)
 
 *图 13 · [回看 27:10](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1630)*
 
@@ -192,7 +192,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 但是当美国在独立战争当中战胜了英国，重创了英国贸易之后，也重创了巴林银行。但是因为英法打起仗来了，在拿破仑战争当中，巴林银行为英国承销国债筹集军费。后来还为美国向法国购买路易斯安那地区进行融资，赚得盆满钵满。高光时刻之后就快速掉落神坛，在阿根廷违约里面受到重创。
 
-[![第 10 课图 14](images/10/14.jpg)](images/10/14.jpg)
+[![第 10 课图 14](../../docs/assets/handouts/market-10/10/14.webp)](../../docs/assets/handouts/market-10/10/14.webp)
 
 *图 14 · [回看 28:22](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1702)*
 
@@ -200,7 +200,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 ## 巴林银行和阿根廷债务违约
 
-[![第 10 课图 15](images/10/15.jpg)](images/10/15.jpg)
+[![第 10 课图 15](../../docs/assets/handouts/market-10/10/15.webp)](../../docs/assets/handouts/market-10/10/15.webp)
 
 *图 15 · [回看 28:43](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1723)*
 
@@ -218,7 +218,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 到了1995年的时候，有一个魔鬼交易员隐瞒了他的交易，在交易当中巨亏了14到15亿美元，导致巴林银行宣告破产，最后以1英镑的象征价格卖给了荷兰的ING集团。只顾着赚钱，激进赚钱，但是不注意风险，真是什么时候打回原形都不知道。
 
-[![第 10 课图 16](images/10/16.jpg)](images/10/16.jpg)
+[![第 10 课图 16](../../docs/assets/handouts/market-10/10/16.webp)](../../docs/assets/handouts/market-10/10/16.webp)
 
 *图 16 · [回看 31:32](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1892)*
 
@@ -226,7 +226,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 在上世纪80年代，1982年的时候，阿根廷也违约，然后差点把美国的银行业给拖死。花旗银行当时有一期杂志，花旗银行作为封面，封面上都是死鱼，因为花旗银行在阿根廷里面损失惨重，搞了三五年才慢慢用信用卡业务赚的钱填了这个窟窿。这是题外话。
 
-[![第 10 课图 17](images/10/17.jpg)](images/10/17.jpg)
+[![第 10 课图 17](../../docs/assets/handouts/market-10/10/17.webp)](../../docs/assets/handouts/market-10/10/17.webp)
 
 *图 17 · [回看 32:32](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=1952)*
 
@@ -236,13 +236,13 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 美国其实跟土耳其、希腊、俄罗斯差不多，大家是不是对它的信用有点高估了？连非洲的大国尼日利亚也比它好一点，这个有点离谱，但是你要知道这些数据。
 
-[![第 10 课图 18](images/10/18.jpg)](images/10/18.jpg)
+[![第 10 课图 18](../../docs/assets/handouts/market-10/10/18.webp)](../../docs/assets/handouts/market-10/10/18.webp)
 
 *图 18 · [回看 33:51](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=2031)*
 
 我们讲回主线。1869年皮博迪逝世，1873年杰伊·库克破产，1889年巴林银行濒临破产，元气大伤。因此J.P. Morgan在联合了罗斯柴尔德家族之后，在英美两地的金融圈是再无敌手了。1889年到1893年的危机正是他崛起的契机。
 
-[![第 10 课图 19](images/10/19.jpg)](images/10/19.jpg)
+[![第 10 课图 19](../../docs/assets/handouts/market-10/10/19.webp)](../../docs/assets/handouts/market-10/10/19.webp)
 
 *图 19 · [回看 34:19](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=2059)*
 
@@ -250,7 +250,7 @@ J.P. Morgan就说，有钱真的可以为所欲为的。当然他没这么说。
 
 ## 克利夫兰总统的三选一
 
-[![第 10 课图 20](images/10/20.jpg)](images/10/20.jpg)
+[![第 10 课图 20](../../docs/assets/handouts/market-10/10/20.webp)](../../docs/assets/handouts/market-10/10/20.webp)
 
 *图 20 · [回看 34:49](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=2089)*
 
@@ -264,7 +264,7 @@ B是什么？增加黄金储备。天哪，这个选项就比较搞笑了，是�
 
 三选一，你会怎么选呢？请打在屏幕上。人家是总裁班，我是总统班，用场景来帮助大家设身处地地考虑一下，作为比如说克利夫兰总统这个历史人物，如果你穿越回去了，你是克利夫兰总统，你会怎么选？打在屏幕上。
 
-[![第 10 课图 21](images/10/21.jpg)](images/10/21.jpg)
+[![第 10 课图 21](../../docs/assets/handouts/market-10/10/21.webp)](../../docs/assets/handouts/market-10/10/21.webp)
 
 *图 21 · [回看 37:23](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=2243)*
 
@@ -278,7 +278,7 @@ B是什么？增加黄金储备。天哪，这个选项就比较搞笑了，是�
 
 当克利夫兰总统想去求一个高级一点的人，私人银行家罗斯柴尔德的时候，罗斯柴尔德居然说，一定要把J.P. Morgan找过来才愿意合作。这样才有了一开始那一幕，一个总统，堂堂一个总统，去求助于一个资本家。
 
-[![第 10 课图 22](images/10/22.jpg)](images/10/22.jpg)
+[![第 10 课图 22](../../docs/assets/handouts/market-10/10/22.webp)](../../docs/assets/handouts/market-10/10/22.webp)
 
 *图 22 · [回看 39:00](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=2340)*
 
@@ -290,7 +290,7 @@ B是什么？增加黄金储备。天哪，这个选项就比较搞笑了，是�
 
 简单来说，克利夫兰总统他也没办法，他要让摩根去赚钱，摩根所谓的套利就是这样来的。
 
-[![第 10 课图 23](images/10/23.jpg)](images/10/23.jpg)
+[![第 10 课图 23](../../docs/assets/handouts/market-10/10/23.webp)](../../docs/assets/handouts/market-10/10/23.webp)
 
 *图 23 · [回看 40:30](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=2430)*
 
@@ -302,13 +302,13 @@ B是什么？增加黄金储备。天哪，这个选项就比较搞笑了，是�
 
 所以当时就有这样一个背景。当美国总统安排了J.P.摩根所支持的人之后，那J.P.摩根做了一个什么事情呢？做了一个事情，跟股神巴菲特当年08年的时候做的事情是一样的，就是在二级市场买买买。
 
-[![第 10 课图 24](images/10/24.jpg)](images/10/24.jpg)
+[![第 10 课图 24](../../docs/assets/handouts/market-10/10/24.webp)](../../docs/assets/handouts/market-10/10/24.webp)
 
 *图 24 · [回看 41:32](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=2492)*
 
 为什么他敢买呢？当时肯定是风雨飘摇的，为什么他敢买？因为你想，J.P.摩根本人参与了救市，他怎么会不知道救市的结果？你就好像股神巴菲特，你会觉得，哇，好牛，为什么能买在这个低点呢？因为他参与了救市的行动，就那么简单。
 
-[![第 10 课图 25](images/10/25.jpg)](images/10/25.jpg)
+[![第 10 课图 25](../../docs/assets/handouts/market-10/10/25.webp)](../../docs/assets/handouts/market-10/10/25.webp)
 
 *图 25 · [回看 42:17](https://www.bilibili.com/video/BV1tT4y1Y7tb/?t=2537)*
 

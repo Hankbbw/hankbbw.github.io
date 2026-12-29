@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.13 · [今日头条原视频 ↗](https://www.toutiao.com/video/6973291030212936223/)
 
-[![第 004 课图 01　原课件](images/004-01.jpg)](images/004-01.jpg)
+[![第 004 课图 01　原课件](../../docs/assets/handouts/bonds-004/004-01.webp)](../../docs/assets/handouts/bonds-004/004-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6973291030212936223/?t=0)*
 
@@ -10,13 +10,13 @@
 
 好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK 跟 Capital之间是有一小横的。今天跟大家讲一下，12世纪，其实就有这个ABS了。
 
-[![第 004 课图 02　原课件](images/004-02.jpg)](images/004-02.jpg)
+[![第 004 课图 02　原课件](../../docs/assets/handouts/bonds-004/004-02.webp)](../../docs/assets/handouts/bonds-004/004-02.webp)
 
 *图 02 · [回看 00:19](https://www.toutiao.com/video/6973291030212936223/?t=19)*
 
 在这个奇衡 DK 读书会，每课学点金融史，继续给大家讲这个《国债的历史——凝结在利率中的过去与未来》。
 
-[![第 004 课图 03　原课件](images/004-03.jpg)](images/004-03.jpg)
+[![第 004 课图 03　原课件](../../docs/assets/handouts/bonds-004/004-03.webp)](../../docs/assets/handouts/bonds-004/004-03.webp)
 
 *图 03 · [回看 00:32](https://www.toutiao.com/video/6973291030212936223/?t=32)*
 
@@ -24,7 +24,7 @@
 
 然后虽然拿破仑打败了这个热那亚，但是呢热那亚曾经复国，复国又存在一段时间之后还是被吞并了。那讲这段历史跟大家后面的内容有什么关系呢？是没有任何关系的，只是告诉大家真的曾经存在过这个国家，但是他名字比较陌生而已。
 
-[![第 004 课图 04　原课件](images/004-04.jpg)](images/004-04.jpg)
+[![第 004 课图 04　原课件](../../docs/assets/handouts/bonds-004/004-04.webp)](../../docs/assets/handouts/bonds-004/004-04.webp)
 
 *图 04 · [回看 01:24](https://www.toutiao.com/video/6973291030212936223/?t=84)*
 
@@ -44,7 +44,7 @@
 
 好，小伙伴们如果记得刚才那个细节的话，就是明明拿破仑把这个热那亚给这个占领了，为什么法国没有学到这一招，反而被英国使用不断发国债、无限子弹的模式把拿破仑给打败呢？就是人家拿破仑没学嘛。
 
-[![第 004 课图 05　原课件](images/004-05.jpg)](images/004-05.jpg)
+[![第 004 课图 05　原课件](../../docs/assets/handouts/bonds-004/004-05.webp)](../../docs/assets/handouts/bonds-004/004-05.webp)
 
 *图 05 · [回看 04:20](https://www.toutiao.com/video/6973291030212936223/?t=260)*
 

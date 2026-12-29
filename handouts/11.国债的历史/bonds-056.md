@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.31 · [今日头条原视频 ↗](https://www.toutiao.com/video/7024895633303536158/)
 
-[![第 056 课图 01　原课件](images/056-01.jpg)](images/056-01.jpg)
+[![第 056 课图 01　原课件](../../docs/assets/handouts/bonds-056/056-01.webp)](../../docs/assets/handouts/bonds-056/056-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7024895633303536158/?t=0)*
 
@@ -10,7 +10,7 @@
 
 继续讲这个《奇衡涨知识》的《国债历史》。我们了解过去，做一个财富不断积累的明白人。我们维多利亚王朝的黄金时代这一章，第九节，叫做短期无风险利率的来历。长按点赞，强烈推荐。
 
-[![第 056 课图 02　原课件](images/056-02.jpg)](images/056-02.jpg)
+[![第 056 课图 02　原课件](../../docs/assets/handouts/bonds-056/056-02.webp)](../../docs/assets/handouts/bonds-056/056-02.webp)
 
 *图 02 · [回看 00:29](https://www.toutiao.com/video/7024895633303536158/?t=29)*
 

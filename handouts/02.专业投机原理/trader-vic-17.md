@@ -4,7 +4,7 @@
 
 ## 技术分析（中）
 
-[![第 17 课图 01　技术分析（中）](images/17/01.jpg)](images/17/01.jpg)
+[![第 17 课图 01　技术分析（中）](../../docs/assets/handouts/trader-vic-17/17/01.webp)](../../docs/assets/handouts/trader-vic-17/17/01.webp)
 
 *图 01　技术分析（中） · [回看 00:00](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=0)*
 
@@ -12,7 +12,7 @@
 
 好，如何选择合适的技术指标呢？本课内容每一位交易者都受用终生。
 
-[![第 17 课图 02　本课必备的知识和本课老师的资质](images/17/02.jpg)](images/17/02.jpg)
+[![第 17 课图 02　本课必备的知识和本课老师的资质](../../docs/assets/handouts/trader-vic-17/17/02.webp)](../../docs/assets/handouts/trader-vic-17/17/02.webp)
 
 *图 02　本课必备的知识和本课老师的资质 · [回看 00:29](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=29)*
 
@@ -26,7 +26,7 @@
 
 ## 20根日线与80根60分钟K线
 
-[![第 17 课图 03　20根日线与80根60分钟K线](images/17/03.jpg)](images/17/03.jpg)
+[![第 17 课图 03　20根日线与80根60分钟K线](../../docs/assets/handouts/trader-vic-17/17/03.webp)](../../docs/assets/handouts/trader-vic-17/17/03.webp)
 
 *图 03　20根日线与80根60分钟K线 · [回看 01:50](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=110)*
 
@@ -38,7 +38,7 @@
 
 2加4之和除以2，就是它们的算术平均值，知道吧？如果是20日的移动平均价，就是拿这个接连的20日的收盘价加起来除以20，就是20日平均价，知道吧？等不等啊？等，为什么？不等，又为什么呢？思考一下啊。
 
-[![第 17 课图 04　日线MA20与60分钟K线MA80](images/17/04.jpg)](images/17/04.jpg)
+[![第 17 课图 04　日线MA20与60分钟K线MA80](../../docs/assets/handouts/trader-vic-17/17/04.webp)](../../docs/assets/handouts/trader-vic-17/17/04.webp)
 
 *图 04　日线MA20与60分钟K线MA80 · [回看 03:47](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=227)*
 
@@ -52,7 +52,7 @@
 
 ## 复习上节课最后一页PPT
 
-[![第 17 课图 05　复习上节课最后一页PPT](images/17/05.jpg)](images/17/05.jpg)
+[![第 17 课图 05　复习上节课最后一页PPT](../../docs/assets/handouts/trader-vic-17/17/05.webp)](../../docs/assets/handouts/trader-vic-17/17/05.webp)
 
 *图 05　复习上节课最后一页PPT · [回看 05:09](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=309)*
 
@@ -78,7 +78,7 @@
 
 技术指标是没有办法判断大势的。大势它本身就存在的。你先判断出大势来，再用技术指标去交易，这个你会在市场里面活得久一点，知道吧？
 
-[![第 17 课图 06　为什么不能用判断大势的指标去做交易？](images/17/06.jpg)](images/17/06.jpg)
+[![第 17 课图 06　为什么不能用判断大势的指标去做交易？](../../docs/assets/handouts/trader-vic-17/17/06.webp)](../../docs/assets/handouts/trader-vic-17/17/06.webp)
 
 *图 06　为什么不能用判断大势的指标去做交易？ · [回看 08:57](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=537)*
 
@@ -92,7 +92,7 @@
 
 ## 先大势，后指标
 
-[![第 17 课图 07　先大势，后指标](images/17/07.jpg)](images/17/07.jpg)
+[![第 17 课图 07　先大势，后指标](../../docs/assets/handouts/trader-vic-17/17/07.webp)](../../docs/assets/handouts/trader-vic-17/17/07.webp)
 
 *图 07　先大势，后指标 · [回看 10:40](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=640)*
 
@@ -102,7 +102,7 @@
 
 ## 技术指标的本质
 
-[![第 17 课图 08　技术指标的本质](images/17/08.jpg)](images/17/08.jpg)
+[![第 17 课图 08　技术指标的本质](../../docs/assets/handouts/trader-vic-17/17/08.webp)](../../docs/assets/handouts/trader-vic-17/17/08.webp)
 
 *图 08　技术指标的本质 · [回看 11:41](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=701)*
 
@@ -120,7 +120,7 @@
 
 关键点的识别是需要复杂的工序的，意味着大多数人盯的价格都是错的。所以我那个学生，或者说我那一类学生，如果他们不是宇智波一族的话，那么他们估计就是这个市场上面亏钱的一族。
 
-[![第 17 课图 09　关键点与价格规律](images/17/09.jpg)](images/17/09.jpg)
+[![第 17 课图 09　关键点与价格规律](../../docs/assets/handouts/trader-vic-17/17/09.webp)](../../docs/assets/handouts/trader-vic-17/17/09.webp)
 
 *图 09　关键点与价格规律 · [回看 14:13](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=853)*
 
@@ -138,7 +138,7 @@
 
 ## 如何选择合适的技术指标？
 
-[![第 17 课图 10　如何选择合适的技术指标？](images/17/10.jpg)](images/17/10.jpg)
+[![第 17 课图 10　如何选择合适的技术指标？](../../docs/assets/handouts/trader-vic-17/17/10.webp)](../../docs/assets/handouts/trader-vic-17/17/10.webp)
 
 *图 10　如何选择合适的技术指标？ · [回看 16:24](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=984)*
 
@@ -158,7 +158,7 @@
 
 当你学到了，比如说学到了二三十个技术指标之后，你怎么用技术指标来赚钱呢？这个就是知识跟解决方案的区别。你去学技术分析，你学到的是知识，知道吧？但是知识怎么变成解决方案？这个绝对不是免费的，知道吧？
 
-[![第 17 课图 11　每个技术指标背后的行为](images/17/11.jpg)](images/17/11.jpg)
+[![第 17 课图 11　每个技术指标背后的行为](../../docs/assets/handouts/trader-vic-17/17/11.webp)](../../docs/assets/handouts/trader-vic-17/17/11.webp)
 
 *图 11　每个技术指标背后的行为 · [回看 19:32](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=1172)*
 
@@ -176,7 +176,7 @@
 
 ## 使用技术指标的正确思路
 
-[![第 17 课图 12　使用技术指标的正确思路](images/17/12.jpg)](images/17/12.jpg)
+[![第 17 课图 12　使用技术指标的正确思路](../../docs/assets/handouts/trader-vic-17/17/12.webp)](../../docs/assets/handouts/trader-vic-17/17/12.webp)
 
 *图 12　使用技术指标的正确思路 · [回看 22:04](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=1324)*
 
@@ -190,7 +190,7 @@
 
 ## 用趋势指标做震荡
 
-[![第 17 课图 13　用趋势指标做震荡](images/17/13.jpg)](images/17/13.jpg)
+[![第 17 课图 13　用趋势指标做震荡](../../docs/assets/handouts/trader-vic-17/17/13.webp)](../../docs/assets/handouts/trader-vic-17/17/13.webp)
 
 *图 13　用趋势指标做震荡 · [回看 24:04](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=1444)*
 
@@ -220,7 +220,7 @@
 
 很多人说，我做趋势，我经常遇到假突破怎么办？就这样办咯。假突破里面你亏的钱去哪里了？消失了吗？没有，被赚走了，知道不？
 
-[![第 17 课图 14　反复假突破的成本](images/17/14.jpg)](images/17/14.jpg)
+[![第 17 课图 14　反复假突破的成本](../../docs/assets/handouts/trader-vic-17/17/14.webp)](../../docs/assets/handouts/trader-vic-17/17/14.webp)
 
 *图 14　反复假突破的成本 · [回看 28:29](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=1709)*
 
@@ -232,7 +232,7 @@
 
 那么他们亏的钱去哪里了？就是被用趋势指标来做震荡的人赚走了，是正确理解了如何在博弈环境之下使用技术指标灵活作战的人去赚走了这个钱，知道了吧？
 
-[![第 17 课图 15　上轨与回落](images/17/15.jpg)](images/17/15.jpg)
+[![第 17 课图 15　上轨与回落](../../docs/assets/handouts/trader-vic-17/17/15.webp)](../../docs/assets/handouts/trader-vic-17/17/15.webp)
 
 *图 15　上轨与回落 · [回看 29:49](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=1789)*
 
@@ -244,7 +244,7 @@
 
 ## 用震荡指标做趋势
 
-[![第 17 课图 16　用震荡指标做趋势](images/17/16.jpg)](images/17/16.jpg)
+[![第 17 课图 16　用震荡指标做趋势](../../docs/assets/handouts/trader-vic-17/17/16.webp)](../../docs/assets/handouts/trader-vic-17/17/16.webp)
 
 *图 16　用震荡指标做趋势 · [回看 31:10](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=1870)*
 
@@ -262,7 +262,7 @@
 
 超买的时候没有下跌，反而波动继续扩大，什么叫波动继续扩大？最简单的判断就是创新高了。这个时候你去进场，然后离场的时候你用价量背离，或者说随便找个借口把它卖掉就行了，这只是其中一个选择。
 
-[![第 17 课图 17　反转与波动](images/17/17.jpg)](images/17/17.jpg)
+[![第 17 课图 17　反转与波动](../../docs/assets/handouts/trader-vic-17/17/17.webp)](../../docs/assets/handouts/trader-vic-17/17/17.webp)
 
 *图 17　反转与波动 · [回看 33:45](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=2025)*
 
@@ -274,7 +274,7 @@
 
 震荡指标具备短期胜率高，但长期累计利润熬不住一波大亏的特征。所以这个群体几乎都是新韭菜集中，集中在里面。
 
-[![第 17 课图 18　布林通道](images/17/18.jpg)](images/17/18.jpg)
+[![第 17 课图 18　布林通道](../../docs/assets/handouts/trader-vic-17/17/18.webp)](../../docs/assets/handouts/trader-vic-17/17/18.webp)
 
 *图 18　布林通道 · [回看 35:22](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=2122)*
 
@@ -284,7 +284,7 @@
 
 ## 技术指标使用者的行为
 
-[![第 17 课图 19　技术指标使用者的行为](images/17/19.jpg)](images/17/19.jpg)
+[![第 17 课图 19　技术指标使用者的行为](../../docs/assets/handouts/trader-vic-17/17/19.webp)](../../docs/assets/handouts/trader-vic-17/17/19.webp)
 
 *图 19　技术指标使用者的行为 · [回看 35:58](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=2158)*
 
@@ -294,7 +294,7 @@
 
 所以你千万不要做我的对手，知道吧？你用技术分析的话，只要让我知道你是用什么指标的，你基本上已经输了。
 
-[![第 17 课图 20　日线、60分钟和30分钟K线](images/17/20.jpg)](images/17/20.jpg)
+[![第 17 课图 20　日线、60分钟和30分钟K线](../../docs/assets/handouts/trader-vic-17/17/20.webp)](../../docs/assets/handouts/trader-vic-17/17/20.webp)
 
 *图 20　日线、60分钟和30分钟K线 · [回看 36:54](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=2214)*
 
@@ -304,7 +304,7 @@
 
 一般来说的话，都会把它拆成更小的周期，多拆几个周期，来看一看它有没有收敛在某一个价格。收敛在某一个价格的话，那个价格会是更好的一个选择。
 
-[![第 17 课图 21　下一课](images/17/21.jpg)](images/17/21.jpg)
+[![第 17 课图 21　下一课](../../docs/assets/handouts/trader-vic-17/17/21.webp)](../../docs/assets/handouts/trader-vic-17/17/21.webp)
 
 *图 21　下一课 · [回看 38:08](https://www.bilibili.com/video/BV1Zz4y1d7Kv/?t=2288)*
 

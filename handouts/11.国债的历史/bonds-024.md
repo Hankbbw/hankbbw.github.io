@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.31 · [今日头条原视频 ↗](https://www.toutiao.com/video/6990899393150845471/)
 
-[![第 024 课图 01　原课件](images/024-01.jpg)](images/024-01.jpg)
+[![第 024 课图 01　原课件](../../docs/assets/handouts/bonds-024/024-01.webp)](../../docs/assets/handouts/bonds-024/024-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6990899393150845471/?t=0)*
 
@@ -12,7 +12,7 @@
 
 哎，奇怪了，明明在讲国债历史，为什么讲到股市呢？国债跟股票之间有什么联系呢？我们继续往下听。长按点赞就是强烈推荐，长按。
 
-[![第 024 课图 02　原课件](images/024-02.jpg)](images/024-02.jpg)
+[![第 024 课图 02　原课件](../../docs/assets/handouts/bonds-024/024-02.webp)](../../docs/assets/handouts/bonds-024/024-02.webp)
 
 *图 02 · [回看 00:33](https://www.toutiao.com/video/6990899393150845471/?t=33)*
 
@@ -54,7 +54,7 @@
 
 所以泡沫载体也出现了。前七课讲了大量的金融原理，我不知道你们get到没有。没关系，我给你们复习了。
 
-[![第 024 课图 03　原课件](images/024-03.jpg)](images/024-03.jpg)
+[![第 024 课图 03　原课件](../../docs/assets/handouts/bonds-024/024-03.webp)](../../docs/assets/handouts/bonds-024/024-03.webp)
 
 *图 03 · [回看 08:13](https://www.toutiao.com/video/6990899393150845471/?t=493)*
 
@@ -70,7 +70,7 @@
 
 所以历史性的问题就是，出现高利率周期的时候，你怎么样有历史性的金融创新，使得这个没办法还的债务不用还呢？当时英国面对的这个问题。
 
-[![第 024 课图 04　原课件](images/024-04.jpg)](images/024-04.jpg)
+[![第 024 课图 04　原课件](../../docs/assets/handouts/bonds-024/024-04.webp)](../../docs/assets/handouts/bonds-024/024-04.webp)
 
 *图 04 · [回看 10:25](https://www.toutiao.com/video/6990899393150845471/?t=625)*
 
@@ -112,7 +112,7 @@
 
 这个是泡沫出现的一系列的前兆。在当时英国债务处置的过程当中，打完仗了嘛，打完仗的时候剩下的钱怎么还？这个时候就需要金融创新了，出现这些问题。
 
-[![第 024 课图 05　原课件](images/024-05.jpg)](images/024-05.jpg)
+[![第 024 课图 05　原课件](../../docs/assets/handouts/bonds-024/024-05.webp)](../../docs/assets/handouts/bonds-024/024-05.webp)
 
 *图 05 · [回看 18:49](https://www.toutiao.com/video/6990899393150845471/?t=1129)*
 

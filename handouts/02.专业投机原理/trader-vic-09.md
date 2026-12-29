@@ -4,7 +4,7 @@
 
 ## 交易就像减肥
 
-[![第 9 课图 01　交易就像减肥](images/09/01.jpg)](images/09/01.jpg)
+[![第 9 课图 01　交易就像减肥](../../docs/assets/handouts/trader-vic-09/09/01.webp)](../../docs/assets/handouts/trader-vic-09/09/01.webp)
 
 *图 01　交易就像减肥 · [回看 00:00](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=0)*
 
@@ -22,7 +22,7 @@
 
 ## 情绪、理性与计划
 
-[![第 9 课图 02　情绪、理性与计划](images/09/02.jpg)](images/09/02.jpg)
+[![第 9 课图 02　情绪、理性与计划](../../docs/assets/handouts/trader-vic-09/09/02.webp)](../../docs/assets/handouts/trader-vic-09/09/02.webp)
 
 *图 02　情绪、理性与计划 · [回看 02:38](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=158)*
 
@@ -50,7 +50,7 @@
 
 你的亏损完全是来源于你愿意亏损，你想亏损。你回忆一下进场的时候你是只看到回报，潜在回报的，认为自己是对的，不会考虑潜在的一个风险。
 
-[![第 9 课图 03　38位交易员](images/09/03.jpg)](images/09/03.jpg)
+[![第 9 课图 03　38位交易员](../../docs/assets/handouts/trader-vic-09/09/03.webp)](../../docs/assets/handouts/trader-vic-09/09/03.webp)
 
 *图 03　38位交易员 · [回看 07:35](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=455)*
 
@@ -80,7 +80,7 @@
 
 ## 从猎食者到交易者
 
-[![第 9 课图 04　从猎食者到交易者](images/09/04.jpg)](images/09/04.jpg)
+[![第 9 课图 04　从猎食者到交易者](../../docs/assets/handouts/trader-vic-09/09/04.webp)](../../docs/assets/handouts/trader-vic-09/09/04.webp)
 
 *图 04　从猎食者到交易者 · [回看 12:54](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=774)*
 
@@ -106,7 +106,7 @@
 
 所谓的理性就是他脑洞，他打到这只猪之后，他就可以拿回家去吃一个星期了。这个就是他的理性，理性会抑制着他的情绪。
 
-[![第 9 课图 05　野猪与猎人](images/09/05.jpg)](images/09/05.jpg)
+[![第 9 课图 05　野猪与猎人](../../docs/assets/handouts/trader-vic-09/09/05.webp)](../../docs/assets/handouts/trader-vic-09/09/05.webp)
 
 *图 05　野猪与猎人 · [回看 17:41](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=1061)*
 
@@ -140,7 +140,7 @@
 
 ## 约翰的卖空计划
 
-[![第 9 课图 06　约翰的卖空计划](images/09/06.jpg)](images/09/06.jpg)
+[![第 9 课图 06　约翰的卖空计划](../../docs/assets/handouts/trader-vic-09/09/06.webp)](../../docs/assets/handouts/trader-vic-09/09/06.webp)
 
 *图 06　约翰的卖空计划 · [回看 23:03](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=1383)*
 
@@ -162,7 +162,7 @@
 
 ## 心理止损点
 
-[![第 9 课图 07　心理止损点](images/09/07.jpg)](images/09/07.jpg)
+[![第 9 课图 07　心理止损点](../../docs/assets/handouts/trader-vic-09/09/07.webp)](../../docs/assets/handouts/trader-vic-09/09/07.webp)
 
 *图 07　心理止损点 · [回看 26:24](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=1584)*
 
@@ -204,7 +204,7 @@
 
 所以千万不要回过头去看，“当时我看对了，但是我没做而已。”这个就是你的YY，你根本没看对。记住了。
 
-[![第 9 课图 08　价格穿过止损点](images/09/08.jpg)](images/09/08.jpg)
+[![第 9 课图 08　价格穿过止损点](../../docs/assets/handouts/trader-vic-09/09/08.webp)](../../docs/assets/handouts/trader-vic-09/09/08.webp)
 
 *图 08　价格穿过止损点 · [回看 33:50](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=2030)*
 
@@ -214,7 +214,7 @@
 
 这个行情直接穿越了他的心理止损点。然后这个John就大叫一声，“No！”是吧？尖叫啊，尖叫了吧，是不是很像你们平时做交易的时候？他说这个尖叫甚至回响在门外的走廊中，然后是一片寂静。大约一分钟后，那个内线电话打破了寂静。这个助理说，“这个John，我们是不是应该回补一下啊？”
 
-[![第 9 课图 09　《大时代》里的丁蟹](images/09/09.jpg)](images/09/09.jpg)
+[![第 9 课图 09　《大时代》里的丁蟹](../../docs/assets/handouts/trader-vic-09/09/09.webp)](../../docs/assets/handouts/trader-vic-09/09/09.webp)
 
 *图 09　《大时代》里的丁蟹 · [回看 35:29](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=2129)*
 
@@ -232,7 +232,7 @@
 
 ## 平仓与第二天的开盘
 
-[![第 9 课图 10　平仓与第二天的开盘](images/09/10.jpg)](images/09/10.jpg)
+[![第 9 课图 10　平仓与第二天的开盘](../../docs/assets/handouts/trader-vic-09/09/10.webp)](../../docs/assets/handouts/trader-vic-09/09/10.webp)
 
 *图 10　平仓与第二天的开盘 · [回看 37:24](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=2244)*
 
@@ -262,7 +262,7 @@
 
 但是市场里面，二级市场里面，这个Mr. Market它是一个心机苹果，他明知道要掉下来，但是我先忍着憋着，等你牛顿走了的时候我再掉下来。这叫心机苹果，让你发现不了这个规律。
 
-[![第 9 课图 11　下一课《一开盘，祖先给我的本能都丢了》](images/09/11.jpg)](images/09/11.jpg)
+[![第 9 课图 11　下一课《一开盘，祖先给我的本能都丢了》](../../docs/assets/handouts/trader-vic-09/09/11.webp)](../../docs/assets/handouts/trader-vic-09/09/11.webp)
 
 *图 11　下一课《一开盘，祖先给我的本能都丢了》 · [回看 42:54](https://www.bilibili.com/video/BV1rA411Y7Wm/?t=2574)*
 

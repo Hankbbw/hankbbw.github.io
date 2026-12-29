@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.23 · [今日头条原视频 ↗](https://www.toutiao.com/video/7022256515407053325/)
 
-[![第 054 课图 01　原课件](images/054-01.jpg)](images/054-01.jpg)
+[![第 054 课图 01　原课件](../../docs/assets/handouts/bonds-054/054-01.webp)](../../docs/assets/handouts/bonds-054/054-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7022256515407053325/?t=0)*
 
@@ -12,13 +12,13 @@
 
 然后他比较有代表性的一句话叫做：浪费廉价煤炭的当代人，对未来子孙能做的补偿，就是偿还国债。
 
-[![第 054 课图 02　原课件](images/054-02.jpg)](images/054-02.jpg)
+[![第 054 课图 02　原课件](../../docs/assets/handouts/bonds-054/054-02.webp)](../../docs/assets/handouts/bonds-054/054-02.webp)
 
 *图 02 · [回看 00:57](https://www.toutiao.com/video/7022256515407053325/?t=57)*
 
 我们来讲这个维多利亚王朝的黄金时代第七节，杰文斯大吼一声，还钱吧，不列颠！是吧。长按点赞，强烈推荐。
 
-[![第 054 课图 03　原课件](images/054-03.jpg)](images/054-03.jpg)
+[![第 054 课图 03　原课件](../../docs/assets/handouts/bonds-054/054-03.webp)](../../docs/assets/handouts/bonds-054/054-03.webp)
 
 *图 03 · [回看 01:08](https://www.toutiao.com/video/7022256515407053325/?t=68)*
 
@@ -30,7 +30,7 @@
 
 是谁警告了、影响当时的这个英国呢？
 
-[![第 054 课图 04　原课件](images/054-04.jpg)](images/054-04.jpg)
+[![第 054 课图 04　原课件](../../docs/assets/handouts/bonds-054/054-04.webp)](../../docs/assets/handouts/bonds-054/054-04.webp)
 
 *图 04 · [回看 02:40](https://www.toutiao.com/video/7022256515407053325/?t=160)*
 

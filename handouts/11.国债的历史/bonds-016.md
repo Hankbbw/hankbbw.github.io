@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.03 · [今日头条原视频 ↗](https://www.toutiao.com/video/6980640499350798885/)
 
-[![第 016 课图 01　原课件](images/016-01.jpg)](images/016-01.jpg)
+[![第 016 课图 01　原课件](../../docs/assets/handouts/bonds-016/016-01.webp)](../../docs/assets/handouts/bonds-016/016-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6980640499350798885/?t=0)*
 
@@ -10,13 +10,13 @@
 
 消金是消费金融的意思，然后虫虫金服我们都知道什么意思了，它是代表了一类产业。
 
-[![第 016 课图 02　原课件](images/016-02.jpg)](images/016-02.jpg)
+[![第 016 课图 02　原课件](../../docs/assets/handouts/bonds-016/016-02.webp)](../../docs/assets/handouts/bonds-016/016-02.webp)
 
 *图 02 · [回看 00:30](https://www.toutiao.com/video/6980640499350798885/?t=30)*
 
 好，奇衡DK读书会，每课学点金融史，讲讲国债历史。上节课我们讲了老龄化对于高储蓄率的一个损害。你知道高储蓄率其实是一个人口红利的现象，然后高储蓄率如果没有把它及时转化成投资的话会产生什么后果呢？这节课就讲一讲了，从日本的消费金融史简单的谈一谈为什么我们要收拾这个虫虫金服这一类。
 
-[![第 016 课图 03　原课件](images/016-03.jpg)](images/016-03.jpg)
+[![第 016 课图 03　原课件](../../docs/assets/handouts/bonds-016/016-03.webp)](../../docs/assets/handouts/bonds-016/016-03.webp)
 
 *图 03 · [回看 01:04](https://www.toutiao.com/video/6980640499350798885/?t=64)*
 
@@ -24,7 +24,7 @@
 
 所以在日本泡沫破灭之后，日本他是依靠个人消费拉动经济增长。你从这个图会看到，日本私人消费占GDP的比重，从这个92年的这个52左右，其实一直涨到2005年的57.8左右，占据一半，占据一半。也就是说呢，大家通过买买买来拉动这个经济增长。
 
-[![第 016 课图 04　原课件](images/016-04.jpg)](images/016-04.jpg)
+[![第 016 课图 04　原课件](../../docs/assets/handouts/bonds-016/016-04.webp)](../../docs/assets/handouts/bonds-016/016-04.webp)
 
 *图 04 · [回看 02:07](https://www.toutiao.com/video/6980640499350798885/?t=127)*
 

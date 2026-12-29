@@ -4,7 +4,7 @@
 
 ## 这本书我看了14遍
 
-[![第 1 课图 01　《股票作手回忆录》](images/01/01.jpg)](images/01/01.jpg)
+[![第 1 课图 01　《股票作手回忆录》](../../docs/assets/handouts/zuoshou-01/01/01.webp)](../../docs/assets/handouts/zuoshou-01/01/01.webp)
 
 *图 01　《股票作手回忆录》 · [回看 00:08](https://www.bilibili.com/video/BV1Hg4y187pU/?t=8)*
 
@@ -14,7 +14,7 @@
 
 ## 华尔街的七位风云人物
 
-[![第 1 课图 02　华尔街的七位风云人物](images/01/02.jpg)](images/01/02.jpg)
+[![第 1 课图 02　华尔街的七位风云人物](../../docs/assets/handouts/zuoshou-01/01/02.webp)](../../docs/assets/handouts/zuoshou-01/01/02.webp)
 
 *图 02　华尔街的七位风云人物 · [回看 00:57](https://www.bilibili.com/video/BV1Hg4y187pU/?t=57)*
 
@@ -40,7 +40,7 @@
 
 ## 第一阶段，从写黑板讲起
 
-[![第 1 课图 03　杰西·利弗莫尔的第一阶段](images/01/03.jpg)](images/01/03.jpg)
+[![第 1 课图 03　杰西·利弗莫尔的第一阶段](../../docs/assets/handouts/zuoshou-01/01/03.webp)](../../docs/assets/handouts/zuoshou-01/01/03.webp)
 
 *图 03　杰西·利弗莫尔的第一阶段 · [回看 04:17](https://www.bilibili.com/video/BV1Hg4y187pU/?t=257)*
 
@@ -84,7 +84,7 @@
 
 ## 股价的波动
 
-[![第 1 课图 04　股价波动的几种形态](images/01/04.jpg)](images/01/04.jpg)
+[![第 1 课图 04　股价波动的几种形态](../../docs/assets/handouts/zuoshou-01/01/04.webp)](../../docs/assets/handouts/zuoshou-01/01/04.webp)
 
 *图 04　股价波动的几种形态 · [回看 10:57](https://www.bilibili.com/video/BV1Hg4y187pU/?t=657)*
 
@@ -102,7 +102,7 @@
 
 ## 第二阶段，看准了吃一波大的
 
-[![第 1 课图 05　联合太平洋铁路、加息与棉花交易](images/01/05.jpg)](images/01/05.jpg)
+[![第 1 课图 05　联合太平洋铁路、加息与棉花交易](../../docs/assets/handouts/zuoshou-01/01/05.webp)](../../docs/assets/handouts/zuoshou-01/01/05.webp)
 
 *图 05　联合太平洋铁路、加息与棉花交易 · [回看 13:14](https://www.bilibili.com/video/BV1Hg4y187pU/?t=794)*
 
@@ -136,7 +136,7 @@
 
 ## 最近我在抄底美股
 
-[![第 1 课图 06　标普500指数的底仓与期指交易计划](images/01/06.jpg)](images/01/06.jpg)
+[![第 1 课图 06　标普500指数的底仓与期指交易计划](../../docs/assets/handouts/zuoshou-01/01/06.webp)](../../docs/assets/handouts/zuoshou-01/01/06.webp)
 
 *图 06　标普500指数的底仓与期指交易计划 · [回看 18:04](https://www.bilibili.com/video/BV1Hg4y187pU/?t=1084)*
 
@@ -166,7 +166,7 @@
 
 ## 第三阶段，38岁借钱东山再起
 
-[![第 1 课图 07　杰西·利弗莫尔的第三阶段](images/01/07.jpg)](images/01/07.jpg)
+[![第 1 课图 07　杰西·利弗莫尔的第三阶段](../../docs/assets/handouts/zuoshou-01/01/07.webp)](../../docs/assets/handouts/zuoshou-01/01/07.webp)
 
 *图 07　杰西·利弗莫尔的第三阶段 · [回看 22:17](https://www.bilibili.com/video/BV1Hg4y187pU/?t=1337)*
 
@@ -196,7 +196,7 @@
 
 ## 东山再起之战
 
-[![第 1 课图 08　钢铁股的三波主升浪与道琼斯指数](images/01/08.jpg)](images/01/08.jpg)
+[![第 1 课图 08　钢铁股的三波主升浪与道琼斯指数](../../docs/assets/handouts/zuoshou-01/01/08.webp)](../../docs/assets/handouts/zuoshou-01/01/08.webp)
 
 *图 08　钢铁股的三波主升浪与道琼斯指数 · [回看 27:00](https://www.bilibili.com/video/BV1Hg4y187pU/?t=1620)*
 
@@ -224,7 +224,7 @@
 
 ## 我评价一下《股票作手回忆录》
 
-[![第 1 课图 09　我眼中的《股票作手回忆录》](images/01/09.jpg)](images/01/09.jpg)
+[![第 1 课图 09　我眼中的《股票作手回忆录》](../../docs/assets/handouts/zuoshou-01/01/09.webp)](../../docs/assets/handouts/zuoshou-01/01/09.webp)
 
 *图 09　我眼中的《股票作手回忆录》 · [回看 31:05](https://www.bilibili.com/video/BV1Hg4y187pU/?t=1865)*
 
@@ -242,13 +242,13 @@
 
 第五，阻力最小路线，他的交易思想是正确的。但是这六个字里面，“最”字就是他这个模型的最本质的缺陷。这个是我看了14遍之后悟出来的，这有机会再跟大家分享。
 
-[![第 1 课图 10　利弗莫尔的遗言](images/01/10.jpg)](images/01/10.jpg)
+[![第 1 课图 10　利弗莫尔的遗言](../../docs/assets/handouts/zuoshou-01/01/10.webp)](../../docs/assets/handouts/zuoshou-01/01/10.webp)
 
 *图 10　利弗莫尔的遗言 · [回看 33:15](https://www.bilibili.com/video/BV1Hg4y187pU/?t=1995)*
 
 杰西·利弗莫尔，他认为市场永远是对的，但是他一生最后一句遗言就是：“我的一生是一个失败。”
 
-[![第 1 课图 11　尽信书，不如无书](images/01/11.jpg)](images/01/11.jpg)
+[![第 1 课图 11　尽信书，不如无书](../../docs/assets/handouts/zuoshou-01/01/11.webp)](../../docs/assets/handouts/zuoshou-01/01/11.webp)
 
 *图 11　尽信书，不如无书 · [回看 33:30](https://www.bilibili.com/video/BV1Hg4y187pU/?t=2010)*
 

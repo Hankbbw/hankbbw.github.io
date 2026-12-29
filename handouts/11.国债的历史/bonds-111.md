@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.04.04 · [今日头条原视频 ↗](https://www.toutiao.com/video/7082413468053307935/)
 
-[![第 111 课图 01　原课件](images/111-01.jpg)](images/111-01.jpg)
+[![第 111 课图 01　原课件](../../docs/assets/handouts/bonds-111/111-01.webp)](../../docs/assets/handouts/bonds-111/111-01.webp)
 
 *图 01 · [回看 00:03](https://www.toutiao.com/video/7082413468053307935/?t=3)*
 
@@ -12,7 +12,7 @@
 
 有三种方法。
 
-[![第 111 课图 02　原课件](images/111-02.jpg)](images/111-02.jpg)
+[![第 111 课图 02　原课件](../../docs/assets/handouts/bonds-111/111-02.webp)](../../docs/assets/handouts/bonds-111/111-02.webp)
 
 *图 02 · [回看 00:21](https://www.toutiao.com/video/7082413468053307935/?t=21)*
 
@@ -24,7 +24,7 @@
 
 第三种呢是以不动产为抵押发行新币。这什么意思？就是你纸钞一定要有担保物，你没有担保物的话呢就是泡沫了。有担保物，那么不动产是可以作为担保物的。
 
-[![第 111 课图 03　原课件](images/111-03.jpg)](images/111-03.jpg)
+[![第 111 课图 03　原课件](../../docs/assets/handouts/bonds-111/111-03.webp)](../../docs/assets/handouts/bonds-111/111-03.webp)
 
 *图 03 · [回看 02:00](https://www.toutiao.com/video/7082413468053307935/?t=120)*
 
@@ -34,13 +34,13 @@
 
 那效果没什么用。
 
-[![第 111 课图 04　原课件](images/111-04.jpg)](images/111-04.jpg)
+[![第 111 课图 04　原课件](../../docs/assets/handouts/bonds-111/111-04.webp)](../../docs/assets/handouts/bonds-111/111-04.webp)
 
 *图 04 · [回看 03:09](https://www.toutiao.com/video/7082413468053307935/?t=189)*
 
 你看这个实际货币余额，你看这个1918年、1919年之后，这个大力地印钞票，大力印钞票。那么德国的黄金储备没了一半，但是呢没有吸收多少实际货币余额。反而还是使用地产抵押马克吸收了大量的废纸马克。
 
-[![第 111 课图 05　原课件](images/111-05.jpg)](images/111-05.jpg)
+[![第 111 课图 05　原课件](../../docs/assets/handouts/bonds-111/111-05.webp)](../../docs/assets/handouts/bonds-111/111-05.webp)
 
 *图 05 · [回看 03:37](https://www.toutiao.com/video/7082413468053307935/?t=217)*
 

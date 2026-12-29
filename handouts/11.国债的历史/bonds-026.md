@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.08.08 · [今日头条原视频 ↗](https://www.toutiao.com/video/6993972592277193224/)
 
-[![第 026 课图 01　原课件](images/026-01.jpg)](images/026-01.jpg)
+[![第 026 课图 01　原课件](../../docs/assets/handouts/bonds-026/026-01.webp)](../../docs/assets/handouts/bonds-026/026-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6993972592277193224/?t=0)*
 
@@ -10,7 +10,7 @@
 
 我是收盘之后最才华横溢的奇衡 DK-Capital。继续给大家讲国债历史，第十，国债诞生与考验。长按点赞强烈推荐。
 
-[![第 026 课图 02　原课件](images/026-02.jpg)](images/026-02.jpg)
+[![第 026 课图 02　原课件](../../docs/assets/handouts/bonds-026/026-02.webp)](../../docs/assets/handouts/bonds-026/026-02.webp)
 
 *图 02 · [回看 00:29](https://www.toutiao.com/video/6993972592277193224/?t=29)*
 
@@ -20,7 +20,7 @@
 
 这个泡沫的破灭使得我们的物理学家牛顿在人类历史上，记载上，相当早地领悟了量子物理。他说，“我能预测天体的运行，但是我却测不准人心的疯狂。”测不准定理他其实已经感悟了，只不过没继续研究了，知道吧。
 
-[![第 026 课图 03　原课件](images/026-03.jpg)](images/026-03.jpg)
+[![第 026 课图 03　原课件](../../docs/assets/handouts/bonds-026/026-03.webp)](../../docs/assets/handouts/bonds-026/026-03.webp)
 
 *图 03 · [回看 02:00](https://www.toutiao.com/video/6993972592277193224/?t=120)*
 
@@ -38,7 +38,7 @@
 
 所以他们心虚，去游说这个政府去治理泡沫。
 
-[![第 026 课图 04　原课件](images/026-04.jpg)](images/026-04.jpg)
+[![第 026 课图 04　原课件](../../docs/assets/handouts/bonds-026/026-04.webp)](../../docs/assets/handouts/bonds-026/026-04.webp)
 
 *图 04 · [回看 04:55](https://www.toutiao.com/video/6993972592277193224/?t=295)*
 
@@ -58,7 +58,7 @@
 
 不然的话呢不会影响到南海公司的股价的。正是因为突然间这些泡沫公司的股价逼近归零，所以的话投资者要变现资产去还钱，引发了这个南海公司股价的崩盘。
 
-[![第 026 课图 05　原课件](images/026-05.jpg)](images/026-05.jpg)
+[![第 026 课图 05　原课件](../../docs/assets/handouts/bonds-026/026-05.webp)](../../docs/assets/handouts/bonds-026/026-05.webp)
 
 *图 05 · [回看 08:35](https://www.toutiao.com/video/6993972592277193224/?t=515)*
 

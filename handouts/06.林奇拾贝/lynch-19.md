@@ -4,7 +4,7 @@
 
 ## 双三角形模型
 
-[![第 19 课图 01](images/19/01.jpg)](images/19/01.jpg)
+[![第 19 课图 01](../../docs/assets/handouts/lynch-19/19/01.webp)](../../docs/assets/handouts/lynch-19/19/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=0)*
 
@@ -16,13 +16,13 @@
 
 我们不断用以前学过的知识，来去认知之前没有探索过的领域，然后就建立一个一致性的一个思考框架，这个才是你学习的目的。不是说每一节课都增长一些见闻，No，我们要建立一个思考的体系，好吧？那么课程的全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。我们是讲一下历史，讲一下生意的模式。
 
-[![第 19 课图 02](images/19/02.jpg)](images/19/02.jpg)
+[![第 19 课图 02](../../docs/assets/handouts/lynch-19/19/02.webp)](../../docs/assets/handouts/lynch-19/19/02.webp)
 
 *图 02 · [回看 02:16](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=136)*
 
 在这个正式内容之前，还是要提一提大家，一定要去学习我收藏夹里面的4加1的一个已完结系列公开课，都是免费的。4就是左手边的四个系列，这个提升你们技能的。那么1就是右手边这个《与弈》，通过了解这个漂亮国的金融史，你就知道整个世界的这个来龙去脉是怎么样子的，是吧？然后才能够理解今天的世界为什么是这样，不要被别人忽悠。
 
-[![第 19 课图 03](images/19/03.jpg)](images/19/03.jpg)
+[![第 19 课图 03](../../docs/assets/handouts/lynch-19/19/03.webp)](../../docs/assets/handouts/lynch-19/19/03.webp)
 
 *图 03 · [回看 02:56](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=176)*
 
@@ -38,7 +38,7 @@
 
 那么不同的三角形之间叠加，就可以研究复合性质的各种各样的行业。再复杂的行业，你多叠加几个三角形，你把它找到它的潜力跟边界就行了，理解了吧？好，那金融业虽然高深，但实际上它是什么呢？它就是零售业不可能三角与金融业不可能三角的叠加。
 
-[![第 19 课图 04](images/19/04.jpg)](images/19/04.jpg)
+[![第 19 课图 04](../../docs/assets/handouts/lynch-19/19/04.webp)](../../docs/assets/handouts/lynch-19/19/04.webp)
 
 *图 04 · [回看 05:10](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=310)*
 
@@ -60,13 +60,13 @@
 
 ## 一个叫Vanguard，一个叫BlackRock
 
-[![第 19 课图 05](images/19/05.jpg)](images/19/05.jpg)
+[![第 19 课图 05](../../docs/assets/handouts/lynch-19/19/05.webp)](../../docs/assets/handouts/lynch-19/19/05.webp)
 
 *图 05 · [回看 08:32](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=512)*
 
 好，我们来讲应用。你看到这个是全球比较有名的这个科技股，你会看到这些科技巨头，可以说科技巨头，在美国市场里面它的市值占据非常高。但你发现它的股东列表里面就有两个常客，一个叫Vanguard，一个叫BlackRock。你看到标红的地方都是这个巨头的老板，背后的金主爸爸。那他们是谁呢？
 
-[![第 19 课图 06](images/19/06.jpg)](images/19/06.jpg)
+[![第 19 课图 06](../../docs/assets/handouts/lynch-19/19/06.webp)](../../docs/assets/handouts/lynch-19/19/06.webp)
 
 *图 06 · [回看 09:08](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=548)*
 
@@ -80,7 +80,7 @@
 
 ## 先锋领航集团
 
-[![第 19 课图 07](images/19/07.jpg)](images/19/07.jpg)
+[![第 19 课图 07](../../docs/assets/handouts/lynch-19/19/07.webp)](../../docs/assets/handouts/lynch-19/19/07.webp)
 
 *图 07 · [回看 10:54](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=654)*
 
@@ -112,7 +112,7 @@
 
 那么了解历史，知道它从0.11亿做到5007亿，现在可能更高了，我们能学到什么呢？你可能会困惑，说我又不搞它这个生意，对吧，我为什么要学这个案例呢？好，来了。1975年的时候，它是打响了佣金价格战的第一枪，瞄准当时主流模式，钱由管理人操作，管理人赚管理费。
 
-[![第 19 课图 08](images/19/08.jpg)](images/19/08.jpg)
+[![第 19 课图 08](../../docs/assets/handouts/lynch-19/19/08.webp)](../../docs/assets/handouts/lynch-19/19/08.webp)
 
 *图 08 · [回看 16:47](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=1007)*
 
@@ -134,7 +134,7 @@
 
 请把“提供价值才能收费”打在屏幕上，提供价值才能收费。你们去做什么生意，你都想清楚你给客户提供了什么价值，你好意思收人家钱，对吧？为什么整天很多人觉得你太贵了，你太贵了？他的意思就是你这个东西不值钱，你给我这个东西可替代性太强了，不是说非找你不可，而且你也没付什么成本，你就这样收我费，按照市场的水平。
 
-[![第 19 课图 09](images/19/09.jpg)](images/19/09.jpg)
+[![第 19 课图 09](../../docs/assets/handouts/lynch-19/19/09.webp)](../../docs/assets/handouts/lynch-19/19/09.webp)
 
 *图 09 · [回看 20:48](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=1248)*
 
@@ -146,7 +146,7 @@
 
 它帮你创造价值，它帮你选品，而不是说，哇，我有无数个SKU，就扔在这个货架上面，你自己挑吧。这种就传统的这个商场、超市的模式就没有任何价值的。但是如果你帮你的会员选品了，那么你就有资格收你会员的什么？会员费，这个其实本质是咨询费。
 
-[![第 19 课图 10](images/19/10.jpg)](images/19/10.jpg)
+[![第 19 课图 10](../../docs/assets/handouts/lynch-19/19/10.webp)](../../docs/assets/handouts/lynch-19/19/10.webp)
 
 *图 10 · [回看 22:48](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=1368)*
 
@@ -160,7 +160,7 @@
 
 但是这样的，最初的时候，这个约翰·博格跟这个惠灵顿基金有分歧，怎么办？他就自己出来创业，创业了先锋领航之后，又合并了惠灵顿。然后惠灵顿是作为先锋领航下面的一个投资顾问的一个存在。那么在先锋领航它的一些指数化的产品不得到社会认同的时候，是什么撑住它的排面，撑住它的品牌？就是约翰·聂夫。
 
-[![第 19 课图 11](images/19/11.jpg)](images/19/11.jpg)
+[![第 19 课图 11](../../docs/assets/handouts/lynch-19/19/11.webp)](../../docs/assets/handouts/lynch-19/19/11.webp)
 
 *图 11 · [回看 24:38](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=1478)*
 
@@ -170,7 +170,7 @@
 
 ## 贝莱德，它是一个科技公司来的
 
-[![第 19 课图 12](images/19/12.jpg)](images/19/12.jpg)
+[![第 19 课图 12](../../docs/assets/handouts/lynch-19/19/12.webp)](../../docs/assets/handouts/lynch-19/19/12.webp)
 
 *图 12 · [回看 25:33](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=1533)*
 
@@ -192,7 +192,7 @@
 
 然后它又不追求过高的超额收益，也不放弃系统收益，要高于系统性的一个收益，然后有可能会低于这个市场里面的超额收益平均水平。然后介于主动与被动之间，怎么理解呢？就是它的固化的策略是主动的，但是它的产品是被动复制这一套固化的主动策略，是不是很有唯物辩证法的一个思想？
 
-[![第 19 课图 13](images/19/13.jpg)](images/19/13.jpg)
+[![第 19 课图 13](../../docs/assets/handouts/lynch-19/19/13.webp)](../../docs/assets/handouts/lynch-19/19/13.webp)
 
 *图 13 · [回看 30:01](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=1801)*
 
@@ -204,7 +204,7 @@
 
 只要你的机构在它的一个客户名单里面，然后你所有的一个咨询需求它都能做，就是多SKU来引流，降低这个引流的成本，不需要去宣传，没必要宣传。然后赚的咨询费就高毛利了，这就是它零售业不可能三角部分。然后金融业不可能三角也是这样。
 
-[![第 19 课图 14](images/19/14.jpg)](images/19/14.jpg)
+[![第 19 课图 14](../../docs/assets/handouts/lynch-19/19/14.webp)](../../docs/assets/handouts/lynch-19/19/14.webp)
 
 *图 14 · [回看 31:46](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=1906)*
 
@@ -212,7 +212,7 @@
 
 ## 黑石，Blackstone Group
 
-[![第 19 课图 15](images/19/15.jpg)](images/19/15.jpg)
+[![第 19 课图 15](../../docs/assets/handouts/lynch-19/19/15.webp)](../../docs/assets/handouts/lynch-19/19/15.webp)
 
 *图 15 · [回看 32:06](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=1926)*
 
@@ -238,13 +238,13 @@
 
 然后利用它强大的人脉关系网去谈生意，每一单收购生意当中都与相关公司建立友善关系。这个就跟高盛的模式差不多了，它这样做起来的。这个比较熟悉，苏世民，你可以有空可以去看一下他的书，《我的经验与教训》。可以学习，可以学习，但是没有太多的复制经验，为什么呢？
 
-[![第 19 课图 16](images/19/16.jpg)](images/19/16.jpg)
+[![第 19 课图 16](../../docs/assets/handouts/lynch-19/19/16.webp)](../../docs/assets/handouts/lynch-19/19/16.webp)
 
 *图 16 · [回看 36:12](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=2172)*
 
 你有没有一个合作伙伴有那么有背景，有没有？打在屏幕上，有没有彼得森？有没有？没有的话，就是你可以去了解他的人生，但是你千万不要觉得他有些东西可以复制。但是也是这样的，他也是跟这个彼得森一起遭受了各种各样的拒绝之后才找到第一笔钱，然后打开局面之后后面就很顺了，就很顺。
 
-[![第 19 课图 17](images/19/17.jpg)](images/19/17.jpg)
+[![第 19 课图 17](../../docs/assets/handouts/lynch-19/19/17.webp)](../../docs/assets/handouts/lynch-19/19/17.webp)
 
 *图 17 · [回看 37:02](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=2222)*
 
@@ -260,7 +260,7 @@
 
 或者说你可以理解黑石的话，跟那个Bridgewater更像，桥水更像。安全性怎么来的？留个悬念。如果你们感兴趣的，可以留言，在留言区，以后有时间给大家讲一讲这些，普及一下，科普一下。
 
-[![第 19 课图 18](images/19/18.jpg)](images/19/18.jpg)
+[![第 19 课图 18](../../docs/assets/handouts/lynch-19/19/18.webp)](../../docs/assets/handouts/lynch-19/19/18.webp)
 
 *图 18 · [回看 39:04](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=2344)*
 
@@ -268,17 +268,17 @@
 
 证券、券商经纪业务，它必须要经纪业务和投行业务一起做。投行就放弃了高周转率，要高毛利和低成本，经纪业务是放弃高毛利，它要低成本和高周转。两个三角形叠加了，它才有可能赚到钱的。所以单纯开一个这个经纪行是最终是倒闭告终的。你看这个美林到最后一波就濒临倒闭，然后08、09、10就被这个美国银行收购了，是吧？
 
-[![第 19 课图 19](images/19/19.jpg)](images/19/19.jpg)
+[![第 19 课图 19](../../docs/assets/handouts/lynch-19/19/19.webp)](../../docs/assets/handouts/lynch-19/19/19.webp)
 
 *图 19 · [回看 40:04](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=2404)*
 
-[![第 19 课图 20](images/19/20.jpg)](images/19/20.jpg)
+[![第 19 课图 20](../../docs/assets/handouts/lynch-19/19/20.webp)](../../docs/assets/handouts/lynch-19/19/20.webp)
 
 *图 20 · [回看 40:12](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=2412)*
 
 好，讲完了，总结一下，11个模型已经解锁了，我把它放到这里来了，我们最后一个一个模型我们看一遍。第一课，第二课，三、四、五、六、七、八、九、十、十一。好，那我们下节课的话是讲两房，两房，这个会门槛有点高，但是你看的话，打开了人生的视野。好吧，今天讲到这里。
 
-[![第 19 课图 21](images/19/21.jpg)](images/19/21.jpg)
+[![第 19 课图 21](../../docs/assets/handouts/lynch-19/19/21.webp)](../../docs/assets/handouts/lynch-19/19/21.webp)
 
 *图 21 · [回看 40:30](https://www.bilibili.com/video/BV1HW4y1s7tZ/?t=2430)*
 

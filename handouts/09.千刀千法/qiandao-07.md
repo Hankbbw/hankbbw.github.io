@@ -4,7 +4,7 @@
 
 ## 咖啡连锁
 
-[![第 7 课图 01　咖啡连锁](images/07/01.jpg)](images/07/01.jpg)
+[![第 7 课图 01　咖啡连锁](../../docs/assets/handouts/qiandao-07/07/01.webp)](../../docs/assets/handouts/qiandao-07/07/01.webp)
 
 *图 01　咖啡连锁 · [回看 00:00](https://www.bilibili.com/video/BV1WjAKz2E1M/?t=0)*
 
@@ -20,7 +20,7 @@
 
 有很多小伙伴，说不定学习了之后，在成长过程当中找到了自己人生的目标、事业的目标。100年后有人发现，原来这位小伙伴他定义了某某某新的产业。
 
-[![第 7 课图 02　淘汰陈旧成规、坚守本质](images/07/02.jpg)](images/07/02.jpg)
+[![第 7 课图 02　淘汰陈旧成规、坚守本质](../../docs/assets/handouts/qiandao-07/07/02.webp)](../../docs/assets/handouts/qiandao-07/07/02.webp)
 
 *图 02　淘汰陈旧成规、坚守本质 · [回看 03:09](https://www.bilibili.com/video/BV1WjAKz2E1M/?t=189)*
 
@@ -36,7 +36,7 @@
 
 ## 麦克杜格尔
 
-[![第 7 课图 03　麦克杜格尔](images/07/03.jpg)](images/07/03.jpg)
+[![第 7 课图 03　麦克杜格尔](../../docs/assets/handouts/qiandao-07/07/03.webp)](../../docs/assets/handouts/qiandao-07/07/03.webp)
 
 *图 03　麦克杜格尔 · [回看 05:24](https://www.bilibili.com/video/BV1WjAKz2E1M/?t=324)*
 
@@ -48,7 +48,7 @@
 
 ## 规模经济
 
-[![第 7 课图 04　咖啡与规模经济](images/07/04.jpg)](images/07/04.jpg)
+[![第 7 课图 04　咖啡与规模经济](../../docs/assets/handouts/qiandao-07/07/04.webp)](../../docs/assets/handouts/qiandao-07/07/04.webp)
 
 *图 04　咖啡与规模经济 · [回看 07:22](https://www.bilibili.com/video/BV1WjAKz2E1M/?t=442)*
 
@@ -72,7 +72,7 @@
 
 有了这样的一个导学的话，你们可能会更能够理解后面讲的这个麦克杜格尔太太她遇到的问题，为什么她定义了连锁咖啡产业怎么玩，但是她的店却倒闭了？我们准备开始精读了。
 
-[![第 7 课图 05　Coffee Chain](images/07/05.jpg)](images/07/05.jpg)
+[![第 7 课图 05　Coffee Chain](../../docs/assets/handouts/qiandao-07/07/05.webp)](../../docs/assets/handouts/qiandao-07/07/05.webp)
 
 *图 05　Coffee Chain · [回看 13:34](https://www.bilibili.com/video/BV1WjAKz2E1M/?t=814)*
 
@@ -88,7 +88,7 @@
 
 ## 烘焙与经纪业务
 
-[![第 7 课图 06　烘焙与经纪业务](images/07/06.jpg)](images/07/06.jpg)
+[![第 7 课图 06　烘焙与经纪业务](../../docs/assets/handouts/qiandao-07/07/06.webp)](../../docs/assets/handouts/qiandao-07/07/06.webp)
 
 *图 06　烘焙与经纪业务 · [回看 15:42](https://www.bilibili.com/video/BV1WjAKz2E1M/?t=942)*
 
@@ -122,7 +122,7 @@
 
 ## 咖啡店
 
-[![第 7 课图 07　咖啡店](images/07/07.jpg)](images/07/07.jpg)
+[![第 7 课图 07　咖啡店](../../docs/assets/handouts/qiandao-07/07/07.webp)](../../docs/assets/handouts/qiandao-07/07/07.webp)
 
 *图 07　咖啡店 · [回看 22:00](https://www.bilibili.com/video/BV1WjAKz2E1M/?t=1320)*
 
@@ -210,7 +210,7 @@
 
 ## 破产、品牌与连锁
 
-[![第 7 课图 08　破产、品牌与连锁](images/07/08.jpg)](images/07/08.jpg)
+[![第 7 课图 08　破产、品牌与连锁](../../docs/assets/handouts/qiandao-07/07/08.webp)](../../docs/assets/handouts/qiandao-07/07/08.webp)
 
 *图 08　破产、品牌与连锁 · [回看 41:31](https://www.bilibili.com/video/BV1WjAKz2E1M/?t=2491)*
 

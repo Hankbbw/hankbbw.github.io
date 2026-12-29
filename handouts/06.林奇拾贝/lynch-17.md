@@ -4,7 +4,7 @@
 
 ## 可以收会员费，但不能乱收费
 
-[![第 17 课图 01](images/17/01.jpg)](images/17/01.jpg)
+[![第 17 课图 01](../../docs/assets/handouts/lynch-17/17/01.webp)](../../docs/assets/handouts/lynch-17/17/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=0)*
 
@@ -24,13 +24,13 @@
 
 ## 把时间投到学习上就是投资
 
-[![第 17 课图 02](images/17/02.jpg)](images/17/02.jpg)
+[![第 17 课图 02](../../docs/assets/handouts/lynch-17/17/02.webp)](../../docs/assets/handouts/lynch-17/17/02.webp)
 
 *图 02 · [回看 03:06](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=186)*
 
 这个是我在收藏夹里面已经完结的五个免费的系列公开课，强烈建议你们去学习，从《作手术录》开始，然后最后一定要把《与弈》看完。这个东西反复看，把时间投到学习上就是投资，投资自己。
 
-[![第 17 课图 03](images/17/03.jpg)](images/17/03.jpg)
+[![第 17 课图 03](../../docs/assets/handouts/lynch-17/17/03.webp)](../../docs/assets/handouts/lynch-17/17/03.webp)
 
 *图 03 · [回看 03:31](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=211)*
 
@@ -40,7 +40,7 @@
 
 ## 祖传的银两是什么？
 
-[![第 17 课图 04](images/17/04.jpg)](images/17/04.jpg)
+[![第 17 课图 04](../../docs/assets/handouts/lynch-17/17/04.webp)](../../docs/assets/handouts/lynch-17/17/04.webp)
 
 *图 04 · [回看 04:05](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=245)*
 
@@ -58,7 +58,7 @@
 
 ## 零售银行的两难问题
 
-[![第 17 课图 05](images/17/05.jpg)](images/17/05.jpg)
+[![第 17 课图 05](../../docs/assets/handouts/lynch-17/17/05.webp)](../../docs/assets/handouts/lynch-17/17/05.webp)
 
 *图 05 · [回看 06:52](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=412)*
 
@@ -88,7 +88,7 @@
 
 那表外业务是不需要准备金的，请把这句话打在屏幕上，表外业务不需要准备金。所以一个银行它拼命地做表内业务，然后它的真正的意图是拼命地去通过表外业务去赚钱。所以我一般不会讲那么专业的名词的，除非它很重要。
 
-[![第 17 课图 06](images/17/06.jpg)](images/17/06.jpg)
+[![第 17 课图 06](../../docs/assets/handouts/lynch-17/17/06.webp)](../../docs/assets/handouts/lynch-17/17/06.webp)
 
 *图 06 · [回看 11:26](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=686)*
 
@@ -148,7 +148,7 @@
 
 ## 我们来讲表外业务
 
-[![第 17 课图 07](images/17/07.jpg)](images/17/07.jpg)
+[![第 17 课图 07](../../docs/assets/handouts/lynch-17/17/07.webp)](../../docs/assets/handouts/lynch-17/17/07.webp)
 
 *图 07 · [回看 20:19](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=1219)*
 
@@ -166,7 +166,7 @@
 
 ## 金融产品的连锁零售商店
 
-[![第 17 课图 08](images/17/08.jpg)](images/17/08.jpg)
+[![第 17 课图 08](../../docs/assets/handouts/lynch-17/17/08.webp)](../../docs/assets/handouts/lynch-17/17/08.webp)
 
 *图 08 · [回看 23:07](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=1387)*
 
@@ -176,7 +176,7 @@
 
 ## 终于讲到这个Wells Fargo了
 
-[![第 17 课图 09](images/17/09.jpg)](images/17/09.jpg)
+[![第 17 课图 09](../../docs/assets/handouts/lynch-17/17/09.webp)](../../docs/assets/handouts/lynch-17/17/09.webp)
 
 *图 09 · [回看 23:55](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=1435)*
 
@@ -192,7 +192,7 @@
 
 所以很重要这个点，信誉之于银行，相当于品控之于餐饮。这个“之于”好像打错字了，品控之于餐饮。你手抄一下给我吧，手抄的时候写对就行了。我PPT就不改了，原汁原味的。这个是美国运钞讲起。
 
-[![第 17 课图 10](images/17/10.jpg)](images/17/10.jpg)
+[![第 17 课图 10](../../docs/assets/handouts/lynch-17/17/10.webp)](../../docs/assets/handouts/lynch-17/17/10.webp)
 
 *图 10 · [回看 26:16](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=1576)*
 
@@ -208,7 +208,7 @@
 
 ## 零售业不可能三角
 
-[![第 17 课图 11](images/17/11.jpg)](images/17/11.jpg)
+[![第 17 课图 11](../../docs/assets/handouts/lynch-17/17/11.webp)](../../docs/assets/handouts/lynch-17/17/11.webp)
 
 *图 11 · [回看 28:16](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=1696)*
 
@@ -222,7 +222,7 @@
 
 ## 高毛利来自于三大基石
 
-[![第 17 课图 12](images/17/12.jpg)](images/17/12.jpg)
+[![第 17 课图 12](../../docs/assets/handouts/lynch-17/17/12.webp)](../../docs/assets/handouts/lynch-17/17/12.webp)
 
 *图 12 · [回看 29:38](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=1778)*
 
@@ -266,7 +266,7 @@
 
 ## 以表内业务引流，以表外业务变现
 
-[![第 17 课图 13](images/17/13.jpg)](images/17/13.jpg)
+[![第 17 课图 13](../../docs/assets/handouts/lynch-17/17/13.webp)](../../docs/assets/handouts/lynch-17/17/13.webp)
 
 *图 13 · [回看 36:57](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=2217)*
 
@@ -284,7 +284,7 @@
 
 ## 以客户为中心是怎么回事？
 
-[![第 17 课图 14](images/17/14.jpg)](images/17/14.jpg)
+[![第 17 课图 14](../../docs/assets/handouts/lynch-17/17/14.webp)](../../docs/assets/handouts/lynch-17/17/14.webp)
 
 *图 14 · [回看 39:15](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=2355)*
 
@@ -302,7 +302,7 @@
 
 富国银行90%，其实接近95%，收入来自美国本土。50%的客户是25到50万美元资产的富裕客户，所以它为什么完成不了考核指标？因为富国银行定位的这个客群，它增长乏力了。富裕客户增长乏力，超级富豪纸醉金迷，贫困人口无力改命。这个是美国最近十年的状况，体现在富国银行的这个虚假账户事件里。
 
-[![第 17 课图 15](images/17/15.jpg)](images/17/15.jpg)
+[![第 17 课图 15](../../docs/assets/handouts/lynch-17/17/15.webp)](../../docs/assets/handouts/lynch-17/17/15.webp)
 
 *图 15 · [回看 42:11](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=2531)*
 
@@ -330,7 +330,7 @@
 
 ## 引起整个漂亮国愤怒的女人和男人
 
-[![第 17 课图 16](images/17/16.jpg)](images/17/16.jpg)
+[![第 17 课图 16](../../docs/assets/handouts/lynch-17/17/16.webp)](../../docs/assets/handouts/lynch-17/17/16.webp)
 
 *图 16 · [回看 46:04](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=2764)*
 
@@ -360,7 +360,7 @@
 
 ## 下节课就来美国银行了
 
-[![第 17 课图 17](images/17/17.jpg)](images/17/17.jpg)
+[![第 17 课图 17](../../docs/assets/handouts/lynch-17/17/17.webp)](../../docs/assets/handouts/lynch-17/17/17.webp)
 
 *图 17 · [回看 51:11](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=3071)*
 
@@ -382,7 +382,7 @@
 
 那么他做水果做得风生水起，然后他怎么成为银行家的？因为他娶了一个银行家的女儿。好，这个我们下节课再讲了。再过一遍学过的模型。
 
-[![第 17 课图 18](images/17/18.jpg)](images/17/18.jpg)
+[![第 17 课图 18](../../docs/assets/handouts/lynch-17/17/18.webp)](../../docs/assets/handouts/lynch-17/17/18.webp)
 
 *图 18 · [回看 55:27](https://www.bilibili.com/video/BV1Nv4y1m7k3/?t=3327)*
 

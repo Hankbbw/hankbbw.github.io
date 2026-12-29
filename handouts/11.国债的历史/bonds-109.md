@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.04.04 · [今日头条原视频 ↗](https://www.toutiao.com/video/7082412656006529543/)
 
-[![第 109 课图 01　原课件](images/109-01.jpg)](images/109-01.jpg)
+[![第 109 课图 01　原课件](../../docs/assets/handouts/bonds-109/109-01.webp)](../../docs/assets/handouts/bonds-109/109-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7082412656006529543/?t=0)*
 
@@ -10,7 +10,7 @@
 
 长按点赞，强烈推荐。
 
-[![第 109 课图 02　原课件](images/109-02.jpg)](images/109-02.jpg)
+[![第 109 课图 02　原课件](../../docs/assets/handouts/bonds-109/109-02.webp)](../../docs/assets/handouts/bonds-109/109-02.webp)
 
 *图 02 · [回看 00:27](https://www.toutiao.com/video/7082412656006529543/?t=27)*
 
@@ -26,7 +26,7 @@
 
 所以的话呢，这个英法坐不住了，他说你们这么搞是吧，那他们的这个投资全部都打水漂了。毕竟这个英法也欠了美国很多钱。英法跟美国扯皮就说，美国啊你把我们的债给免了，我们就把德国的债给免了嘛。美国呢就说得很好听，因为资助这个德国，但是呢死活不愿意免这个英法的债。当时处于这种相互扯皮的状态。
 
-[![第 109 课图 03　原课件](images/109-03.jpg)](images/109-03.jpg)
+[![第 109 课图 03　原课件](../../docs/assets/handouts/bonds-109/109-03.webp)](../../docs/assets/handouts/bonds-109/109-03.webp)
 
 *图 03 · [回看 02:50](https://www.toutiao.com/video/7082412656006529543/?t=170)*
 

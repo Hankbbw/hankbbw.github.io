@@ -4,7 +4,7 @@
 
 ## 一个亿的正确打开方式
 
-[![第 14 课图 01](images/14/01.jpg)](images/14/01.jpg)
+[![第 14 课图 01](../../docs/assets/handouts/market-14/14/01.webp)](../../docs/assets/handouts/market-14/14/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1nY411c7qv/?t=0)*
 
@@ -50,7 +50,7 @@
 
 他这个模式是先进的，但是他没有运营的经验。他只知道收购，但是他不知道怎么去整合，所以整合才是现在并购里面最重要的。虽然他搞出了一个巨型的汽车集团，但是很快他面对福特公司的Model T的竞争，销量就大幅下滑了。
 
-[![第 14 课图 02](images/14/02.jpg)](images/14/02.jpg)
+[![第 14 课图 02](../../docs/assets/handouts/market-14/14/02.webp)](../../docs/assets/handouts/market-14/14/02.webp)
 
 *图 02 · [回看 07:55](https://www.bilibili.com/video/BV1nY411c7qv/?t=475)*
 
@@ -76,7 +76,7 @@
 
 1920年的时候，杜兰特一系列失误导致了GM的严重危机。1920年11月他辞职了，永久地离开GM。所以杜兰特后来怎么办？他度过余生是经营一家保龄球场。所以你可能现在跑去任何一个射箭场、骑马场，里面的老板可能都有故事的，或者保龄球场，或者健身房。
 
-[![第 14 课图 03](images/14/03.jpg)](images/14/03.jpg)
+[![第 14 课图 03](../../docs/assets/handouts/market-14/14/03.webp)](../../docs/assets/handouts/market-14/14/03.webp)
 
 *图 03 · [回看 12:24](https://www.bilibili.com/video/BV1nY411c7qv/?t=744)*
 
@@ -102,7 +102,7 @@
 
 他以10%的保证金，就是100块钱的东西他只掏10块钱，但是如果100块钱跌到90块钱他本金就全部没了。他就是用这种方法，去试图以一人、以首富之力，去抵挡GM跌势。
 
-[![第 14 课图 04](images/14/04.jpg)](images/14/04.jpg)
+[![第 14 课图 04](../../docs/assets/handouts/market-14/14/04.webp)](../../docs/assets/handouts/market-14/14/04.webp)
 
 *图 04 · [回看 16:33](https://www.bilibili.com/video/BV1nY411c7qv/?t=993)*
 
@@ -144,7 +144,7 @@
 
 所以那些资本它的常规的玩法就是，行啊，你去创业，你去竞争，你去并购，到最后你总会有一个地方会犯错。你犯错的时候你需要钱渡过难关，是不是？他那个时候就拿着钱跑出来，跟你谈了。这样，你拿着钱渡过难关，但是控制权归我，那就把这个企业给收了。到现在还是这样。
 
-[![第 14 课图 05](images/14/05.jpg)](images/14/05.jpg)
+[![第 14 课图 05](../../docs/assets/handouts/market-14/14/05.webp)](../../docs/assets/handouts/market-14/14/05.webp)
 
 *图 05 · [回看 23:47](https://www.bilibili.com/video/BV1nY411c7qv/?t=1427)*
 
@@ -162,7 +162,7 @@
 
 ## 斯图兹汽车的多空双方
 
-[![第 14 课图 06](images/14/06.jpg)](images/14/06.jpg)
+[![第 14 课图 06](../../docs/assets/handouts/market-14/14/06.webp)](../../docs/assets/handouts/market-14/14/06.webp)
 
 *图 06 · [回看 26:10](https://www.bilibili.com/video/BV1nY411c7qv/?t=1570)*
 
@@ -182,7 +182,7 @@
 
 这帮人也不是软柿子，也不是好捏的。他们直接能够看到场内的订单，所以很清晰地知道股价的一个变化。他们干嘛呢？他们不断地场内空袭，去跟艾伦·赖恩斗。你拉升我就砸盘，这所以叫神仙打架，都是巨头，一般人都惹不起。
 
-[![第 14 课图 07](images/14/07.jpg)](images/14/07.jpg)
+[![第 14 课图 07](../../docs/assets/handouts/market-14/14/07.webp)](../../docs/assets/handouts/market-14/14/07.webp)
 
 *图 07 · [回看 29:54](https://www.bilibili.com/video/BV1nY411c7qv/?t=1794)*
 
@@ -196,7 +196,7 @@
 
 ## 9名委员背后的老板
 
-[![第 14 课图 08](images/14/08.jpg)](images/14/08.jpg)
+[![第 14 课图 08](../../docs/assets/handouts/market-14/14/08.webp)](../../docs/assets/handouts/market-14/14/08.webp)
 
 *图 08 · [回看 31:58](https://www.bilibili.com/video/BV1nY411c7qv/?t=1918)*
 
@@ -206,7 +206,7 @@
 
 在《伟大的博弈》第387页有记载。我说过它是非虚构的一本书，所以为什么讲它？非虚构。他背后的老板就是伯利恒钢铁侠施瓦布。它原文是“施瓦布等”，你知道“等”后面那些人都不重要的，是不是？
 
-[![第 14 课图 09](images/14/09.jpg)](images/14/09.jpg)
+[![第 14 课图 09](../../docs/assets/handouts/market-14/14/09.webp)](../../docs/assets/handouts/market-14/14/09.webp)
 
 *图 09 · [回看 33:08](https://www.bilibili.com/video/BV1nY411c7qv/?t=1988)*
 
@@ -238,7 +238,7 @@
 
 基于这个理论，他的原文就是大家会买甲美国钢铁、乙美国钢铁、丙美国钢铁，做补涨。
 
-[![第 14 课图 10](images/14/10.jpg)](images/14/10.jpg)
+[![第 14 课图 10](../../docs/assets/handouts/market-14/14/10.webp)](../../docs/assets/handouts/market-14/14/10.webp)
 
 *图 10 · [回看 38:23](https://www.bilibili.com/video/BV1nY411c7qv/?t=2303)*
 
@@ -250,7 +250,7 @@
 
 所以杰西·利维摩尔说，经验告诉他不要随便买拒绝与板块中领涨股步调一致的股票。他轻易确定的事实是，内部人不但没有买进这个股票，反而在卖出。
 
-[![第 14 课图 11](images/14/11.jpg)](images/14/11.jpg)
+[![第 14 课图 11](../../docs/assets/handouts/market-14/14/11.webp)](../../docs/assets/handouts/market-14/14/11.webp)
 
 *图 11 · [回看 40:06](https://www.bilibili.com/video/BV1nY411c7qv/?t=2406)*
 
@@ -288,7 +288,7 @@
 
 他真正失败是什么？因为他站队是站在施瓦布，施瓦布这个利益集团失势之后，实际上整个金融圈它都是摩根财团以及后来的杜邦公司说了算。那你想一下，在这样一个环境之下，杰西·利维摩尔还有没有东山再起的可能性？把你们思考的结果，有还是没有，打在屏幕上。
 
-[![第 14 课图 12](images/14/12.jpg)](images/14/12.jpg)
+[![第 14 课图 12](../../docs/assets/handouts/market-14/14/12.webp)](../../docs/assets/handouts/market-14/14/12.webp)
 
 *图 12 · [回看 46:16](https://www.bilibili.com/video/BV1nY411c7qv/?t=2776)*
 
@@ -298,7 +298,7 @@
 
 所以你学历史你要书与书之间去比照，不要单看原文。你单看原文就是看小说了，不是看历史。
 
-[![第 14 课图 13](images/14/13.jpg)](images/14/13.jpg)
+[![第 14 课图 13](../../docs/assets/handouts/market-14/14/13.webp)](../../docs/assets/handouts/market-14/14/13.webp)
 
 *图 13 · [回看 47:19](https://www.bilibili.com/video/BV1nY411c7qv/?t=2839)*
 

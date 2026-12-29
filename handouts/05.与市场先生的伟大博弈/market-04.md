@@ -4,7 +4,7 @@
 
 ## 莫里斯运河与银行公司的股票
 
-[![第 4 课图 01](images/04/01.jpg)](images/04/01.jpg)
+[![第 4 课图 01](../../docs/assets/handouts/market-04/04/01.webp)](../../docs/assets/handouts/market-04/04/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1d341177qW/?t=0)*
 
@@ -14,13 +14,13 @@
 
 中间这幅是莫里斯运河。莫里斯运河不在于这条河怎么样，而在于这个股票，是我们右手边这一位华尔街首位股票大作手，叫作雅各布·利特尔，他用来跟对手进行巅峰对决的一个股票。我们来复盘一下他当年的一个历史。课程全部内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。
 
-[![第 4 课图 02](images/04/02.jpg)](images/04/02.jpg)
+[![第 4 课图 02](../../docs/assets/handouts/market-04/04/02.webp)](../../docs/assets/handouts/market-04/04/02.webp)
 
 *图 02 · [回看 01:25](https://www.bilibili.com/video/BV1d341177qW/?t=85)*
 
 开篇寄语是这样的，我跟所有的小伙伴都传导一个理念，就是你的想法不会改变你的人生，改变你的人生的是你的做法。所以你要坚持学习，知道没有？不要焦虑，你焦虑是没有用的。你不断地学习，不断地学习，然后知识体系不断地完善，不断地完善，你就会有新的视角。
 
-[![第 4 课图 03](images/04/03.jpg)](images/04/03.jpg)
+[![第 4 课图 03](../../docs/assets/handouts/market-04/04/03.webp)](../../docs/assets/handouts/market-04/04/03.webp)
 
 *图 03 · [回看 01:52](https://www.bilibili.com/video/BV1d341177qW/?t=112)*
 
@@ -34,7 +34,7 @@ A，合并的库存，一看就知道是直译了，还有可能是一些翻译�
 
 这个人工河它会根据地形来一级一级，它叫作 lock，L-O-C-K，一级一级这样子来缓和、缓冲地形的变化，使得船可以通行。所以当时来说还是一个资本密集型的高科技产业，跟你说，不简单的。
 
-[![第 4 课图 04](images/04/04.jpg)](images/04/04.jpg)
+[![第 4 课图 04](../../docs/assets/handouts/market-04/04/04.webp)](../../docs/assets/handouts/market-04/04/04.webp)
 
 *图 04 · [回看 04:15](https://www.bilibili.com/video/BV1d341177qW/?t=255)*
 
@@ -44,7 +44,7 @@ A，合并的库存，一看就知道是直译了，还有可能是一些翻译�
 
 给大家增长一下见识，你们通常在你们金融课本里面是没有这个东西的，但是在《伟大的博弈》里面，它提到了这个历史。在第三版的45页，当时股票和债券这两个术语已经开始使用了，但常常可以互相替代。也就是说最初的时候大家也分不清楚，债券跟股票有什么区别，知道吧？直到19世纪晚期，股票的含义才被特指为代表所有权的证券，而债券才被特指为代表债权的证券。
 
-[![第 4 课图 05](images/04/05.jpg)](images/04/05.jpg)
+[![第 4 课图 05](../../docs/assets/handouts/market-04/04/05.webp)](../../docs/assets/handouts/market-04/04/05.webp)
 
 *图 05 · [回看 05:40](https://www.bilibili.com/video/BV1d341177qW/?t=340)*
 
@@ -68,7 +68,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 你结合这段历史，结合我这段话，你就可以知道风险在哪里了。比如说你投的那条运河它根本没有建，募资完之后人家就跑路了。那你还拿着人家的这张运河证券，那你就只能够，是吧？
 
-[![第 4 课图 06](images/04/06.jpg)](images/04/06.jpg)
+[![第 4 课图 06](../../docs/assets/handouts/market-04/04/06.webp)](../../docs/assets/handouts/market-04/04/06.webp)
 
 *图 06 · [回看 09:23](https://www.bilibili.com/video/BV1d341177qW/?t=563)*
 
@@ -80,13 +80,13 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 第二部分是若你活在19世纪初的美国，你在美国股市最大的对手就是雅各布·利特尔。第三部分，雅各布·利特尔的崛起与陨落，来自于安德鲁·杰克逊的一收一放。
 
-[![第 4 课图 07](images/04/07.jpg)](images/04/07.jpg)
+[![第 4 课图 07](../../docs/assets/handouts/market-04/04/07.webp)](../../docs/assets/handouts/market-04/04/07.webp)
 
 *图 07 · [回看 10:50](https://www.bilibili.com/video/BV1d341177qW/?t=650)*
 
 在学习之前，一定要同步学收藏夹里面四个系列公开课，《作手术录》《砖头》《以短线交易秘诀为生》还有《卖艺》。学什么呢？学怎么进场，怎么抗干扰，怎么调整站位，怎么出场，这是基本的技术。但是你要练内功，你就要学这个系列，《与弈》，学这个新的系列。
 
-[![第 4 课图 08](images/04/08.jpg)](images/04/08.jpg)
+[![第 4 课图 08](../../docs/assets/handouts/market-04/04/08.webp)](../../docs/assets/handouts/market-04/04/08.webp)
 
 *图 08 · [回看 11:15](https://www.bilibili.com/video/BV1d341177qW/?t=675)*
 
@@ -96,7 +96,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 这节课我们有一页PPT，就会用坐标原则给你计算伊利运河究竟有多大的价值。这个在你修伊利运河之前你就可以算出来了，因为已经存在了一个坐标参照系了。
 
-[![第 4 课图 09](images/04/09.jpg)](images/04/09.jpg)
+[![第 4 课图 09](../../docs/assets/handouts/market-04/04/09.webp)](../../docs/assets/handouts/market-04/04/09.webp)
 
 *图 09 · [回看 12:21](https://www.bilibili.com/video/BV1d341177qW/?t=741)*
 
@@ -104,7 +104,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 ## 两百年前克林顿，两百年后埃尔多安
 
-[![第 4 课图 10](images/04/10.jpg)](images/04/10.jpg)
+[![第 4 课图 10](../../docs/assets/handouts/market-04/04/10.webp)](../../docs/assets/handouts/market-04/04/10.webp)
 
 *图 10 · [回看 12:37](https://www.bilibili.com/video/BV1d341177qW/?t=757)*
 
@@ -114,7 +114,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 一看上去，其实我一开始看到他的言论我也觉得天雷滚滚。那怎么回事？这人有没有学过金融的？你如果是要打击通胀的话，金融领域的教科书式的做法，就是加息，收紧货币。但是为什么他提出来这一点呢？
 
-[![第 4 课图 11](images/04/11.jpg)](images/04/11.jpg)
+[![第 4 课图 11](../../docs/assets/handouts/market-04/04/11.webp)](../../docs/assets/handouts/market-04/04/11.webp)
 
 *图 11 · [回看 14:00](https://www.bilibili.com/video/BV1d341177qW/?t=840)*
 
@@ -130,7 +130,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 所以他降低通胀，不是说用货币的层面去降低通胀，他降低通胀是希望降低运输成本，增加他国家的收入，然后来达到控制通胀的目的。如果你要搞一个大规模的基建的话，你必须要有低利率的环境，不然你基建建成了一个项目，你收费要还利息都非常吃力。
 
-[![第 4 课图 12](images/04/12.jpg)](images/04/12.jpg)
+[![第 4 课图 12](../../docs/assets/handouts/market-04/04/12.webp)](../../docs/assets/handouts/market-04/04/12.webp)
 
 *图 12 · [回看 17:19](https://www.bilibili.com/video/BV1d341177qW/?t=1039)*
 
@@ -142,7 +142,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 ## 伊利运河的财富示范效应
 
-[![第 4 课图 13](images/04/13.jpg)](images/04/13.jpg)
+[![第 4 课图 13](../../docs/assets/handouts/market-04/04/13.webp)](../../docs/assets/handouts/market-04/04/13.webp)
 
 *图 13 · [回看 18:36](https://www.bilibili.com/video/BV1d341177qW/?t=1116)*
 
@@ -162,7 +162,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 所以你看到了。然后你记住这个单词，伊利运河它英文是这样子的，Erie Canal。你记住这个单词，后面然后你看一些什么文献，我们中文翻译的时候，你要联想到这个单词。
 
-[![第 4 课图 14](images/04/14.jpg)](images/04/14.jpg)
+[![第 4 课图 14](../../docs/assets/handouts/market-04/04/14.webp)](../../docs/assets/handouts/market-04/04/14.webp)
 
 *图 14 · [回看 22:22](https://www.bilibili.com/video/BV1d341177qW/?t=1342)*
 
@@ -182,7 +182,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 ## 用坐标原则计算伊利运河的价值
 
-[![第 4 课图 15](images/04/15.jpg)](images/04/15.jpg)
+[![第 4 课图 15](../../docs/assets/handouts/market-04/04/15.webp)](../../docs/assets/handouts/market-04/04/15.webp)
 
 *图 15 · [回看 25:30](https://www.bilibili.com/video/BV1d341177qW/?t=1530)*
 
@@ -192,7 +192,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 所以可以用公式算出来的东西就可以定价，就可以发证券。所以你说坐标原则重不重要？请把你觉得重不重要打在屏幕上。不然的话，你怎么算出来，怎么算给华尔街那群银行家看，投资回报怎么样，风险怎么样？
 
-[![第 4 课图 16](images/04/16.jpg)](images/04/16.jpg)
+[![第 4 课图 16](../../docs/assets/handouts/market-04/04/16.webp)](../../docs/assets/handouts/market-04/04/16.webp)
 
 *图 16 · [回看 26:39](https://www.bilibili.com/video/BV1d341177qW/?t=1599)*
 
@@ -200,7 +200,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 但是你在效率上，你怎么算都算不过它八年修好了一条584公里的人工运河。这个效率就来自于金融的力量。你没钱无法开工，怎么样才能有钱开工？通过资本市场去融资，去修这个运河。你会看到，有了这个运河之后，船就可以一级一级上，一级一级下，穿过一些复杂的路段，抄近路去到五大湖，来运输西部的丰富的物产。
 
-[![第 4 课图 17](images/04/17.jpg)](images/04/17.jpg)
+[![第 4 课图 17](../../docs/assets/handouts/market-04/04/17.webp)](../../docs/assets/handouts/market-04/04/17.webp)
 
 *图 17 · [回看 28:01](https://www.bilibili.com/video/BV1d341177qW/?t=1681)*
 
@@ -208,13 +208,13 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 外资不断地抽逃土耳其，但是他还是一意孤行要压低利率，要保证运河的一个修建。所以两百年前，两百年后，你了解金融史有助于你理解今天的世界。
 
-[![第 4 课图 18](images/04/18.jpg)](images/04/18.jpg)
+[![第 4 课图 18](../../docs/assets/handouts/market-04/04/18.webp)](../../docs/assets/handouts/market-04/04/18.webp)
 
 *图 18 · [回看 29:05](https://www.bilibili.com/video/BV1d341177qW/?t=1745)*
 
 结合本课开头知识点可以知道了，用今天的术语来理解当年美国的运河证券，它们其实就是城投债。请把“懂”打在屏幕上。城投债。所以这个知识点很重要，很重要。
 
-[![第 4 课图 19](images/04/19.jpg)](images/04/19.jpg)
+[![第 4 课图 19](../../docs/assets/handouts/market-04/04/19.webp)](../../docs/assets/handouts/market-04/04/19.webp)
 
 *图 19 · [回看 29:23](https://www.bilibili.com/video/BV1d341177qW/?t=1763)*
 
@@ -222,7 +222,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 ## 你在美国股市最大的对手
 
-[![第 4 课图 20](images/04/20.jpg)](images/04/20.jpg)
+[![第 4 课图 20](../../docs/assets/handouts/market-04/04/20.webp)](../../docs/assets/handouts/market-04/04/20.webp)
 
 *图 20 · [回看 29:56](https://www.bilibili.com/video/BV1d341177qW/?t=1796)*
 
@@ -232,7 +232,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 这个英国金融家欧内斯特·卡塞尔他说，当我年轻的时候，人们称我为赌徒，后来我的生意规模越来越大，我被称为一名投机者，而现在我被称为银行家，但其实我一直在做同样的工作。这句话是很经典的，但是你能理解吗？
 
-[![第 4 课图 21](images/04/21.jpg)](images/04/21.jpg)
+[![第 4 课图 21](../../docs/assets/handouts/market-04/04/21.webp)](../../docs/assets/handouts/market-04/04/21.webp)
 
 *图 21 · [回看 30:54](https://www.bilibili.com/video/BV1d341177qW/?t=1854)*
 
@@ -242,7 +242,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 投机者和银行家一直都在持续地收集信息来计算风险回报率，去冒险。在当今这个世界上面，最大的风险就是你不懂得冒险，你也不敢去冒险。你不要只说我敢去冒险。你不懂冒险，你敢去冒险的话那是找死。先求知，后投资。
 
-[![第 4 课图 22](images/04/22.jpg)](images/04/22.jpg)
+[![第 4 课图 22](../../docs/assets/handouts/market-04/04/22.webp)](../../docs/assets/handouts/market-04/04/22.webp)
 
 *图 22 · [回看 32:24](https://www.bilibili.com/video/BV1d341177qW/?t=1944)*
 
@@ -250,7 +250,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 这里面有个知识，可转债，Convertible Bond，公司发行的含有转换特征的债券。这段话你读一读，看一下就行了。但最重要的你要知道，可转债它如果一转股的话，可以用于增加总股本，你知道它的这个特征就行了。可以用于增加总股本。有些时候你不理解有些涨和跌，莫名其妙地跌，那是不是你忽略了可转债的条款？
 
-[![第 4 课图 23](images/04/23.jpg)](images/04/23.jpg)
+[![第 4 课图 23](../../docs/assets/handouts/market-04/04/23.webp)](../../docs/assets/handouts/market-04/04/23.webp)
 
 *图 23 · [回看 33:35](https://www.bilibili.com/video/BV1d341177qW/?t=2015)*
 
@@ -272,13 +272,13 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 ## 莫里斯运河的空头错在哪里？
 
-[![第 4 课图 24](images/04/24.jpg)](images/04/24.jpg)
+[![第 4 课图 24](../../docs/assets/handouts/market-04/04/24.webp)](../../docs/assets/handouts/market-04/04/24.webp)
 
 *图 24 · [回看 36:23](https://www.bilibili.com/video/BV1d341177qW/?t=2183)*
 
 1817年伊利运河开工，纽交所成立，利特尔来到华尔街，这几件事汇聚到一起了。作为华尔街第一代伟大投机者，利特尔通常在市场行情下跌的时候操作，赌股价下跌。但让他一战封神的是他逼仓莫里斯运河的空头。
 
-[![第 4 课图 25](images/04/25.jpg)](images/04/25.jpg)
+[![第 4 课图 25](../../docs/assets/handouts/market-04/04/25.webp)](../../docs/assets/handouts/market-04/04/25.webp)
 
 *图 25 · [回看 36:50](https://www.bilibili.com/video/BV1d341177qW/?t=2210)*
 
@@ -294,7 +294,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 因为华尔街本身就有个谚语，叫作如果你把不属于你的东西给卖掉了，买不回来的话，就等着坐牢吧。请把“哈哈”打在屏幕上。这个是所有做空者的心理阴影。所以空头其实是很危险的，但是总有些人肆无忌惮。莫里斯运河的空头错在哪里呢？单选题。A，年轻，很傻很天真。B，不懂交易规则。C，在热门行业找总股本稳定的做空对象。D，没有看到利特尔的主角光环还在保质期内。请把你们的答案打在屏幕上。空头究竟错在哪里？
 
-[![第 4 课图 26](images/04/26.jpg)](images/04/26.jpg)
+[![第 4 课图 26](../../docs/assets/handouts/market-04/04/26.webp)](../../docs/assets/handouts/market-04/04/26.webp)
 
 *图 26 · [回看 39:00](https://www.bilibili.com/video/BV1d341177qW/?t=2340)*
 
@@ -302,7 +302,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 但是空头错在哪里的话，肯定不是他年轻，很傻很天真，因为最聪明的人才集中在交易所里面。也不能说他不懂交易规则，懂交易规则，懂得很。然后利特尔有主角光环吗？这个有待商榷。所以我个人认为，他们就错在了在热门行业里面找总股本稳定的做空对象。可能你还不理解，我们再看一个例子。
 
-[![第 4 课图 27](images/04/27.jpg)](images/04/27.jpg)
+[![第 4 课图 27](../../docs/assets/handouts/market-04/04/27.webp)](../../docs/assets/handouts/market-04/04/27.webp)
 
 *图 27 · [回看 40:21](https://www.bilibili.com/video/BV1d341177qW/?t=2421)*
 
@@ -322,7 +322,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 ## 利特尔与可转换债券
 
-[![第 4 课图 28](images/04/28.jpg)](images/04/28.jpg)
+[![第 4 课图 28](../../docs/assets/handouts/market-04/04/28.webp)](../../docs/assets/handouts/market-04/04/28.webp)
 
 *图 28 · [回看 43:13](https://www.bilibili.com/video/BV1d341177qW/?t=2593)*
 
@@ -340,11 +340,11 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 所以其实这些股票作手，他的经典战役往往就是抓住了市场的漏洞。但是随着市场的制度不断地完善，他们的奇迹也慢慢地变成历史。所以设计对白是：“我利特尔做多做空战无不胜。”然后有个人静静地说：“是时候收网了。”然后我们就来到第三部分。
 
-[![第 4 课图 29](images/04/29.jpg)](images/04/29.jpg)
+[![第 4 课图 29](../../docs/assets/handouts/market-04/04/29.webp)](../../docs/assets/handouts/market-04/04/29.webp)
 
 *图 29 · [回看 46:33](https://www.bilibili.com/video/BV1d341177qW/?t=2793)*
 
-[![第 4 课图 30](images/04/30.jpg)](images/04/30.jpg)
+[![第 4 课图 30](../../docs/assets/handouts/market-04/04/30.webp)](../../docs/assets/handouts/market-04/04/30.webp)
 
 *图 30 · [回看 46:54](https://www.bilibili.com/video/BV1d341177qW/?t=2814)*
 
@@ -354,13 +354,13 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 ## 安德鲁·杰克逊的一放一收
 
-[![第 4 课图 31](images/04/31.jpg)](images/04/31.jpg)
+[![第 4 课图 31](../../docs/assets/handouts/market-04/04/31.webp)](../../docs/assets/handouts/market-04/04/31.webp)
 
 *图 31 · [回看 47:40](https://www.bilibili.com/video/BV1d341177qW/?t=2860)*
 
 来了第三部分，雅各布·利特尔，小雅的崛起与陨落，来自安德鲁·杰克逊的一放一收。安德鲁·杰克逊，美国第七任总统。散户打不赢机构，机构打不赢美国总统，这是华尔街的状况。
 
-[![第 4 课图 32](images/04/32.jpg)](images/04/32.jpg)
+[![第 4 课图 32](../../docs/assets/handouts/market-04/04/32.webp)](../../docs/assets/handouts/market-04/04/32.webp)
 
 *图 32 · [回看 47:50](https://www.bilibili.com/video/BV1d341177qW/?t=2870)*
 
@@ -374,7 +374,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 所以安德鲁·杰克逊他一上任，你知道他是个杰斐逊主义者，你知道在他任上，这个市场会发生重大的动荡。然后这个人本身是一个炒地皮的人，你看杰斐逊就是炒地皮的人。杰斐逊更厉害，他炒的是路易斯安那州。安德鲁·杰克逊他只是简单地炒一下地皮，因为他出身贫寒，然后慢慢地建立军功，这样做起来。
 
-[![第 4 课图 33](images/04/33.jpg)](images/04/33.jpg)
+[![第 4 课图 33](../../docs/assets/handouts/market-04/04/33.webp)](../../docs/assets/handouts/market-04/04/33.webp)
 
 *图 33 · [回看 50:38](https://www.bilibili.com/video/BV1d341177qW/?t=3038)*
 
@@ -388,7 +388,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 但是在基础设施投资里面有大量的土地投机，大量的土地投机，你想到了，刚才我已经说了，杰斐逊主义者喜欢炒地皮的，喜欢市场自由动荡的，喜欢浑水摸鱼的，也喜欢最终说不救市的，杰斐逊主义者。三步，发动行情。
 
-[![第 4 课图 34](images/04/34.jpg)](images/04/34.jpg)
+[![第 4 课图 34](../../docs/assets/handouts/market-04/04/34.webp)](../../docs/assets/handouts/market-04/04/34.webp)
 
 *图 34 · [回看 53:19](https://www.bilibili.com/video/BV1d341177qW/?t=3199)*
 
@@ -400,7 +400,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 第三步是地方银行因为存款被抽走而紧急抽贷，市场的利率从年息百分之七飙升到了月息百分之二，投机者为了还贷而疯狂卖出运河证券。消灭行情也是只需要三步。这个就是杰克逊六式七伤拳，自己伤一遍，对手伤一遍。它的效果是让英国资本在美国运河证券投机热潮中损失惨重。
 
-[![第 4 课图 35](images/04/35.jpg)](images/04/35.jpg)
+[![第 4 课图 35](../../docs/assets/handouts/market-04/04/35.webp)](../../docs/assets/handouts/market-04/04/35.webp)
 
 *图 35 · [回看 54:39](https://www.bilibili.com/video/BV1d341177qW/?t=3279)*
 
@@ -418,7 +418,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 ## 关于投机
 
-[![第 4 课图 36](images/04/36.jpg)](images/04/36.jpg)
+[![第 4 课图 36](../../docs/assets/handouts/market-04/04/36.webp)](../../docs/assets/handouts/market-04/04/36.webp)
 
 *图 36 · [回看 57:18](https://www.bilibili.com/video/BV1d341177qW/?t=3438)*
 
@@ -428,7 +428,7 @@ Consolidate 有债务整理的意思，因此股票最初名为 Consolidated Sto
 
 所以我们学习这个知识就能够全面地理解整个金融市场的运作，就不会人云亦云，可以独立思考。当你看到新闻上说不合理的一个现象的时候，或者新闻上说，哇，很好，吹上天的一个现象的时候，你要保持独立思考，因为你了解历史上发生过什么事情。这是我们学习这个课程的重要意义。
 
-[![第 4 课图 37](images/04/37.jpg)](images/04/37.jpg)
+[![第 4 课图 37](../../docs/assets/handouts/market-04/04/37.webp)](../../docs/assets/handouts/market-04/04/37.webp)
 
 *图 37 · [回看 58:44](https://www.bilibili.com/video/BV1d341177qW/?t=3524)*
 

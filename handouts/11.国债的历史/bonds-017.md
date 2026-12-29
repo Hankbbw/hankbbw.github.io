@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.06 · [今日头条原视频 ↗](https://www.toutiao.com/video/6981475697923621389/)
 
-[![第 017 课图 01　原课件](images/017-01.jpg)](images/017-01.jpg)
+[![第 017 课图 01　原课件](../../docs/assets/handouts/bonds-017/017-01.webp)](../../docs/assets/handouts/bonds-017/017-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6981475697923621389/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那实际上呢，这个国债的诞生呢，它是伴随着英法争霸的历史背景的，它不是无缘无故地产生的。所以国家与国家之间的博弈，归根结底就是国家的信用之间的博弈。信用比你高，融资能力比你强，就有源源不断的子弹跟你耗着，直到你被耗尽为止。这样一个大国的竞争，就产生了一个相对确定性的结果了。
 
-[![第 017 课图 02　原课件](images/017-02.jpg)](images/017-02.jpg)
+[![第 017 课图 02　原课件](../../docs/assets/handouts/bonds-017/017-02.webp)](../../docs/assets/handouts/bonds-017/017-02.webp)
 
 *图 02 · [回看 00:59](https://www.toutiao.com/video/6981475697923621389/?t=59)*
 

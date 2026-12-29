@@ -4,7 +4,7 @@
 
 ## 税收、财政支出与债务
 
-[![第 15 课图 01　税收、财政支出与债务](images/15/01.jpg)](images/15/01.jpg)
+[![第 15 课图 01　税收、财政支出与债务](../../docs/assets/handouts/john-law/15/01.webp)](../../docs/assets/handouts/john-law/15/01.webp)
 
 *图 01　税收、财政支出与债务 · [回看 00:00](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=0)*
 
@@ -20,7 +20,7 @@
 
 ## 约翰劳与密西西比泡沫
 
-[![第 15 课图 02　约翰劳与密西西比泡沫](images/15/02.jpg)](images/15/02.jpg)
+[![第 15 课图 02　约翰劳与密西西比泡沫](../../docs/assets/handouts/john-law/15/02.webp)](../../docs/assets/handouts/john-law/15/02.webp)
 
 *图 02　约翰劳与密西西比泡沫 · [回看 01:25](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=85)*
 
@@ -52,7 +52,7 @@
 
 ## 物物交换
 
-[![第 15 课图 03　物物交换](images/15/03.jpg)](images/15/03.jpg)
+[![第 15 课图 03　物物交换](../../docs/assets/handouts/john-law/15/03.webp)](../../docs/assets/handouts/john-law/15/03.webp)
 
 *图 03　物物交换 · [回看 06:20](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=380)*
 
@@ -66,7 +66,7 @@
 
 然后随着国家应用货币的范围不断扩大，那么就出现了东方跟西方两大货币阵营，一个是西方的金本位，一个是东方的银本位。东方银本位是这个从宋朝延续到明朝到清朝，这个叫银本位的一个使用。那么金本位的话，是西方一直用黄金来作为财富的储存，东方就用白银作为财富储存。
 
-[![第 15 课图 04　金本位和银本位](images/15/04.jpg)](images/15/04.jpg)
+[![第 15 课图 04　金本位和银本位](../../docs/assets/handouts/john-law/15/04.webp)](../../docs/assets/handouts/john-law/15/04.webp)
 
 *图 04　金本位和银本位 · [回看 08:31](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=511)*
 
@@ -80,7 +80,7 @@
 
 那结果是怎么样呢？因为他是国王嘛。国王的话，他不还你怎么着呢？你打他，对吧？他渡过难关的时候你打不过他。要么这个国王就还，还什么东西呢？他重新把那货币铸一遍。本来是100%黄金一个币的，铸一下变成90%黄金一个币，掺了其他的金属进去。那你接不接受啊？他用这个来还。
 
-[![第 15 课图 05　金属货币与重铸](images/15/05.jpg)](images/15/05.jpg)
+[![第 15 课图 05　金属货币与重铸](../../docs/assets/handouts/john-law/15/05.webp)](../../docs/assets/handouts/john-law/15/05.webp)
 
 *图 05　金属货币与重铸 · [回看 11:02](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=662)*
 
@@ -90,7 +90,7 @@
 
 那么金匠铺的话，在荷兰就变成了现代银行的雏形。现代的银行业就在荷兰那里出现的。那么约翰·罗的话，他在荷兰也打过工，整个欧洲到处去打工。他们打工的话都是从事金融业，金领，知道吧？
 
-[![第 15 课图 06　金匠与收据](images/15/06.jpg)](images/15/06.jpg)
+[![第 15 课图 06　金匠与收据](../../docs/assets/handouts/john-law/15/06.webp)](../../docs/assets/handouts/john-law/15/06.webp)
 
 *图 06　金匠与收据 · [回看 11:59](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=719)*
 
@@ -110,7 +110,7 @@
 
 他认为货币它的价值是挂钩于贸易需求的，而不是挂钩于金银的。那么他这个观点究竟对不对呢？其实到现在还在争论中。
 
-[![第 15 课图 07　债务问题](images/15/07.jpg)](images/15/07.jpg)
+[![第 15 课图 07　债务问题](../../docs/assets/handouts/john-law/15/07.webp)](../../docs/assets/handouts/john-law/15/07.webp)
 
 *图 07　债务问题 · [回看 15:08](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=908)*
 
@@ -134,7 +134,7 @@
 
 ## 约翰罗的解决方案
 
-[![第 15 课图 08　约翰罗的解决方案](images/15/08.jpg)](images/15/08.jpg)
+[![第 15 课图 08　约翰罗的解决方案](../../docs/assets/handouts/john-law/15/08.webp)](../../docs/assets/handouts/john-law/15/08.webp)
 
 *图 08　约翰罗的解决方案 · [回看 18:59](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1139)*
 
@@ -156,7 +156,7 @@
 
 否则的话你新增的国债就是泡沫，就是垃圾，没有人会买的，市场根本没有人会买。你要人家去买你的国债，你要讲清楚这个国债是用哪一部分的新增的这个征税权去做抵押的。你说不出来，市场根本不会买账。
 
-[![第 15 课图 09　第一步　密西西比公司上市](images/15/09.jpg)](images/15/09.jpg)
+[![第 15 课图 09　第一步　密西西比公司上市](../../docs/assets/handouts/john-law/15/09.webp)](../../docs/assets/handouts/john-law/15/09.webp)
 
 *图 09　第一步　密西西比公司上市 · [回看 22:37](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1357)*
 
@@ -168,7 +168,7 @@
 
 然后，债转股。这个债实在是没有办法用债务的手段去处理的话，那怎么办？就转成股份，用股市的波动来去处理。
 
-[![第 15 课图 10　第二步　发行新股与回收国债](images/15/10.jpg)](images/15/10.jpg)
+[![第 15 课图 10　第二步　发行新股与回收国债](../../docs/assets/handouts/john-law/15/10.webp)](../../docs/assets/handouts/john-law/15/10.webp)
 
 *图 10　第二步　发行新股与回收国债 · [回看 23:54](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1434)*
 
@@ -180,7 +180,7 @@
 
 你看美国汉密尔顿旋转门计划，就是发行新债来把过去的旧债给全部回收了。这个就是，这个旋转门计划就来源于约翰·罗的这个手段。
 
-[![第 15 课图 11　第三步　股市和土地](images/15/11.jpg)](images/15/11.jpg)
+[![第 15 课图 11　第三步　股市和土地](../../docs/assets/handouts/john-law/15/11.webp)](../../docs/assets/handouts/john-law/15/11.webp)
 
 *图 11　第三步　股市和土地 · [回看 25:26](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1526)*
 
@@ -194,7 +194,7 @@
 
 ## 约翰罗的巅峰时刻
 
-[![第 15 课图 12　约翰罗的巅峰时刻](images/15/12.jpg)](images/15/12.jpg)
+[![第 15 课图 12　约翰罗的巅峰时刻](../../docs/assets/handouts/john-law/15/12.webp)](../../docs/assets/handouts/john-law/15/12.webp)
 
 *图 12　约翰罗的巅峰时刻 · [回看 27:21](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1641)*
 
@@ -214,13 +214,13 @@
 
 他发行了是他黄金储量三倍的银行券，就是这个皇家银行的钞票，为后面的失败埋下了伏笔。
 
-[![第 15 课图 13　贸易、土地与资金](images/15/13.jpg)](images/15/13.jpg)
+[![第 15 课图 13　贸易、土地与资金](../../docs/assets/handouts/john-law/15/13.webp)](../../docs/assets/handouts/john-law/15/13.webp)
 
 *图 13　贸易、土地与资金 · [回看 29:46](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1786)*
 
 巅峰时刻，因为缺乏经验啊，所以这个约翰·罗在关键时刻只顾着自己去买土地，他买了很多很多的土地，买巴黎的土地。他没有一鼓作气处理好前述三个支撑的问题。
 
-[![第 15 课图 14　股票价格与贸易收入](images/15/14.jpg)](images/15/14.jpg)
+[![第 15 课图 14　股票价格与贸易收入](../../docs/assets/handouts/john-law/15/14.webp)](../../docs/assets/handouts/john-law/15/14.webp)
 
 *图 14　股票价格与贸易收入 · [回看 29:54](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1794)*
 
@@ -234,7 +234,7 @@
 
 当大众发现贸易垄断权被高估的时候，就会挤兑股市。他这个未来的征税权呢，如果大家发现只是一个美好的愿望，他没有什么税收可征的，你就会发现他是欺诈发行国债，你知道吧？就会去挤兑这个股市了。
 
-[![第 15 课图 15　外资流入与货币发行](images/15/15.jpg)](images/15/15.jpg)
+[![第 15 课图 15　外资流入与货币发行](../../docs/assets/handouts/john-law/15/15.webp)](../../docs/assets/handouts/john-law/15/15.webp)
 
 *图 15　外资流入与货币发行 · [回看 32:03](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1923)*
 
@@ -242,7 +242,7 @@
 
 大众发现了密西西比与这个印度完全不是同一回事啊，逃回来的人让大众知道了，密西西比并非遍地黄金啊，到处是荒山野岭啊，都是鳄鱼啊，根本没有大家想象当中的遍地黄金，到处都是金矿，挖出来就是钱，没有这个事情。
 
-[![第 15 课图 16　从卖出股票到挤兑](images/15/16.jpg)](images/15/16.jpg)
+[![第 15 课图 16　从卖出股票到挤兑](../../docs/assets/handouts/john-law/15/16.webp)](../../docs/assets/handouts/john-law/15/16.webp)
 
 *图 16　从卖出股票到挤兑 · [回看 33:08](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=1988)*
 
@@ -254,7 +254,7 @@
 
 就如果你本来就是有外汇管制的，那大家就习惯了，没关系，大家应对就是。但你本来是自由流通的，突然间外汇管制，就会出现问题。就好像1998年的时候这个俄罗斯这个市场那样子。
 
-[![第 15 课图 17　不可能三角](images/15/17.jpg)](images/15/17.jpg)
+[![第 15 课图 17　不可能三角](../../docs/assets/handouts/john-law/15/17.webp)](../../docs/assets/handouts/john-law/15/17.webp)
 
 *图 17　不可能三角 · [回看 34:36](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=2076)*
 
@@ -272,7 +272,7 @@
 
 但是他没办法，因为那土地早就已经因为在土地泡沫里面招拍挂，全部都卖到变成私人的，落在这个民间手中了，去炒地皮了，土地泡沫了。你看土地泡沫多大的伤害，是不是？是不是应该不要炒地皮，不要炒房，对不对？
 
-[![第 15 课图 18　危机与物价](images/15/18.jpg)](images/15/18.jpg)
+[![第 15 课图 18　危机与物价](../../docs/assets/handouts/john-law/15/18.webp)](../../docs/assets/handouts/john-law/15/18.webp)
 
 *图 18　危机与物价 · [回看 37:25](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=2245)*
 
@@ -290,7 +290,7 @@
 
 ## 片尾彩蛋
 
-[![第 15 课图 19　片尾彩蛋](images/15/19.jpg)](images/15/19.jpg)
+[![第 15 课图 19　片尾彩蛋](../../docs/assets/handouts/john-law/15/19.webp)](../../docs/assets/handouts/john-law/15/19.webp)
 
 *图 19　片尾彩蛋 · [回看 39:44](https://www.bilibili.com/video/BV1CD4y1o7PC/?t=2384)*
 

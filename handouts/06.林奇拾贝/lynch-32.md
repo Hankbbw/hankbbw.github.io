@@ -4,7 +4,7 @@
 
 ## 消费品牌竞争的尽头是什么？
 
-[![第 32 课图 01](images/32/01.jpg)](images/32/01.jpg)
+[![第 32 课图 01](../../docs/assets/handouts/lynch-32/32/01.webp)](../../docs/assets/handouts/lynch-32/32/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=0)*
 
@@ -18,7 +18,7 @@
 
 ## 联合利华
 
-[![第 32 课图 02](images/32/02.jpg)](images/32/02.jpg)
+[![第 32 课图 02](../../docs/assets/handouts/lynch-32/32/02.webp)](../../docs/assets/handouts/lynch-32/32/02.webp)
 
 *图 02 · [回看 02:30](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=150)*
 
@@ -32,27 +32,27 @@
 
 ## 我们之前学过的课程
 
-[![第 32 课图 03](images/32/03.jpg)](images/32/03.jpg)
+[![第 32 课图 03](../../docs/assets/handouts/lynch-32/32/03.webp)](../../docs/assets/handouts/lynch-32/32/03.webp)
 
 *图 03 · [回看 04:50](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=290)*
 
 这个是我们的内容的一个版图。《林奇拾贝》系列的话呢，是林奇与聂夫整个大系列的上半部。那么我们竟然花了大概一年半的时间，应该可以把它讲完了。在2023年的下半年，我们会开启这个下半部，就《聂夫三十年》，John Neff。里面会有交叉，但是角度又会完全不一样，所以大家要敬请期待。期不期待呢？如果期待，请把这个“期待”打在屏幕上。
 
-[![第 32 课图 04](images/32/04.jpg)](images/32/04.jpg)
+[![第 32 课图 04](../../docs/assets/handouts/lynch-32/32/04.webp)](../../docs/assets/handouts/lynch-32/32/04.webp)
 
 *图 04 · [回看 05:36](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=336)*
 
-[![第 32 课图 05](images/32/05.jpg)](images/32/05.jpg)
+[![第 32 课图 05](../../docs/assets/handouts/lynch-32/32/05.webp)](../../docs/assets/handouts/lynch-32/32/05.webp)
 
 *图 05 · [回看 05:54](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=354)*
 
 这些是我们之前学过的课程，我们把它总结成一些抽象的模型，帮助大家去理解这个商业世界，帮助大家去思考自己的生意怎么做，自己的职场怎么规划。然后到结局篇的话呢，我们看到这个模型的复杂程度以及它的数量也会陡峭增加。那么这节课的话呢，我们会讲一个“品牌—货架”再平衡模型。这个会帮助大家打开思路，不要说，某一个行业是不是没得做了？帮助你们打开思路来回答这个问题。
 
-[![第 32 课图 06](images/32/06.jpg)](images/32/06.jpg)
+[![第 32 课图 06](../../docs/assets/handouts/lynch-32/32/06.webp)](../../docs/assets/handouts/lynch-32/32/06.webp)
 
 *图 06 · [回看 06:06](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=366)*
 
-[![第 32 课图 07](images/32/07.jpg)](images/32/07.jpg)
+[![第 32 课图 07](../../docs/assets/handouts/lynch-32/32/07.webp)](../../docs/assets/handouts/lynch-32/32/07.webp)
 
 *图 07 · [回看 06:24](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=384)*
 
@@ -60,7 +60,7 @@
 
 ## 四大基本原则
 
-[![第 32 课图 08](images/32/08.jpg)](images/32/08.jpg)
+[![第 32 课图 08](../../docs/assets/handouts/lynch-32/32/08.webp)](../../docs/assets/handouts/lynch-32/32/08.webp)
 
 *图 08 · [回看 06:44](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=404)*
 
@@ -72,7 +72,7 @@
 
 ## 流量盲盒
 
-[![第 32 课图 09](images/32/09.jpg)](images/32/09.jpg)
+[![第 32 课图 09](../../docs/assets/handouts/lynch-32/32/09.webp)](../../docs/assets/handouts/lynch-32/32/09.webp)
 
 *图 09 · [回看 08:26](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=506)*
 
@@ -80,7 +80,7 @@
 
 这样可以绕开经销商，防止窜货啊，防止这个价格体系混乱啊，各种各样的问题，也防止这个利润全部集中在经销商，自己为经销商打工。但是你要走通这个流量盲盒，你们可以复习一下第18课。
 
-[![第 32 课图 10](images/32/10.jpg)](images/32/10.jpg)
+[![第 32 课图 10](../../docs/assets/handouts/lynch-32/32/10.webp)](../../docs/assets/handouts/lynch-32/32/10.webp)
 
 *图 10 · [回看 09:14](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=554)*
 
@@ -88,7 +88,7 @@
 
 那么关于这个饱和营销的话呢，在业界是叫它为喀秋莎式的广告投放。你看到这个苏联啊，喀秋莎的火箭炮，会产生一个密集的火力网。在火力网之内，基本上都被消灭殆尽了。饱和营销是可以通过集中投放广告来抢夺时间，领先竞争对手一到两年，就有可能把这个新的市场给占领。
 
-[![第 32 课图 11](images/32/11.jpg)](images/32/11.jpg)
+[![第 32 课图 11](../../docs/assets/handouts/lynch-32/32/11.webp)](../../docs/assets/handouts/lynch-32/32/11.webp)
 
 *图 11 · [回看 10:16](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=616)*
 
@@ -98,7 +98,7 @@
 
 ## 11家公司掌控了大众的全部生活
 
-[![第 32 课图 12](images/32/12.jpg)](images/32/12.jpg)
+[![第 32 课图 12](../../docs/assets/handouts/lynch-32/32/12.webp)](../../docs/assets/handouts/lynch-32/32/12.webp)
 
 *图 12 · [回看 11:54](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=714)*
 
@@ -112,7 +112,7 @@
 
 ## “品牌—货架”再平衡模型
 
-[![第 32 课图 13](images/32/13.jpg)](images/32/13.jpg)
+[![第 32 课图 13](../../docs/assets/handouts/lynch-32/32/13.webp)](../../docs/assets/handouts/lynch-32/32/13.webp)
 
 *图 13 · [回看 14:00](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=840)*
 
@@ -156,7 +156,7 @@
 
 所以你不要鄙视那些做直播的，不要鄙视那些发短视频的，这个就是现在新的货架探索的前沿。这个前沿在于你公司的品牌自己做营销，绕开中间商，还要绕开渠道，自己就是渠道。
 
-[![第 32 课图 14](images/32/14.jpg)](images/32/14.jpg)
+[![第 32 课图 14](../../docs/assets/handouts/lynch-32/32/14.webp)](../../docs/assets/handouts/lynch-32/32/14.webp)
 
 *图 14 · [回看 22:38](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=1358)*
 
@@ -176,7 +176,7 @@
 
 ## 联合利华的话，我们来简单讲一下吧
 
-[![第 32 课图 15](images/32/15.jpg)](images/32/15.jpg)
+[![第 32 课图 15](../../docs/assets/handouts/lynch-32/32/15.webp)](../../docs/assets/handouts/lynch-32/32/15.webp)
 
 *图 15 · [回看 26:18](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=1578)*
 
@@ -208,7 +208,7 @@
 
 ## 同质化产品，它的竞争主战场在成规模的渠道
 
-[![第 32 课图 16](images/32/16.jpg)](images/32/16.jpg)
+[![第 32 课图 16](../../docs/assets/handouts/lynch-32/32/16.webp)](../../docs/assets/handouts/lynch-32/32/16.webp)
 
 *图 16 · [回看 30:50](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=1850)*
 
@@ -218,7 +218,7 @@
 
 ## USP理论
 
-[![第 32 课图 17](images/32/17.jpg)](images/32/17.jpg)
+[![第 32 课图 17](../../docs/assets/handouts/lynch-32/32/17.webp)](../../docs/assets/handouts/lynch-32/32/17.webp)
 
 *图 17 · [回看 31:26](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=1886)*
 
@@ -244,7 +244,7 @@
 
 ## 贝克汉姆的亲家
 
-[![第 32 课图 18](images/32/18.jpg)](images/32/18.jpg)
+[![第 32 课图 18](../../docs/assets/handouts/lynch-32/32/18.webp)](../../docs/assets/handouts/lynch-32/32/18.webp)
 
 *图 18 · [回看 36:30](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=2190)*
 
@@ -262,7 +262,7 @@
 
 ## 为什么他投联合利华，联合利华是欢迎的？
 
-[![第 32 课图 19](images/32/19.jpg)](images/32/19.jpg)
+[![第 32 课图 19](../../docs/assets/handouts/lynch-32/32/19.webp)](../../docs/assets/handouts/lynch-32/32/19.webp)
 
 *图 19 · [回看 39:20](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=2360)*
 
@@ -284,7 +284,7 @@
 
 ## 这种金融资本很大的一个问题
 
-[![第 32 课图 20](images/32/20.jpg)](images/32/20.jpg)
+[![第 32 课图 20](../../docs/assets/handouts/lynch-32/32/20.webp)](../../docs/assets/handouts/lynch-32/32/20.webp)
 
 *图 20 · [回看 41:22](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=2482)*
 
@@ -308,7 +308,7 @@
 
 ## 杰克·韦尔奇
 
-[![第 32 课图 21](images/32/21.jpg)](images/32/21.jpg)
+[![第 32 课图 21](../../docs/assets/handouts/lynch-32/32/21.webp)](../../docs/assets/handouts/lynch-32/32/21.webp)
 
 *图 21 · [回看 44:56](https://www.bilibili.com/video/BV1vM4y1Y7Ct/?t=2696)*
 

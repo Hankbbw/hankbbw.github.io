@@ -4,7 +4,7 @@
 
 ## 那个伟大的交易员，他自杀了
 
-[![第 11 课图 01　那个伟大的交易员，他自杀了](images/11/01.jpg)](images/11/01.jpg)
+[![第 11 课图 01　那个伟大的交易员，他自杀了](../../docs/assets/handouts/short-term-11/11/01.webp)](../../docs/assets/handouts/short-term-11/11/01.webp)
 
 *图 01　那个伟大的交易员，他自杀了 · [回看 00:00](https://www.bilibili.com/video/BV16r4y1T7wm/?t=0)*
 
@@ -22,7 +22,7 @@
 
 ## 短线操作的三个重要问题
 
-[![第 11 课图 02　短线操作的三个重要问题](images/11/02.jpg)](images/11/02.jpg)
+[![第 11 课图 02　短线操作的三个重要问题](../../docs/assets/handouts/short-term-11/11/02.webp)](../../docs/assets/handouts/short-term-11/11/02.webp)
 
 *图 02　短线操作的三个重要问题 · [回看 02:54](https://www.bilibili.com/video/BV16r4y1T7wm/?t=174)*
 
@@ -50,7 +50,7 @@
 
 ## 爆炸性的波动不是因为新闻
 
-[![第 11 课图 03　新闻？](images/11/03.jpg)](images/11/03.jpg)
+[![第 11 课图 03　新闻？](../../docs/assets/handouts/short-term-11/11/03.webp)](../../docs/assets/handouts/short-term-11/11/03.webp)
 
 *图 03　新闻？ · [回看 07:19](https://www.bilibili.com/video/BV16r4y1T7wm/?t=439)*
 
@@ -78,7 +78,7 @@ A股里面有一个死循环的逻辑叫做“利好出尽是利空，利空出�
 
 你不要说“我昨晚吃饭，那个什么什么大佬告诉我一个票。哇，他上次告诉我那个我没买，那个票翻倍了”。这样的对白对你一点帮助都没有。要建立你自己对财经信息、财经情报的一个掌握、收集以及分析的能力，建立自己的逻辑。
 
-[![第 11 课图 04　财经娱乐版](images/11/04.jpg)](images/11/04.jpg)
+[![第 11 课图 04　财经娱乐版](../../docs/assets/handouts/short-term-11/11/04.webp)](../../docs/assets/handouts/short-term-11/11/04.webp)
 
 *图 04　财经娱乐版 · [回看 12:02](https://www.bilibili.com/video/BV16r4y1T7wm/?t=722)*
 
@@ -86,7 +86,7 @@ A股里面有一个死循环的逻辑叫做“利好出尽是利空，利空出�
 
 他要交稿，老大，要发工资，要恰饭，他要交稿。有内容写内容，有事实写事实，没事实的时候写小说。
 
-[![第 11 课图 05　书页批注](images/11/05.jpg)](images/11/05.jpg)
+[![第 11 课图 05　书页批注](../../docs/assets/handouts/short-term-11/11/05.webp)](../../docs/assets/handouts/short-term-11/11/05.webp)
 
 *图 05　书页批注 · [回看 12:48](https://www.bilibili.com/video/BV16r4y1T7wm/?t=768)*
 
@@ -94,7 +94,7 @@ A股里面有一个死循环的逻辑叫做“利好出尽是利空，利空出�
 
 ## 你要关注什么呢？
 
-[![第 11 课图 06　活跃市场里，价格消化一切](images/11/06.jpg)](images/11/06.jpg)
+[![第 11 课图 06　活跃市场里，价格消化一切](../../docs/assets/handouts/short-term-11/11/06.webp)](../../docs/assets/handouts/short-term-11/11/06.webp)
 
 *图 06　活跃市场里，价格消化一切 · [回看 13:17](https://www.bilibili.com/video/BV16r4y1T7wm/?t=797)*
 
@@ -124,7 +124,7 @@ A股里面有一个死循环的逻辑叫做“利好出尽是利空，利空出�
 
 ## 为什么短线交易暴利？
 
-[![第 11 课图 07　短线交易中的散户](images/11/07.jpg)](images/11/07.jpg)
+[![第 11 课图 07　短线交易中的散户](../../docs/assets/handouts/short-term-11/11/07.webp)](../../docs/assets/handouts/short-term-11/11/07.webp)
 
 *图 07　短线交易中的散户 · [回看 18:27](https://www.bilibili.com/video/BV16r4y1T7wm/?t=1107)*
 
@@ -142,7 +142,7 @@ A股里面有一个死循环的逻辑叫做“利好出尽是利空，利空出�
 
 另外一种就是你作为局外人，你去看局内的情况，你会觉得“哇，有没有搞错，局内那群人那么非理性？”你看现在大洋彼岸，国会奇妙夜，美国国会奇妙夜，你会觉得很难理解这群人怎么了。就你在局外你会觉得局内的人是非理性的，这些都是错觉。
 
-[![第 11 课图 08　善待你身边那些亏钱的朋友](images/11/08.jpg)](images/11/08.jpg)
+[![第 11 课图 08　善待你身边那些亏钱的朋友](../../docs/assets/handouts/short-term-11/11/08.webp)](../../docs/assets/handouts/short-term-11/11/08.webp)
 
 *图 08　善待你身边那些亏钱的朋友 · [回看 21:35](https://www.bilibili.com/video/BV16r4y1T7wm/?t=1295)*
 
@@ -168,7 +168,7 @@ A股里面有一个死循环的逻辑叫做“利好出尽是利空，利空出�
 
 ## 1960年到1983年间有一位真正伟大的交易员
 
-[![第 11 课图 09　Frankie Joe](images/11/09.jpg)](images/11/09.jpg)
+[![第 11 课图 09　Frankie Joe](../../docs/assets/handouts/short-term-11/11/09.webp)](../../docs/assets/handouts/short-term-11/11/09.webp)
 
 *图 09　Frankie Joe · [回看 25:15](https://www.bilibili.com/video/BV16r4y1T7wm/?t=1515)*
 
@@ -190,7 +190,7 @@ A股里面有一个死循环的逻辑叫做“利好出尽是利空，利空出�
 
 ## 股市就一直这样上去，而且是长牛
 
-[![第 11 课图 10　不断创新高的市场](images/11/10.jpg)](images/11/10.jpg)
+[![第 11 课图 10　不断创新高的市场](../../docs/assets/handouts/short-term-11/11/10.webp)](../../docs/assets/handouts/short-term-11/11/10.webp)
 
 *图 10　不断创新高的市场 · [回看 28:43](https://www.bilibili.com/video/BV16r4y1T7wm/?t=1723)*
 
@@ -220,7 +220,7 @@ A股里面有一个死循环的逻辑叫做“利好出尽是利空，利空出�
 
 ## 我对市场没有观点
 
-[![第 11 课图 11　我对市场没有观点](images/11/11.jpg)](images/11/11.jpg)
+[![第 11 课图 11　我对市场没有观点](../../docs/assets/handouts/short-term-11/11/11.webp)](../../docs/assets/handouts/short-term-11/11/11.webp)
 
 *图 11　我对市场没有观点 · [回看 33:18](https://www.bilibili.com/video/BV16r4y1T7wm/?t=1998)*
 

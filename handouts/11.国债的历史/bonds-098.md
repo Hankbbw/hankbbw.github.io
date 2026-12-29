@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.02.26 · [今日头条原视频 ↗](https://www.toutiao.com/video/7068912915017171487/)
 
-[![第 098 课图 01　原课件](images/098-01.jpg)](images/098-01.jpg)
+[![第 098 课图 01　原课件](../../docs/assets/handouts/bonds-098/098-01.webp)](../../docs/assets/handouts/bonds-098/098-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7068912915017171487/?t=0)*
 
@@ -10,7 +10,7 @@
 
 你说这个金融市场上面阳光之下没有新鲜事，什么概念编不出来，对不对？记得长按点赞强烈推荐。
 
-[![第 098 课图 02　原课件](images/098-02.jpg)](images/098-02.jpg)
+[![第 098 课图 02　原课件](../../docs/assets/handouts/bonds-098/098-02.webp)](../../docs/assets/handouts/bonds-098/098-02.webp)
 
 *图 02 · [回看 00:40](https://www.toutiao.com/video/7068912915017171487/?t=40)*
 
@@ -26,7 +26,7 @@
 
 那当时这个虚构的国家是怎么回事呢？
 
-[![第 098 课图 03　原课件](images/098-03.jpg)](images/098-03.jpg)
+[![第 098 课图 03　原课件](../../docs/assets/handouts/bonds-098/098-03.webp)](../../docs/assets/handouts/bonds-098/098-03.webp)
 
 *图 03 · [回看 03:07](https://www.toutiao.com/video/7068912915017171487/?t=187)*
 
@@ -46,7 +46,7 @@
 
 但是法国呢就没那么好骗了，当有一群人要从法国说要移民去这个“赔死国”的时候，法国政府当时啊就开始了一个调查，看一下这怎么回事啊，都没有建交是吧，怎么会有一群法国人要跑去那里移民呢？
 
-[![第 098 课图 04　原课件](images/098-04.jpg)](images/098-04.jpg)
+[![第 098 课图 04　原课件](../../docs/assets/handouts/bonds-098/098-04.webp)](../../docs/assets/handouts/bonds-098/098-04.webp)
 
 *图 04 · [回看 06:40](https://www.toutiao.com/video/7068912915017171487/?t=400)*
 

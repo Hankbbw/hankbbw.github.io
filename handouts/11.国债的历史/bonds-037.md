@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.02 · [今日头条原视频 ↗](https://www.toutiao.com/video/7014368599863198238/)
 
-[![第 037 课图 01　原课件](images/037-01.jpg)](images/037-01.jpg)
+[![第 037 课图 01　原课件](../../docs/assets/handouts/bonds-037/037-01.webp)](../../docs/assets/handouts/bonds-037/037-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7014368599863198238/?t=0)*
 
@@ -10,7 +10,7 @@
 
 统一公债第十一课，这个是统一公债这个章节的最后一课了，我们来总结一下，18世纪英国长短利率的一个变化。长按点赞是强烈推荐。
 
-[![第 037 课图 02　原课件](images/037-02.jpg)](images/037-02.jpg)
+[![第 037 课图 02　原课件](../../docs/assets/handouts/bonds-037/037-02.webp)](../../docs/assets/handouts/bonds-037/037-02.webp)
 
 *图 02 · [回看 00:25](https://www.toutiao.com/video/7014368599863198238/?t=25)*
 
@@ -22,7 +22,7 @@
 
 然后我们就上图吧。
 
-[![第 037 课图 03　原课件](images/037-03.jpg)](images/037-03.jpg)
+[![第 037 课图 03　原课件](../../docs/assets/handouts/bonds-037/037-03.webp)](../../docs/assets/handouts/bonds-037/037-03.webp)
 
 *图 03 · [回看 01:28](https://www.toutiao.com/video/7014368599863198238/?t=88)*
 
@@ -38,7 +38,7 @@
 
 然后你看到这个它会有波动的，为什么会有波动呢？因为有战争与和平之间的交错。然后就给大家串烧一下这些战争啊。
 
-[![第 037 课图 04　原课件](images/037-04.jpg)](images/037-04.jpg)
+[![第 037 课图 04　原课件](../../docs/assets/handouts/bonds-037/037-04.webp)](../../docs/assets/handouts/bonds-037/037-04.webp)
 
 *图 04 · [回看 04:00](https://www.toutiao.com/video/7014368599863198238/?t=240)*
 
@@ -62,7 +62,7 @@
 
 1789年法国大革命，然后英国的宿敌——拿破仑——正式登场。过几年就当权了，正式登场。所以你看到179几年到180几年这段时间呢，这个是1791到1795甚至之后，从英国的国债利率走势看到英国受到了前所未有的威胁。这个人就是拿破仑。
 
-[![第 037 课图 05　原课件](images/037-05.jpg)](images/037-05.jpg)
+[![第 037 课图 05　原课件](../../docs/assets/handouts/bonds-037/037-05.webp)](../../docs/assets/handouts/bonds-037/037-05.webp)
 
 *图 05 · [回看 08:45](https://www.toutiao.com/video/7014368599863198238/?t=525)*
 

@@ -4,7 +4,7 @@
 
 ## 店中店
 
-[![第 22 课图 01　当年甜甜圈，而今蛋白棒](images/22/01.jpg)](images/22/01.jpg)
+[![第 22 课图 01　当年甜甜圈，而今蛋白棒](../../docs/assets/handouts/qiandao-22/22/01.webp)](../../docs/assets/handouts/qiandao-22/22/01.webp)
 
 *图 01　当年甜甜圈，而今蛋白棒 · [回看 00:00](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=0)*
 
@@ -38,7 +38,7 @@
 
 ## 乳清蛋白
 
-[![第 22 课图 02　脱脂奶与乳清蛋白](images/22/02.jpg)](images/22/02.jpg)
+[![第 22 课图 02　脱脂奶与乳清蛋白](../../docs/assets/handouts/qiandao-22/22/02.webp)](../../docs/assets/handouts/qiandao-22/22/02.webp)
 
 *图 02　脱脂奶与乳清蛋白 · [回看 07:32](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=452)*
 
@@ -56,7 +56,7 @@
 
 ## 蛋白棒与压缩饼干
 
-[![第 22 课图 03　蛋白棒与压缩饼干](images/22/03.jpg)](images/22/03.jpg)
+[![第 22 课图 03　蛋白棒与压缩饼干](../../docs/assets/handouts/qiandao-22/22/03.webp)](../../docs/assets/handouts/qiandao-22/22/03.webp)
 
 *图 03　蛋白棒与压缩饼干 · [回看 10:22](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=622)*
 
@@ -68,7 +68,7 @@
 
 这个就是我们考虑问题的方法，这个跟那个马科维茨的这种组合理论是一样的。就是你相同风险的时候你追求什么？更大的回报。你相同回报的时候你追求什么？更小的风险，对不对？就是这样来结合这个营养成分表，来选择吃什么，这就是吃好。玉米老师给我一讲，我就马上联想到我的能力圈。其实外事万物，它的背后的道理是一样的。
 
-[![第 22 课图 04　反直觉的常识](images/22/04.jpg)](images/22/04.jpg)
+[![第 22 课图 04　反直觉的常识](../../docs/assets/handouts/qiandao-22/22/04.webp)](../../docs/assets/handouts/qiandao-22/22/04.webp)
 
 *图 04　反直觉的常识 · [回看 12:39](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=759)*
 
@@ -78,7 +78,7 @@
 
 积累反直觉的常识才有利于什么？你能够超越别人。不然的话，人云亦云。就是符合直觉的常识越多，你就会越人云亦云。那么当你找到反直觉的常识去积累，那么你就会超越相当多的人，超越社会平均水平。
 
-[![第 22 课图 05　《千刀千法》课程目录](images/22/05.jpg)](images/22/05.jpg)
+[![第 22 课图 05　《千刀千法》课程目录](../../docs/assets/handouts/qiandao-22/22/05.webp)](../../docs/assets/handouts/qiandao-22/22/05.webp)
 
 *图 05　《千刀千法》课程目录 · [回看 14:17](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=857)*
 
@@ -90,7 +90,7 @@
 
 那右下角是什么？右下角是我2026年跟吃好睡好玉米老师一起共建的，在这个B站这里有一个健康社交大本营，一起来研究这个大健康，研究相关的一个产业、相关的生意。这个挺有趣，对自己四十岁以后高质量地生存，作为一个有意识的准备。
 
-[![第 22 课图 06　四大原则](images/22/06.jpg)](images/22/06.jpg)
+[![第 22 课图 06　四大原则](../../docs/assets/handouts/qiandao-22/22/06.webp)](../../docs/assets/handouts/qiandao-22/22/06.webp)
 
 *图 06　四大原则 · [回看 16:04](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=964)*
 
@@ -98,7 +98,7 @@
 
 ## 从 Baby Ruth 到蛋白棒
 
-[![第 22 课图 07　从 Baby Ruth 到蛋白棒](images/22/07.jpg)](images/22/07.jpg)
+[![第 22 课图 07　从 Baby Ruth 到蛋白棒](../../docs/assets/handouts/qiandao-22/22/07.webp)](../../docs/assets/handouts/qiandao-22/22/07.webp)
 
 *图 07　从 Baby Ruth 到蛋白棒 · [回看 16:38](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=998)*
 
@@ -120,7 +120,7 @@
 
 看上去倒是真的挺有胃口，挺有胃口。但这个东西应该是黏黏的，又粘牙又怎么样的，可能这个原因吧，现在在国内市场不是很显著的增长，规模有限，还是一个小众市场。这个我专门去研究了一下。我对这些新兴的消费都很感兴趣，然后我也对自己身体感兴趣，究竟吃这个东西有没有用，我不是看广告的，我要看，追本溯源要。
 
-[![第 22 课图 08　蛋白棒的配方](images/22/08.jpg)](images/22/08.jpg)
+[![第 22 课图 08　蛋白棒的配方](../../docs/assets/handouts/qiandao-22/22/08.webp)](../../docs/assets/handouts/qiandao-22/22/08.webp)
 
 *图 08　蛋白棒的配方 · [回看 21:07](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=1267)*
 
@@ -148,7 +148,7 @@
 
 ## 寄售抽成
 
-[![第 22 课图 09　寄售抽成](images/22/09.jpg)](images/22/09.jpg)
+[![第 22 课图 09　寄售抽成](../../docs/assets/handouts/qiandao-22/22/09.webp)](../../docs/assets/handouts/qiandao-22/22/09.webp)
 
 *图 09　寄售抽成 · [回看 26:28](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=1588)*
 
@@ -174,7 +174,7 @@
 
 ## 新英格兰的烘焙生意
 
-[![第 22 课图 10　新英格兰的烘焙生意](images/22/10.jpg)](images/22/10.jpg)
+[![第 22 课图 10　新英格兰的烘焙生意](../../docs/assets/handouts/qiandao-22/22/10.webp)](../../docs/assets/handouts/qiandao-22/22/10.webp)
 
 *图 10　新英格兰的烘焙生意 · [回看 31:24](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=1884)*
 
@@ -212,7 +212,7 @@
 
 ## 先有生意后有店
 
-[![第 22 课图 11　先有生意后有店](images/22/11.jpg)](images/22/11.jpg)
+[![第 22 课图 11　先有生意后有店](../../docs/assets/handouts/qiandao-22/22/11.webp)](../../docs/assets/handouts/qiandao-22/22/11.webp)
 
 *图 11　先有生意后有店 · [回看 38:01](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=2281)*
 
@@ -222,7 +222,7 @@
 
 ## 餐饮承办与复购
 
-[![第 22 课图 12　餐饮承办与复购](images/22/12.jpg)](images/22/12.jpg)
+[![第 22 课图 12　餐饮承办与复购](../../docs/assets/handouts/qiandao-22/22/12.webp)](../../docs/assets/handouts/qiandao-22/22/12.webp)
 
 *图 12　餐饮承办与复购 · [回看 39:18](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=2358)*
 
@@ -244,7 +244,7 @@
 
 所以你一个销售渠道有特色的货源，有这种specialty，你就能够什么？能够有客户忠诚度，能够留下来。你要给人家一个理由。如果你卖的东西别人在卖，那你凭什么把这个客户留下来，对不对？
 
-[![第 22 课图 13　节日卡片与临时帮手](images/22/13.jpg)](images/22/13.jpg)
+[![第 22 课图 13　节日卡片与临时帮手](../../docs/assets/handouts/qiandao-22/22/13.webp)](../../docs/assets/handouts/qiandao-22/22/13.webp)
 
 *图 13　节日卡片与临时帮手 · [回看 43:09](https://www.bilibili.com/video/BV1CBUWz5EQm/?t=2589)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.18 · [今日头条原视频 ↗](https://www.toutiao.com/video/7043057211559379469/)
 
-[![第 084 课图 01　原课件](images/084-01.jpg)](images/084-01.jpg)
+[![第 084 课图 01　原课件](../../docs/assets/handouts/bonds-084/084-01.webp)](../../docs/assets/handouts/bonds-084/084-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7043057211559379469/?t=0)*
 
@@ -10,7 +10,7 @@
 
 强调一遍啊，我们研究这段历史的时候，除了学知识之外，更重要的是要了解我们的对手，研究他的来龙去脉，那么将来对付他的时候才能更加有的放矢。长按点赞，强烈推荐。
 
-[![第 084 课图 02　原课件](images/084-02.jpg)](images/084-02.jpg)
+[![第 084 课图 02　原课件](../../docs/assets/handouts/bonds-084/084-02.webp)](../../docs/assets/handouts/bonds-084/084-02.webp)
 
 *图 02 · [回看 00:37](https://www.toutiao.com/video/7043057211559379469/?t=37)*
 
@@ -20,7 +20,7 @@
 
 那么当时实际情况就是藩札跟藩债都是无力偿还的。那怎么办呢？所以第一步就是削藩，上节课我们讲过了，废藩置县。废藩置县的话呢就说这个各藩的债务由这个明治政府承担，然后呢武士的家禄也统一划拨。先稳住这些豪农啊、富商啊和旧武士阶层。
 
-[![第 084 课图 03　原课件](images/084-03.jpg)](images/084-03.jpg)
+[![第 084 课图 03　原课件](../../docs/assets/handouts/bonds-084/084-03.webp)](../../docs/assets/handouts/bonds-084/084-03.webp)
 
 *图 03 · [回看 01:55](https://www.toutiao.com/video/7043057211559379469/?t=115)*
 

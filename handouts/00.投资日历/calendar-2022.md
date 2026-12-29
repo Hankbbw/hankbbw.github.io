@@ -4,7 +4,7 @@
 
 ## 年年岁岁花相似，岁岁年年人不同
 
-[![2022 年课件 01　投资日历 · 元旦老人](images/2022/01.png)](images/2022/01.png)
+[![2022 年课件 01　投资日历 · 元旦老人](../../docs/assets/handouts/calendar-2022/2022/01.webp)](../../docs/assets/handouts/calendar-2022/2022/01.webp)
 
 *图 01　投资日历 · 元旦老人 · [回看 00:00](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=0)*
 
@@ -14,7 +14,7 @@
 
 年年岁岁花相似，岁岁年年人不同。说的是一种周而复始。我最喜欢的就是周而复始，因为我每年元旦假期都要给粉丝送礼物。以后等我老了，每年等着我更新日历的粉丝们，就会叫我“元旦老人”。有没有冲动把“元旦老人”打在屏幕上？不过我现在还没老，我现在是中年，中年。
 
-[![2022 年课件 02　重读上一年的日历](images/2022/02.png)](images/2022/02.png)
+[![2022 年课件 02　重读上一年的日历](../../docs/assets/handouts/calendar-2022/2022/02.webp)](../../docs/assets/handouts/calendar-2022/2022/02.webp)
 
 *图 02　重读上一年的日历 · [回看 01:21](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=81)*
 
@@ -24,7 +24,7 @@
 
 ## 去年力争上游，今年承上启下
 
-[![2022 年课件 03　四大原则和四个课程系列](images/2022/03.png)](images/2022/03.png)
+[![2022 年课件 03　四大原则和四个课程系列](../../docs/assets/handouts/calendar-2022/2022/03.webp)](../../docs/assets/handouts/calendar-2022/2022/03.webp)
 
 *图 03　四大原则和四个课程系列 · [回看 02:09](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=129)*
 
@@ -36,7 +36,7 @@
 
 “砖头”就是“专投”，《专业投机原理》。“卖艺”就是《卖出的艺术》。四大基本原则在《卖出的艺术》这个系列里，渗透得更完善一点。
 
-[![2022 年课件 04　白鹭飞处，吾等驻足](images/2022/04.png)](images/2022/04.png)
+[![2022 年课件 04　白鹭飞处，吾等驻足](../../docs/assets/handouts/calendar-2022/2022/04.webp)](../../docs/assets/handouts/calendar-2022/2022/04.webp)
 
 *图 04　白鹭飞处，吾等驻足 · [回看 03:26](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=206)*
 
@@ -48,7 +48,7 @@
 
 ## 一至三月，两个橙圈和两份报告
 
-[![2022 年课件 05　一月，息息相关](images/2022/05.png)](images/2022/05.png)
+[![2022 年课件 05　一月，息息相关](../../docs/assets/handouts/calendar-2022/2022/05.webp)](../../docs/assets/handouts/calendar-2022/2022/05.webp)
 
 *图 05　一月，息息相关 · [回看 04:31](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=271)*
 
@@ -62,7 +62,7 @@
 
 橙色的圈，每个月都会有。一个是**第三个星期五**，第二个是**第四个星期三**。画圈的日子容易产生比较大的波动。一般来说，流动性在一月初跟一月中旬会比较宽松。越接近过年，大家都要用钱，所以要留意一下。
 
-[![2022 年课件 06　二月，盈盈一水](images/2022/06.png)](images/2022/06.png)
+[![2022 年课件 06　二月，盈盈一水](../../docs/assets/handouts/calendar-2022/2022/06.webp)](../../docs/assets/handouts/calendar-2022/2022/06.webp)
 
 *图 06　二月，盈盈一水 · [回看 06:47](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=407)*
 
@@ -72,7 +72,7 @@
 
 然后 2 月 28 号，有一个世界移动通信大会，这个可以留意一下。
 
-[![2022 年课件 07　三月，果熟蒂落](images/2022/07.png)](images/2022/07.png)
+[![2022 年课件 07　三月，果熟蒂落](../../docs/assets/handouts/calendar-2022/2022/07.webp)](../../docs/assets/handouts/calendar-2022/2022/07.webp)
 
 *图 07　三月，果熟蒂落 · [回看 07:52](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=472)*
 
@@ -84,7 +84,7 @@
 
 ## 四至六月，放假写小说，回来读货币报告
 
-[![2022 年课件 08　四月，好雨知时](images/2022/08.png)](images/2022/08.png)
+[![2022 年课件 08　四月，好雨知时](../../docs/assets/handouts/calendar-2022/2022/08.webp)](../../docs/assets/handouts/calendar-2022/2022/08.webp)
 
 *图 08　四月，好雨知时 · [回看 08:58](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=538)*
 
@@ -94,7 +94,7 @@
 
 4 月 9 号有个中国电子信息博览会，10 号有法国大选，关注一下欧洲那边的动向。
 
-[![2022 年课件 09　五月，小得盈满](images/2022/09.png)](images/2022/09.png)
+[![2022 年课件 09　五月，小得盈满](../../docs/assets/handouts/calendar-2022/2022/09.webp)](../../docs/assets/handouts/calendar-2022/2022/09.webp)
 
 *图 09　五月，小得盈满 · [回看 10:02](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=602)*
 
@@ -106,7 +106,7 @@
 
 整个 2022 年，一定要关注资金的动向。你们说的那种市场资金动向，我觉得没什么意义。我要看的是整个大环境的动向。
 
-[![2022 年课件 10　六月，芒种夏至](images/2022/10.png)](images/2022/10.png)
+[![2022 年课件 10　六月，芒种夏至](../../docs/assets/handouts/calendar-2022/2022/10.webp)](../../docs/assets/handouts/calendar-2022/2022/10.webp)
 
 *图 10　六月，芒种夏至 · [回看 11:17](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=677)*
 
@@ -118,7 +118,7 @@
 
 ## 七至九月，光伏展、中元节和一顿教师节的饭
 
-[![2022 年课件 11　七月，小荷才露](images/2022/11.png)](images/2022/11.png)
+[![2022 年课件 11　七月，小荷才露](../../docs/assets/handouts/calendar-2022/2022/11.webp)](../../docs/assets/handouts/calendar-2022/2022/11.webp)
 
 *图 11　七月，小荷才露 · [回看 12:27](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=747)*
 
@@ -128,7 +128,7 @@
 
 七月有小暑、大暑，注意防暑。
 
-[![2022 年课件 12　八月，立即劲秋](images/2022/12.png)](images/2022/12.png)
+[![2022 年课件 12　八月，立即劲秋](../../docs/assets/handouts/calendar-2022/2022/12.webp)](../../docs/assets/handouts/calendar-2022/2022/12.webp)
 
 *图 12　八月，立即劲秋 · [回看 13:23](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=803)*
 
@@ -136,7 +136,7 @@
 
 8 月 11 号跟 12 号，有一个光伏产业博览会。很巧，8 月 12 号又是中元节，中元节是一个鬼节。再看一下，还有什么？也要等一份报告，等货币报告。
 
-[![2022 年课件 13　九月，对酒当歌](images/2022/13.png)](images/2022/13.png)
+[![2022 年课件 13　九月，对酒当歌](../../docs/assets/handouts/calendar-2022/2022/13.webp)](../../docs/assets/handouts/calendar-2022/2022/13.webp)
 
 *图 13　九月，对酒当歌 · [回看 14:17](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=857)*
 
@@ -150,7 +150,7 @@
 
 ## 四季度，只记三件事
 
-[![2022 年课件 14　十月至十二月的三件事](images/2022/14.png)](images/2022/14.png)
+[![2022 年课件 14　十月至十二月的三件事](../../docs/assets/handouts/calendar-2022/2022/14.webp)](../../docs/assets/handouts/calendar-2022/2022/14.webp)
 
 *图 14　十月至十二月的三件事 · [回看 16:32](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=992)*
 
@@ -164,7 +164,7 @@
 
 四季度关注这三件事就行了，其他的不用细到每一天。我会花更多的时间看世界杯，到时候跟大家一起来讨论世界杯。四季度具体怎么样，我们到时候还要看。
 
-[![2022 年课件 15　新年祝福](images/2022/15.png)](images/2022/15.png)
+[![2022 年课件 15　新年祝福](../../docs/assets/handouts/calendar-2022/2022/15.webp)](../../docs/assets/handouts/calendar-2022/2022/15.webp)
 
 *图 15　新年祝福 · [回看 17:25](https://www.bilibili.com/video/BV1Rm4y1Q74b/?t=1045)*
 

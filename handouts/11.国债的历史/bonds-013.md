@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.29 · [今日头条原视频 ↗](https://www.toutiao.com/video/6978876254875288072/)
 
-[![第 013 课图 01　原课件](images/013-01.jpg)](images/013-01.jpg)
+[![第 013 课图 01　原课件](../../docs/assets/handouts/bonds-013/013-01.webp)](../../docs/assets/handouts/bonds-013/013-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6978876254875288072/?t=0)*
 
 好，大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK跟Capital之间是有一小横的。这节课讲一下国债利率是怎样预示着日本当时在二战战败的。
 
-[![第 013 课图 02　原课件](images/013-02.jpg)](images/013-02.jpg)
+[![第 013 课图 02　原课件](../../docs/assets/handouts/bonds-013/013-02.webp)](../../docs/assets/handouts/bonds-013/013-02.webp)
 
 *图 02 · [回看 00:16](https://www.toutiao.com/video/6978876254875288072/?t=16)*
 
@@ -16,7 +16,7 @@
 
 那么上节课我们讲了日本早期发行国债的利率走向，那么这节课的话会讲一下国债的利率怎么样预示着日本二战战败。
 
-[![第 013 课图 03　原课件](images/013-03.jpg)](images/013-03.jpg)
+[![第 013 课图 03　原课件](../../docs/assets/handouts/bonds-013/013-03.webp)](../../docs/assets/handouts/bonds-013/013-03.webp)
 
 *图 03 · [回看 00:39](https://www.toutiao.com/video/6978876254875288072/?t=39)*
 

@@ -4,7 +4,7 @@
 
 ## 面对星巴克的2025战略，瑞幸该卷还是该躺平
 
-[![第 10 课图 01](images/10/01.jpg)](images/10/01.jpg)
+[![第 10 课图 01](../../docs/assets/handouts/lynch-10/10/01.webp)](../../docs/assets/handouts/lynch-10/10/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1CG411u7YV/?t=0)*
 
@@ -18,7 +18,7 @@
 
 ## 不能应用的知识就是糟粕
 
-[![第 10 课图 02](images/10/02.jpg)](images/10/02.jpg)
+[![第 10 课图 02](../../docs/assets/handouts/lynch-10/10/02.webp)](../../docs/assets/handouts/lynch-10/10/02.webp)
 
 *图 02 · [回看 01:50](https://www.bilibili.com/video/BV1CG411u7YV/?t=110)*
 
@@ -36,7 +36,7 @@
 
 其实呢就是假如你坐CEO这个位置，你拿到这个投资人的一大笔钱，其实你最头痛的就是不知道往哪里烧。心很虚，因为你没有一个思考框架。那么你是否具备这个企业家体质，就主要取决于你怎么样解决这个问题：钱往哪里烧？那么学习本课之后的话呢，再来回顾一下你们的观点，可能你们的认知会得到一个质的提升。
 
-[![第 10 课图 03](images/10/03.jpg)](images/10/03.jpg)
+[![第 10 课图 03](../../docs/assets/handouts/lynch-10/10/03.webp)](../../docs/assets/handouts/lynch-10/10/03.webp)
 
 *图 03 · [回看 05:13](https://www.bilibili.com/video/BV1CG411u7YV/?t=313)*
 
@@ -44,7 +44,7 @@
 
 ## 人与人之间的根本区别就在于思考框架的区别
 
-[![第 10 课图 04](images/10/04.jpg)](images/10/04.jpg)
+[![第 10 课图 04](../../docs/assets/handouts/lynch-10/10/04.webp)](../../docs/assets/handouts/lynch-10/10/04.webp)
 
 *图 04 · [回看 05:33](https://www.bilibili.com/video/BV1CG411u7YV/?t=333)*
 
@@ -58,7 +58,7 @@
 
 ## 所有饮料生意都是水生意
 
-[![第 10 课图 05](images/10/05.jpg)](images/10/05.jpg)
+[![第 10 课图 05](../../docs/assets/handouts/lynch-10/10/05.webp)](../../docs/assets/handouts/lynch-10/10/05.webp)
 
 *图 05 · [回看 07:37](https://www.bilibili.com/video/BV1CG411u7YV/?t=457)*
 
@@ -74,7 +74,7 @@
 
 ## 咖啡是一门怎么样的生意
 
-[![第 10 课图 06](images/10/06.jpg)](images/10/06.jpg)
+[![第 10 课图 06](../../docs/assets/handouts/lynch-10/10/06.webp)](../../docs/assets/handouts/lynch-10/10/06.webp)
 
 *图 06 · [回看 09:55](https://www.bilibili.com/video/BV1CG411u7YV/?t=595)*
 
@@ -88,7 +88,7 @@
 
 那么最终呢，大概利润是9.5%，净利润。那么星巴克的话呢，会更高一点，百分之十几。
 
-[![第 10 课图 07](images/10/07.jpg)](images/10/07.jpg)
+[![第 10 课图 07](../../docs/assets/handouts/lynch-10/10/07.webp)](../../docs/assets/handouts/lynch-10/10/07.webp)
 
 *图 07 · [回看 12:18](https://www.bilibili.com/video/BV1CG411u7YV/?t=738)*
 
@@ -98,7 +98,7 @@
 
 ## 星巴克2025中国战略愿景
 
-[![第 10 课图 08](images/10/08.jpg)](images/10/08.jpg)
+[![第 10 课图 08](../../docs/assets/handouts/lynch-10/10/08.webp)](../../docs/assets/handouts/lynch-10/10/08.webp)
 
 *图 08 · [回看 13:30](https://www.bilibili.com/video/BV1CG411u7YV/?t=810)*
 
@@ -106,7 +106,7 @@
 
 名场面，第一个，哇，这个战略好像什么都要，“我全都要”，是吧？然后还有就是，“哇，好厉害啊！”尹天仇经典的表情。那究竟怎么样去认知它的这些明细呢？就要用到我们之前学到的知识。
 
-[![第 10 课图 09](images/10/09.jpg)](images/10/09.jpg)
+[![第 10 课图 09](../../docs/assets/handouts/lynch-10/10/09.webp)](../../docs/assets/handouts/lynch-10/10/09.webp)
 
 *图 09 · [回看 14:22](https://www.bilibili.com/video/BV1CG411u7YV/?t=862)*
 
@@ -140,7 +140,7 @@
 
 但实际上，我是想大家是以这个创业者、以老板、以股东的一个身份，去看待这些问题。不然的话我没必要做这个课件，花那么多精力，对吧？
 
-[![第 10 课图 10](images/10/10.jpg)](images/10/10.jpg)
+[![第 10 课图 10](../../docs/assets/handouts/lynch-10/10/10.webp)](../../docs/assets/handouts/lynch-10/10/10.webp)
 
 *图 10 · [回看 21:27](https://www.bilibili.com/video/BV1CG411u7YV/?t=1287)*
 
@@ -150,7 +150,7 @@
 
 ## 小鹿超过了美人鱼
 
-[![第 10 课图 11](images/10/11.jpg)](images/10/11.jpg)
+[![第 10 课图 11](../../docs/assets/handouts/lynch-10/10/11.webp)](../../docs/assets/handouts/lynch-10/10/11.webp)
 
 *图 11 · [回看 22:15](https://www.bilibili.com/video/BV1CG411u7YV/?t=1335)*
 
@@ -158,7 +158,7 @@
 
 怎么回事呢？你看一看，小鹿超过了美人鱼，然后排第三的是小马，还在追赶。所以现在还是小鹿跟美人鱼之间的战争。
 
-[![第 10 课图 12](images/10/12.jpg)](images/10/12.jpg)
+[![第 10 课图 12](../../docs/assets/handouts/lynch-10/10/12.webp)](../../docs/assets/handouts/lynch-10/10/12.webp)
 
 *图 12 · [回看 23:11](https://www.bilibili.com/video/BV1CG411u7YV/?t=1391)*
 
@@ -172,7 +172,7 @@
 
 ## 零售不可能三角的占边博弈
 
-[![第 10 课图 13](images/10/13.jpg)](images/10/13.jpg)
+[![第 10 课图 13](../../docs/assets/handouts/lynch-10/10/13.webp)](../../docs/assets/handouts/lynch-10/10/13.webp)
 
 *图 13 · [回看 25:01](https://www.bilibili.com/video/BV1CG411u7YV/?t=1501)*
 
@@ -196,7 +196,7 @@
 
 ## 为什么星巴克选择加大投入来掌控全链的策略与瑞幸竞争
 
-[![第 10 课图 14](images/10/14.jpg)](images/10/14.jpg)
+[![第 10 课图 14](../../docs/assets/handouts/lynch-10/10/14.webp)](../../docs/assets/handouts/lynch-10/10/14.webp)
 
 *图 14 · [回看 29:02](https://www.bilibili.com/video/BV1CG411u7YV/?t=1742)*
 
@@ -204,7 +204,7 @@
 
 那为什么星巴克会选这个点去烧钱来跟这个瑞幸竞争呢？因为瑞幸退市，然后星巴克还是上市公司，大家的融资能力不一样。那么星巴克2025战略的背后，我不知道你们有没有想到这一点，实际上这是常用的一种方法。
 
-[![第 10 课图 15](images/10/15.jpg)](images/10/15.jpg)
+[![第 10 课图 15](../../docs/assets/handouts/lynch-10/10/15.webp)](../../docs/assets/handouts/lynch-10/10/15.webp)
 
 *图 15 · [回看 29:55](https://www.bilibili.com/video/BV1CG411u7YV/?t=1795)*
 
@@ -220,7 +220,7 @@
 
 你看了这页PPT之后，可能你才恍然大悟。高段位的一个竞争，它是利用大周期来打压对手的，而不是大家明面上看到的一些商业手段。所以星巴克它是针对了瑞幸的弱点，你薄利多销，但是呢，你同时融资能力又不足，所以你在通胀环境之下是很脆弱的。
 
-[![第 10 课图 16](images/10/16.jpg)](images/10/16.jpg)
+[![第 10 课图 16](../../docs/assets/handouts/lynch-10/10/16.webp)](../../docs/assets/handouts/lynch-10/10/16.webp)
 
 *图 16 · [回看 33:10](https://www.bilibili.com/video/BV1CG411u7YV/?t=1990)*
 
@@ -230,7 +230,7 @@
 
 ## 在通胀环境下，星巴克的模型缺陷是什么
 
-[![第 10 课图 17](images/10/17.jpg)](images/10/17.jpg)
+[![第 10 课图 17](../../docs/assets/handouts/lynch-10/10/17.webp)](../../docs/assets/handouts/lynch-10/10/17.webp)
 
 *图 17 · [回看 34:35](https://www.bilibili.com/video/BV1CG411u7YV/?t=2075)*
 
@@ -242,7 +242,7 @@
 
 所以你只要学过前面这一课，你就会发现星巴克选择的这种模型，它最大的弱点就是，它自己是直营，百分百直营的模式开店。所以的话，它这种快速大量开店，它的成本是没有办法转嫁的。这个战略最大的缺陷就在这里。请把“学到了”打在屏幕上。就你要看到洋洋洒洒几千字的一个东西，最终它的弱点在哪里？
 
-[![第 10 课图 18](images/10/18.jpg)](images/10/18.jpg)
+[![第 10 课图 18](../../docs/assets/handouts/lynch-10/10/18.webp)](../../docs/assets/handouts/lynch-10/10/18.webp)
 
 *图 18 · [回看 36:47](https://www.bilibili.com/video/BV1CG411u7YV/?t=2207)*
 
@@ -250,7 +250,7 @@
 
 然后简单来说的话呢，星巴克做这个事情，它烧的钱可能会赚不回来。目前为止，暂时是这么看的。当然有可能错，但是目前来看是这样的，弱点是这样的。这个是模型的本身的弱点，因为模型没有完美的，一定会有得必有失。
 
-[![第 10 课图 19](images/10/19.jpg)](images/10/19.jpg)
+[![第 10 课图 19](../../docs/assets/handouts/lynch-10/10/19.webp)](../../docs/assets/handouts/lynch-10/10/19.webp)
 
 *图 19 · [回看 37:53](https://www.bilibili.com/video/BV1CG411u7YV/?t=2273)*
 
@@ -260,7 +260,7 @@
 
 ## 跳出零售业
 
-[![第 10 课图 20](images/10/20.jpg)](images/10/20.jpg)
+[![第 10 课图 20](../../docs/assets/handouts/lynch-10/10/20.webp)](../../docs/assets/handouts/lynch-10/10/20.webp)
 
 *图 20 · [回看 38:44](https://www.bilibili.com/video/BV1CG411u7YV/?t=2324)*
 
@@ -272,7 +272,7 @@
 
 所以，它怎么办？加盟咯。通过加盟来扩张，它跳出零售业。很多人都想到用加盟来扩张，但是，粉丝们基本上，私聊也好，留言也好，没有想到可以跳出零售业。
 
-[![第 10 课图 21](images/10/21.jpg)](images/10/21.jpg)
+[![第 10 课图 21](../../docs/assets/handouts/lynch-10/10/21.webp)](../../docs/assets/handouts/lynch-10/10/21.webp)
 
 *图 21 · [回看 41:19](https://www.bilibili.com/video/BV1CG411u7YV/?t=2479)*
 
@@ -290,7 +290,7 @@
 
 所以的话，我刚才说了，它已经跳出了零售业不可能三角，它成为原料供应商了。就是瑞幸这个公司，不是瑞幸的店。然后它可以用多种的渠道、多种的零售业态，来继续卖它的咖啡豆。
 
-[![第 10 课图 22](images/10/22.jpg)](images/10/22.jpg)
+[![第 10 课图 22](../../docs/assets/handouts/lynch-10/10/22.webp)](../../docs/assets/handouts/lynch-10/10/22.webp)
 
 *图 22 · [回看 44:42](https://www.bilibili.com/video/BV1CG411u7YV/?t=2682)*
 
@@ -306,19 +306,19 @@
 
 ## 餐饮的尽头是零售，零售的尽头是餐饮
 
-[![第 10 课图 23](images/10/23.jpg)](images/10/23.jpg)
+[![第 10 课图 23](../../docs/assets/handouts/lynch-10/10/23.webp)](../../docs/assets/handouts/lynch-10/10/23.webp)
 
 *图 23 · [回看 47:31](https://www.bilibili.com/video/BV1CG411u7YV/?t=2851)*
 
 那么你们要复习第四课《扩张门店要轻，建供应链要重》。打得过你就打。市场竞争最重要是什么？打得过你就跟你打，打不过你的。怎么办？换一个维度。这个维度里面我能打得过你。我换了一个能打得过你的维度，继续跟你打。这个才是市场竞争的关键。内卷，那个是误导人的。千万不要内卷。记住了。最后结语是什么？餐饮的尽头是零售。零售的尽头是餐饮。
 
-[![第 10 课图 24](images/10/24.jpg)](images/10/24.jpg)
+[![第 10 课图 24](../../docs/assets/handouts/lynch-10/10/24.webp)](../../docs/assets/handouts/lynch-10/10/24.webp)
 
 *图 24 · [回看 48:04](https://www.bilibili.com/video/BV1CG411u7YV/?t=2884)*
 
 抄一遍给我。颇为哲学，但是在实践当中，你们就发现确实是这样。然后你看到这配图，就是既不卷，也不躺平的塔可贝尔的玉米煎饼果子，有点像夹馍，其实更加像夹馍。
 
-[![第 10 课图 25](images/10/25.jpg)](images/10/25.jpg)
+[![第 10 课图 25](../../docs/assets/handouts/lynch-10/10/25.webp)](../../docs/assets/handouts/lynch-10/10/25.webp)
 
 *图 25 · [回看 48:35](https://www.bilibili.com/video/BV1CG411u7YV/?t=2915)*
 

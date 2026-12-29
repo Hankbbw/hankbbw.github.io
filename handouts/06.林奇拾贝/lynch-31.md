@@ -4,7 +4,7 @@
 
 ## 产品研发还是饱和营销？
 
-[![第 31 课图 01](images/31/01.jpg)](images/31/01.jpg)
+[![第 31 课图 01](../../docs/assets/handouts/lynch-31/31/01.webp)](../../docs/assets/handouts/lynch-31/31/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Kc411V7jd/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 自我革新循环
 
-[![第 31 课图 02](images/31/02.jpg)](images/31/02.jpg)
+[![第 31 课图 02](../../docs/assets/handouts/lynch-31/31/02.webp)](../../docs/assets/handouts/lynch-31/31/02.webp)
 
 *图 02 · [回看 03:28](https://www.bilibili.com/video/BV1Kc411V7jd/?t=208)*
 
@@ -46,7 +46,7 @@
 
 ## 林奇与涅夫
 
-[![第 31 课图 03](images/31/03.jpg)](images/31/03.jpg)
+[![第 31 课图 03](../../docs/assets/handouts/lynch-31/31/03.webp)](../../docs/assets/handouts/lynch-31/31/03.webp)
 
 *图 03 · [回看 06:36](https://www.bilibili.com/video/BV1Kc411V7jd/?t=396)*
 
@@ -58,25 +58,25 @@
 
 ## 不能应用的知识都是糟粕
 
-[![第 31 课图 04](images/31/04.jpg)](images/31/04.jpg)
+[![第 31 课图 04](../../docs/assets/handouts/lynch-31/31/04.webp)](../../docs/assets/handouts/lynch-31/31/04.webp)
 
 *图 04 · [回看 08:02](https://www.bilibili.com/video/BV1Kc411V7jd/?t=482)*
 
 这是我们学习过程当中总结的一些模型，我们只有把一些很复杂或者说很具体的一些案例，把它抽象出来，变成一些思考框架，我们才能够更好地去认识我们的世界。不能应用的知识都是糟粕。我们不需要知道一个字有多少种写法，我们只需要我们战胜竞争对手至少需要多少种打法就行了。
 
-[![第 31 课图 05](images/31/05.jpg)](images/31/05.jpg)
+[![第 31 课图 05](../../docs/assets/handouts/lynch-31/31/05.webp)](../../docs/assets/handouts/lynch-31/31/05.webp)
 
 *图 05 · [回看 08:38](https://www.bilibili.com/video/BV1Kc411V7jd/?t=518)*
 
 然后讲到这个完结篇的系列的时候，我们讲案例还是比较多的，案例比较多的话，它的模型会越来越复杂，你必须要有前面的学习基础。可乐有两个，菲利普·莫里斯有一个流量盲盒。这些你如果学会了，你可以运营一盘非常大的生意，比如说年营收5000万以上，就需要这些知识。
 
-[![第 31 课图 06](images/31/06.jpg)](images/31/06.jpg)
+[![第 31 课图 06](../../docs/assets/handouts/lynch-31/31/06.webp)](../../docs/assets/handouts/lynch-31/31/06.webp)
 
 *图 06 · [回看 09:22](https://www.bilibili.com/video/BV1Kc411V7jd/?t=562)*
 
 那你说，哎呀，我用不上，那你太小看自己了，你太小看自己了，知道吧？不要妄自菲薄。然后宝洁会讲这个自我革新循环，吉列会有一个复购盈利模型。这个是现在整个生意不同了，你如果开个店打算卖一个东西，就在这个东西上赚钱，每一笔都要赚钱，好，那你的店很快就倒闭了，知道吗？这是我们要更新一下知识，没必要交这个学费，这个已经是总结出来的。
 
-[![第 31 课图 07](images/31/07.jpg)](images/31/07.jpg)
+[![第 31 课图 07](../../docs/assets/handouts/lynch-31/31/07.webp)](../../docs/assets/handouts/lynch-31/31/07.webp)
 
 *图 07 · [回看 09:44](https://www.bilibili.com/video/BV1Kc411V7jd/?t=584)*
 
@@ -86,7 +86,7 @@
 
 ## 奇衡DK四大基本原则
 
-[![第 31 课图 08](images/31/08.jpg)](images/31/08.jpg)
+[![第 31 课图 08](../../docs/assets/handouts/lynch-31/31/08.webp)](../../docs/assets/handouts/lynch-31/31/08.webp)
 
 *图 08 · [回看 10:20](https://www.bilibili.com/video/BV1Kc411V7jd/?t=620)*
 
@@ -98,7 +98,7 @@
 
 ## 宝洁它走通了这个流量盲盒
 
-[![第 31 课图 09](images/31/09.jpg)](images/31/09.jpg)
+[![第 31 课图 09](../../docs/assets/handouts/lynch-31/31/09.webp)](../../docs/assets/handouts/lynch-31/31/09.webp)
 
 *图 09 · [回看 11:42](https://www.bilibili.com/video/BV1Kc411V7jd/?t=702)*
 
@@ -114,7 +114,7 @@
 
 ## 没有复购产生的问题是什么？
 
-[![第 31 课图 10](images/31/10.jpg)](images/31/10.jpg)
+[![第 31 课图 10](../../docs/assets/handouts/lynch-31/31/10.webp)](../../docs/assets/handouts/lynch-31/31/10.webp)
 
 *图 10 · [回看 14:04](https://www.bilibili.com/video/BV1Kc411V7jd/?t=844)*
 
@@ -128,7 +128,7 @@
 
 ## 宝洁，P&G，Procter & Gamble
 
-[![第 31 课图 11](images/31/11.jpg)](images/31/11.jpg)
+[![第 31 课图 11](../../docs/assets/handouts/lynch-31/31/11.webp)](../../docs/assets/handouts/lynch-31/31/11.webp)
 
 *图 11 · [回看 16:15](https://www.bilibili.com/video/BV1Kc411V7jd/?t=975)*
 
@@ -156,7 +156,7 @@
 
 ## 全国的品牌推广
 
-[![第 31 课图 12](images/31/12.jpg)](images/31/12.jpg)
+[![第 31 课图 12](../../docs/assets/handouts/lynch-31/31/12.webp)](../../docs/assets/handouts/lynch-31/31/12.webp)
 
 *图 12 · [回看 20:24](https://www.bilibili.com/video/BV1Kc411V7jd/?t=1224)*
 
@@ -174,7 +174,7 @@
 
 但是后来变迁了变迁了变迁了，大家对它这些品牌的一个形象的解读，也影响了它的一些名誉。所以到后面最后算了，P&G。发展到极简主义，一眼就看出来叫宝洁，它有这样一个变迁。
 
-[![第 31 课图 13](images/31/13.jpg)](images/31/13.jpg)
+[![第 31 课图 13](../../docs/assets/handouts/lynch-31/31/13.webp)](../../docs/assets/handouts/lynch-31/31/13.webp)
 
 *图 13 · [回看 23:44](https://www.bilibili.com/video/BV1Kc411V7jd/?t=1424)*
 
@@ -190,7 +190,7 @@
 
 如果你在商场看到了Ivory，你要知道这个就是宝洁发家的产品。那么1980这个年代，1880吧，这里打错了，打错了。这里删掉它，没关系。反正那个时候还没有诞生这个自来水，然后宝洁就发现人们常在河里面洗衣服，一不小心这个肥皂就会沉入河底。
 
-[![第 31 课图 14](images/31/14.jpg)](images/31/14.jpg)
+[![第 31 课图 14](../../docs/assets/handouts/lynch-31/31/14.webp)](../../docs/assets/handouts/lynch-31/31/14.webp)
 
 *图 14 · [回看 25:50](https://www.bilibili.com/video/BV1Kc411V7jd/?t=1550)*
 
@@ -206,7 +206,7 @@
 
 ## 象牙牌肥皂不是一开始马上就好卖了
 
-[![第 31 课图 15](images/31/15.jpg)](images/31/15.jpg)
+[![第 31 课图 15](../../docs/assets/handouts/lynch-31/31/15.webp)](../../docs/assets/handouts/lynch-31/31/15.webp)
 
 *图 15 · [回看 28:30](https://www.bilibili.com/video/BV1Kc411V7jd/?t=1710)*
 
@@ -224,7 +224,7 @@
 
 ## 它绕开了中间商
 
-[![第 31 课图 16](images/31/16.jpg)](images/31/16.jpg)
+[![第 31 课图 16](../../docs/assets/handouts/lynch-31/31/16.webp)](../../docs/assets/handouts/lynch-31/31/16.webp)
 
 *图 16 · [回看 31:08](https://www.bilibili.com/video/BV1Kc411V7jd/?t=1868)*
 
@@ -246,7 +246,7 @@
 
 ## 汰渍和帮宝适是宝洁重视产品研发的一个结果
 
-[![第 31 课图 17](images/31/17.jpg)](images/31/17.jpg)
+[![第 31 课图 17](../../docs/assets/handouts/lynch-31/31/17.webp)](../../docs/assets/handouts/lynch-31/31/17.webp)
 
 *图 17 · [回看 35:06](https://www.bilibili.com/video/BV1Kc411V7jd/?t=2106)*
 
@@ -254,7 +254,7 @@
 
 你会发现这个宝洁它重视产品营销，产品的研发，然后开发出全新的品类之后，才会去做营销。理解吧？汰渍代表技术研发的领先周期，领先人家两年就够了，领先人家两年抢占50%市场。然后这个帮宝适它是产能，投资，产能的门槛高，投资领先人家两年左右，然后占92%的市场，当时。
 
-[![第 31 课图 18](images/31/18.jpg)](images/31/18.jpg)
+[![第 31 课图 18](../../docs/assets/handouts/lynch-31/31/18.webp)](../../docs/assets/handouts/lynch-31/31/18.webp)
 
 *图 18 · [回看 36:09](https://www.bilibili.com/video/BV1Kc411V7jd/?t=2169)*
 
@@ -290,7 +290,7 @@
 
 ## 如何去获得有成本优势的流量
 
-[![第 31 课图 19](images/31/19.jpg)](images/31/19.jpg)
+[![第 31 课图 19](../../docs/assets/handouts/lynch-31/31/19.webp)](../../docs/assets/handouts/lynch-31/31/19.webp)
 
 *图 19 · [回看 43:16](https://www.bilibili.com/video/BV1Kc411V7jd/?t=2596)*
 
@@ -314,7 +314,7 @@
 
 好，这里讲到宝洁的第二增长曲线了。它肥皂做得好，洗衣粉做得好，它都是清洁的。但是宝洁发现了一个新的市场趋势，就是人家不清洁了，人家直接用纸巾擦完扔掉，怎么办？一拍大腿，不拍脑袋，拍大腿，造纸，自己卷自己。
 
-[![第 31 课图 20](images/31/20.jpg)](images/31/20.jpg)
+[![第 31 课图 20](../../docs/assets/handouts/lynch-31/31/20.webp)](../../docs/assets/handouts/lynch-31/31/20.webp)
 
 *图 20 · [回看 47:05](https://www.bilibili.com/video/BV1Kc411V7jd/?t=2825)*
 
@@ -328,7 +328,7 @@
 
 ## 怎么开发新产品？
 
-[![第 31 课图 21](images/31/21.jpg)](images/31/21.jpg)
+[![第 31 课图 21](../../docs/assets/handouts/lynch-31/31/21.webp)](../../docs/assets/handouts/lynch-31/31/21.webp)
 
 *图 21 · [回看 48:54](https://www.bilibili.com/video/BV1Kc411V7jd/?t=2934)*
 
@@ -346,7 +346,7 @@
 
 然后宝洁一直扛，扛了大概十年左右，终于它自己突破了CPF技术，生产出了更柔软、吸收能力更强的纸制品。从那一刻开始，它开始反击了。前面都是它在应对市场竞争，到这一刻开始，它开始反击，有比较硬核的产品。
 
-[![第 31 课图 22](images/31/22.jpg)](images/31/22.jpg)
+[![第 31 课图 22](../../docs/assets/handouts/lynch-31/31/22.webp)](../../docs/assets/handouts/lynch-31/31/22.webp)
 
 *图 22 · [回看 51:34](https://www.bilibili.com/video/BV1Kc411V7jd/?t=3094)*
 
@@ -362,7 +362,7 @@
 
 ## 你不要看不起推销员
 
-[![第 31 课图 23](images/31/23.jpg)](images/31/23.jpg)
+[![第 31 课图 23](../../docs/assets/handouts/lynch-31/31/23.webp)](../../docs/assets/handouts/lynch-31/31/23.webp)
 
 *图 23 · [回看 53:44](https://www.bilibili.com/video/BV1Kc411V7jd/?t=3224)*
 
@@ -398,7 +398,7 @@
 
 ## 吉列的复购盈利模型
 
-[![第 31 课图 24](images/31/24.jpg)](images/31/24.jpg)
+[![第 31 课图 24](../../docs/assets/handouts/lynch-31/31/24.webp)](../../docs/assets/handouts/lynch-31/31/24.webp)
 
 *图 24 · [回看 60:08](https://www.bilibili.com/video/BV1Kc411V7jd/?t=3608)*
 

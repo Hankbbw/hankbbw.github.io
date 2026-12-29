@@ -4,7 +4,7 @@
 
 ## 谁才是美国近代金融历史上头号恶魔？
 
-[![第 8 课（上）图 01](images/08a/01.jpg)](images/08a/01.jpg)
+[![第 8 课（上）图 01](../../docs/assets/handouts/market-08a/08a/01.webp)](../../docs/assets/handouts/market-08a/08a/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=0)*
 
@@ -14,19 +14,19 @@
 
 要求同步爬楼学习我收藏夹里面的《作手术录》《砖头》《以短线交易秘诀为生》和《卖艺》四个系列，全系列是免费的。课程的全部内容仅用于教学，不含任何投资建议，请自主决策和自负盈亏。
 
-[![第 8 课（上）图 02](images/08a/02.jpg)](images/08a/02.jpg)
+[![第 8 课（上）图 02](../../docs/assets/handouts/market-08a/08a/02.webp)](../../docs/assets/handouts/market-08a/08a/02.webp)
 
 *图 02 · [回看 01:18](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=78)*
 
 我的课，从任何一课看起，你都会好奇前一课，并对下一课充满期待的。所以我坚持分享，希望大家坚持学习。我的理念就是，如果你认为一件事情是正确的，你愿意为它坚持多久？你们打在屏幕上。我会一直坚持下去。
 
-[![第 8 课（上）图 03](images/08a/03.jpg)](images/08a/03.jpg)
+[![第 8 课（上）图 03](../../docs/assets/handouts/market-08a/08a/03.webp)](../../docs/assets/handouts/market-08a/08a/03.webp)
 
 *图 03 · [回看 01:41](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=101)*
 
 你学招式，就把这四个系列的公开课给学完，在我的收藏夹里面，你全部看一遍。怎么进场，怎么抗干扰，怎么调整站位，怎么出场。
 
-[![第 8 课（上）图 04](images/08a/04.jpg)](images/08a/04.jpg)
+[![第 8 课（上）图 04](../../docs/assets/handouts/market-08a/08a/04.webp)](../../docs/assets/handouts/market-08a/08a/04.webp)
 
 *图 04 · [回看 01:53](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=113)*
 
@@ -34,7 +34,7 @@
 
 ## 古尔德视角
 
-[![第 8 课（上）图 05](images/08a/05.jpg)](images/08a/05.jpg)
+[![第 8 课（上）图 05](../../docs/assets/handouts/market-08a/08a/05.webp)](../../docs/assets/handouts/market-08a/08a/05.webp)
 
 *图 05 · [回看 02:26](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=146)*
 
@@ -42,13 +42,13 @@
 
 我们是把各种各样的线索放出来之后，然后重新放到大的框架里面去思考，看一下有没有新的结论。科学始于怀疑。你不能对所有拿到手上的东西都坚信不疑，你先要去质疑它。只有经得起推敲的真相，才最接近真相。
 
-[![第 8 课（上）图 06](images/08a/06.jpg)](images/08a/06.jpg)
+[![第 8 课（上）图 06](../../docs/assets/handouts/market-08a/08a/06.webp)](../../docs/assets/handouts/market-08a/08a/06.webp)
 
 *图 06 · [回看 03:15](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=195)*
 
 这个是古尔德视角的《在忍冬盘绕之处》。忍冬就是金银花，忍冬是一种花。这里几个人，杰伊·古尔德，主谋。詹姆斯·菲斯克，帮凶。格兰特，时任美国总统，他认为自己犯了错误。科尔宾，总统格兰特的妹夫。然后乔治·鲍特韦尔，是被狙击的贸易商的靠山，财政部长。就这样的一群人。
 
-[![第 8 课（上）图 07](images/08a/07.jpg)](images/08a/07.jpg)
+[![第 8 课（上）图 07](../../docs/assets/handouts/market-08a/08a/07.webp)](../../docs/assets/handouts/market-08a/08a/07.webp)
 
 *图 07 · [回看 03:51](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=231)*
 
@@ -58,7 +58,7 @@
 
 ## 弹性的金本位
 
-[![第 8 课（上）图 08](images/08a/08.jpg)](images/08a/08.jpg)
+[![第 8 课（上）图 08](../../docs/assets/handouts/market-08a/08a/08.webp)](../../docs/assets/handouts/market-08a/08a/08.webp)
 
 *图 08 · [回看 04:37](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=277)*
 
@@ -70,7 +70,7 @@
 
 ## 古尔德与菲斯克
 
-[![第 8 课（上）图 09](images/08a/09.jpg)](images/08a/09.jpg)
+[![第 8 课（上）图 09](../../docs/assets/handouts/market-08a/08a/09.webp)](../../docs/assets/handouts/market-08a/08a/09.webp)
 
 *图 09 · [回看 06:25](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=385)*
 
@@ -82,7 +82,7 @@
 
 ## 黄金空头与套期保值
 
-[![第 8 课（上）图 10](images/08a/10.jpg)](images/08a/10.jpg)
+[![第 8 课（上）图 10](../../docs/assets/handouts/market-08a/08a/10.webp)](../../docs/assets/handouts/market-08a/08a/10.webp)
 
 *图 10 · [回看 07:55](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=475)*
 
@@ -96,7 +96,7 @@
 
 也就是说，在每年收粮的时候，美国政府，就是财政部，都会抛黄金，打压金价。这帮人正好在做空黄金，每年都收割一把黄金的短线客。在交易规则来看，他们做的是套期保值。
 
-[![第 8 课（上）图 11](images/08a/11.jpg)](images/08a/11.jpg)
+[![第 8 课（上）图 11](../../docs/assets/handouts/market-08a/08a/11.webp)](../../docs/assets/handouts/market-08a/08a/11.webp)
 
 *图 11 · [回看 10:09](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=609)*
 
@@ -108,7 +108,7 @@
 
 ## 格兰特总统和科尔宾
 
-[![第 8 课（上）图 12](images/08a/12.jpg)](images/08a/12.jpg)
+[![第 8 课（上）图 12](../../docs/assets/handouts/market-08a/08a/12.webp)](../../docs/assets/handouts/market-08a/08a/12.webp)
 
 *图 12 · [回看 11:22](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=682)*
 
@@ -120,7 +120,7 @@
 
 然后你知道格兰特后来卸任之后，环游世界了，然后与各国的皇室、权贵都交朋友。他希望第三次来竞选总统。这是后话了。
 
-[![第 8 课（上）图 13](images/08a/13.jpg)](images/08a/13.jpg)
+[![第 8 课（上）图 13](../../docs/assets/handouts/market-08a/08a/13.webp)](../../docs/assets/handouts/market-08a/08a/13.webp)
 
 *图 13 · [回看 12:55](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=775)*
 
@@ -132,7 +132,7 @@
 
 ## 整整一个夏季都在买
 
-[![第 8 课（上）图 14](images/08a/14.jpg)](images/08a/14.jpg)
+[![第 8 课（上）图 14](../../docs/assets/handouts/market-08a/08a/14.webp)](../../docs/assets/handouts/market-08a/08a/14.webp)
 
 *图 14 · [回看 14:05](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=845)*
 
@@ -144,7 +144,7 @@
 
 此时我已经控制了纽约市场上黄金供应四倍以上的黄金合约，空头根本拿不出足金履约。时机成熟了。
 
-[![第 8 课（上）图 15](images/08a/15.jpg)](images/08a/15.jpg)
+[![第 8 课（上）图 15](../../docs/assets/handouts/market-08a/08a/15.webp)](../../docs/assets/handouts/market-08a/08a/15.webp)
 
 *图 15 · [回看 15:25](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=925)*
 
@@ -158,7 +158,7 @@
 
 菲斯克加入了做多，成为了斗牛士，因为我让他相信格兰特总统也加入其中了。黄金涨势马上启动了。在菲斯克的天才表演影响下，贸易商纷纷平仓，更多投机客加入做多，三天之内黄金从137涨到了141。
 
-[![第 8 课（上）图 16](images/08a/16.jpg)](images/08a/16.jpg)
+[![第 8 课（上）图 16](../../docs/assets/handouts/market-08a/08a/16.webp)](../../docs/assets/handouts/market-08a/08a/16.webp)
 
 *图 16 · [回看 17:05](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=1025)*
 
@@ -168,7 +168,7 @@
 
 庄家在出货，并不意味着价格下跌。相反，价格还是惯性上涨。一方面，不知道内情的菲斯克还在奋力买入。另一方面，黄金价格到了150，吸引了更多坐不住的买家和卖家匆忙入场。整个美国都在喊，黄金！黄金！黄金！
 
-[![第 8 课（上）图 17](images/08a/17.jpg)](images/08a/17.jpg)
+[![第 8 课（上）图 17](../../docs/assets/handouts/market-08a/08a/17.webp)](../../docs/assets/handouts/market-08a/08a/17.webp)
 
 *图 17 · [回看 18:04](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=1084)*
 
@@ -180,7 +180,7 @@
 
 虽然我在奋力出货，但是菲斯克还在奋力买进。一时间黄金价格看上去似乎只会上涨，不会下跌。有一个信号让我确信，必须清仓了。掌管金库的巴特菲尔德竟然开始卖出黄金了，不正常。
 
-[![第 8 课（上）图 18](images/08a/18.jpg)](images/08a/18.jpg)
+[![第 8 课（上）图 18](../../docs/assets/handouts/market-08a/08a/18.webp)](../../docs/assets/handouts/market-08a/08a/18.webp)
 
 *图 18 · [回看 19:07](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=1147)*
 
@@ -194,7 +194,7 @@
 
 ## 在忍冬盘绕之处
 
-[![第 8 课（上）图 19](images/08a/19.jpg)](images/08a/19.jpg)
+[![第 8 课（上）图 19](../../docs/assets/handouts/market-08a/08a/19.webp)](../../docs/assets/handouts/market-08a/08a/19.webp)
 
 *图 19 · [回看 20:49](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=1249)*
 
@@ -202,7 +202,7 @@
 
 但是你要知道，奇衡涨知识，一直教大家英文知识。“在忍冬盘绕之处”，go where the woodbine twineth，是化为乌有的意思。也就是说，菲斯克在回答的时候说“在忍冬盘绕之处”，其实就是跟国会议员说，钱都化为乌有了。
 
-[![第 8 课（上）图 20](images/08a/20.jpg)](images/08a/20.jpg)
+[![第 8 课（上）图 20](../../docs/assets/handouts/market-08a/08a/20.webp)](../../docs/assets/handouts/market-08a/08a/20.webp)
 
 *图 20 · [回看 21:39](https://www.bilibili.com/video/BV1R94y1Z7vK/?t=1299)*
 

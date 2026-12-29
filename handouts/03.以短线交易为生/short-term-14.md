@@ -4,7 +4,7 @@
 
 ## 这节课会讲一下攻击日形态
 
-[![第 14 课图 01　短线获利形态共性（二）](images/14/01.jpg)](images/14/01.jpg)
+[![第 14 课图 01　短线获利形态共性（二）](../../docs/assets/handouts/short-term-14/14/01.webp)](../../docs/assets/handouts/short-term-14/14/01.webp)
 
 *图 01　短线获利形态共性（二） · [回看 00:00](https://www.bilibili.com/video/BV1ko4y1R7XA/?t=0)*
 
@@ -52,7 +52,7 @@
 
 ## 沪深300指数跟中证500指数
 
-[![第 14 课图 02　一月行情](images/14/02.jpg)](images/14/02.jpg)
+[![第 14 课图 02　一月行情](../../docs/assets/handouts/short-term-14/14/02.webp)](../../docs/assets/handouts/short-term-14/14/02.webp)
 
 *图 02　一月行情 · [回看 06:29](https://www.bilibili.com/video/BV1ko4y1R7XA/?t=389)*
 
@@ -74,7 +74,7 @@
 
 ## 一根小红，一根小绿
 
-[![第 14 课图 03　一根阳线和一根阴线](images/14/03.jpg)](images/14/03.jpg)
+[![第 14 课图 03　一根阳线和一根阴线](../../docs/assets/handouts/short-term-14/14/03.webp)](../../docs/assets/handouts/short-term-14/14/03.webp)
 
 *图 03　一根阳线和一根阴线 · [回看 10:07](https://www.bilibili.com/video/BV1ko4y1R7XA/?t=607)*
 
@@ -140,7 +140,7 @@
 
 ## 你要独立思考，然后有选择地参与群体行动
 
-[![第 14 课图 04　买进的理由](images/14/04.jpg)](images/14/04.jpg)
+[![第 14 课图 04　买进的理由](../../docs/assets/handouts/short-term-14/14/04.webp)](../../docs/assets/handouts/short-term-14/14/04.webp)
 
 *图 04　买进的理由 · [回看 20:02](https://www.bilibili.com/video/BV1ko4y1R7XA/?t=1202)*
 
@@ -166,7 +166,7 @@
 
 ## 有两个攻击日
 
-[![第 14 课图 05　攻击日](images/14/05.jpg)](images/14/05.jpg)
+[![第 14 课图 05　攻击日](../../docs/assets/handouts/short-term-14/14/05.webp)](../../docs/assets/handouts/short-term-14/14/05.webp)
 
 *图 05　攻击日 · [回看 23:48](https://www.bilibili.com/video/BV1ko4y1R7XA/?t=1428)*
 
@@ -184,7 +184,7 @@
 
 ## 就是在刚才阴包阳里面多加一根
 
-[![第 14 课图 06　第三根线](images/14/06.jpg)](images/14/06.jpg)
+[![第 14 课图 06　第三根线](../../docs/assets/handouts/short-term-14/14/06.webp)](../../docs/assets/handouts/short-term-14/14/06.webp)
 
 *图 06　第三根线 · [回看 26:03](https://www.bilibili.com/video/BV1ko4y1R7XA/?t=1563)*
 

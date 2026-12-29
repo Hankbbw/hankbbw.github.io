@@ -4,7 +4,7 @@
 
 ## 卖结果
 
-[![第 14 课图 01　Definite Results](images/14/01.jpg)](images/14/01.jpg)
+[![第 14 课图 01　Definite Results](../../docs/assets/handouts/qiandao-14/14/01.webp)](../../docs/assets/handouts/qiandao-14/14/01.webp)
 
 *图 01　Definite Results · [回看 00:00](https://www.bilibili.com/video/BV1k3JA6cECC/?t=0)*
 
@@ -28,7 +28,7 @@ Always remember that when people buy nursery stock, they expect definite results
 
 然后在开始之前的话呢，先讲清楚，课程全部内容仅用于教学，不含任何投资建议，自主决策，自负盈亏。我们在讲商业，在讲创业，在讲怎么样去销售一个东西。那么你作为消费者，你也理解，别人怎么卖东西给你，双向的。请把“坚持学习”打在屏幕上。
 
-[![第 14 课图 02　反直觉的常识](images/14/02.jpg)](images/14/02.jpg)
+[![第 14 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-14/14/02.webp)](../../docs/assets/handouts/qiandao-14/14/02.webp)
 
 *图 02　反直觉的常识 · [回看 04:31](https://www.bilibili.com/video/BV1k3JA6cECC/?t=271)*
 
@@ -38,13 +38,13 @@ Always remember that when people buy nursery stock, they expect definite results
 
 他们看不懂，看不懂的话里面有很多反直觉的常识，你不积累这些反直觉常识的话呢，到你去跟人家博弈的时候，你就会做傻事。做傻事的原因就是，你被一些反常识的直觉主导你的行为，以为当时很理性，很睿智的决策，到后面回头一看，拍断大腿。
 
-[![第 14 课图 03　四大原则](images/14/03.jpg)](images/14/03.jpg)
+[![第 14 课图 03　四大原则](../../docs/assets/handouts/qiandao-14/14/03.webp)](../../docs/assets/handouts/qiandao-14/14/03.webp)
 
 *图 03　四大原则 · [回看 05:44](https://www.bilibili.com/video/BV1k3JA6cECC/?t=344)*
 
 那么我们还是要强调一下我的四个基本原则，排第一的是家国原则。跟我学东西，为人处事，个人与国家利益相一致。然后，二三四是息价、取舍和坐标原则，这个我们在收藏夹里面，4＋1＋3，有大量的这个免费公开课，已经渗透涉及，你们可以自己去学习。我现在在 B 站也就有530多个视频了，都是免费公开课。
 
-[![第 14 课图 04　Selling](images/14/04.jpg)](images/14/04.jpg)
+[![第 14 课图 04　Selling](../../docs/assets/handouts/qiandao-14/14/04.webp)](../../docs/assets/handouts/qiandao-14/14/04.webp)
 
 *图 04　Selling · [回看 06:22](https://www.bilibili.com/video/BV1k3JA6cECC/?t=382)*
 
@@ -54,7 +54,7 @@ Always remember that when people buy nursery stock, they expect definite results
 
 ## 客户要的结果
 
-[![第 14 课图 05　客户要的结果](images/14/05.jpg)](images/14/05.jpg)
+[![第 14 课图 05　客户要的结果](../../docs/assets/handouts/qiandao-14/14/05.webp)](../../docs/assets/handouts/qiandao-14/14/05.webp)
 
 *图 05　客户要的结果 · [回看 07:24](https://www.bilibili.com/video/BV1k3JA6cECC/?t=444)*
 
@@ -78,7 +78,7 @@ Always remember that when people buy nursery stock, they expect definite results
 
 ## 苗木销售
 
-[![第 14 课图 06　维尔纳的苗木生意](images/14/06.jpg)](images/14/06.jpg)
+[![第 14 课图 06　维尔纳的苗木生意](../../docs/assets/handouts/qiandao-14/14/06.webp)](../../docs/assets/handouts/qiandao-14/14/06.webp)
 
 *图 06　维尔纳的苗木生意 · [回看 11:18](https://www.bilibili.com/video/BV1k3JA6cECC/?t=678)*
 
@@ -154,7 +154,7 @@ Always remember that when people buy nursery stock, they expect definite results
 
 ## 客户的花园
 
-[![第 14 课图 07　客户的花园](images/14/07.jpg)](images/14/07.jpg)
+[![第 14 课图 07　客户的花园](../../docs/assets/handouts/qiandao-14/14/07.webp)](../../docs/assets/handouts/qiandao-14/14/07.webp)
 
 *图 07　客户的花园 · [回看 25:02](https://www.bilibili.com/video/BV1k3JA6cECC/?t=1502)*
 
@@ -190,7 +190,7 @@ Always remember that when people buy nursery stock, they expect definite results
 
 ## 农场主与复购
 
-[![第 14 课图 08　农场主、复购与佣金](images/14/08.jpg)](images/14/08.jpg)
+[![第 14 课图 08　农场主、复购与佣金](../../docs/assets/handouts/qiandao-14/14/08.webp)](../../docs/assets/handouts/qiandao-14/14/08.webp)
 
 *图 08　农场主、复购与佣金 · [回看 31:35](https://www.bilibili.com/video/BV1k3JA6cECC/?t=1895)*
 

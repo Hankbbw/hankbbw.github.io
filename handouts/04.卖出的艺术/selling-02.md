@@ -4,7 +4,7 @@
 
 ## 绝对盘感（以改良强力指标为例）
 
-[![第 2 课图 01　绝对盘感（以改良强力指标为例）](images/02/01.jpg)](images/02/01.jpg)
+[![第 2 课图 01　绝对盘感（以改良强力指标为例）](../../docs/assets/handouts/selling-02/02/01.webp)](../../docs/assets/handouts/selling-02/02/01.webp)
 
 *图 01　绝对盘感（以改良强力指标为例） · [回看 00:00](https://www.bilibili.com/video/BV16b4y1C7SY/?t=0)*
 
@@ -34,7 +34,7 @@
 
 好，这节课给大家讲一讲，具体的深入到一些细节的东西。
 
-[![第 2 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/02/v236.jpg)](images/02/v236.jpg)
+[![第 2 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-02/02/v236.webp)](../../docs/assets/handouts/selling-02/02/v236.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 03:56](https://www.bilibili.com/video/BV16b4y1C7SY/?t=236)*
 
@@ -42,7 +42,7 @@
 
 然后《以短线交易秘诀为生》也在我收藏夹里面，27课加一个考试，为了讲怎么样去做仓位管理，怎么样去做突破，怎么样提高效率。
 
-[![第 2 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/02/v276.jpg)](images/02/v276.jpg)
+[![第 2 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-02/02/v276.webp)](../../docs/assets/handouts/selling-02/02/v276.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 04:36](https://www.bilibili.com/video/BV16b4y1C7SY/?t=276)*
 
@@ -52,7 +52,7 @@
 
 ## 做多中国的行动纲领　楼船夜渡
 
-[![第 2 课图 04　做多中国的行动纲领　楼船夜渡](images/02/02.jpg)](images/02/02.jpg)
+[![第 2 课图 04　做多中国的行动纲领　楼船夜渡](../../docs/assets/handouts/selling-02/02/02.webp)](../../docs/assets/handouts/selling-02/02/02.webp)
 
 *图 04　做多中国的行动纲领　楼船夜渡 · [回看 05:12](https://www.bilibili.com/video/BV16b4y1C7SY/?t=312)*
 
@@ -60,7 +60,7 @@
 
 这个是楼船夜渡，楼船夜渡是做多有色的这一波。我复盘，现在是复盘，已经做完的了。一个是在没方向的过程当中，在回踩年线过程当中是怎么建仓的，然后突破的时候是怎么去突破的，然后卖出的时候是怎么卖出的。用的是2B Reversal，2B Reversal，这个是《专业投机原理》2B原则。这是一种交易的方法。
 
-[![第 2 课图 05　做多中国的行动纲领　出子午谷](images/02/03.jpg)](images/02/03.jpg)
+[![第 2 课图 05　做多中国的行动纲领　出子午谷](../../docs/assets/handouts/selling-02/02/03.webp)](../../docs/assets/handouts/selling-02/02/03.webp)
 
 *图 05　做多中国的行动纲领　出子午谷 · [回看 06:16](https://www.bilibili.com/video/BV16b4y1C7SY/?t=376)*
 
@@ -72,7 +72,7 @@
 
 ## 交易者的归宿是自主研发量化交易模型
 
-[![第 2 课图 06　A.E.发明了FI，L.W.发明WR，我？](images/02/04.jpg)](images/02/04.jpg)
+[![第 2 课图 06　A.E.发明了FI，L.W.发明WR，我？](../../docs/assets/handouts/selling-02/02/04.webp)](../../docs/assets/handouts/selling-02/02/04.webp)
 
 *图 06　A.E.发明了FI，L.W.发明WR，我？ · [回看 07:20](https://www.bilibili.com/video/BV16b4y1C7SY/?t=440)*
 
@@ -86,7 +86,7 @@ A.E.，亚历山大·埃尔德发明了这个FI，Force Index。拉瑞·威廉�
 
 ## 原版强力指标
 
-[![第 2 课图 07　原版强力指标（Force Index）](images/02/05.jpg)](images/02/05.jpg)
+[![第 2 课图 07　原版强力指标（Force Index）](../../docs/assets/handouts/selling-02/02/05.webp)](../../docs/assets/handouts/selling-02/02/05.webp)
 
 *图 07　原版强力指标（Force Index） · [回看 09:16](https://www.bilibili.com/video/BV16b4y1C7SY/?t=556)*
 
@@ -94,7 +94,7 @@ A.E.，亚历山大·埃尔德发明了这个FI，Force Index。拉瑞·威廉�
 
 它的表现是什么？无论是收盘价变动小还是成交量变动小，都会使这个指标的值会接近零。也就是说什么意思呢？就是趋势转变的时候，这个指标会归零，就从高位跌回到零那里去。
 
-[![第 2 课图 08　原版强力指标　变盘归零](images/02/06.jpg)](images/02/06.jpg)
+[![第 2 课图 08　原版强力指标　变盘归零](../../docs/assets/handouts/selling-02/02/06.webp)](../../docs/assets/handouts/selling-02/02/06.webp)
 
 *图 08　原版强力指标　变盘归零 · [回看 10:20](https://www.bilibili.com/video/BV16b4y1C7SY/?t=620)*
 
@@ -108,7 +108,7 @@ A.E.，亚历山大·埃尔德发明了这个FI，Force Index。拉瑞·威廉�
 
 那么变盘归零是他开发这个指标的一个很重要的点，它是用来逃命的，用来逃命的。毕竟你有钱赚，你拿不走，这个对于交易者来说都是一个毁灭性的打击。
 
-[![第 2 课图 09　变盘归零与移动平均值](images/02/07.jpg)](images/02/07.jpg)
+[![第 2 课图 09　变盘归零与移动平均值](../../docs/assets/handouts/selling-02/02/07.webp)](../../docs/assets/handouts/selling-02/02/07.webp)
 
 *图 09　变盘归零与移动平均值 · [回看 12:01](https://www.bilibili.com/video/BV16b4y1C7SY/?t=721)*
 
@@ -128,7 +128,7 @@ A.E.，亚历山大·埃尔德发明了这个FI，Force Index。拉瑞·威廉�
 
 ## 奇衡DK强力指标
 
-[![第 2 课图 10　奇衡DK强力指标](images/02/08.jpg)](images/02/08.jpg)
+[![第 2 课图 10　奇衡DK强力指标](../../docs/assets/handouts/selling-02/02/08.webp)](../../docs/assets/handouts/selling-02/02/08.webp)
 
 *图 10　奇衡DK强力指标 · [回看 15:14](https://www.bilibili.com/video/BV16b4y1C7SY/?t=914)*
 
@@ -142,7 +142,7 @@ A.E.，亚历山大·埃尔德发明了这个FI，Force Index。拉瑞·威廉�
 
 可能有其他小伙伴练了绝对盘感之后，可能从我这个改良的强力指标出发，能够开发出自己的交易模型、自己的交易策略。这个才是我们学习这门课程里面最好玩的东西。你们可以自己组装，但是你连基础都没有的话，你组装什么呢？
 
-[![第 2 课图 11　每单位成交量产生的波动](images/02/09.jpg)](images/02/09.jpg)
+[![第 2 课图 11　每单位成交量产生的波动](../../docs/assets/handouts/selling-02/02/09.webp)](../../docs/assets/handouts/selling-02/02/09.webp)
 
 *图 11　每单位成交量产生的波动 · [回看 17:15](https://www.bilibili.com/video/BV16b4y1C7SY/?t=1035)*
 
@@ -156,7 +156,7 @@ A.E.，亚历山大·埃尔德发明了这个FI，Force Index。拉瑞·威廉�
 
 ## DKFI买，FI卖
 
-[![第 2 课图 12　DKFI买，FI卖](images/02/10.jpg)](images/02/10.jpg)
+[![第 2 课图 12　DKFI买，FI卖](../../docs/assets/handouts/selling-02/02/10.webp)](../../docs/assets/handouts/selling-02/02/10.webp)
 
 *图 12　DKFI买，FI卖 · [回看 18:52](https://www.bilibili.com/video/BV16b4y1C7SY/?t=1132)*
 
@@ -178,7 +178,7 @@ A.E.，亚历山大·埃尔德发明了这个FI，Force Index。拉瑞·威廉�
 
 实际上我用了FI和DKFI去干吗？去把这个30日均线到90日均线的这种，其实类似于金叉死叉的一个趋势跟踪的做法，把它改良了。你如果单纯没有其他的这些cross，交叉，只是用30日均线去控制的话，它的资金曲线不可能是长这样子，它会大幅地波动。
 
-[![第 2 课图 13　你的绝对盘感练到几根K线？](images/02/11.jpg)](images/02/11.jpg)
+[![第 2 课图 13　你的绝对盘感练到几根K线？](../../docs/assets/handouts/selling-02/02/11.webp)](../../docs/assets/handouts/selling-02/02/11.webp)
 
 *图 13　你的绝对盘感练到几根K线？ · [回看 23:02](https://www.bilibili.com/video/BV16b4y1C7SY/?t=1382)*
 

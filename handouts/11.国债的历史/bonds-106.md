@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.03.27 · [今日头条原视频 ↗](https://www.toutiao.com/video/7079657469990928927/)
 
-[![第 106 课图 01　原课件](images/106-01.jpg)](images/106-01.jpg)
+[![第 106 课图 01　原课件](../../docs/assets/handouts/bonds-106/106-01.webp)](../../docs/assets/handouts/bonds-106/106-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7079657469990928927/?t=0)*
 
@@ -12,7 +12,7 @@
 
 长按点赞，强烈推荐。
 
-[![第 106 课图 02　原课件](images/106-02.jpg)](images/106-02.jpg)
+[![第 106 课图 02　原课件](../../docs/assets/handouts/bonds-106/106-02.webp)](../../docs/assets/handouts/bonds-106/106-02.webp)
 
 *图 02 · [回看 00:32](https://www.toutiao.com/video/7079657469990928927/?t=32)*
 
@@ -20,7 +20,7 @@
 
 为什么德国没有在一战期间出现显著的通货膨胀呢？原因可能有三个。
 
-[![第 106 课图 03　原课件](images/106-03.jpg)](images/106-03.jpg)
+[![第 106 课图 03　原课件](../../docs/assets/handouts/bonds-106/106-03.webp)](../../docs/assets/handouts/bonds-106/106-03.webp)
 
 *图 03 · [回看 01:12](https://www.toutiao.com/video/7079657469990928927/?t=72)*
 
@@ -28,7 +28,7 @@
 
 原因二，消息封锁。德国军队严格封锁消息，民众相信德国会取胜，战后物价会恢复，因此没有形成一致性的通胀预期。也就是钱没有涌出来去买东西、囤东西。
 
-[![第 106 课图 04　原课件](images/106-04.jpg)](images/106-04.jpg)
+[![第 106 课图 04　原课件](../../docs/assets/handouts/bonds-106/106-04.webp)](../../docs/assets/handouts/bonds-106/106-04.webp)
 
 *图 04 · [回看 01:51](https://www.toutiao.com/video/7079657469990928927/?t=111)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.28 · [今日头条原视频 ↗](https://www.toutiao.com/video/7035494171351876133/)
 
-[![第 072 课图 01　原课件](images/072-01.jpg)](images/072-01.jpg)
+[![第 072 课图 01　原课件](../../docs/assets/handouts/bonds-072/072-01.webp)](../../docs/assets/handouts/bonds-072/072-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7035494171351876133/?t=0)*
 
@@ -10,7 +10,7 @@
 
 你猜南方同盟的国债、州债和铁路债哪个违约概率更高呢？大家可以打在弹幕上猜一下。长按点赞，强烈推荐。3、2、1，好，我们来揭晓了。
 
-[![第 072 课图 02　原课件](images/072-02.jpg)](images/072-02.jpg)
+[![第 072 课图 02　原课件](../../docs/assets/handouts/bonds-072/072-02.webp)](../../docs/assets/handouts/bonds-072/072-02.webp)
 
 *图 02 · [回看 00:32](https://www.toutiao.com/video/7035494171351876133/?t=32)*
 

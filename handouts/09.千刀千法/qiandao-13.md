@@ -4,7 +4,7 @@
 
 ## 样布与衬衫
 
-[![第 13 课图 01　从样布到衬衫](images/13/01.jpg)](images/13/01.jpg)
+[![第 13 课图 01　从样布到衬衫](../../docs/assets/handouts/qiandao-13/13/01.webp)](../../docs/assets/handouts/qiandao-13/13/01.webp)
 
 *图 01　从样布到衬衫 · [回看 00:00](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=0)*
 
@@ -24,7 +24,7 @@
 
 本课讨论什么是服务场景。
 
-[![第 13 课图 02　服务场景](images/13/02.jpg)](images/13/02.jpg)
+[![第 13 课图 02　服务场景](../../docs/assets/handouts/qiandao-13/13/02.webp)](../../docs/assets/handouts/qiandao-13/13/02.webp)
 
 *图 02　服务场景 · [回看 03:28](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=208)*
 
@@ -34,7 +34,7 @@
 
 ## Servicescape
 
-[![第 13 课图 03　Servicescape](images/13/03.jpg)](images/13/03.jpg)
+[![第 13 课图 03　Servicescape](../../docs/assets/handouts/qiandao-13/13/03.webp)](../../docs/assets/handouts/qiandao-13/13/03.webp)
 
 *图 03　Servicescape · [回看 03:56](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=236)*
 
@@ -50,7 +50,7 @@
 
 在开始之前必须强调，课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 13 课图 04　反直觉的常识](images/13/04.jpg)](images/13/04.jpg)
+[![第 13 课图 04　反直觉的常识](../../docs/assets/handouts/qiandao-13/13/04.webp)](../../docs/assets/handouts/qiandao-13/13/04.webp)
 
 *图 04　反直觉的常识 · [回看 06:28](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=388)*
 
@@ -60,13 +60,13 @@
 
 四大原则，家国原则排第一。
 
-[![第 13 课图 05　四大原则](images/13/05.jpg)](images/13/05.jpg)
+[![第 13 课图 05　四大原则](../../docs/assets/handouts/qiandao-13/13/05.webp)](../../docs/assets/handouts/qiandao-13/13/05.webp)
 
 *图 05　四大原则 · [回看 07:08](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=428)*
 
 为人处事，个人与国家利益要相一致。学了这些知识，要对这个国家有利。然后第二、第三、第四是息价原则、取舍原则、坐标原则。这个在“4＋1＋3”收藏夹里面的内容都有渗透，大家去学习。
 
-[![第 13 课图 06　Selling](images/13/06.jpg)](images/13/06.jpg)
+[![第 13 课图 06　Selling](../../docs/assets/handouts/qiandao-13/13/06.webp)](../../docs/assets/handouts/qiandao-13/13/06.webp)
 
 *图 06　Selling · [回看 07:35](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=455)*
 
@@ -74,7 +74,7 @@
 
 ## 服务场景
 
-[![第 13 课图 07　环境、有形证据与服务](images/13/07.jpg)](images/13/07.jpg)
+[![第 13 课图 07　环境、有形证据与服务](../../docs/assets/handouts/qiandao-13/13/07.webp)](../../docs/assets/handouts/qiandao-13/13/07.webp)
 
 *图 07　环境、有形证据与服务 · [回看 08:15](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=495)*
 
@@ -110,7 +110,7 @@
 
 ## 三大类服务场景
 
-[![第 13 课图 08　三大类服务场景](images/13/08.jpg)](images/13/08.jpg)
+[![第 13 课图 08　三大类服务场景](../../docs/assets/handouts/qiandao-13/13/08.webp)](../../docs/assets/handouts/qiandao-13/13/08.webp)
 
 *图 08　三大类服务场景 · [回看 15:37](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=937)*
 
@@ -120,7 +120,7 @@
 
 这段你要手抄给我。
 
-[![第 13 课图 09　商品平台、服务与 AI 平台](images/13/09.jpg)](images/13/09.jpg)
+[![第 13 课图 09　商品平台、服务与 AI 平台](../../docs/assets/handouts/qiandao-13/13/09.webp)](../../docs/assets/handouts/qiandao-13/13/09.webp)
 
 *图 09　商品平台、服务与 AI 平台 · [回看 16:27](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=987)*
 
@@ -130,7 +130,7 @@
 
 然后平台选择应用 AI 来构建更多服务场景，是因为担心有 AI 公司先于平台的手。什么叫先于平台的手？先手就是 AI 公司哪天它的技术构造出了更符合消费者要求的这种服务场景，来进行交付和售后，消费者就会从平台转移到这家或者说这一类 AI 公司。所以平台它要占领这个 AI 构建服务场景的高地，就是这个原因了。
 
-[![第 13 课图 10　前置体验](images/13/10.jpg)](images/13/10.jpg)
+[![第 13 课图 10　前置体验](../../docs/assets/handouts/qiandao-13/13/10.webp)](../../docs/assets/handouts/qiandao-13/13/10.webp)
 
 *图 10　前置体验 · [回看 18:09](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=1089)*
 
@@ -146,7 +146,7 @@
 
 ## 上门推销
 
-[![第 13 课图 11　格里森与上门推销](images/13/11.jpg)](images/13/11.jpg)
+[![第 13 课图 11　格里森与上门推销](../../docs/assets/handouts/qiandao-13/13/11.webp)](../../docs/assets/handouts/qiandao-13/13/11.webp)
 
 *图 11　格里森与上门推销 · [回看 20:30](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=1230)*
 
@@ -166,7 +166,7 @@
 
 然后约翰·格里森在翻身之前没有解决这个问题，所以他翻不了身。后面他怎么解决的，就来了。
 
-[![第 13 课图 12　开场白](images/13/12.jpg)](images/13/12.jpg)
+[![第 13 课图 12　开场白](../../docs/assets/handouts/qiandao-13/13/12.webp)](../../docs/assets/handouts/qiandao-13/13/12.webp)
 
 *图 12　开场白 · [回看 24:19](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=1459)*
 
@@ -194,7 +194,7 @@
 
 ## 西装的袖子
 
-[![第 13 课图 13　办公室里的对话](images/13/13.jpg)](images/13/13.jpg)
+[![第 13 课图 13　办公室里的对话](../../docs/assets/handouts/qiandao-13/13/13.webp)](../../docs/assets/handouts/qiandao-13/13/13.webp)
 
 *图 13　办公室里的对话 · [回看 29:04](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=1744)*
 
@@ -212,7 +212,7 @@
 
 ## 看样布与量尺寸
 
-[![第 13 课图 14　样布与订单](images/13/14.jpg)](images/13/14.jpg)
+[![第 13 课图 14　样布与订单](../../docs/assets/handouts/qiandao-13/13/14.webp)](../../docs/assets/handouts/qiandao-13/13/14.webp)
 
 *图 14　样布与订单 · [回看 32:25](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=1945)*
 
@@ -230,7 +230,7 @@
 
 就是一个老手，他创造一个服务场景的话，他会通过调动目标客户的心理来使他产生落差，一褒一贬，一褒一贬，产生落差。他的内心动了，他就会有重新决策的冲动。
 
-[![第 13 课图 15　量尺寸](images/13/15.jpg)](images/13/15.jpg)
+[![第 13 课图 15　量尺寸](../../docs/assets/handouts/qiandao-13/13/15.webp)](../../docs/assets/handouts/qiandao-13/13/15.webp)
 
 *图 15　量尺寸 · [回看 35:50](https://www.bilibili.com/video/BV17XEs6UEiZ/?t=2150)*
 

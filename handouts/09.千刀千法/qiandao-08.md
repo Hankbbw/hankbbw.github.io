@@ -4,7 +4,7 @@
 
 ## J. C. Penney
 
-[![第 8 课图 01　J. C. Penney](images/08/01.jpg)](images/08/01.jpg)
+[![第 8 课图 01　J. C. Penney](../../docs/assets/handouts/qiandao-08/08/01.webp)](../../docs/assets/handouts/qiandao-08/08/01.webp)
 
 *图 01　J. C. Penney · [回看 00:00](https://www.bilibili.com/video/BV1snSZBZEA3/?t=0)*
 
@@ -34,7 +34,7 @@
 
 好，先把“坚持学习”打在屏幕上。无论如何都要把自己的头脑武装起来，不然的话，你就在现实生活当中碌碌无为，经历一个又一个的波折。
 
-[![第 8 课图 02　反直觉的常识](images/08/02.jpg)](images/08/02.jpg)
+[![第 8 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-08/08/02.webp)](../../docs/assets/handouts/qiandao-08/08/02.webp)
 
 *图 02　反直觉的常识 · [回看 03:41](https://www.bilibili.com/video/BV1snSZBZEA3/?t=221)*
 
@@ -46,7 +46,7 @@
 
 所以你要了解，积累更多的反直觉的常识，否则你就会被反常识的直觉影响你的行动。事后你会看自己为什么、怎么那么傻呀？但是只缘身在此山中。
 
-[![第 8 课图 03　四大原则](images/08/03.jpg)](images/08/03.jpg)
+[![第 8 课图 03　四大原则](../../docs/assets/handouts/qiandao-08/08/03.webp)](../../docs/assets/handouts/qiandao-08/08/03.webp)
 
 *图 03　四大原则 · [回看 05:03](https://www.bilibili.com/video/BV1snSZBZEA3/?t=303)*
 
@@ -56,7 +56,7 @@
 
 ## 连锁零售
 
-[![第 8 课图 04　连锁零售](images/08/04.jpg)](images/08/04.jpg)
+[![第 8 课图 04　连锁零售](../../docs/assets/handouts/qiandao-08/08/04.webp)](../../docs/assets/handouts/qiandao-08/08/04.webp)
 
 *图 04　连锁零售 · [回看 05:36](https://www.bilibili.com/video/BV1snSZBZEA3/?t=336)*
 
@@ -88,7 +88,7 @@
 
 ## 彭尼公司
 
-[![第 8 课图 05　彭尼公司的发展历程（一）](images/08/05.jpg)](images/08/05.jpg)
+[![第 8 课图 05　彭尼公司的发展历程（一）](../../docs/assets/handouts/qiandao-08/08/05.webp)](../../docs/assets/handouts/qiandao-08/08/05.webp)
 
 *图 05　彭尼公司的发展历程（一） · [回看 10:36](https://www.bilibili.com/video/BV1snSZBZEA3/?t=636)*
 
@@ -128,7 +128,7 @@
 
 原有的这种模式，它需要什么？它需要多元化。多元化的话，正常来说应该是横向一体化。正因为它的多元化是对的，就是说同样一群客户，你买日用品的，然后你去买药，你是正常的。就是说同一个客户的多种需求尽可能地去满足，所以为什么叫一站式零售呢？
 
-[![第 8 课图 06　彭尼公司的发展历程（二）](images/08/06.jpg)](images/08/06.jpg)
+[![第 8 课图 06　彭尼公司的发展历程（二）](../../docs/assets/handouts/qiandao-08/08/06.webp)](../../docs/assets/handouts/qiandao-08/08/06.webp)
 
 *图 06　彭尼公司的发展历程（二） · [回看 17:05](https://www.bilibili.com/video/BV1snSZBZEA3/?t=1025)*
 
@@ -188,7 +188,7 @@
 
 ## 从店员到创业
 
-[![第 8 课图 07　店员工资与创业](images/08/07.jpg)](images/08/07.jpg)
+[![第 8 课图 07　店员工资与创业](../../docs/assets/handouts/qiandao-08/08/07.webp)](../../docs/assets/handouts/qiandao-08/08/07.webp)
 
 *图 07　店员工资与创业 · [回看 26:38](https://www.bilibili.com/video/BV1snSZBZEA3/?t=1598)*
 
@@ -222,7 +222,7 @@
 
 ## 首年销售与分成
 
-[![第 8 课图 08　首年销售与分成](images/08/08.jpg)](images/08/08.jpg)
+[![第 8 课图 08　首年销售与分成](../../docs/assets/handouts/qiandao-08/08/08.webp)](../../docs/assets/handouts/qiandao-08/08/08.webp)
 
 *图 08　首年销售与分成 · [回看 30:57](https://www.bilibili.com/video/BV1snSZBZEA3/?t=1857)*
 
@@ -254,7 +254,7 @@
 
 ## 一站式零售
 
-[![第 8 课图 09　销售人才与一站式零售](images/08/09.jpg)](images/08/09.jpg)
+[![第 8 课图 09　销售人才与一站式零售](../../docs/assets/handouts/qiandao-08/08/09.webp)](../../docs/assets/handouts/qiandao-08/08/09.webp)
 
 *图 09　销售人才与一站式零售 · [回看 35:29](https://www.bilibili.com/video/BV1snSZBZEA3/?t=2129)*
 

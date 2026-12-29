@@ -4,7 +4,7 @@
 
 ## 留在“圣诞树”上的男人
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/01.png" aria-label="查看课件 1 原图"><img src="/assets/handouts/newton-1720/01.png" width="852" height="480" loading="eager" alt="课件 1　留在“圣诞树”上的男人"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/01.webp" aria-label="查看课件 1 原图"><img src="../../docs/assets/handouts/newton-1720/01.webp" width="852" height="480" loading="eager" alt="课件 1　留在“圣诞树”上的男人"></a></figure>
 
 小伙伴们大家好！我是收盘之后最才华横溢的奇衡DK-CAPITAL，DK跟CAPITAL之间有一小横的。一天在涨知识，一辈子都在涨知识。
 
@@ -32,7 +32,7 @@
 
 ## 顿，你为什么关注起国库的事？
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/02.png" aria-label="查看课件 2 原图"><img src="/assets/handouts/newton-1720/02.png" width="852" height="480" loading="lazy" alt="课件 2　顿，你为什么关注起国库的事？"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/02.webp" aria-label="查看课件 2 原图"><img src="../../docs/assets/handouts/newton-1720/02.webp" width="852" height="480" loading="lazy" alt="课件 2　顿，你为什么关注起国库的事？"></a></figure>
 
 顿，你是搞物理的，算天体的，为什么关注起国库的事？你心里面念叨着，以前人们简称我为“牛”，那件事以后就改称为“顿”了。
 
@@ -60,7 +60,7 @@
 
 ## 海对岸的另一个天才
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/03.png" aria-label="查看课件 3 原图"><img src="/assets/handouts/newton-1720/03.png" width="852" height="480" loading="lazy" alt="课件 3　海对岸的另一个天才"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/03.webp" aria-label="查看课件 3 原图"><img src="../../docs/assets/handouts/newton-1720/03.webp" width="852" height="480" loading="lazy" alt="课件 3　海对岸的另一个天才"></a></figure>
 
 问题就在于，为什么人家会聘请你做这个皇家铸币局的局长？为什么？因为在法国，在海洋的对岸，敌在海对岸。你看过《巨人》就知道了，敌在海对岸。
 
@@ -80,7 +80,7 @@
 
 ## 西班牙王位继承战争
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/04.png" aria-label="查看课件 4 原图"><img src="/assets/handouts/newton-1720/04.png" width="852" height="480" loading="lazy" alt="课件 4　西班牙王位继承战争"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/04.webp" aria-label="查看课件 4 原图"><img src="../../docs/assets/handouts/newton-1720/04.webp" width="852" height="480" loading="lazy" alt="课件 4　西班牙王位继承战争"></a></figure>
 
 那么为什么，为什么约翰罗要做这个，约翰·劳要做这个实验，要做这番操作，密西西比泡沫？
 
@@ -102,7 +102,7 @@
 
 ## 1714年，英国和法国开始部署化债
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/05.png" aria-label="查看课件 5 原图"><img src="/assets/handouts/newton-1720/05.png" width="852" height="480" loading="lazy" alt="课件 5　1714年，英国和法国开始部署化债"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/05.webp" aria-label="查看课件 5 原图"><img src="../../docs/assets/handouts/newton-1720/05.webp" width="852" height="480" loading="lazy" alt="课件 5　1714年，英国和法国开始部署化债"></a></figure>
 
 那，这个西班牙王位继承战争结束之后，英国和法国在1714年就开始部署什么？化债，开始部署化债。把“化债”打在屏幕上。
 
@@ -118,7 +118,7 @@
 
 ## 造一个泡沫来偷你家的矿
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/06.png" aria-label="查看课件 6 原图"><img src="/assets/handouts/newton-1720/06.png" width="852" height="480" loading="lazy" alt="课件 6　造一个泡沫来偷你家的矿"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/06.webp" aria-label="查看课件 6 原图"><img src="../../docs/assets/handouts/newton-1720/06.webp" width="852" height="480" loading="lazy" alt="课件 6　造一个泡沫来偷你家的矿"></a></figure>
 
 然后，牛、牛厂长，你发现约翰罗化债的策略是什么？造一个泡沫来偷你家的矿。这个就是密西西比泡沫的一个总结了。
 
@@ -144,7 +144,7 @@
 
 ## 1720年，你决定……
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/07.png" aria-label="查看课件 7 原图"><img src="/assets/handouts/newton-1720/07.png" width="852" height="480" loading="lazy" alt="课件 7　1720年，你决定……"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/07.webp" aria-label="查看课件 7 原图"><img src="../../docs/assets/handouts/newton-1720/07.webp" width="852" height="480" loading="lazy" alt="课件 7　1720年，你决定……"></a></figure>
 
 所以你心里面就有一个想法，他们偷我们家的矿，我们也偷回他们家的矿。你密西西比泡沫，我南海泡沫。
 
@@ -160,7 +160,7 @@
 
 ## 两个泡沫同年破灭
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/08.png" aria-label="查看课件 8 原图"><img src="/assets/handouts/newton-1720/08.png" width="852" height="480" loading="lazy" alt="课件 8　两个泡沫同年破灭"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/08.webp" aria-label="查看课件 8 原图"><img src="../../docs/assets/handouts/newton-1720/08.webp" width="852" height="480" loading="lazy" alt="课件 8　两个泡沫同年破灭"></a></figure>
 
 我留给你们一个问题，就是密西西比泡沫和南海泡沫同样在1720年破灭，那为什么法国进一步变得衰弱，而英国变得强盛？
 
@@ -168,7 +168,7 @@
 
 ## 此时此刻，正如彼时彼刻
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/09.png" aria-label="查看课件 9 原图"><img src="/assets/handouts/newton-1720/09.png" width="852" height="480" loading="lazy" alt="课件 9　此时此刻，正如彼时彼刻"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/09.webp" aria-label="查看课件 9 原图"><img src="../../docs/assets/handouts/newton-1720/09.webp" width="852" height="480" loading="lazy" alt="课件 9　此时此刻，正如彼时彼刻"></a></figure>
 
 此时此刻，正如彼时彼刻。1716年5月，约翰罗获得授权成立通用银行。1720年2月，英国南海公司提交的计划经议会通过。2025年7月……
 
@@ -176,4 +176,4 @@
 
 去预约《日历2027》。今天讲到这里。
 
-<figure class="slide"><a href="/assets/handouts/newton-1720/10.png" aria-label="查看课件 10 原图"><img src="/assets/handouts/newton-1720/10.png" width="852" height="480" loading="lazy" alt="课件 10　日历2027"></a></figure>
+<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/10.webp" aria-label="查看课件 10 原图"><img src="../../docs/assets/handouts/newton-1720/10.webp" width="852" height="480" loading="lazy" alt="课件 10　日历2027"></a></figure>

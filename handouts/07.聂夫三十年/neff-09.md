@@ -4,7 +4,7 @@
 
 ## 自由现金流炼成阵
 
-[![第 9 课图 01　月薪人看业绩，年薪人看分红](images/09/01.jpg)](images/09/01.jpg)
+[![第 9 课图 01　月薪人看业绩，年薪人看分红](../../docs/assets/handouts/neff-09/09/01.webp)](../../docs/assets/handouts/neff-09/09/01.webp)
 
 *图 01　月薪人看业绩，年薪人看分红 · [回看 00:00](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=0)*
 
@@ -22,7 +22,7 @@
 
 同时还要提一提，收藏夹里面的“4+1”，作手术录、砖头、秘诀为生、卖艺和与弈，这个要听的。然后再加一个 1，就是林奇拾贝系列。我觉得林奇拾贝系列对于创业者、生意人和企业管理者，还有打工人都适合听，林奇拾贝。那聂夫三十年的话，其实这个观众画像也差不多，但是这一节课比较适合打工人和创业者。
 
-[![第 9 课图 02　家国、息价、取舍、坐标](images/09/02.jpg)](images/09/02.jpg)
+[![第 9 课图 02　家国、息价、取舍、坐标](../../docs/assets/handouts/neff-09/09/02.webp)](../../docs/assets/handouts/neff-09/09/02.webp)
 
 *图 02　家国、息价、取舍、坐标 · [回看 03:22](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=202)*
 
@@ -36,7 +36,7 @@
 
 ## 月薪人与年薪人
 
-[![第 9 课图 03　公司、契约与分配](images/09/03.jpg)](images/09/03.jpg)
+[![第 9 课图 03　公司、契约与分配](../../docs/assets/handouts/neff-09/09/03.webp)](../../docs/assets/handouts/neff-09/09/03.webp)
 
 *图 03　公司、契约与分配 · [回看 05:04](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=304)*
 
@@ -86,7 +86,7 @@
 
 ## 成为年薪人
 
-[![第 9 课图 04　合伙人式分红、项目式分红、所有权分红](images/09/04.jpg)](images/09/04.jpg)
+[![第 9 课图 04　合伙人式分红、项目式分红、所有权分红](../../docs/assets/handouts/neff-09/09/04.webp)](../../docs/assets/handouts/neff-09/09/04.webp)
 
 *图 04　合伙人式分红、项目式分红、所有权分红 · [回看 16:15](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=975)*
 
@@ -104,13 +104,13 @@
 
 ## 关于分红，有两种声音
 
-[![第 9 课图 05　关于分红，有两种声音](images/09/05.jpg)](images/09/05.jpg)
+[![第 9 课图 05　关于分红，有两种声音](../../docs/assets/handouts/neff-09/09/05.webp)](../../docs/assets/handouts/neff-09/09/05.webp)
 
 *图 05　关于分红，有两种声音 · [回看 18:59](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1139)*
 
 好了，那么关于分红的话，我们来进一步讲。关于分红的话有两种声音，一种是分红不如留存，留存在公司里面继续滚雪球，另一种是分红不可或缺。两种声音，我们一定要讨论一下的。
 
-[![第 9 课图 06　奥马哈先知，沃伦·巴菲特](images/09/06.jpg)](images/09/06.jpg)
+[![第 9 课图 06　奥马哈先知，沃伦·巴菲特](../../docs/assets/handouts/neff-09/09/06.webp)](../../docs/assets/handouts/neff-09/09/06.webp)
 
 *图 06　奥马哈先知，沃伦·巴菲特 · [回看 19:22](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1162)*
 
@@ -122,13 +122,13 @@
 
 但是你要知道，他自己不分红，但是他投别人呢？就把他投的公司现金流就接管过来了。所以他的所有的对外的投资其实都是冲着别人的现金流去的。他投哪一家呢？他主要也是盯着人家的自由现金流。所以他越并购，他手上可以动用的现金就越多，然后他又不对外分红。所以他很注重这个现金流的增长，反而不太注重这个业绩的增长。
 
-[![第 9 课图 07　本杰明·格雷厄姆](images/09/07.jpg)](images/09/07.jpg)
+[![第 9 课图 07　本杰明·格雷厄姆](../../docs/assets/handouts/neff-09/09/07.webp)](../../docs/assets/handouts/neff-09/09/07.webp)
 
 *图 07　本杰明·格雷厄姆 · [回看 21:16](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1276)*
 
 因为他的老师跟他有截然不同的观点，就是这个本杰明·格雷厄姆。他是认为分红回报是公司成长中最为可靠的部分，而我是双手双脚都赞成的，举起来赞成的，实实在在的。当然有一种例外，有一种就是你要查一下这个财务报表，有些是借钱来分红的，用来粉饰门面的，这种要会排查。
 
-[![第 9 课图 08　分红是股东看得见的回报](images/09/08.jpg)](images/09/08.jpg)
+[![第 9 课图 08　分红是股东看得见的回报](../../docs/assets/handouts/neff-09/09/08.webp)](../../docs/assets/handouts/neff-09/09/08.webp)
 
 *图 08　分红是股东看得见的回报 · [回看 21:56](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1316)*
 
@@ -136,7 +136,7 @@
 
 ## 洛克菲勒的分红
 
-[![第 9 课图 09　垂直一体化鼻祖洛克菲勒](images/09/09.jpg)](images/09/09.jpg)
+[![第 9 课图 09　垂直一体化鼻祖洛克菲勒](../../docs/assets/handouts/neff-09/09/09.webp)](../../docs/assets/handouts/neff-09/09/09.webp)
 
 *图 09　垂直一体化鼻祖洛克菲勒 · [回看 22:16](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1336)*
 
@@ -156,7 +156,7 @@
 
 所以人家拿到分红，躺赢，是应得的。你千万不要觉得，你通过你的什么聪明才智，不用去判断，只是通过坚持就能躺赢。No。你一定要有策略，策略的话在于你要武装自己的头脑，你要学习，知道吧？
 
-[![第 9 课图 10　对不分红的公司，我都不敢确定它的业绩究竟可不可靠](images/09/10.jpg)](images/09/10.jpg)
+[![第 9 课图 10　对不分红的公司，我都不敢确定它的业绩究竟可不可靠](../../docs/assets/handouts/neff-09/09/10.webp)](../../docs/assets/handouts/neff-09/09/10.webp)
 
 *图 10　对不分红的公司，我都不敢确定它的业绩究竟可不可靠 · [回看 26:21](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1581)*
 
@@ -164,7 +164,7 @@
 
 ## 从管过程到管结果
 
-[![第 9 课图 11　从月薪者到年薪者的惊险一跃](images/09/11.jpg)](images/09/11.jpg)
+[![第 9 课图 11　从月薪者到年薪者的惊险一跃](../../docs/assets/handouts/neff-09/09/11.webp)](../../docs/assets/handouts/neff-09/09/11.webp)
 
 *图 11　从月薪者到年薪者的惊险一跃 · [回看 27:15](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1635)*
 
@@ -176,7 +176,7 @@
 
 你通常只是关注这个经营，你以为这个净利那部分就是你拿来分的钱。如果你去创业，开店，很多人这样子。
 
-[![第 9 课图 12　营业收入、毛利与净利](images/09/12.jpg)](images/09/12.jpg)
+[![第 9 课图 12　营业收入、毛利与净利](../../docs/assets/handouts/neff-09/09/12.webp)](../../docs/assets/handouts/neff-09/09/12.webp)
 
 *图 12　营业收入、毛利与净利 · [回看 29:02](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1742)*
 
@@ -192,7 +192,7 @@
 
 ## 成为年薪者的门槛
 
-[![第 9 课图 13　权责发生制与收付实现制](images/09/13.jpg)](images/09/13.jpg)
+[![第 9 课图 13　权责发生制与收付实现制](../../docs/assets/handouts/neff-09/09/13.webp)](../../docs/assets/handouts/neff-09/09/13.webp)
 
 *图 13　权责发生制与收付实现制 · [回看 32:02](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=1922)*
 
@@ -214,7 +214,7 @@
 
 ## 自由现金流
 
-[![第 9 课图 14　自由现金流与第 N 增长曲线](images/09/14.jpg)](images/09/14.jpg)
+[![第 9 课图 14　自由现金流与第 N 增长曲线](../../docs/assets/handouts/neff-09/09/14.webp)](../../docs/assets/handouts/neff-09/09/14.webp)
 
 *图 14　自由现金流与第 N 增长曲线 · [回看 36:14](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2174)*
 
@@ -230,13 +230,13 @@
 
 那么你有这个自由现金流之后的话，当你这个公司在原来的产业发展到瓶颈的时候，你去开发、开拓第二增长曲线、第三增长曲线的时候，你就不依赖于对外融资了。那么你的股本稀释，还有你的这个财务压力，都会小。那么对于老股东来说，这就很好的一个现象，它不会被稀释嘛。
 
-[![第 9 课图 15　自由现金流 FCF](images/09/15.jpg)](images/09/15.jpg)
+[![第 9 课图 15　自由现金流 FCF](../../docs/assets/handouts/neff-09/09/15.webp)](../../docs/assets/handouts/neff-09/09/15.webp)
 
 *图 15　自由现金流 FCF · [回看 38:35](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2315)*
 
 这个是公式。自由现金流，那等于息税前利润减去税款，减去折旧和摊销，再减去营运资本变动，再减去这个资本支出。
 
-[![第 9 课图 16　营业收入、营业成本、费用是否可预测？](images/09/16.jpg)](images/09/16.jpg)
+[![第 9 课图 16　营业收入、营业成本、费用是否可预测？](../../docs/assets/handouts/neff-09/09/16.webp)](../../docs/assets/handouts/neff-09/09/16.webp)
 
 *图 16　营业收入、营业成本、费用是否可预测？ · [回看 38:59](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2339)*
 
@@ -252,7 +252,7 @@
 
 ## 可可豆与人工智能显卡
 
-[![第 9 课图 17　可可豆与人工智能显卡](images/09/17.jpg)](images/09/17.jpg)
+[![第 9 课图 17　可可豆与人工智能显卡](../../docs/assets/handouts/neff-09/09/17.webp)](../../docs/assets/handouts/neff-09/09/17.webp)
 
 *图 17　可可豆与人工智能显卡 · [回看 41:29](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2489)*
 
@@ -266,7 +266,7 @@
 
 ## 怎样的生意有利于累积自由现金流？
 
-[![第 9 课图 18　怎样的生意有利于累积自由现金流？](images/09/18.jpg)](images/09/18.jpg)
+[![第 9 课图 18　怎样的生意有利于累积自由现金流？](../../docs/assets/handouts/neff-09/09/18.webp)](../../docs/assets/handouts/neff-09/09/18.webp)
 
 *图 18　怎样的生意有利于累积自由现金流？ · [回看 43:11](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2591)*
 
@@ -276,7 +276,7 @@
 
 然后是一次性投入加上零成本复制这种模式，IT、游戏。你比如说比尔·盖茨那个生意。最初他卖那个光盘，那个光盘值多少钱呢？一个光盘值多少钱，对不对？他开发出了 Windows 之后，他刻到那个光盘上面卖，那光盘值几个钱？几乎是零成本地去复制。还有一个，互联网的广告平台。
 
-[![第 9 课图 19　天花板、轻资产与边际成本](images/09/19.jpg)](images/09/19.jpg)
+[![第 9 课图 19　天花板、轻资产与边际成本](../../docs/assets/handouts/neff-09/09/19.webp)](../../docs/assets/handouts/neff-09/09/19.webp)
 
 *图 19　天花板、轻资产与边际成本 · [回看 44:49](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2689)*
 
@@ -294,7 +294,7 @@
 
 ## 螳螂捕蝉，黄雀在后
 
-[![第 9 课图 20　怎样利用年薪人找到自由现金流？](images/09/20.jpg)](images/09/20.jpg)
+[![第 9 课图 20　怎样利用年薪人找到自由现金流？](../../docs/assets/handouts/neff-09/09/20.webp)](../../docs/assets/handouts/neff-09/09/20.webp)
 
 *图 20　怎样利用年薪人找到自由现金流？ · [回看 48:01](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2881)*
 
@@ -302,19 +302,19 @@
 
 这个时候才到呼应这个题目，自由现金流炼成阵。没那么复杂，不要想得太复杂。越高端的东西，越有效的东西，越简单。
 
-[![第 9 课图 21　在时间维度，一切波动周而复始](images/09/21.jpg)](images/09/21.jpg)
+[![第 9 课图 21　在时间维度，一切波动周而复始](../../docs/assets/handouts/neff-09/09/21.webp)](../../docs/assets/handouts/neff-09/09/21.webp)
 
 *图 21　在时间维度，一切波动周而复始 · [回看 48:46](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2926)*
 
 第一个，在时间的维度，一切波动都是周而复始。你们看到的时尚，其实在活得足够长的人的眼里，它是一种复古。希望你们能够理解这个东西。人的需求几乎是没有太大变化的，但是满足需求的方式在不断地进步。这是一个前提，这是个圆，周而复始。
 
-[![第 9 课图 22　在空间维度，一切波动终是矩形](images/09/22.jpg)](images/09/22.jpg)
+[![第 9 课图 22　在空间维度，一切波动终是矩形](../../docs/assets/handouts/neff-09/09/22.webp)](../../docs/assets/handouts/neff-09/09/22.webp)
 
 *图 22　在空间维度，一切波动终是矩形 · [回看 49:16](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2956)*
 
 好，在空间的维度，一切波动终是矩形。“终”是最后，当它发展的过程当中，它不一定是，它不规则的。但是最后它比较成熟了，尤其是实现这种突破的时候，它会形成一种矩形。矩形的意思就是它有边界，在边界内它是混沌的，边界外它不是混沌的。
 
-[![第 9 课图 23　在时间和空间里面，寻找周而复始的刚刚发生](images/09/23.jpg)](images/09/23.jpg)
+[![第 9 课图 23　在时间和空间里面，寻找周而复始的刚刚发生](../../docs/assets/handouts/neff-09/09/23.webp)](../../docs/assets/handouts/neff-09/09/23.webp)
 
 *图 23　在时间和空间里面，寻找周而复始的刚刚发生 · [回看 49:49](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=2989)*
 
@@ -324,7 +324,7 @@
 
 如果你们对整个思维的方式还是有些不懂，那你就去爬楼学习收藏夹里面的“4+1+1”，好吧？好，To be continued。
 
-[![第 9 课图 24　To be continued](images/09/24.jpg)](images/09/24.jpg)
+[![第 9 课图 24　To be continued](../../docs/assets/handouts/neff-09/09/24.webp)](../../docs/assets/handouts/neff-09/09/24.webp)
 
 *图 24　To be continued · [回看 51:10](https://www.bilibili.com/video/BV1bK421Y7Gx/?t=3070)*
 

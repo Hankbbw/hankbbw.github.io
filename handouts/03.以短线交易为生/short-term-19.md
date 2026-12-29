@@ -4,7 +4,7 @@
 
 ## 为什么你会错失交易良机
 
-[![第 19 课图 01　你为什么会错失交易良机？](images/19/01.jpg)](images/19/01.jpg)
+[![第 19 课图 01　你为什么会错失交易良机？](../../docs/assets/handouts/short-term-19/19/01.webp)](../../docs/assets/handouts/short-term-19/19/01.webp)
 
 *图 01　你为什么会错失交易良机？ · [回看 00:00](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=0)*
 
@@ -38,7 +38,7 @@
 
 ## 你学习知识不要求高深，要求实用
 
-[![第 19 课图 02　三月九日](images/19/02.jpg)](images/19/02.jpg)
+[![第 19 课图 02　三月九日](../../docs/assets/handouts/short-term-19/19/02.webp)](../../docs/assets/handouts/short-term-19/19/02.webp)
 
 *图 02　三月九日 · [回看 05:24](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=324)*
 
@@ -54,7 +54,7 @@
 
 很简单，我在3月9号的时候，用小学数学知识，就是一个线段怎么把它平均分成四段，然后往上分三段，小段，往下分一小段。这是小学数学知识。你学会了这个小学数学知识，你就会懂得什么叫做科学抄底。
 
-[![第 19 课图 03　后续走势](images/19/03.jpg)](images/19/03.jpg)
+[![第 19 课图 03　后续走势](../../docs/assets/handouts/short-term-19/19/03.webp)](../../docs/assets/handouts/short-term-19/19/03.webp)
 
 *图 03　后续走势 · [回看 07:58](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=478)*
 
@@ -68,7 +68,7 @@
 
 ## 印象珠江
 
-[![第 19 课图 04　《印象·珠江》](images/19/04.jpg)](images/19/04.jpg)
+[![第 19 课图 04　《印象·珠江》](../../docs/assets/handouts/short-term-19/19/04.webp)](../../docs/assets/handouts/short-term-19/19/04.webp)
 
 *图 04　《印象·珠江》 · [回看 09:39](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=579)*
 
@@ -122,7 +122,7 @@
 
 ## 跑步、交易和亏损
 
-[![第 19 课图 05　拉瑞·威廉姆斯文集](images/19/05.jpg)](images/19/05.jpg)
+[![第 19 课图 05　拉瑞·威廉姆斯文集](../../docs/assets/handouts/short-term-19/19/05.webp)](../../docs/assets/handouts/short-term-19/19/05.webp)
 
 *图 05　拉瑞·威廉姆斯文集 · [回看 19:17](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=1157)*
 
@@ -132,7 +132,7 @@
 
 我的经历比你还要糟糕，我应该是一个专家，不应该发生这样的事情，加上背后有几千双眼睛看着，一直是这样，看我如何出丑。天哪，这就足以让我想停止出版评论了。如何处理这些命中注定的失败所造成的污点呢？
 
-[![第 19 课图 06　失败与重新开始](images/19/06.jpg)](images/19/06.jpg)
+[![第 19 课图 06　失败与重新开始](../../docs/assets/handouts/short-term-19/19/06.webp)](../../docs/assets/handouts/short-term-19/19/06.webp)
 
 *图 06　失败与重新开始 · [回看 20:22](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=1222)*
 
@@ -152,7 +152,7 @@
 
 ## 市场能波动0.1美元，而大多数交易员不能
 
-[![第 19 课图 07　为什么大多数交易员错失很多良机](images/19/07.jpg)](images/19/07.jpg)
+[![第 19 课图 07　为什么大多数交易员错失很多良机](../../docs/assets/handouts/short-term-19/19/07.webp)](../../docs/assets/handouts/short-term-19/19/07.webp)
 
 *图 07　为什么大多数交易员错失很多良机 · [回看 22:59](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=1379)*
 
@@ -182,7 +182,7 @@
 
 所以会导致很严重的一个问题，就是你会根据自己对这个市场的方向的猜测，来选择怎么理解同一个客观的信号。这个是你错失很多良机的一个关键的原因。
 
-[![第 19 课图 08　交易纪律](images/19/08.jpg)](images/19/08.jpg)
+[![第 19 课图 08　交易纪律](../../docs/assets/handouts/short-term-19/19/08.webp)](../../docs/assets/handouts/short-term-19/19/08.webp)
 
 *图 08　交易纪律 · [回看 27:44](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=1664)*
 
@@ -218,7 +218,7 @@
 
 正确的思路是什么呢？你每时每刻把你的本金重新计算。比如说你100万赚了30%，就去到130万。然后130万变成125万的时候，你的本金应该是130万。你就不要觉得你本金是100万，你还骗自己说，我还有25万利润，不怕，我再扛一下。很快就没利润了。
 
-[![第 19 课图 09　你应该跟随的是最新的信号](images/19/09.jpg)](images/19/09.jpg)
+[![第 19 课图 09　你应该跟随的是最新的信号](../../docs/assets/handouts/short-term-19/19/09.webp)](../../docs/assets/handouts/short-term-19/19/09.webp)
 
 *图 09　你应该跟随的是最新的信号 · [回看 33:33](https://www.bilibili.com/video/BV1Rv411j7Tb/?t=2013)*
 

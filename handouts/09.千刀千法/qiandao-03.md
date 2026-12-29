@@ -4,7 +4,7 @@
 
 ## 收银机
 
-[![第 3 课图 01　巴菲特、芒格与 NCR 收银机](images/03/01.jpg)](images/03/01.jpg)
+[![第 3 课图 01　巴菲特、芒格与 NCR 收银机](../../docs/assets/handouts/qiandao-03/03/01.webp)](../../docs/assets/handouts/qiandao-03/03/01.webp)
 
 *图 01　巴菲特、芒格与 NCR 收银机 · [回看 00:00](https://www.bilibili.com/video/BV19eFbzQEB3/?t=0)*
 
@@ -14,7 +14,7 @@
 
 然后巴菲特说，他们一直在收藏着1904年的这个年报，NCR公司，说堪称经典。然后在年报里面呢，向那些客户证明，它的收银机，实际价值是售价的20倍。并且警告竞争对手，和他们抢生意是愚蠢的事情。这是一家怎么样的公司？你们可以自己去查。但是我们会讲一讲，在《千刀千法》里面，这家公司它是怎么样开始创业的。
 
-[![第 3 课图 02　Cash Register](images/03/02.jpg)](images/03/02.jpg)
+[![第 3 课图 02　Cash Register](../../docs/assets/handouts/qiandao-03/03/02.webp)](../../docs/assets/handouts/qiandao-03/03/02.webp)
 
 *图 02　Cash Register · [回看 01:28](https://www.bilibili.com/video/BV19eFbzQEB3/?t=88)*
 
@@ -26,7 +26,7 @@
 
 我们在讲《One Thousand Ways to Make One Thousand Dollars》这本书，建议大家还是去买原版去看，买书去看。那我们这里是做一个抛砖引玉。然后封面还有一个小闪电，黄色小闪电呢，奇衡DK这个充电勋章，佩戴攻略在动态的置顶帖。我们开始前先把“坚持学习”打在屏幕上。
 
-[![第 3 课图 03　反直觉的常识](images/03/03.jpg)](images/03/03.jpg)
+[![第 3 课图 03　反直觉的常识](../../docs/assets/handouts/qiandao-03/03/03.webp)](../../docs/assets/handouts/qiandao-03/03/03.webp)
 
 *图 03　反直觉的常识 · [回看 03:11](https://www.bilibili.com/video/BV19eFbzQEB3/?t=191)*
 
@@ -34,7 +34,7 @@
 
 但是你在做的过程当中，因为你缺乏反直觉的常识，所以你大概率还是会犯其他人犯过的同样的错误。所以这个才是要学习的一个根本的原因。
 
-[![第 3 课图 04　四大原则](images/03/04.jpg)](images/03/04.jpg)
+[![第 3 课图 04　四大原则](../../docs/assets/handouts/qiandao-03/03/04.webp)](../../docs/assets/handouts/qiandao-03/03/04.webp)
 
 *图 04　四大原则 · [回看 03:50](https://www.bilibili.com/video/BV19eFbzQEB3/?t=230)*
 
@@ -42,7 +42,7 @@
 
 ## 现金出纳机
 
-[![第 3 课图 05　The Cash Register](images/03/05.jpg)](images/03/05.jpg)
+[![第 3 课图 05　The Cash Register](../../docs/assets/handouts/qiandao-03/03/05.webp)](../../docs/assets/handouts/qiandao-03/03/05.webp)
 
 *图 05　The Cash Register · [回看 04:18](https://www.bilibili.com/video/BV19eFbzQEB3/?t=258)*
 
@@ -58,7 +58,7 @@
 
 ## 付费者与使用者
 
-[![第 3 课图 06　付费者与使用者](images/03/06.jpg)](images/03/06.jpg)
+[![第 3 课图 06　付费者与使用者](../../docs/assets/handouts/qiandao-03/03/06.webp)](../../docs/assets/handouts/qiandao-03/03/06.webp)
 
 *图 06　付费者与使用者 · [回看 06:33](https://www.bilibili.com/video/BV19eFbzQEB3/?t=393)*
 
@@ -92,7 +92,7 @@
 
 又来一段啦。
 
-[![第 3 课图 07　雇主的成本](images/03/07.jpg)](images/03/07.jpg)
+[![第 3 课图 07　雇主的成本](../../docs/assets/handouts/qiandao-03/03/07.webp)](../../docs/assets/handouts/qiandao-03/03/07.webp)
 
 *图 07　雇主的成本 · [回看 12:24](https://www.bilibili.com/video/BV19eFbzQEB3/?t=744)*
 
@@ -110,7 +110,7 @@
 
 就说你必须要讲清楚坐标原则里面的这个坐标，让雇主把这个收款机，现金收纳机的售价放在一个坐标上，跟他自己的时间，或者自己雇一个人的成本去进行对比。然后他就马上发现，马上被激发。上节课讲过，激发。这个现金收款机的价值马上就激发了。所以你没有对比，没有用。他觉得换个雇员一样，这问题很容易解决。
 
-[![第 3 课图 08　客户痛点](images/03/08.jpg)](images/03/08.jpg)
+[![第 3 课图 08　客户痛点](../../docs/assets/handouts/qiandao-03/03/08.webp)](../../docs/assets/handouts/qiandao-03/03/08.webp)
 
 *图 08　客户痛点 · [回看 15:49](https://www.bilibili.com/video/BV19eFbzQEB3/?t=949)*
 
@@ -122,7 +122,7 @@
 
 ## 帕特森
 
-[![第 3 课图 09　帕特森的创业经历](images/03/09.jpg)](images/03/09.jpg)
+[![第 3 课图 09　帕特森的创业经历](../../docs/assets/handouts/qiandao-03/03/09.webp)](../../docs/assets/handouts/qiandao-03/03/09.webp)
 
 *图 09　帕特森的创业经历 · [回看 16:47](https://www.bilibili.com/video/BV19eFbzQEB3/?t=1007)*
 
@@ -142,7 +142,7 @@
 
 ## 货找人
 
-[![第 3 课图 10　货找人](images/03/10.jpg)](images/03/10.jpg)
+[![第 3 课图 10　货找人](../../docs/assets/handouts/qiandao-03/03/10.webp)](../../docs/assets/handouts/qiandao-03/03/10.webp)
 
 *图 10　货找人 · [回看 20:03](https://www.bilibili.com/video/BV19eFbzQEB3/?t=1203)*
 
@@ -156,7 +156,7 @@
 
 第二个是边改进边宣传。你改进了什么？你要让别人知道，做广告。你有什么卖点，让别人知道。然后边宣传，边搭建渠道去交付，这个就是他的推销员体系。现代的推销技术，就是他这个帕特森创造的。你们课外可以寻找更多的这家公司的一个资料，去学习。
 
-[![第 3 课图 11　1888年与经济衰退](images/03/11.jpg)](images/03/11.jpg)
+[![第 3 课图 11　1888年与经济衰退](../../docs/assets/handouts/qiandao-03/03/11.webp)](../../docs/assets/handouts/qiandao-03/03/11.webp)
 
 *图 11　1888年与经济衰退 · [回看 22:34](https://www.bilibili.com/video/BV19eFbzQEB3/?t=1354)*
 
@@ -164,7 +164,7 @@
 
 ## 销售激励
 
-[![第 3 课图 12　收银机与销售激励](images/03/12.jpg)](images/03/12.jpg)
+[![第 3 课图 12　收银机与销售激励](../../docs/assets/handouts/qiandao-03/03/12.webp)](../../docs/assets/handouts/qiandao-03/03/12.webp)
 
 *图 12　收银机与销售激励 · [回看 22:49](https://www.bilibili.com/video/BV19eFbzQEB3/?t=1369)*
 

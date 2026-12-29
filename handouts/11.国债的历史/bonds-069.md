@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/7032681415669973540/)
 
-[![第 069 课图 01　原课件](images/069-01.jpg)](images/069-01.jpg)
+[![第 069 课图 01　原课件](../../docs/assets/handouts/bonds-069/069-01.webp)](../../docs/assets/handouts/bonds-069/069-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7032681415669973540/?t=0)*
 
 好，小伙伴们大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK 跟 Capital 之间是有小横的。继续讲这个奇衡涨知识国债的历史啊，南北战争第六课，南方联盟的灰币是绿币的三倍，那么他们是如何止住这个通胀呢？我们知道这个钱发多了就容易通胀嘛，对吧，那怎么止住呢？历史上发生了什么事呢？长按点赞，强烈推荐。
 
-[![第 069 课图 02　原课件](images/069-02.jpg)](images/069-02.jpg)
+[![第 069 课图 02　原课件](../../docs/assets/handouts/bonds-069/069-02.webp)](../../docs/assets/handouts/bonds-069/069-02.webp)
 
 *图 02 · [回看 00:29](https://www.toutiao.com/video/7032681415669973540/?t=29)*
 
@@ -22,7 +22,7 @@
 
 好，但是呢所有税收都不及支出的7%啊，那怎么办？只能够发行这个短期、长期、中期各种期限的国债了去募资了。于是就发行了多少？一共发行13.6亿美元的灰底纸币，累计是绿币的三倍。
 
-[![第 069 课图 03　原课件](images/069-03.jpg)](images/069-03.jpg)
+[![第 069 课图 03　原课件](../../docs/assets/handouts/bonds-069/069-03.webp)](../../docs/assets/handouts/bonds-069/069-03.webp)
 
 *图 03 · [回看 02:11](https://www.toutiao.com/video/7032681415669973540/?t=131)*
 

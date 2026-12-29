@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.17 · [今日头条原视频 ↗](https://www.toutiao.com/video/7019980315808498212/)
 
-[![第 046 课图 01　原课件](images/046-01.jpg)](images/046-01.jpg)
+[![第 046 课图 01　原课件](../../docs/assets/handouts/bonds-046/046-01.webp)](../../docs/assets/handouts/bonds-046/046-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7019980315808498212/?t=0)*
 
 好，小伙伴们，我们继续讲这个《国债的历史》。在开启新的章节之前呢，我们先对前四章进行一个回顾。大家长按点赞，强烈推荐。
 
-[![第 046 课图 02　原课件](images/046-02.jpg)](images/046-02.jpg)
+[![第 046 课图 02　原课件](../../docs/assets/handouts/bonds-046/046-02.webp)](../../docs/assets/handouts/bonds-046/046-02.webp)
 
 *图 02 · [回看 00:14](https://www.toutiao.com/video/7019980315808498212/?t=14)*
 
@@ -22,7 +22,7 @@
 
 那么在第二章里面的话呢，就提到了减债基金以及低息续借，通过长期通货膨胀的方法来处置国债的这个英国式的探索。这是第二章的内容。
 
-[![第 046 课图 03　原课件](images/046-03.jpg)](images/046-03.jpg)
+[![第 046 课图 03　原课件](../../docs/assets/handouts/bonds-046/046-03.webp)](../../docs/assets/handouts/bonds-046/046-03.webp)
 
 *图 03 · [回看 02:18](https://www.toutiao.com/video/7019980315808498212/?t=138)*
 

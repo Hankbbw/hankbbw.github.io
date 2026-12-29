@@ -4,7 +4,7 @@
 
 ## 趋势如何开始和结束
 
-[![第 10 课图 01　趋势如何开始和结束？](images/10/01.jpg)](images/10/01.jpg)
+[![第 10 课图 01　趋势如何开始和结束？](../../docs/assets/handouts/short-term-10/10/01.webp)](../../docs/assets/handouts/short-term-10/10/01.webp)
 
 *图 01　趋势如何开始和结束？ · [回看 00:00](https://www.bilibili.com/video/BV1Ut4y1k7dn/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 趋势是怎么来的
 
-[![第 10 课图 02　价格从中点向上或向下的爆炸性突破](images/10/02.jpg)](images/10/02.jpg)
+[![第 10 课图 02　价格从中点向上或向下的爆炸性突破](../../docs/assets/handouts/short-term-10/10/02.webp)](../../docs/assets/handouts/short-term-10/10/02.webp)
 
 *图 02　价格从中点向上或向下的爆炸性突破 · [回看 03:21](https://www.bilibili.com/video/BV1Ut4y1k7dn/?t=201)*
 
@@ -38,7 +38,7 @@
 
 ## 每日价格波动范围的计算
 
-[![第 10 课图 03　每日价格波动范围的计算](images/10/03.jpg)](images/10/03.jpg)
+[![第 10 课图 03　每日价格波动范围的计算](../../docs/assets/handouts/short-term-10/10/03.webp)](../../docs/assets/handouts/short-term-10/10/03.webp)
 
 *图 03　每日价格波动范围的计算 · [回看 04:38](https://www.bilibili.com/video/BV1Ut4y1k7dn/?t=278)*
 
@@ -52,7 +52,7 @@
 
 ## 多大的波幅才算突破？
 
-[![第 10 课图 04　多大的波幅算突破？](images/10/04.jpg)](images/10/04.jpg)
+[![第 10 课图 04　多大的波幅算突破？](../../docs/assets/handouts/short-term-10/10/04.webp)](../../docs/assets/handouts/short-term-10/10/04.webp)
 
 *图 04　多大的波幅算突破？ · [回看 06:23](https://www.bilibili.com/video/BV1Ut4y1k7dn/?t=383)*
 
@@ -64,7 +64,7 @@
 
 ## 那是不是直接用呢？
 
-[![第 10 课图 05　直接用？](images/10/05.jpg)](images/10/05.jpg)
+[![第 10 课图 05　直接用？](../../docs/assets/handouts/short-term-10/10/05.webp)](../../docs/assets/handouts/short-term-10/10/05.webp)
 
 *图 05　直接用？ · [回看 07:25](https://www.bilibili.com/video/BV1Ut4y1k7dn/?t=445)*
 
@@ -78,7 +78,7 @@
 
 ## 这个比例N怎么算
 
-[![第 10 课图 06　开盘价与昨日最高、昨日收盘](images/10/06.jpg)](images/10/06.jpg)
+[![第 10 课图 06　开盘价与昨日最高、昨日收盘](../../docs/assets/handouts/short-term-10/10/06.webp)](../../docs/assets/handouts/short-term-10/10/06.webp)
 
 *图 06　开盘价与昨日最高、昨日收盘 · [回看 09:18](https://www.bilibili.com/video/BV1Ut4y1k7dn/?t=558)*
 
@@ -88,7 +88,7 @@
 
 ## 为什么是昨日最高减去昨日收盘呢？
 
-[![第 10 课图 07　为什么是“昨日最高减昨日收盘”？](images/10/07.jpg)](images/10/07.jpg)
+[![第 10 课图 07　为什么是“昨日最高减昨日收盘”？](../../docs/assets/handouts/short-term-10/10/07.webp)](../../docs/assets/handouts/short-term-10/10/07.webp)
 
 *图 07　为什么是“昨日最高减昨日收盘”？ · [回看 10:25](https://www.bilibili.com/video/BV1Ut4y1k7dn/?t=625)*
 

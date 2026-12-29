@@ -4,7 +4,7 @@
 
 ## 那个可能已拥有了高达的男人
 
-[![第 6 课图 01](images/06/01.jpg)](images/06/01.jpg)
+[![第 6 课图 01](../../docs/assets/handouts/market-06/06/01.webp)](../../docs/assets/handouts/market-06/06/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV14U4y1o7tg/?t=0)*
 
@@ -20,7 +20,7 @@
 
 今天的主人翁是范德比尔特，但是我们会先讲一讲当时的历史背景，南北战争，然后再引出这个铁路大亨。
 
-[![第 6 课图 02](images/06/02.jpg)](images/06/02.jpg)
+[![第 6 课图 02](../../docs/assets/handouts/market-06/06/02.webp)](../../docs/assets/handouts/market-06/06/02.webp)
 
 *图 02 · [回看 02:17](https://www.bilibili.com/video/BV14U4y1o7tg/?t=137)*
 
@@ -30,7 +30,7 @@
 
 你看一下今天哪一个美国首富敢跳出来说，联邦政府的美国国债我买一下单？现在哪一个首富？没有这样的能力。所以你要知道他当时的财富是有多庞大。有了这个概念之后，我们再继续往下讲。
 
-[![第 6 课图 03](images/06/03.jpg)](images/06/03.jpg)
+[![第 6 课图 03](../../docs/assets/handouts/market-06/06/03.webp)](../../docs/assets/handouts/market-06/06/03.webp)
 
 *图 03 · [回看 03:26](https://www.bilibili.com/video/BV14U4y1o7tg/?t=206)*
 
@@ -38,13 +38,13 @@
 
 它是结合具体的案例，了解金融的历史。你掌握这个历史之后，对于今天的很多问题你都能够理解，以及知道它是怎么样一步一步演变过来的。
 
-[![第 6 课图 04](images/06/04.jpg)](images/06/04.jpg)
+[![第 6 课图 04](../../docs/assets/handouts/market-06/06/04.webp)](../../docs/assets/handouts/market-06/06/04.webp)
 
 *图 04 · [回看 04:03](https://www.bilibili.com/video/BV14U4y1o7tg/?t=243)*
 
 学招式的话，请大家先学一下收藏夹里面四个系列的公开课，分别是讲怎么进场，怎么抗干扰，怎么调整站位，怎么出场的，都是非常重要的。你把这些基本的内容反复地学习，掌握了之后，你的功力将会得到大幅的提升。很多小伙伴私信都在感谢我，这个也是我二级市场义务教育的一个初心。
 
-[![第 6 课图 05](images/06/05.jpg)](images/06/05.jpg)
+[![第 6 课图 05](../../docs/assets/handouts/market-06/06/05.webp)](../../docs/assets/handouts/market-06/06/05.webp)
 
 *图 05 · [回看 04:32](https://www.bilibili.com/video/BV14U4y1o7tg/?t=272)*
 
@@ -56,7 +56,7 @@
 
 今天在哈莱姆铁路争夺战里面涉及到哈莱姆铁路和哈德逊铁路两条，你会知道这个坐标参照系是怎么来的。所以今天这节课还是蛮精华的，请把“期待”打在屏幕上。
 
-[![第 6 课图 06](images/06/06.jpg)](images/06/06.jpg)
+[![第 6 课图 06](../../docs/assets/handouts/market-06/06/06.webp)](../../docs/assets/handouts/market-06/06/06.webp)
 
 *图 06 · [回看 05:43](https://www.bilibili.com/video/BV14U4y1o7tg/?t=343)*
 
@@ -66,13 +66,13 @@
 
 ## 南北战争拼的是财力
 
-[![第 6 课图 07](images/06/07.jpg)](images/06/07.jpg)
+[![第 6 课图 07](../../docs/assets/handouts/market-06/06/07.webp)](../../docs/assets/handouts/market-06/06/07.webp)
 
 *图 07 · [回看 06:27](https://www.bilibili.com/video/BV14U4y1o7tg/?t=387)*
 
 我们开始了，正片开始了。在我们的《孙子兵法》里面有“日费千金”，然后“十万之师举矣”。在《伟大的博弈》里面就解释了一下，就说持久战争它最终的胜利，几乎总是属于那些能够将国家的财富有效转化为军事实力的一方。所以其实打仗它是拼财力的，不是单纯的什么战术、武器这样子。
 
-[![第 6 课图 08](images/06/08.jpg)](images/06/08.jpg)
+[![第 6 课图 08](../../docs/assets/handouts/market-06/06/08.webp)](../../docs/assets/handouts/market-06/06/08.webp)
 
 *图 08 · [回看 07:00](https://www.bilibili.com/video/BV14U4y1o7tg/?t=420)*
 
@@ -90,7 +90,7 @@
 
 到了1862年9月才颁布解放黑奴的宣言。所以从时间顺序来看，你说南北战争完全是由于农奴制存废的矛盾，这个是不完整的。它这个逻辑是这样，南方主要是向英国出口原材料的，如果北方为了保护它的工商业，大幅提升关税的话，会导致南方的经济受到摧毁。所以这个才是南方决定跟北方打一架的一个重要的原因。我们历史要完整地、全面地去理解它。
 
-[![第 6 课图 09](images/06/09.jpg)](images/06/09.jpg)
+[![第 6 课图 09](../../docs/assets/handouts/market-06/06/09.webp)](../../docs/assets/handouts/market-06/06/09.webp)
 
 *图 09 · [回看 10:43](https://www.bilibili.com/video/BV14U4y1o7tg/?t=643)*
 
@@ -110,7 +110,7 @@
 
 双方其实聊的不是同一个话题，关税是没得减的了，然后南方又表达奴隶制是不想废除的，双方就决定打一架。这个就是南北战争的一个背景。
 
-[![第 6 课图 10](images/06/10.jpg)](images/06/10.jpg)
+[![第 6 课图 10](../../docs/assets/handouts/market-06/06/10.webp)](../../docs/assets/handouts/market-06/06/10.webp)
 
 *图 10 · [回看 14:48](https://www.bilibili.com/video/BV14U4y1o7tg/?t=888)*
 
@@ -120,7 +120,7 @@
 
 ## 杰伊·库克和北方的国债
 
-[![第 6 课图 11](images/06/11.jpg)](images/06/11.jpg)
+[![第 6 课图 11](../../docs/assets/handouts/market-06/06/11.webp)](../../docs/assets/handouts/market-06/06/11.webp)
 
 *图 11 · [回看 15:28](https://www.bilibili.com/video/BV14U4y1o7tg/?t=928)*
 
@@ -152,7 +152,7 @@
 
 ## 南北战争期间的黄金投机
 
-[![第 6 课图 12](images/06/12.jpg)](images/06/12.jpg)
+[![第 6 课图 12](../../docs/assets/handouts/market-06/06/12.webp)](../../docs/assets/handouts/market-06/06/12.webp)
 
 *图 12 · [回看 21:13](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1273)*
 
@@ -170,7 +170,7 @@
 
 那么投机商在军队安插线人，力求比公众更早知道战果，提早建仓。所以你要想，你看报纸，看新闻，来了解基本面，有没有意义？你有没有可能按时知道？有没有人比你早？
 
-[![第 6 课图 13](images/06/13.jpg)](images/06/13.jpg)
+[![第 6 课图 13](../../docs/assets/handouts/market-06/06/13.webp)](../../docs/assets/handouts/market-06/06/13.webp)
 
 *图 13 · [回看 24:08](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1448)*
 
@@ -184,7 +184,7 @@
 
 所以我再问你们，你们天天看财经娱乐版，所谓的想了解这个事实，有没有意义？请打在屏幕上，有还是没有？
 
-[![第 6 课图 14](images/06/14.jpg)](images/06/14.jpg)
+[![第 6 课图 14](../../docs/assets/handouts/market-06/06/14.webp)](../../docs/assets/handouts/market-06/06/14.webp)
 
 *图 14 · [回看 25:55](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1555)*
 
@@ -196,7 +196,7 @@
 
 比如说刚才摩根500万的黄金，他只需要50万美元就可以控制了。所以当时是这样子。这是一种手法，延续到现在，华尔街对冲基金里面都是这样子来做的，就是从当时就开始了。这种就叫对冲了。强调一遍，这是我给大家科普一下对冲的概念，以及举例子，不含其他任何的建议。
 
-[![第 6 课图 15](images/06/15.jpg)](images/06/15.jpg)
+[![第 6 课图 15](../../docs/assets/handouts/market-06/06/15.webp)](../../docs/assets/handouts/market-06/06/15.webp)
 
 *图 15 · [回看 27:39](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1659)*
 
@@ -208,7 +208,7 @@
 
 ## 从船王到铁路大亨
 
-[![第 6 课图 16](images/06/16.jpg)](images/06/16.jpg)
+[![第 6 课图 16](../../docs/assets/handouts/market-06/06/16.webp)](../../docs/assets/handouts/market-06/06/16.webp)
 
 *图 16 · [回看 29:11](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1751)*
 
@@ -220,7 +220,7 @@
 
 一个大作手的基本修养，设计对白，他其实不是收割韭菜的，所以华尔街很尊敬他。他收割韭黄。请把“韭黄”打在屏幕上。
 
-[![第 6 课图 17](images/06/17.jpg)](images/06/17.jpg)
+[![第 6 课图 17](../../docs/assets/handouts/market-06/06/17.webp)](../../docs/assets/handouts/market-06/06/17.webp)
 
 *图 17 · [回看 30:59](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1859)*
 
@@ -230,13 +230,13 @@
 
 他会拥抱新事物，不会因为他以前有阴影，所以就不去看。所以这种人是成功一个很重要的，这种成功的基因，有这种基因的人，成功的概率会比普通人大。拥抱新事物，不要说以前吃过亏，然后现在再也不看它了，这个我也要向他学习的。
 
-[![第 6 课图 18](images/06/18.jpg)](images/06/18.jpg)
+[![第 6 课图 18](../../docs/assets/handouts/market-06/06/18.webp)](../../docs/assets/handouts/market-06/06/18.webp)
 
 *图 18 · [回看 32:19](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1939)*
 
 第二个是敢于换赛道，敢于换赛道。年近70岁的范德比尔特，当时已经是美国首富了，本来他可以去玩去了，结果他选择了放弃自己的蒸汽船的运输业，大力投资铁路，转型做股票作手去了。这叫老当益壮。
 
-[![第 6 课图 19](images/06/19.jpg)](images/06/19.jpg)
+[![第 6 课图 19](../../docs/assets/handouts/market-06/06/19.webp)](../../docs/assets/handouts/market-06/06/19.webp)
 
 *图 19 · [回看 32:47](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1967)*
 
@@ -244,7 +244,7 @@
 
 ## 哈莱姆铁路的内在价值
 
-[![第 6 课图 20](images/06/20.jpg)](images/06/20.jpg)
+[![第 6 课图 20](../../docs/assets/handouts/market-06/06/20.webp)](../../docs/assets/handouts/market-06/06/20.webp)
 
 *图 20 · [回看 32:59](https://www.bilibili.com/video/BV14U4y1o7tg/?t=1979)*
 
@@ -258,7 +258,7 @@
 
 那很明显了，这里就是谈收入了，也就是说未来现金流折现的，通过现在来猜未来。
 
-[![第 6 课图 21](images/06/21.jpg)](images/06/21.jpg)
+[![第 6 课图 21](../../docs/assets/handouts/market-06/06/21.webp)](../../docs/assets/handouts/market-06/06/21.webp)
 
 *图 21 · [回看 35:13](https://www.bilibili.com/video/BV14U4y1o7tg/?t=2113)*
 
@@ -280,7 +280,7 @@
 
 答案是B。你后面也会看到，这个经营权一会儿有，一会儿没有，一会儿有，一会儿没有，就导致哈莱姆铁路在一个很大的区间里面反复波动。
 
-[![第 6 课图 22](images/06/22.jpg)](images/06/22.jpg)
+[![第 6 课图 22](../../docs/assets/handouts/market-06/06/22.webp)](../../docs/assets/handouts/market-06/06/22.webp)
 
 *图 22 · [回看 38:47](https://www.bilibili.com/video/BV14U4y1o7tg/?t=2327)*
 
@@ -288,7 +288,7 @@
 
 ## 哈莱姆铁路争夺战
 
-[![第 6 课图 23](images/06/23.jpg)](images/06/23.jpg)
+[![第 6 课图 23](../../docs/assets/handouts/market-06/06/23.webp)](../../docs/assets/handouts/market-06/06/23.webp)
 
 *图 23 · [回看 39:09](https://www.bilibili.com/video/BV14U4y1o7tg/?t=2349)*
 
@@ -312,7 +312,7 @@ Round One，哈莱姆铁路争夺战，来了。一开始的时候一文不值�
 
 但是我相信绝大多数的小伙伴他没有经过系统训练，没有经过学习，他一定会胡思乱想。看看你们有没有胡思乱想。
 
-[![第 6 课图 24](images/06/24.jpg)](images/06/24.jpg)
+[![第 6 课图 24](../../docs/assets/handouts/market-06/06/24.webp)](../../docs/assets/handouts/market-06/06/24.webp)
 
 *图 24 · [回看 43:03](https://www.bilibili.com/video/BV14U4y1o7tg/?t=2583)*
 
@@ -324,7 +324,7 @@ Round One，哈莱姆铁路争夺战，来了。一开始的时候一文不值�
 
 所以如果你单纯线性地思考，坏消息就是等于，次日就是等于下跌的，那么你很可能就会中招了。这里教会你专业是怎么个专业法，这就叫专业，知道吧？
 
-[![第 6 课图 25](images/06/25.jpg)](images/06/25.jpg)
+[![第 6 课图 25](../../docs/assets/handouts/market-06/06/25.webp)](../../docs/assets/handouts/market-06/06/25.webp)
 
 *图 25 · [回看 44:38](https://www.bilibili.com/video/BV14U4y1o7tg/?t=2678)*
 
@@ -336,7 +336,7 @@ Round One，你会看到，120，这里有丹尼尔·德鲁，你要多少我就
 
 ## 矩形又是如何打破的呢？
 
-[![第 6 课图 26](images/06/26.jpg)](images/06/26.jpg)
+[![第 6 课图 26](../../docs/assets/handouts/market-06/06/26.webp)](../../docs/assets/handouts/market-06/06/26.webp)
 
 *图 26 · [回看 46:00](https://www.bilibili.com/video/BV14U4y1o7tg/?t=2760)*
 
@@ -354,7 +354,7 @@ Round One，你会看到，120，这里有丹尼尔·德鲁，你要多少我就
 
 知识点，除了盘面之外，作手向市场传达信号的方式还有财经娱乐版。所以你们看财经新闻，你要从这些角度，博弈的角度去理解，而不要从字面的角度去理解。
 
-[![第 6 课图 27](images/06/27.jpg)](images/06/27.jpg)
+[![第 6 课图 27](../../docs/assets/handouts/market-06/06/27.webp)](../../docs/assets/handouts/market-06/06/27.webp)
 
 *图 27 · [回看 48:39](https://www.bilibili.com/video/BV14U4y1o7tg/?t=2919)*
 
@@ -366,7 +366,7 @@ Round One，你会看到，120，这里有丹尼尔·德鲁，你要多少我就
 
 所以Round One就一比零了。范德比尔特让空头在180砍了仓，然后他买下了哈莱姆铁路的控制权。
 
-[![第 6 课图 28](images/06/28.jpg)](images/06/28.jpg)
+[![第 6 课图 28](../../docs/assets/handouts/market-06/06/28.webp)](../../docs/assets/handouts/market-06/06/28.webp)
 
 *图 28 · [回看 49:56](https://www.bilibili.com/video/BV14U4y1o7tg/?t=2996)*
 
@@ -374,7 +374,7 @@ Round One，你会看到，120，这里有丹尼尔·德鲁，你要多少我就
 
 ## 哈德逊铁路和坐标原则
 
-[![第 6 课图 29](images/06/29.jpg)](images/06/29.jpg)
+[![第 6 课图 29](../../docs/assets/handouts/market-06/06/29.webp)](../../docs/assets/handouts/market-06/06/29.webp)
 
 *图 29 · [回看 50:51](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3051)*
 
@@ -390,13 +390,13 @@ Round Two来了，这里涉及到坐标原则和领头羊。在进入纽约的�
 
 这个问题很重要，这个问题决定了你有没有天赋。因为就像打牌一样，你永远不是打牌，你是打人。有没有天赋？
 
-[![第 6 课图 30](images/06/30.jpg)](images/06/30.jpg)
+[![第 6 课图 30](../../docs/assets/handouts/market-06/06/30.webp)](../../docs/assets/handouts/market-06/06/30.webp)
 
 *图 30 · [回看 53:43](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3223)*
 
 范德比尔特之于金融，正如莎士比亚之于诗歌和米开朗琪罗之于艺术。这是一个金融家、金融评论家发表的一个见解，我非常认可。
 
-[![第 6 课图 31](images/06/31.jpg)](images/06/31.jpg)
+[![第 6 课图 31](../../docs/assets/handouts/market-06/06/31.webp)](../../docs/assets/handouts/market-06/06/31.webp)
 
 *图 31 · [回看 53:57](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3237)*
 
@@ -410,7 +410,7 @@ Round Two来了，这里涉及到坐标原则和领头羊。在进入纽约的�
 
 他没有允许这些投机商去买股票去还给他，他用了更绝的方法去惩罚这些投机商。他把自己手上的股票按照每天5%的费用借给这些投机商，拿来干嘛？拿来还给范德比尔特自己。你能理解这个回路吗？我不卖给你，我是借给你，每天还收你钱。很创意。
 
-[![第 6 课图 32](images/06/32.jpg)](images/06/32.jpg)
+[![第 6 课图 32](../../docs/assets/handouts/market-06/06/32.webp)](../../docs/assets/handouts/market-06/06/32.webp)
 
 *图 32 · [回看 56:34](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3394)*
 
@@ -420,7 +420,7 @@ Round Two来了，这里涉及到坐标原则和领头羊。在进入纽约的�
 
 ## 纽约州议会重审
 
-[![第 6 课图 33](images/06/33.jpg)](images/06/33.jpg)
+[![第 6 课图 33](../../docs/assets/handouts/market-06/06/33.webp)](../../docs/assets/handouts/market-06/06/33.webp)
 
 *图 33 · [回看 57:16](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3436)*
 
@@ -428,13 +428,13 @@ Round Three，丹尼尔·德鲁说，不行啊，不能给你直接三比零啊�
 
 然后纽约州议会重审，丹尼尔·德鲁居然能说服纽约州议会的议员加入了做空阵营，然后他们否决了这个授权，同时做空哈莱姆铁路。坏消息一出，哈莱姆铁路马上从140变成101，空头阵营获胜，二比一。
 
-[![第 6 课图 34](images/06/34.jpg)](images/06/34.jpg)
+[![第 6 课图 34](../../docs/assets/handouts/market-06/06/34.webp)](../../docs/assets/handouts/market-06/06/34.webp)
 
 *图 34 · [回看 58:04](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3484)*
 
 知识点又来了，基本面是可以改变的。就像一个城市，城市的规划也是可以改变的。你本来以为是望江的豪宅，结果在你本来望江的那片地上面，前面有片地，起了一栋高楼，把你的一线江景给挡住了。我希望这样形象的表达能够让你记住，基本面是可以改变的。
 
-[![第 6 课图 35](images/06/35.jpg)](images/06/35.jpg)
+[![第 6 课图 35](../../docs/assets/handouts/market-06/06/35.webp)](../../docs/assets/handouts/market-06/06/35.webp)
 
 *图 35 · [回看 58:41](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3521)*
 
@@ -442,7 +442,7 @@ Round Three，丹尼尔·德鲁说，不行啊，不能给你直接三比零啊�
 
 为什么我们一定要学习《三国演义》？广告乱入了，变成。我突然想起《三国演义》，因为《三国演义》在一开始就已经说了，“古今多少事，皆付笑谈中。”股票和黄金嘛，股金多少事。所以《三国演义》它跟二级市场的博弈是很有关系的。这里讲一个成语，得陇望蜀。
 
-[![第 6 课图 36](images/06/36.jpg)](images/06/36.jpg)
+[![第 6 课图 36](../../docs/assets/handouts/market-06/06/36.webp)](../../docs/assets/handouts/market-06/06/36.webp)
 
 *图 36 · [回看 60:04](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3604)*
 
@@ -450,13 +450,13 @@ Round Three，丹尼尔·德鲁说，不行啊，不能给你直接三比零啊�
 
 但是超过了总股本，根据这个数学事实，空头是没有办法到期交割的，你怎么可能买够13.7万股？所以范德比尔特说出了华尔街历史上最经典的一句话，就是把股价从125带到1000。他是不是真的想带到1000呢？不是的，他是起到对空头的震慑作用。
 
-[![第 6 课图 37](images/06/37.jpg)](images/06/37.jpg)
+[![第 6 课图 37](../../docs/assets/handouts/market-06/06/37.webp)](../../docs/assets/handouts/market-06/06/37.webp)
 
 *图 37 · [回看 61:03](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3663)*
 
 Round Four，在朋友的感召之下，为了避免华尔街半数机构倒闭，所以范德比尔特与空头阵营最终在285这个位置协议平仓。虽然丹尼尔·德鲁在哈莱姆和哈德逊两条铁路上完败，但是他在伊利铁路的战场上正磨刀霍霍，等着范德比尔特。
 
-[![第 6 课图 38](images/06/38.jpg)](images/06/38.jpg)
+[![第 6 课图 38](../../docs/assets/handouts/market-06/06/38.webp)](../../docs/assets/handouts/market-06/06/38.webp)
 
 *图 38 · [回看 61:28](https://www.bilibili.com/video/BV14U4y1o7tg/?t=3688)*
 

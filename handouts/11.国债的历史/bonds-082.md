@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.11 · [今日头条原视频 ↗](https://www.toutiao.com/video/7040387869063676447/)
 
-[![第 082 课图 01　原课件](images/082-01.jpg)](images/082-01.jpg)
+[![第 082 课图 01　原课件](../../docs/assets/handouts/bonds-082/082-01.webp)](../../docs/assets/handouts/bonds-082/082-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7040387869063676447/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那么死神的话呢，它是这个三大民工动漫之一，然后四大贵族是死神这个动漫里面的一个很重要的一个背景。但是呢，其实明治维新背后也有四大贵族，那我们这节课来看一看。长按点赞，强烈推荐。
 
-[![第 082 课图 02　原课件](images/082-02.jpg)](images/082-02.jpg)
+[![第 082 课图 02　原课件](../../docs/assets/handouts/bonds-082/082-02.webp)](../../docs/assets/handouts/bonds-082/082-02.webp)
 
 *图 02 · [回看 00:48](https://www.toutiao.com/video/7040387869063676447/?t=48)*
 
@@ -44,7 +44,7 @@
 
 那么理解了这些之后呢，我们就来讲相对正经一点的啊。
 
-[![第 082 课图 03　原课件](images/082-03.jpg)](images/082-03.jpg)
+[![第 082 课图 03　原课件](../../docs/assets/handouts/bonds-082/082-03.webp)](../../docs/assets/handouts/bonds-082/082-03.webp)
 
 *图 03 · [回看 06:29](https://www.toutiao.com/video/7040387869063676447/?t=389)*
 

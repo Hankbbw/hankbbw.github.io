@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.07 · [今日头条原视频 ↗](https://www.toutiao.com/video/7027498358423945742/)
 
-[![第 059 课图 01　原课件](images/059-01.jpg)](images/059-01.jpg)
+[![第 059 课图 01　原课件](../../docs/assets/handouts/bonds-059/059-01.webp)](../../docs/assets/handouts/bonds-059/059-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7027498358423945742/?t=0)*
 
@@ -12,7 +12,7 @@
 
 好，超低利率持续存在的可能原因有哪些呢？
 
-[![第 059 课图 02　原课件](images/059-02.jpg)](images/059-02.jpg)
+[![第 059 课图 02　原课件](../../docs/assets/handouts/bonds-059/059-02.webp)](../../docs/assets/handouts/bonds-059/059-02.webp)
 
 *图 02 · [回看 00:36](https://www.toutiao.com/video/7027498358423945742/?t=36)*
 

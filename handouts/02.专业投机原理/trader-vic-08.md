@@ -4,7 +4,7 @@
 
 ## 只在高流动性的市场交易
 
-[![第 8 课图 01　只在高流动性的市场交易](images/08/01.jpg)](images/08/01.jpg)
+[![第 8 课图 01　只在高流动性的市场交易](../../docs/assets/handouts/trader-vic-08/08/01.webp)](../../docs/assets/handouts/trader-vic-08/08/01.webp)
 
 *图 01　只在高流动性的市场交易 · [回看 00:00](https://www.bilibili.com/video/BV15K411n7Gb/?t=0)*
 
@@ -22,7 +22,7 @@
 
 这是不切实际的。看完我的课之后呢，你会比较科学地认识这个交易的流程、实务这些，然后慢慢地摒弃一些不合时宜的想法。
 
-[![第 8 课图 02　公开表扬【玉关乖】同学](images/08/02.jpg)](images/08/02.jpg)
+[![第 8 课图 02　公开表扬【玉关乖】同学](../../docs/assets/handouts/trader-vic-08/08/02.webp)](../../docs/assets/handouts/trader-vic-08/08/02.webp)
 
 *图 02　公开表扬【玉关乖】同学 · [回看 02:20](https://www.bilibili.com/video/BV15K411n7Gb/?t=140)*
 
@@ -30,7 +30,7 @@
 
 ## 狩猎和农耕
 
-[![第 8 课图 03　狩猎和农耕](images/08/03.jpg)](images/08/03.jpg)
+[![第 8 课图 03　狩猎和农耕](../../docs/assets/handouts/trader-vic-08/08/03.webp)](../../docs/assets/handouts/trader-vic-08/08/03.webp)
 
 *图 03　狩猎和农耕 · [回看 02:58](https://www.bilibili.com/video/BV15K411n7Gb/?t=178)*
 
@@ -50,13 +50,13 @@
 
 ## 指数与成交量
 
-[![第 8 课图 04　指数与成交量](images/08/04.jpg)](images/08/04.jpg)
+[![第 8 课图 04　指数与成交量](../../docs/assets/handouts/trader-vic-08/08/04.webp)](../../docs/assets/handouts/trader-vic-08/08/04.webp)
 
 *图 04　指数与成交量 · [回看 05:53](https://www.bilibili.com/video/BV15K411n7Gb/?t=353)*
 
 好，怎么做农耕？第一个，你看一下上证指数的月线，你留意一下下面成交量的地方。你会发现，如果你在成交量开始走高，然后成交量规模比较大的环境之下去炒股的话，通常你是在一个牛市里面的。你在一个牛市里面的话，你水平高低都没关系，你赚钱的概率很大。
 
-[![第 8 课图 05　成交量的变化](images/08/05.jpg)](images/08/05.jpg)
+[![第 8 课图 05　成交量的变化](../../docs/assets/handouts/trader-vic-08/08/05.webp)](../../docs/assets/handouts/trader-vic-08/08/05.webp)
 
 *图 05　成交量的变化 · [回看 06:41](https://www.bilibili.com/video/BV15K411n7Gb/?t=401)*
 
@@ -74,7 +74,7 @@
 
 所以很多人说“放量买入”，它其实意思是持续地放量，令这个成交量规模大到一定程度，维持在那里。这是放量买入的真相，而不是说，“哦，成交量大一点”，然后就开始买进。No，这是误会。
 
-[![第 8 课图 06　中证500与成交量](images/08/06.jpg)](images/08/06.jpg)
+[![第 8 课图 06　中证500与成交量](../../docs/assets/handouts/trader-vic-08/08/06.webp)](../../docs/assets/handouts/trader-vic-08/08/06.webp)
 
 *图 06　中证500与成交量 · [回看 09:00](https://www.bilibili.com/video/BV15K411n7Gb/?t=540)*
 
@@ -98,7 +98,7 @@
 
 ## 场内基金
 
-[![第 8 课图 07　场内基金](images/08/07.jpg)](images/08/07.jpg)
+[![第 8 课图 07　场内基金](../../docs/assets/handouts/trader-vic-08/08/07.webp)](../../docs/assets/handouts/trader-vic-08/08/07.webp)
 
 *图 07　场内基金 · [回看 12:23](https://www.bilibili.com/video/BV15K411n7Gb/?t=743)*
 
@@ -112,7 +112,7 @@
 
 芯片我有看，但是我没有买。然后你看这个黄金，黄金有很多个，但是你要买的话肯定就是你看我自己自选也是这个，金额最大的，流动性最好的。尤其黄……
 
-[![第 8 课图 08　个股列表](images/08/08.jpg)](images/08/08.jpg)
+[![第 8 课图 08　个股列表](../../docs/assets/handouts/trader-vic-08/08/08.webp)](../../docs/assets/handouts/trader-vic-08/08/08.webp)
 
 *图 08　个股列表 · [回看 14:32](https://www.bilibili.com/video/BV15K411n7Gb/?t=872)*
 
@@ -120,7 +120,7 @@
 
 ## 成交金额排名
 
-[![第 8 课图 09　成交金额排名](images/08/09.jpg)](images/08/09.jpg)
+[![第 8 课图 09　成交金额排名](../../docs/assets/handouts/trader-vic-08/08/09.webp)](../../docs/assets/handouts/trader-vic-08/08/09.webp)
 
 *图 09　成交金额排名 · [回看 14:35](https://www.bilibili.com/video/BV15K411n7Gb/?t=875)*
 

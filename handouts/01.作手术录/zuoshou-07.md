@@ -4,7 +4,7 @@
 
 ## 为什么魔术看起来都不可思议呢？
 
-[![第 7 课图 01　关键点与杠杆交易](images/07/01.jpg)](images/07/01.jpg)
+[![第 7 课图 01　关键点与杠杆交易](../../docs/assets/handouts/zuoshou-07/07/01.webp)](../../docs/assets/handouts/zuoshou-07/07/01.webp)
 
 *图 01　关键点与杠杆交易 · [回看 00:07](https://www.bilibili.com/video/BV1de411p7H3/?t=7)*
 
@@ -32,7 +32,7 @@
 
 ## 为什么要识别这个关键点呢？
 
-[![第 7 课图 02　行情初期的利润储备](images/07/02.jpg)](images/07/02.jpg)
+[![第 7 课图 02　行情初期的利润储备](../../docs/assets/handouts/zuoshou-07/07/02.webp)](../../docs/assets/handouts/zuoshou-07/07/02.webp)
 
 *图 02　行情初期的利润储备 · [回看 05:20](https://www.bilibili.com/video/BV1de411p7H3/?t=320)*
 
@@ -126,7 +126,7 @@
 
 ## 波浪理论
 
-[![第 7 课图 03　五浪上涨和三浪调整](images/07/03.jpg)](images/07/03.jpg)
+[![第 7 课图 03　五浪上涨和三浪调整](../../docs/assets/handouts/zuoshou-07/07/03.webp)](../../docs/assets/handouts/zuoshou-07/07/03.webp)
 
 *图 03　五浪上涨和三浪调整 · [回看 22:50](https://www.bilibili.com/video/BV1de411p7H3/?t=1370)*
 
@@ -142,7 +142,7 @@
 
 ## 第二浪就是还价的浪
 
-[![第 7 课图 04　波浪的回撤与突破](images/07/04.jpg)](images/07/04.jpg)
+[![第 7 课图 04　波浪的回撤与突破](../../docs/assets/handouts/zuoshou-07/07/04.webp)](../../docs/assets/handouts/zuoshou-07/07/04.webp)
 
 *图 04　波浪的回撤与突破 · [回看 25:03](https://www.bilibili.com/video/BV1de411p7H3/?t=1503)*
 
@@ -174,7 +174,7 @@
 
 ## 最后48小时
 
-[![第 7 课图 05　一轮行情的最后48小时](images/07/05.jpg)](images/07/05.jpg)
+[![第 7 课图 05　一轮行情的最后48小时](../../docs/assets/handouts/zuoshou-07/07/05.webp)](../../docs/assets/handouts/zuoshou-07/07/05.webp)
 
 *图 05　一轮行情的最后48小时 · [回看 30:30](https://www.bilibili.com/video/BV1de411p7H3/?t=1830)*
 
@@ -182,7 +182,7 @@
 
 ## 杰西·利弗莫尔的关键点
 
-[![第 7 课图 06　从40涨到49，再回到40附近](images/07/06.jpg)](images/07/06.jpg)
+[![第 7 课图 06　从40涨到49，再回到40附近](../../docs/assets/handouts/zuoshou-07/07/06.webp)](../../docs/assets/handouts/zuoshou-07/07/06.webp)
 
 *图 06　从40涨到49，再回到40附近 · [回看 31:05](https://www.bilibili.com/video/BV1de411p7H3/?t=1865)*
 
@@ -214,7 +214,7 @@
 
 ## 我们来讲上证指数
 
-[![第 7 课图 07　上证指数日线图](images/07/07.jpg)](images/07/07.jpg)
+[![第 7 课图 07　上证指数日线图](../../docs/assets/handouts/zuoshou-07/07/07.webp)](../../docs/assets/handouts/zuoshou-07/07/07.webp)
 
 *图 07　上证指数日线图 · [回看 37:25](https://www.bilibili.com/video/BV1de411p7H3/?t=2245)*
 
@@ -236,13 +236,13 @@
 
 ## 2018年10月19号的低点
 
-[![第 7 课图 08　上证指数下跌、反弹与再度回落](images/07/08.jpg)](images/07/08.jpg)
+[![第 7 课图 08　上证指数下跌、反弹与再度回落](../../docs/assets/handouts/zuoshou-07/07/08.webp)](../../docs/assets/handouts/zuoshou-07/07/08.webp)
 
 *图 08　上证指数下跌、反弹与再度回落 · [回看 41:30](https://www.bilibili.com/video/BV1de411p7H3/?t=2490)*
 
 从2018年杀下来，杀到10月份，杀到了10月18号。再来10月的19号一个低开，突然两根阳线，突然两根阳线啪啪上去，然后再震荡走高一下，看到没？刚才那个PPT，一样的。长期下跌之后，然后突然间有个上涨，突然有个上涨之后震荡，震荡之后又继续上涨，涨到某一个位置，开始回落。
 
-[![第 7 课图 09　2018年上证指数的几次反弹](images/07/09.jpg)](images/07/09.jpg)
+[![第 7 课图 09　2018年上证指数的几次反弹](../../docs/assets/handouts/zuoshou-07/07/09.webp)](../../docs/assets/handouts/zuoshou-07/07/09.webp)
 
 *图 09　2018年上证指数的几次反弹 · [回看 42:00](https://www.bilibili.com/video/BV1de411p7H3/?t=2520)*
 
@@ -252,7 +252,7 @@
 
 管你三七二十一。那帮人还说这个……当时2600点开始，每上涨100点，那些群里面就有一些人说，这个行情反弹是假的，赶紧出来。哇，这是水平差到不行啊！
 
-[![第 7 课图 10　2018年10月低点后的反弹与回落](images/07/10.jpg)](images/07/10.jpg)
+[![第 7 课图 10　2018年10月低点后的反弹与回落](../../docs/assets/handouts/zuoshou-07/07/10.webp)](../../docs/assets/handouts/zuoshou-07/07/10.webp)
 
 *图 10　2018年10月低点后的反弹与回落 · [回看 43:05](https://www.bilibili.com/video/BV1de411p7H3/?t=2585)*
 
@@ -260,7 +260,7 @@
 
 但是如果你在群里面，你听完之后，你会在低位全部把仓砍了，然后升穿年线的时候你不敢加回来。所以这些群没有任何意义。
 
-[![第 7 课图 11　上证指数回升并向上突破年线](images/07/11.jpg)](images/07/11.jpg)
+[![第 7 课图 11　上证指数回升并向上突破年线](../../docs/assets/handouts/zuoshou-07/07/11.webp)](../../docs/assets/handouts/zuoshou-07/07/11.webp)
 
 *图 11　上证指数回升并向上突破年线 · [回看 43:50](https://www.bilibili.com/video/BV1de411p7H3/?t=2630)*
 
@@ -268,7 +268,7 @@
 
 ## 瞳力
 
-[![第 7 课图 12　上证指数的长期走势图](images/07/12.jpg)](images/07/12.jpg)
+[![第 7 课图 12　上证指数的长期走势图](../../docs/assets/handouts/zuoshou-07/07/12.webp)](../../docs/assets/handouts/zuoshou-07/07/12.webp)
 
 *图 12　上证指数的长期走势图 · [回看 44:10](https://www.bilibili.com/video/BV1de411p7H3/?t=2650)*
 

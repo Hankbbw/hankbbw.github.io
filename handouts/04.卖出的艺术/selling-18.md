@@ -4,7 +4,7 @@
 
 ## 卖艺番外篇
 
-[![第 18 课图 01　老师分享的止损六要点，后来怎样了？](images/18/01.jpg)](images/18/01.jpg)
+[![第 18 课图 01　老师分享的止损六要点，后来怎样了？](../../docs/assets/handouts/selling-18/18/01.webp)](../../docs/assets/handouts/selling-18/18/01.webp)
 
 *图 01　老师分享的止损六要点，后来怎样了？ · [回看 00:00](https://www.bilibili.com/video/BV1Pu411f7ZU/?t=0)*
 
@@ -22,7 +22,7 @@
 
 ## 止损六要点
 
-[![第 18 课图 02　练习1](images/18/02.jpg)](images/18/02.jpg)
+[![第 18 课图 02　练习1](../../docs/assets/handouts/selling-18/18/02.webp)](../../docs/assets/handouts/selling-18/18/02.webp)
 
 *图 02　练习1 · [回看 02:37](https://www.bilibili.com/video/BV1Pu411f7ZU/?t=157)*
 
@@ -50,7 +50,7 @@
 
 ## 选C的小伙伴
 
-[![第 18 课图 03　止损六要点，每个值1亿，同意请扣“1”](images/18/03.jpg)](images/18/03.jpg)
+[![第 18 课图 03　止损六要点，每个值1亿，同意请扣“1”](../../docs/assets/handouts/selling-18/18/03.webp)](../../docs/assets/handouts/selling-18/18/03.webp)
 
 *图 03　止损六要点，每个值1亿，同意请扣“1” · [回看 05:35](https://www.bilibili.com/video/BV1Pu411f7ZU/?t=335)*
 

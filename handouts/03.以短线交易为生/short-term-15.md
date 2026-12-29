@@ -4,7 +4,7 @@
 
 ## 短线获利形态共性的第三小节
 
-[![第 15 课图 01　短线获利形态共性（三）](images/15/01.jpg)](images/15/01.jpg)
+[![第 15 课图 01　短线获利形态共性（三）](../../docs/assets/handouts/short-term-15/15/01.webp)](../../docs/assets/handouts/short-term-15/15/01.webp)
 
 *图 01　短线获利形态共性（三） · [回看 00:00](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=0)*
 
@@ -48,25 +48,25 @@
 
 ## 攻击日的形态
 
-[![第 15 课图 02　攻击日形态](images/15/02.jpg)](images/15/02.jpg)
+[![第 15 课图 02　攻击日形态](../../docs/assets/handouts/short-term-15/15/02.webp)](../../docs/assets/handouts/short-term-15/15/02.webp)
 
 *图 02　攻击日形态 · [回看 06:42](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=402)*
 
 上节课我讲过攻击日的形态，很多人就如获至宝，然后就去用了，然后就得到了很多的体验跟经验。你看，一根阳线，这是分时图，左边一根阳线。
 
-[![第 15 课图 03　第一处标记](images/15/03.jpg)](images/15/03.jpg)
+[![第 15 课图 03　第一处标记](../../docs/assets/handouts/short-term-15/15/03.webp)](../../docs/assets/handouts/short-term-15/15/03.webp)
 
 *图 03　第一处标记 · [回看 07:06](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=426)*
 
 好，吞没阴线，是吧，阴包阳。你不要说完全包住，反正就是吞没了。
 
-[![第 15 课图 04　低点](images/15/04.jpg)](images/15/04.jpg)
+[![第 15 课图 04　低点](../../docs/assets/handouts/short-term-15/15/04.webp)](../../docs/assets/handouts/short-term-15/15/04.webp)
 
 *图 04　低点 · [回看 07:16](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=436)*
 
 然后再来个低开，对不对？再来一个低开。好了，第二根K线出来了。
 
-[![第 15 课图 05　攻击日](images/15/05.jpg)](images/15/05.jpg)
+[![第 15 课图 05　攻击日](../../docs/assets/handouts/short-term-15/15/05.webp)](../../docs/assets/handouts/short-term-15/15/05.webp)
 
 *图 05　攻击日 · [回看 07:24](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=444)*
 
@@ -80,7 +80,7 @@
 
 ## 什么叫短线？
 
-[![第 15 课图 06　后续走势](images/15/06.jpg)](images/15/06.jpg)
+[![第 15 课图 06　后续走势](../../docs/assets/handouts/short-term-15/15/06.webp)](../../docs/assets/handouts/short-term-15/15/06.webp)
 
 *图 06　后续走势 · [回看 08:44](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=524)*
 
@@ -92,7 +92,7 @@
 
 ## 不以形态预测未来
 
-[![第 15 课图 07　短线获利形态共性](images/15/07.jpg)](images/15/07.jpg)
+[![第 15 课图 07　短线获利形态共性](../../docs/assets/handouts/short-term-15/15/07.webp)](../../docs/assets/handouts/short-term-15/15/07.webp)
 
 *图 07　短线获利形态共性 · [回看 10:07](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=607)*
 
@@ -102,7 +102,7 @@
 
 ## 缺口被封闭的时候做短线反转
 
-[![第 15 课图 08　缺口被封闭的时候做短线反转](images/15/08.jpg)](images/15/08.jpg)
+[![第 15 课图 08　缺口被封闭的时候做短线反转](../../docs/assets/handouts/short-term-15/15/08.webp)](../../docs/assets/handouts/short-term-15/15/08.webp)
 
 *图 08　缺口被封闭的时候做短线反转 · [回看 11:02](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=662)*
 
@@ -130,7 +130,7 @@
 
 ## 我和拉瑞·威廉姆斯还有一个分歧
 
-[![第 15 课图 09　我和拉瑞·威廉姆斯的分歧](images/15/09.jpg)](images/15/09.jpg)
+[![第 15 课图 09　我和拉瑞·威廉姆斯的分歧](../../docs/assets/handouts/short-term-15/15/09.webp)](../../docs/assets/handouts/short-term-15/15/09.webp)
 
 *图 09　我和拉瑞·威廉姆斯的分歧 · [回看 14:48](https://www.bilibili.com/video/BV1Lp4y1p7bW/?t=888)*
 

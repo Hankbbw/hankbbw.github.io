@@ -4,7 +4,7 @@
 
 ## 关于止损的六个要点
 
-[![第 10 课图 01　关于止损的六个要点](images/10/01.jpg)](images/10/01.jpg)
+[![第 10 课图 01　关于止损的六个要点](../../docs/assets/handouts/selling-10/10/01.webp)](../../docs/assets/handouts/selling-10/10/01.webp)
 
 *图 01　关于止损的六个要点 · [回看 00:00](https://www.bilibili.com/video/BV1zv411A7ug/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 跌破年线不止损而被套的人
 
-[![第 10 课图 02　跌破年线不止损而被套的人，问我怎么处理？](images/10/02.jpg)](images/10/02.jpg)
+[![第 10 课图 02　跌破年线不止损而被套的人，问我怎么处理？](../../docs/assets/handouts/selling-10/10/02.webp)](../../docs/assets/handouts/selling-10/10/02.webp)
 
 *图 02　跌破年线不止损而被套的人，问我怎么处理？ · [回看 03:00](https://www.bilibili.com/video/BV1zv411A7ug/?t=180)*
 
@@ -40,7 +40,7 @@
 
 然后最重要的是什么？最重要的是，你不要这个时候才问我怎么办咯。一般能处理的，专业的交易者能处理的，就是它刚刚跌破年线的时候，回避它，然后忍住，观望它。就算参与也不能重仓参与，也不能长期持有这种资金流出的情况。
 
-[![第 10 课图 03　你流血不止，快来用胶布贴上](images/10/03.jpg)](images/10/03.jpg)
+[![第 10 课图 03　你流血不止，快来用胶布贴上](../../docs/assets/handouts/selling-10/10/03.webp)](../../docs/assets/handouts/selling-10/10/03.webp)
 
 *图 03　你流血不止，快来用胶布贴上 · [回看 05:34](https://www.bilibili.com/video/BV1zv411A7ug/?t=334)*
 
@@ -48,7 +48,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 10 课图 04　奇衡DK铁粉和爽身粉应知应会（1）](images/10/04.jpg)](images/10/04.jpg)
+[![第 10 课图 04　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-10/10/04.webp)](../../docs/assets/handouts/selling-10/10/04.webp)
 
 *图 04　奇衡DK铁粉和爽身粉应知应会（1） · [回看 06:05](https://www.bilibili.com/video/BV1zv411A7ug/?t=365)*
 
@@ -60,7 +60,7 @@
 
 还有一个系列叫《以短线交易秘诀为生》，在我的收藏夹，有二十七课加一个考试。学什么呢？理解一句话，如果你不UBW，又不矩，那你就厚礼谢了。很多人不理解UBW是什么意思，我配了图了，Unlimited Blade Works。
 
-[![第 10 课图 05　奇衡DK铁粉和爽身粉应知应会（2）](images/10/05.jpg)](images/10/05.jpg)
+[![第 10 课图 05　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-10/10/05.webp)](../../docs/assets/handouts/selling-10/10/05.webp)
 
 *图 05　奇衡DK铁粉和爽身粉应知应会（2） · [回看 07:37](https://www.bilibili.com/video/BV1zv411A7ug/?t=457)*
 
@@ -80,7 +80,7 @@
 
 ## 关于止损，交易者只需要知道这些
 
-[![第 10 课图 06　关于止损，交易者只需要知道这些](images/10/06.jpg)](images/10/06.jpg)
+[![第 10 课图 06　关于止损，交易者只需要知道这些](../../docs/assets/handouts/selling-10/10/06.webp)](../../docs/assets/handouts/selling-10/10/06.webp)
 
 *图 06　关于止损，交易者只需要知道这些 · [回看 10:30](https://www.bilibili.com/video/BV1zv411A7ug/?t=630)*
 
@@ -108,7 +108,7 @@
 
 然后第六点是，移动保护可以放在你交易周期的一个底分型的极点。待会儿会有实际案例告诉你，这个底分型在哪里。没有案例的话，第六句话你不理解，不信你待会儿自己试一下。
 
-[![第 10 课图 07　那把EA，你们有在用吗？](images/10/07.jpg)](images/10/07.jpg)
+[![第 10 课图 07　那把EA，你们有在用吗？](../../docs/assets/handouts/selling-10/10/07.webp)](../../docs/assets/handouts/selling-10/10/07.webp)
 
 *图 07　那把EA，你们有在用吗？ · [回看 15:07](https://www.bilibili.com/video/BV1zv411A7ug/?t=907)*
 
@@ -118,7 +118,7 @@
 
 ## 复习三重滤网
 
-[![第 10 课图 08　复习三重滤网](images/10/08.jpg)](images/10/08.jpg)
+[![第 10 课图 08　复习三重滤网](../../docs/assets/handouts/selling-10/10/08.webp)](../../docs/assets/handouts/selling-10/10/08.webp)
 
 *图 08　复习三重滤网 · [回看 15:51](https://www.bilibili.com/video/BV1zv411A7ug/?t=951)*
 
@@ -128,7 +128,7 @@
 
 第三重滤网是盘中突破，在前两层滤网结果之下，突破的时候追入。前两层滤网拟多，那么突破昨日高点上一档，就多一个tick，买入。然后前两重滤网拟空，那么突破昨日低点下一档，就卖出。很简单，但是很实用。
 
-[![第 10 课图 09　第一重滤网练习案例](images/10/09.jpg)](images/10/09.jpg)
+[![第 10 课图 09　第一重滤网练习案例](../../docs/assets/handouts/selling-10/10/09.webp)](../../docs/assets/handouts/selling-10/10/09.webp)
 
 *图 09　第一重滤网练习案例 · [回看 17:05](https://www.bilibili.com/video/BV1zv411A7ug/?t=1025)*
 
@@ -138,13 +138,13 @@
 
 但是要说明一点，就是排除的是此刻。为什么排除现在卖出呢？它的意思是，其实在它前一周发生过绿柱的扩大，绿柱的扩大。所以很有可能你已经卖过了，也就是说你卖过之后，现在不要再追卖。排除的是追卖，而不是说叫你死守。这个要说明一下，很多人会理解错了。
 
-[![第 10 课图 10　第二重滤网练习案例](images/10/10.jpg)](images/10/10.jpg)
+[![第 10 课图 10　第二重滤网练习案例](../../docs/assets/handouts/selling-10/10/10.webp)](../../docs/assets/handouts/selling-10/10/10.webp)
 
 *图 10　第二重滤网练习案例 · [回看 18:27](https://www.bilibili.com/video/BV1zv411A7ug/?t=1107)*
 
 第二重滤网的练习案例。在第二重滤网的话，日K线的KDJ，你选择买进或卖出呢，还是选择观望呢？三、二、一，来了，选择观望。因为它在30和70之间，这市场没有犯什么错误，现在都在波幅收窄，要等突破。所以你知道要怎么处理了，对吧？所以三重滤网是很直观的一个东西。
 
-[![第 10 课图 11　第三重滤网就没然后了](images/10/11.jpg)](images/10/11.jpg)
+[![第 10 课图 11　第三重滤网就没然后了](../../docs/assets/handouts/selling-10/10/11.webp)](../../docs/assets/handouts/selling-10/10/11.webp)
 
 *图 11　第三重滤网就没然后了 · [回看 19:15](https://www.bilibili.com/video/BV1zv411A7ug/?t=1155)*
 
@@ -152,7 +152,7 @@
 
 尤其是没听过这个三重滤网的，真的是这个三重滤网就像驱风油，随身携带，蚊叮虫咬、提神醒脑都OK的。但是给你一把光剑，有的人浪费，拿去烤鸡翅，有的人直接就丢了。然后还问奇衡老师，你给我那把光剑不是一次性用品来的吗？哦，原来可以重复使用的，我不知道哦。会有这样的情况的。
 
-[![第 10 课图 12　第二十五课　三重滤网系统](images/10/12.jpg)](images/10/12.jpg)
+[![第 10 课图 12　第二十五课　三重滤网系统](../../docs/assets/handouts/selling-10/10/12.webp)](../../docs/assets/handouts/selling-10/10/12.webp)
 
 *图 12　第二十五课　三重滤网系统 · [回看 20:18](https://www.bilibili.com/video/BV1zv411A7ug/?t=1218)*
 
@@ -160,7 +160,7 @@
 
 ## 练习1　A、B、C、D
 
-[![第 10 课图 13　练习1　A、B、C、D](images/10/13.jpg)](images/10/13.jpg)
+[![第 10 课图 13　练习1　A、B、C、D](../../docs/assets/handouts/selling-10/10/13.webp)](../../docs/assets/handouts/selling-10/10/13.webp)
 
 *图 13　练习1　A、B、C、D · [回看 20:53](https://www.bilibili.com/video/BV1zv411A7ug/?t=1253)*
 
@@ -200,7 +200,7 @@
 
 ## 练习1　移动保护
 
-[![第 10 课图 14　练习1　移动保护](images/10/14.jpg)](images/10/14.jpg)
+[![第 10 课图 14　练习1　移动保护](../../docs/assets/handouts/selling-10/10/14.webp)](../../docs/assets/handouts/selling-10/10/14.webp)
 
 *图 14　练习1　移动保护 · [回看 28:09](https://www.bilibili.com/video/BV1zv411A7ug/?t=1689)*
 
@@ -212,7 +212,7 @@
 
 ## 练习2
 
-[![第 10 课图 15　练习2](images/10/15.jpg)](images/10/15.jpg)
+[![第 10 课图 15　练习2](../../docs/assets/handouts/selling-10/10/15.webp)](../../docs/assets/handouts/selling-10/10/15.webp)
 
 *图 15　练习2 · [回看 29:28](https://www.bilibili.com/video/BV1zv411A7ug/?t=1768)*
 
@@ -222,7 +222,7 @@
 
 最可怕的就是，破年线之后你还重仓，破年线之后你还重仓，还长期持有，你后面面对的可能情况是这样子。展示给你们看。当你们面对这样子的情况的时候，还来请教我这个怎么处理的时候，我也只能够给你一个止血贴了。
 
-[![第 10 课图 16　重申　跌破年线不止损的人，问我怎么处理？](images/10/16.jpg)](images/10/16.jpg)
+[![第 10 课图 16　重申　跌破年线不止损的人，问我怎么处理？](../../docs/assets/handouts/selling-10/10/16.webp)](../../docs/assets/handouts/selling-10/10/16.webp)
 
 *图 16　重申　跌破年线不止损的人，问我怎么处理？ · [回看 30:41](https://www.bilibili.com/video/BV1zv411A7ug/?t=1841)*
 

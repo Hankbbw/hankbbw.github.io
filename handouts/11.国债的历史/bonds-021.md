@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.18 · [今日头条原视频 ↗](https://www.toutiao.com/video/6986095876217242119/)
 
-[![第 021 课图 01　原课件](images/021-01.jpg)](images/021-01.jpg)
+[![第 021 课图 01　原课件](../../docs/assets/handouts/bonds-021/021-01.webp)](../../docs/assets/handouts/bonds-021/021-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6986095876217242119/?t=0)*
 
@@ -14,7 +14,7 @@
 
 然后英格兰银行成立的背后，他有这个我们对西方世界的一个理解很重要的一个点，就是利益。他讲的很多什么主义那些都是假的，真正背后是利益，赤裸裸的利益。你要理解金融史，再去理解金融学跟经济学，然后再在这个基础上去理解当今这个世界是怎么运行的。然后我们知己知彼了解对手，我们才能够真正去战胜他。
 
-[![第 021 课图 02　原课件](images/021-02.jpg)](images/021-02.jpg)
+[![第 021 课图 02　原课件](../../docs/assets/handouts/bonds-021/021-02.webp)](../../docs/assets/handouts/bonds-021/021-02.webp)
 
 *图 02 · [回看 01:26](https://www.toutiao.com/video/6986095876217242119/?t=86)*
 
@@ -48,7 +48,7 @@
 
 然后托利党说你开个银行借钱给政府赚利息，我也征一个新税，我也交，卖盐我交税。我也开个银行，你把盐税再抵押回来变成国债抵押回来，我也借钱给你。好，两家就想开银行就干上了。政府表示我很无辜，他要筹集军费去对外打仗，要钱的时候有钱的两帮人在死命地想怎么赚这个政府的钱。这个就是西方金融史记录的这个人家的金融机构发展的一个真相。
 
-[![第 021 课图 03　原课件](images/021-03.jpg)](images/021-03.jpg)
+[![第 021 课图 03　原课件](../../docs/assets/handouts/bonds-021/021-03.webp)](../../docs/assets/handouts/bonds-021/021-03.webp)
 
 *图 03 · [回看 07:44](https://www.toutiao.com/video/6986095876217242119/?t=464)*
 

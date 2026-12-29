@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.23 · [今日头条原视频 ↗](https://www.toutiao.com/video/6987882061327499789/)
 
-[![第 023 课图 01　原课件](images/023-01.jpg)](images/023-01.jpg)
+[![第 023 课图 01　原课件](../../docs/assets/handouts/bonds-023/023-01.webp)](../../docs/assets/handouts/bonds-023/023-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6987882061327499789/?t=0)*
 
@@ -16,7 +16,7 @@
 
 所以你们可能都听过或者甚至读过《鲁滨逊漂流记》，也可能看过皮尔斯·布鲁斯南，当年007，帅气007演的一个《鲁滨逊漂流记》的电影。但是你们没办法联想到《鲁滨逊漂流记》跟南海泡沫之间的关系。这节课我们会给大家讲一讲。
 
-[![第 023 课图 02　原课件](images/023-02.jpg)](images/023-02.jpg)
+[![第 023 课图 02　原课件](../../docs/assets/handouts/bonds-023/023-02.webp)](../../docs/assets/handouts/bonds-023/023-02.webp)
 
 *图 02 · [回看 01:39](https://www.toutiao.com/video/6987882061327499789/?t=99)*
 
@@ -34,7 +34,7 @@
 
 它本质是什么？就是税收的承包商。一次过把这个税收打包交给政府，而不用年年慢慢收，是这样的。
 
-[![第 023 课图 03　原课件](images/023-03.jpg)](images/023-03.jpg)
+[![第 023 课图 03　原课件](../../docs/assets/handouts/bonds-023/023-03.webp)](../../docs/assets/handouts/bonds-023/023-03.webp)
 
 *图 03 · [回看 03:53](https://www.toutiao.com/video/6987882061327499789/?t=233)*
 
@@ -44,7 +44,7 @@
 
 就是英国政府他当时与其去找几百家小公司一起去搞世界贸易，来收这个几百家小公司的税，还不如成立一家抵几百家的一个大的贸易公司，给他一个特权，还允许他自己有军队，去干嘛呢？去海外掠夺。然后呢，相当于承包这个税收，支撑这个军费开支。这是第二家特权公司。
 
-[![第 023 课图 04　原课件](images/023-04.jpg)](images/023-04.jpg)
+[![第 023 课图 04　原课件](../../docs/assets/handouts/bonds-023/023-04.webp)](../../docs/assets/handouts/bonds-023/023-04.webp)
 
 *图 04 · [回看 05:35](https://www.toutiao.com/video/6987882061327499789/?t=335)*
 
@@ -68,7 +68,7 @@
 
 然后，他这个丹尼尔·笛福在成立这个南海公司以及这个南海公司运作过程当中，他写下了著名的长篇小说《鲁滨逊漂流记》。讲述了鲁滨逊只身漂流到无人的荒岛，然后通过28年与世隔绝的生活，艰苦创业，并凭着强韧的意志和不懈的努力生存下来，最终返回故乡的故事。
 
-[![第 023 课图 05　原课件](images/023-05.jpg)](images/023-05.jpg)
+[![第 023 课图 05　原课件](../../docs/assets/handouts/bonds-023/023-05.webp)](../../docs/assets/handouts/bonds-023/023-05.webp)
 
 *图 05 · [回看 10:17](https://www.toutiao.com/video/6987882061327499789/?t=617)*
 

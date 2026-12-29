@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.17 · [今日头条原视频 ↗](https://www.toutiao.com/video/7019981152572310053/)
 
-[![第 047 课图 01　原课件](images/047-01.jpg)](images/047-01.jpg)
+[![第 047 课图 01　原课件](../../docs/assets/handouts/bonds-047/047-01.webp)](../../docs/assets/handouts/bonds-047/047-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7019981152572310053/?t=0)*
 
 好，我们继续讲这个《国债的历史》。我们预告一个新的篇章，这是拿破仑后一百年，覆盖这个时间，里面讲到国债、君主立宪制和金本位这些关键词。长按点赞，强烈推荐。
 
-[![第 047 课图 02　原课件](images/047-02.jpg)](images/047-02.jpg)
+[![第 047 课图 02　原课件](../../docs/assets/handouts/bonds-047/047-02.webp)](../../docs/assets/handouts/bonds-047/047-02.webp)
 
 *图 02 · [回看 00:19](https://www.toutiao.com/video/7019981152572310053/?t=19)*
 
@@ -24,7 +24,7 @@
 
 然后呢，这个是背景，国债、立宪和金本位。
 
-[![第 047 课图 03　原课件](images/047-03.jpg)](images/047-03.jpg)
+[![第 047 课图 03　原课件](../../docs/assets/handouts/bonds-047/047-03.webp)](../../docs/assets/handouts/bonds-047/047-03.webp)
 
 *图 03 · [回看 02:15](https://www.toutiao.com/video/7019981152572310053/?t=135)*
 

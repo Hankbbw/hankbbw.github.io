@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.09.12 · [今日头条原视频 ↗](https://www.toutiao.com/video/7007075887862514183/)
 
-[![第 030 课图 01　原课件](images/030-01.jpg)](images/030-01.jpg)
+[![第 030 课图 01　原课件](../../docs/assets/handouts/bonds-030/030-01.webp)](../../docs/assets/handouts/bonds-030/030-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7007075887862514183/?t=0)*
 
@@ -10,7 +10,7 @@
 
 统一公债这个章节，那么第四课是十八世纪的英法一言不合又开打。长按点赞，强烈推荐。
 
-[![第 030 课图 02　原课件](images/030-02.jpg)](images/030-02.jpg)
+[![第 030 课图 02　原课件](../../docs/assets/handouts/bonds-030/030-02.webp)](../../docs/assets/handouts/bonds-030/030-02.webp)
 
 *图 02 · [回看 00:23](https://www.toutiao.com/video/7007075887862514183/?t=23)*
 

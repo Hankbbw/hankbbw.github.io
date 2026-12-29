@@ -4,7 +4,7 @@
 
 ## 2020年7月16日被套的人怎么办？
 
-[![第 6 课图 01　2020年7月16日被套的人怎么办？](images/06/01.jpg)](images/06/01.jpg)
+[![第 6 课图 01　2020年7月16日被套的人怎么办？](../../docs/assets/handouts/trader-vic-06/06/01.webp)](../../docs/assets/handouts/trader-vic-06/06/01.webp)
 
 *图 01　2020年7月16日被套的人怎么办？ · [回看 00:00](https://www.bilibili.com/video/BV1Q5411h7fa/?t=0)*
 
@@ -18,7 +18,7 @@
 
 你看到这里，这里就是我们大A股，黄色这条线就是去年的高点3288点。7月16号一天给你打穿了。害怕吧？但是，要投资，先求知，你知道得越少你就越害怕，知道得越多就不会了。
 
-[![第 6 课图 02　跳空缺口与长阴线](images/06/02.jpg)](images/06/02.jpg)
+[![第 6 课图 02　跳空缺口与长阴线](../../docs/assets/handouts/trader-vic-06/06/02.webp)](../../docs/assets/handouts/trader-vic-06/06/02.webp)
 
 *图 02　跳空缺口与长阴线 · [回看 02:09](https://www.bilibili.com/video/BV1Q5411h7fa/?t=129)*
 
@@ -28,7 +28,7 @@
 
 ## 维克多眼中的三类市场参与者
 
-[![第 6 课图 03　维克多眼中的三类市场参与者](images/06/03.jpg)](images/06/03.jpg)
+[![第 6 课图 03　维克多眼中的三类市场参与者](../../docs/assets/handouts/trader-vic-06/06/03.webp)](../../docs/assets/handouts/trader-vic-06/06/03.webp)
 
 *图 03　维克多眼中的三类市场参与者 · [回看 03:14](https://www.bilibili.com/video/BV1Q5411h7fa/?t=194)*
 
@@ -58,7 +58,7 @@
 
 相当于类似锁筹码那种。
 
-[![第 6 课图 04　秘鲁沿岸的海潮与黄豆](images/06/04.jpg)](images/06/04.jpg)
+[![第 6 课图 04　秘鲁沿岸的海潮与黄豆](../../docs/assets/handouts/trader-vic-06/06/04.webp)](../../docs/assets/handouts/trader-vic-06/06/04.webp)
 
 *图 04　秘鲁沿岸的海潮与黄豆 · [回看 07:07](https://www.bilibili.com/video/BV1Q5411h7fa/?t=427)*
 
@@ -70,7 +70,7 @@
 
 但是你归纳不完整的话，就会出现黑天鹅。
 
-[![第 6 课图 05　研究报告与人工智能](images/06/05.jpg)](images/06/05.jpg)
+[![第 6 课图 05　研究报告与人工智能](../../docs/assets/handouts/trader-vic-06/06/05.webp)](../../docs/assets/handouts/trader-vic-06/06/05.webp)
 
 *图 05　研究报告与人工智能 · [回看 08:37](https://www.bilibili.com/video/BV1Q5411h7fa/?t=517)*
 
@@ -82,7 +82,7 @@
 
 ## 2B法则
 
-[![第 6 课图 06　2B法则](images/06/06.jpg)](images/06/06.jpg)
+[![第 6 课图 06　2B法则](../../docs/assets/handouts/trader-vic-06/06/06.webp)](../../docs/assets/handouts/trader-vic-06/06/06.webp)
 
 *图 06　2B法则 · [回看 09:17](https://www.bilibili.com/video/BV1Q5411h7fa/?t=557)*
 
@@ -106,7 +106,7 @@
 
 ## 复习《关键点上杠杆》
 
-[![第 6 课图 07　复习《关键点上杠杆》](images/06/07.jpg)](images/06/07.jpg)
+[![第 6 课图 07　复习《关键点上杠杆》](../../docs/assets/handouts/trader-vic-06/06/07.webp)](../../docs/assets/handouts/trader-vic-06/06/07.webp)
 
 *图 07　复习《关键点上杠杆》 · [回看 12:36](https://www.bilibili.com/video/BV1Q5411h7fa/?t=756)*
 
@@ -128,7 +128,7 @@
 
 这个叫操作意义，跟技术分析的根本区别就在这里了，不讨论顶和底。
 
-[![第 6 课图 08　上证指数与年线](images/06/08.jpg)](images/06/08.jpg)
+[![第 6 课图 08　上证指数与年线](../../docs/assets/handouts/trader-vic-06/06/08.webp)](../../docs/assets/handouts/trader-vic-06/06/08.webp)
 
 *图 08　上证指数与年线 · [回看 15:24](https://www.bilibili.com/video/BV1Q5411h7fa/?t=924)*
 
@@ -136,7 +136,7 @@
 
 那这个就是6124，07年那波牛市的高点。创了6124之后往下杀，杀了之后的话，在2008年的一季度的时候，曾经有一波上冲，没办法创新高。这个就是A浪、B浪、C浪。如果你在这里掉头向下拐头的时候没走的话，没关系，还有一个年线，你破年线走，后面08年的熊市跟你没有任何关系。
 
-[![第 6 课图 09　反弹高点](images/06/09.jpg)](images/06/09.jpg)
+[![第 6 课图 09　反弹高点](../../docs/assets/handouts/trader-vic-06/06/09.webp)](../../docs/assets/handouts/trader-vic-06/06/09.webp)
 
 *图 09　反弹高点 · [回看 16:07](https://www.bilibili.com/video/BV1Q5411h7fa/?t=967)*
 
@@ -152,7 +152,7 @@
 
 ## 下跌趋势中的反弹
 
-[![第 6 课图 10　下跌趋势中的反弹](images/06/10.jpg)](images/06/10.jpg)
+[![第 6 课图 10　下跌趋势中的反弹](../../docs/assets/handouts/trader-vic-06/06/10.webp)](../../docs/assets/handouts/trader-vic-06/06/10.webp)
 
 *图 10　下跌趋势中的反弹 · [回看 17:50](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1070)*
 
@@ -162,7 +162,7 @@
 
 然后这是2012年，2013年还缠绕年线。然后这里，这个是2012年5月份。
 
-[![第 6 课图 11　红色箭头所示的走势](images/06/11.jpg)](images/06/11.jpg)
+[![第 6 课图 11　红色箭头所示的走势](../../docs/assets/handouts/trader-vic-06/06/11.webp)](../../docs/assets/handouts/trader-vic-06/06/11.webp)
 
 *图 11　红色箭头所示的走势 · [回看 18:50](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1130)*
 
@@ -170,7 +170,7 @@
 
 所以技术分析就是一个最可怕的东西，就是当你形成了顶和底的时候，你就会有一个很顽固的执念，会阻止你在该止损的时候不止损，该进场的时候不进场。知道吧？
 
-[![第 6 课图 12　反弹后的实际走势](images/06/12.jpg)](images/06/12.jpg)
+[![第 6 课图 12　反弹后的实际走势](../../docs/assets/handouts/trader-vic-06/06/12.webp)](../../docs/assets/handouts/trader-vic-06/06/12.webp)
 
 *图 12　反弹后的实际走势 · [回看 19:28](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1168)*
 
@@ -192,7 +192,7 @@
 
 ## 2015年的高点
 
-[![第 6 课图 13　2015年的高点](images/06/13.jpg)](images/06/13.jpg)
+[![第 6 课图 13　2015年的高点](../../docs/assets/handouts/trader-vic-06/06/13.webp)](../../docs/assets/handouts/trader-vic-06/06/13.webp)
 
 *图 13　2015年的高点 · [回看 22:17](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1337)*
 
@@ -214,7 +214,7 @@
 
 但是往上冲的时候，你怎么判断拐点呢？你手上有一堆浮盈，或者说你刚进场的时候你怎么样去全局地判断，现在是不是拐点呢？你就要靠《专业投机原理》这本书了。它是脱胎于技术分析的。如果它跟技术分析那些书一样的话，我没必要把这本书拿出来跟大家讲。所以这节课你们也知道什么叫做操作，什么叫做分析。
 
-[![第 6 课图 14　年线附近的K线](images/06/14.jpg)](images/06/14.jpg)
+[![第 6 课图 14　年线附近的K线](../../docs/assets/handouts/trader-vic-06/06/14.webp)](../../docs/assets/handouts/trader-vic-06/06/14.webp)
 
 *图 14　年线附近的K线 · [回看 25:31](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1531)*
 
@@ -226,7 +226,7 @@
 
 我管理的这几个家族工作室的一个钱，就在2016年1月底的时候all-in资源股。然后那一年就50%，供给侧改革那一年，2016年。
 
-[![第 6 课图 15　再看前高](images/06/15.jpg)](images/06/15.jpg)
+[![第 6 课图 15　再看前高](../../docs/assets/handouts/trader-vic-06/06/15.webp)](../../docs/assets/handouts/trader-vic-06/06/15.webp)
 
 *图 15　再看前高 · [回看 26:46](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1606)*
 
@@ -240,7 +240,7 @@
 
 然后去年4月份也出现了一个小的一个2B结构。当时是这个央行宣布还是要维持稳健中性货币政策，不再大水漫灌，也就是大家熄灭了你的念想吧，不要想着后面还有钱来接你货。大家就走了，出现了2B结构。
 
-[![第 6 课图 16　几次反弹的高点](images/06/16.jpg)](images/06/16.jpg)
+[![第 6 课图 16　几次反弹的高点](../../docs/assets/handouts/trader-vic-06/06/16.webp)](../../docs/assets/handouts/trader-vic-06/06/16.webp)
 
 *图 16　几次反弹的高点 · [回看 28:37](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1717)*
 
@@ -248,7 +248,7 @@
 
 ## 2B结构
 
-[![第 6 课图 17　2B结构](images/06/17.jpg)](images/06/17.jpg)
+[![第 6 课图 17　2B结构](../../docs/assets/handouts/trader-vic-06/06/17.webp)](../../docs/assets/handouts/trader-vic-06/06/17.webp)
 
 *图 17　2B结构 · [回看 29:13](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1753)*
 
@@ -262,7 +262,7 @@
 
 其他的都是这样，你无论是哪一种弱的结构，它掉头向下的时候，你先出来先。然后这一段你就必须放弃了。因为你没有主动权的，除非它再创新高的时候，你再进去。这个就2B结构了。
 
-[![第 6 课图 18　3288点与杠杆](images/06/18.jpg)](images/06/18.jpg)
+[![第 6 课图 18　3288点与杠杆](../../docs/assets/handouts/trader-vic-06/06/18.webp)](../../docs/assets/handouts/trader-vic-06/06/18.webp)
 
 *图 18　3288点与杠杆 · [回看 31:06](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1866)*
 
@@ -276,7 +276,7 @@
 
 ## 长阴线与缺口
 
-[![第 6 课图 19　长阴线与缺口](images/06/19.jpg)](images/06/19.jpg)
+[![第 6 课图 19　长阴线与缺口](../../docs/assets/handouts/trader-vic-06/06/19.webp)](../../docs/assets/handouts/trader-vic-06/06/19.webp)
 
 *图 19　长阴线与缺口 · [回看 32:14](https://www.bilibili.com/video/BV1Q5411h7fa/?t=1934)*
 
@@ -296,7 +296,7 @@
 
 你这里借十个亿，借100个亿。去把这个中金所的所有多单都接了，然后啪啪两根阴线，你都不用再研究它哪里见底了。你都退隐了，是不是？是不是啊？没有人知道顶和底了，大家都在试错。
 
-[![第 6 课图 20　问号和四个位置](images/06/20.jpg)](images/06/20.jpg)
+[![第 6 课图 20　问号和四个位置](../../docs/assets/handouts/trader-vic-06/06/20.webp)](../../docs/assets/handouts/trader-vic-06/06/20.webp)
 
 *图 20　问号和四个位置 · [回看 35:55](https://www.bilibili.com/video/BV1Q5411h7fa/?t=2155)*
 
@@ -308,7 +308,7 @@
 
 大概就是这样的一个结构来处理。那么如果它很凌厉地就把这些阴线给全收了，冲冲冲，创一个新高了，我不会有任何操作的，我卖啥呢？然后你们又说，“哎呀，又被洗出来了，庄家真可恶。”没有人针对你，每个人管好自己的风险就OK了。好不好？
 
-[![第 6 课图 21　下一课《交易守则》](images/06/21.jpg)](images/06/21.jpg)
+[![第 6 课图 21　下一课《交易守则》](../../docs/assets/handouts/trader-vic-06/06/21.webp)](../../docs/assets/handouts/trader-vic-06/06/21.webp)
 
 *图 21　下一课《交易守则》 · [回看 37:26](https://www.bilibili.com/video/BV1Q5411h7fa/?t=2246)*
 

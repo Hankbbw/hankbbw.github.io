@@ -4,7 +4,7 @@
 
 ## 一课学会优雅地卖出
 
-[![第 5 课图 01　一课学会优雅地卖出](images/05/01.jpg)](images/05/01.jpg)
+[![第 5 课图 01　一课学会优雅地卖出](../../docs/assets/handouts/selling-05/05/01.webp)](../../docs/assets/handouts/selling-05/05/01.webp)
 
 *图 01　一课学会优雅地卖出 · [回看 00:00](https://www.bilibili.com/video/BV15v411n7Rk/?t=0)*
 
@@ -38,7 +38,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 5 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/05/v300.jpg)](images/05/v300.jpg)
+[![第 5 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-05/05/v300.webp)](../../docs/assets/handouts/selling-05/05/v300.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 05:00](https://www.bilibili.com/video/BV15v411n7Rk/?t=300)*
 
@@ -52,7 +52,7 @@
 
 然后“以短线交易秘诀为生”，二十七课加一个考试，真正涉及到具体操作层面了。里面其实就要学会一句话，就是如果你不UBW又不矩，那么你就厚礼谢了。你不知道这句话是什么意思，你要听课，听完你就知道了。
 
-[![第 5 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/05/v425.jpg)](images/05/v425.jpg)
+[![第 5 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-05/05/v425.webp)](../../docs/assets/handouts/selling-05/05/v425.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 07:05](https://www.bilibili.com/video/BV15v411n7Rk/?t=425)*
 
@@ -66,7 +66,7 @@
 
 然后坐标原则是，我是通过建立坐标参照系，对价差下注，而不是对价格的方向下注。很多人说，你看多还是看空啊？后面怎么看呢？这些我都不会理会的，因为大家不是在聊同一个事情。你对价格下注，对方向下注的话，你赚多少钱到最后你都会亏回去，因为没有人能够永远猜对行情的方向。
 
-[![第 5 课图 04　从盈利到利润归零，这样的事，你经历过吗？](images/05/02.jpg)](images/05/02.jpg)
+[![第 5 课图 04　从盈利到利润归零，这样的事，你经历过吗？](../../docs/assets/handouts/selling-05/05/02.webp)](../../docs/assets/handouts/selling-05/05/02.webp)
 
 *图 04　从盈利到利润归零，这样的事，你经历过吗？ · [回看 08:45](https://www.bilibili.com/video/BV15v411n7Rk/?t=525)*
 
@@ -82,7 +82,7 @@
 
 ## 止损的类型
 
-[![第 5 课图 05　止损的类型](images/05/03.jpg)](images/05/03.jpg)
+[![第 5 课图 05　止损的类型](../../docs/assets/handouts/selling-05/05/03.webp)](../../docs/assets/handouts/selling-05/05/03.webp)
 
 *图 05　止损的类型 · [回看 10:06](https://www.bilibili.com/video/BV15v411n7Rk/?t=606)*
 
@@ -112,7 +112,7 @@
 
 ## 既要胜率，又要奇迹——韭菜是怎样练成的？
 
-[![第 5 课图 06　既要胜率，又要奇迹——韭菜是怎样练成的？](images/05/04.jpg)](images/05/04.jpg)
+[![第 5 课图 06　既要胜率，又要奇迹——韭菜是怎样练成的？](../../docs/assets/handouts/selling-05/05/04.webp)](../../docs/assets/handouts/selling-05/05/04.webp)
 
 *图 06　既要胜率，又要奇迹——韭菜是怎样练成的？ · [回看 15:42](https://www.bilibili.com/video/BV15v411n7Rk/?t=942)*
 
@@ -154,7 +154,7 @@
 
 ## 你有交易管理表吗？——书面计划助你冷静
 
-[![第 5 课图 07　你有交易管理表吗？——书面计划助你冷静](images/05/05.jpg)](images/05/05.jpg)
+[![第 5 课图 07　你有交易管理表吗？——书面计划助你冷静](../../docs/assets/handouts/selling-05/05/05.webp)](../../docs/assets/handouts/selling-05/05/05.webp)
 
 *图 07　你有交易管理表吗？——书面计划助你冷静 · [回看 21:58](https://www.bilibili.com/video/BV15v411n7Rk/?t=1318)*
 
@@ -212,7 +212,7 @@
 
 然后出场指令，一般也是限价了，刚才已经说了。出场盈亏这个要记录一下。出场盈亏要减去实际的出场的费用，然后你会发现减去之后你这个实际成本是多少。然后净盈亏，这个最后计算出来才是你赚的钱。
 
-[![第 5 课图 08　你有交易日历吗？——交易日历助你理性](images/05/06.jpg)](images/05/06.jpg)
+[![第 5 课图 08　你有交易日历吗？——交易日历助你理性](../../docs/assets/handouts/selling-05/05/06.webp)](../../docs/assets/handouts/selling-05/05/06.webp)
 
 *图 08　你有交易日历吗？——交易日历助你理性 · [回看 33:05](https://www.bilibili.com/video/BV15v411n7Rk/?t=1985)*
 
@@ -228,7 +228,7 @@
 
 ## 卖出的三种类型？
 
-[![第 5 课图 09　卖出的三种类型？](images/05/07.jpg)](images/05/07.jpg)
+[![第 5 课图 09　卖出的三种类型？](../../docs/assets/handouts/selling-05/05/07.webp)](../../docs/assets/handouts/selling-05/05/07.webp)
 
 *图 09　卖出的三种类型？ · [回看 35:02](https://www.bilibili.com/video/BV15v411n7Rk/?t=2102)*
 
@@ -236,7 +236,7 @@
 
 ## A50期指当月连续与两条年线
 
-[![第 5 课图 10　A50期指当月连续与两条年线](images/05/08.jpg)](images/05/08.jpg)
+[![第 5 课图 10　A50期指当月连续与两条年线](../../docs/assets/handouts/selling-05/05/08.webp)](../../docs/assets/handouts/selling-05/05/08.webp)
 
 *图 10　A50期指当月连续与两条年线 · [回看 35:37](https://www.bilibili.com/video/BV15v411n7Rk/?t=2137)*
 
@@ -250,7 +250,7 @@
 
 因为之前我在这个“以短线交易秘诀为生”的课程里面讲过，所有的K线形态，它要么是形成了一个矩形，要么是在形成矩形的过程当中。形成了矩形叫举，没有形成矩形的，比如说什么楔形、旗形、三角形，什么圆弧、什么什么鬼，没有形成矩形的，它就是不举。
 
-[![第 5 课图 11　年线上方的矩形和底仓止损位](images/05/09.jpg)](images/05/09.jpg)
+[![第 5 课图 11　年线上方的矩形和底仓止损位](../../docs/assets/handouts/selling-05/05/09.webp)](../../docs/assets/handouts/selling-05/05/09.webp)
 
 *图 11　年线上方的矩形和底仓止损位 · [回看 38:00](https://www.bilibili.com/video/BV15v411n7Rk/?t=2280)*
 
@@ -294,7 +294,7 @@
 
 ## 矩形突破后的回踩
 
-[![第 5 课图 12　矩形突破后的回踩](images/05/10.jpg)](images/05/10.jpg)
+[![第 5 课图 12　矩形突破后的回踩](../../docs/assets/handouts/selling-05/05/10.webp)](../../docs/assets/handouts/selling-05/05/10.webp)
 
 *图 12　矩形突破后的回踩 · [回看 45:17](https://www.bilibili.com/video/BV15v411n7Rk/?t=2717)*
 
@@ -306,7 +306,7 @@
 
 你现在要思考的问题就是，我如何在当前把这个止损位再移动，变得更有利。就移到来这里了，知道吧？
 
-[![第 5 课图 13　上移止损位](images/05/11.jpg)](images/05/11.jpg)
+[![第 5 课图 13　上移止损位](../../docs/assets/handouts/selling-05/05/11.webp)](../../docs/assets/handouts/selling-05/05/11.webp)
 
 *图 13　上移止损位 · [回看 46:27](https://www.bilibili.com/video/BV15v411n7Rk/?t=2787)*
 
@@ -318,7 +318,7 @@
 
 ## 主升浪中的保护位
 
-[![第 5 课图 14　主升浪中的保护位](images/05/12.jpg)](images/05/12.jpg)
+[![第 5 课图 14　主升浪中的保护位](../../docs/assets/handouts/selling-05/05/12.webp)](../../docs/assets/handouts/selling-05/05/12.webp)
 
 *图 14　主升浪中的保护位 · [回看 47:30](https://www.bilibili.com/video/BV15v411n7Rk/?t=2850)*
 
@@ -326,7 +326,7 @@
 
 当然了，如果你在创新高的时候继续加了仓，那么你也知道在哪里去设保护。比如说你在这些地方加了仓，你的止损位就是这里，对吧？如果你在这些位置突破了，这里有个小矩形突破了，又加了仓，那止损位在这里。这些都是知道的。
 
-[![第 5 课图 15　回调低点与止盈位](images/05/13.jpg)](images/05/13.jpg)
+[![第 5 课图 15　回调低点与止盈位](../../docs/assets/handouts/selling-05/05/13.webp)](../../docs/assets/handouts/selling-05/05/13.webp)
 
 *图 15　回调低点与止盈位 · [回看 48:21](https://www.bilibili.com/video/BV15v411n7Rk/?t=2901)*
 
@@ -342,7 +342,7 @@
 
 ## 后续行情与回杀止盈
 
-[![第 5 课图 16　后续行情与回杀止盈](images/05/14.jpg)](images/05/14.jpg)
+[![第 5 课图 16　后续行情与回杀止盈](../../docs/assets/handouts/selling-05/05/14.webp)](../../docs/assets/handouts/selling-05/05/14.webp)
 
 *图 16　后续行情与回杀止盈 · [回看 50:17](https://www.bilibili.com/video/BV15v411n7Rk/?t=3017)*
 
@@ -352,7 +352,7 @@
 
 至于这个图，杀下来之后怎么样用小学数学知识，把这根线段切成四份，把这个高点到年线的线段切成四份，怎么样把这个四份，平均分成四份之后，分成三份跟一份，怎么在这个跌到一份的时候开始去进行一个科学抄底，又如何捕捉到这一波，又如何杀下来之后，为什么不像前面那样子又重新开始依托年线去做多，或者说为什么打破年线之后又不抄底，这些在之前的课程里面都有。大家可以爬楼去看。
 
-[![第 5 课图 17　底仓](images/05/15.jpg)](images/05/15.jpg)
+[![第 5 课图 17　底仓](../../docs/assets/handouts/selling-05/05/15.webp)](../../docs/assets/handouts/selling-05/05/15.webp)
 
 *图 17　底仓 · [回看 51:57](https://www.bilibili.com/video/BV15v411n7Rk/?t=3117)*
 
@@ -360,7 +360,7 @@
 
 当然了，对于我和部分参与我这个奇衡DK关键点模型一起内测的铁粉来说，他们看到的可能就不单只是一个矩形，而是一个不规则的一个状态，不规则的一个框架。有左侧、右侧关键点，这是可以看到的，比这个矩形会更加精细，更加科学一点。
 
-[![第 5 课图 18　交易仓](images/05/16.jpg)](images/05/16.jpg)
+[![第 5 课图 18　交易仓](../../docs/assets/handouts/selling-05/05/16.webp)](../../docs/assets/handouts/selling-05/05/16.webp)
 
 *图 18　交易仓 · [回看 52:45](https://www.bilibili.com/video/BV15v411n7Rk/?t=3165)*
 
@@ -368,7 +368,7 @@
 
 这个止盈位不是往上的止盈位，而是看着脚下的止盈位。回杀止盈，这里一波这根阴线就把你前面全部的单都止盈出来了，底仓跟交易仓。当然你底仓也可以留，这个是后话了，更精细了。
 
-[![第 5 课图 19　我猜你还想看下一课](images/05/v3200.jpg)](images/05/v3200.jpg)
+[![第 5 课图 19　我猜你还想看下一课](../../docs/assets/handouts/selling-05/05/v3200.webp)](../../docs/assets/handouts/selling-05/05/v3200.webp)
 
 *图 19　我猜你还想看下一课 · [回看 53:20](https://www.bilibili.com/video/BV15v411n7Rk/?t=3200)*
 

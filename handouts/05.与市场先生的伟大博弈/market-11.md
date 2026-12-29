@@ -4,7 +4,7 @@
 
 ## 期中烤
 
-[![第 11 课图 01](images/11/01.jpg)](images/11/01.jpg)
+[![第 11 课图 01](../../docs/assets/handouts/market-11/11/01.webp)](../../docs/assets/handouts/market-11/11/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=0)*
 
@@ -20,7 +20,7 @@
 
 要求同步爬楼学习我收藏夹里面的《作手术录》《砖头》《以短线交易秘诀为生》和《卖艺》四个系列，全系列免费。课程的全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 11 课图 02　期中烤第 0 题](images/11/02.jpg)](images/11/02.jpg)
+[![第 11 课图 02　期中烤第 0 题](../../docs/assets/handouts/market-11/11/02.webp)](../../docs/assets/handouts/market-11/11/02.webp)
 
 *图 02　期中烤第 0 题 · [回看 02:18](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=138)*
 
@@ -32,7 +32,7 @@
 
 ## 四大基本原则与四个系列
 
-[![第 11 课图 03　期中烤第 1 题](images/11/03.jpg)](images/11/03.jpg)
+[![第 11 课图 03　期中烤第 1 题](../../docs/assets/handouts/market-11/11/03.webp)](../../docs/assets/handouts/market-11/11/03.webp)
 
 *图 03　期中烤第 1 题 · [回看 04:04](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=244)*
 
@@ -50,7 +50,7 @@ D，坚持价差原则，是寻找坐标参照系对价差下注，不预测价�
 
 我们2021年是力争上游，我们2022年是什么？承上启下，知道吧？答案就是ABCD，全选。四个基本原则一定要知道。
 
-[![第 11 课图 04　期中烤第 2 题](images/11/04.jpg)](images/11/04.jpg)
+[![第 11 课图 04　期中烤第 2 题](../../docs/assets/handouts/market-11/11/04.webp)](../../docs/assets/handouts/market-11/11/04.webp)
 
 *图 04　期中烤第 2 题 · [回看 05:40](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=340)*
 
@@ -58,7 +58,7 @@ D，坚持价差原则，是寻找坐标参照系对价差下注，不预测价�
 
 请把答案打在屏幕上。我相信很多小伙伴经过最近这三个月，对这个“如果你不UBW，又不矩，那你就厚礼谢”这句话是有切身的体会的。终于知道为什么要学以致用，学以致富。你要坚持学习，是吧？答案全选，很容易，送分题。
 
-[![第 11 课图 05　期中烤第 3 题](images/11/05.jpg)](images/11/05.jpg)
+[![第 11 课图 05　期中烤第 3 题](../../docs/assets/handouts/market-11/11/05.webp)](../../docs/assets/handouts/market-11/11/05.webp)
 
 *图 05　期中烤第 3 题 · [回看 06:31](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=391)*
 
@@ -66,7 +66,7 @@ D，坚持价差原则，是寻找坐标参照系对价差下注，不预测价�
 
 ## 资本市场与泡沫
 
-[![第 11 课图 06　期中烤第 4 题](images/11/06.jpg)](images/11/06.jpg)
+[![第 11 课图 06　期中烤第 4 题](../../docs/assets/handouts/market-11/11/06.webp)](../../docs/assets/handouts/market-11/11/06.webp)
 
 *图 06　期中烤第 4 题 · [回看 07:22](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=442)*
 
@@ -82,7 +82,7 @@ D，二级市场本身就是一个通过持续波动让你无利可图的机制�
 
 答案是A，因为都能够在历史上找到今天中国资本市场上面的博弈和悲喜剧。“都能找到他们的影子”，这句话是《伟大的博弈》里面的原文。
 
-[![第 11 课图 07　期中烤第 5 题](images/11/07.jpg)](images/11/07.jpg)
+[![第 11 课图 07　期中烤第 5 题](../../docs/assets/handouts/market-11/11/07.webp)](../../docs/assets/handouts/market-11/11/07.webp)
 
 *图 07　期中烤第 5 题 · [回看 09:11](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=551)*
 
@@ -94,7 +94,7 @@ D，二级市场本身就是一个通过持续波动让你无利可图的机制�
 
 ## 杰斐逊与郁金香泡沫
 
-[![第 11 课图 08　期中烤第 6 题](images/11/08.jpg)](images/11/08.jpg)
+[![第 11 课图 08　期中烤第 6 题](../../docs/assets/handouts/market-11/11/08.webp)](../../docs/assets/handouts/market-11/11/08.webp)
 
 *图 08　期中烤第 6 题 · [回看 10:52](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=652)*
 
@@ -104,7 +104,7 @@ D，二级市场本身就是一个通过持续波动让你无利可图的机制�
 
 请把答案打在屏幕上。要理解这个杰斐逊主义，对理解市场非常重要。打好没有？打好没有？全选。当你看到漂亮国那边选出一个总统，总统坚持的是杰斐逊主义，反对干预，然后小政府这些，往往就是这样子的一个模式了，不变的。然后你就知道，很快市场波动就会变大了。都是他们的一些主义和游戏规则导致的。
 
-[![第 11 课图 09　期中烤第 7 题](images/11/09.jpg)](images/11/09.jpg)
+[![第 11 课图 09　期中烤第 7 题](../../docs/assets/handouts/market-11/11/09.webp)](../../docs/assets/handouts/market-11/11/09.webp)
 
 *图 09　期中烤第 7 题 · [回看 12:22](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=742)*
 
@@ -114,7 +114,7 @@ D，二级市场本身就是一个通过持续波动让你无利可图的机制�
 
 ## 市场操纵的基本手法
 
-[![第 11 课图 10　期中烤第 8 题](images/11/10.jpg)](images/11/10.jpg)
+[![第 11 课图 10　期中烤第 8 题](../../docs/assets/handouts/market-11/11/10.webp)](../../docs/assets/handouts/market-11/11/10.webp)
 
 *图 10　期中烤第 8 题 · [回看 14:02](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=842)*
 
@@ -122,7 +122,7 @@ D，二级市场本身就是一个通过持续波动让你无利可图的机制�
 
 请把答案打在屏幕上。三、二、一，全选。这个就是基本模式，到今天为止还是这样，没变。只不过里面根据新的规则的要求，有了推陈出新。
 
-[![第 11 课图 11　期中烤第 9 题](images/11/11.jpg)](images/11/11.jpg)
+[![第 11 课图 11　期中烤第 9 题](../../docs/assets/handouts/market-11/11/11.webp)](../../docs/assets/handouts/market-11/11/11.webp)
 
 *图 11　期中烤第 9 题 · [回看 15:50](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=950)*
 
@@ -144,7 +144,7 @@ D，当B国市场主体们把一般等价物视为财富持续囤积、储存起
 
 ## 旋转门计划与威廉·杜尔
 
-[![第 11 课图 12　期中烤第 10 题](images/11/12.jpg)](images/11/12.jpg)
+[![第 11 课图 12　期中烤第 10 题](../../docs/assets/handouts/market-11/11/12.webp)](../../docs/assets/handouts/market-11/11/12.webp)
 
 *图 12　期中烤第 10 题 · [回看 18:49](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1129)*
 
@@ -156,7 +156,7 @@ B，杰斐逊为代表的农场主知道，要还债就要加征关税，削弱�
 
 好，请选择。三、二、一，又全选，又全选，又又又全选。
 
-[![第 11 课图 13　期中烤第 11 题](images/11/13.jpg)](images/11/13.jpg)
+[![第 11 课图 13　期中烤第 11 题](../../docs/assets/handouts/market-11/11/13.webp)](../../docs/assets/handouts/market-11/11/13.webp)
 
 *图 13　期中烤第 11 题 · [回看 19:48](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1188)*
 
@@ -166,7 +166,7 @@ B，杰斐逊为代表的农场主知道，要还债就要加征关税，削弱�
 
 ## 汉密尔顿的遗产
 
-[![第 11 课图 14　期中烤第 12 题](images/11/14.jpg)](images/11/14.jpg)
+[![第 11 课图 14　期中烤第 12 题](../../docs/assets/handouts/market-11/11/14.webp)](../../docs/assets/handouts/market-11/11/14.webp)
 
 *图 14　期中烤第 12 题 · [回看 20:47](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1247)*
 
@@ -174,7 +174,7 @@ B，杰斐逊为代表的农场主知道，要还债就要加征关税，削弱�
 
 请把答案打在屏幕上。有没有人记得那课最后一个图？如果没有坚持听到最后，可能这题做不出来了。三、二、一，全选，全选。那是一个五角形，那个图是一个五角形。
 
-[![第 11 课图 15　期中烤第 13 题](images/11/15.jpg)](images/11/15.jpg)
+[![第 11 课图 15　期中烤第 13 题](../../docs/assets/handouts/market-11/11/15.webp)](../../docs/assets/handouts/market-11/11/15.webp)
 
 *图 15　期中烤第 13 题 · [回看 21:58](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1318)*
 
@@ -186,7 +186,7 @@ B，当巨额投资产生的债务到期无法偿还的时候，债务人会把�
 
 请把答案打在屏幕上。三、二、一，全选。都是债务处理工具嘛。
 
-[![第 11 课图 16　期中烤第 14 题](images/11/16.jpg)](images/11/16.jpg)
+[![第 11 课图 16　期中烤第 14 题](../../docs/assets/handouts/market-11/11/16.webp)](../../docs/assets/handouts/market-11/11/16.webp)
 
 *图 16　期中烤第 14 题 · [回看 23:14](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1394)*
 
@@ -196,7 +196,7 @@ C是运河修建后，东西部运费下降95%，运输的时间缩短了60%。�
 
 ## 利特尔的逼空操作
 
-[![第 11 课图 17　期中烤第 15 题](images/11/17.jpg)](images/11/17.jpg)
+[![第 11 课图 17　期中烤第 15 题](../../docs/assets/handouts/market-11/11/17.webp)](../../docs/assets/handouts/market-11/11/17.webp)
 
 *图 17　期中烤第 15 题 · [回看 24:37](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1477)*
 
@@ -214,13 +214,13 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 ## 淘金热与掺水股
 
-[![第 11 课图 18　期中烤第 16 题](images/11/18.jpg)](images/11/18.jpg)
+[![第 11 课图 18　期中烤第 16 题](../../docs/assets/handouts/market-11/11/18.webp)](../../docs/assets/handouts/market-11/11/18.webp)
 
 *图 18　期中烤第 16 题 · [回看 26:18](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1578)*
 
 第十六题，关于淘金热，以下说法正确的是。A，淘金热是一个人人都能发财的事件。B，淘金不如卖铲、卖水。C，发财还是靠刚需，运气靠不住。D，美国因金矿增产拿到了金本位的入场券。请把答案打在屏幕上。三、二、一，BCD，A是不对的。很多人在淘金热里面破产，所以追热点、炒概念没前途，只要你坚持做，一定会亏损累累。
 
-[![第 11 课图 19　期中烤第 17 题](images/11/19.jpg)](images/11/19.jpg)
+[![第 11 课图 19　期中烤第 17 题](../../docs/assets/handouts/market-11/11/19.webp)](../../docs/assets/handouts/market-11/11/19.webp)
 
 *图 19　期中烤第 17 题 · [回看 27:20](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1640)*
 
@@ -230,7 +230,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 然后D的话，你发展势头再良好，你是股东的话，你面对总股本不断地扩大、不断地扩大，你被摊薄了，市值不一定表现不错。你做对了吗？
 
-[![第 11 课图 20　期中烤第 18 题](images/11/20.jpg)](images/11/20.jpg)
+[![第 11 课图 20　期中烤第 18 题](../../docs/assets/handouts/market-11/11/20.webp)](../../docs/assets/handouts/market-11/11/20.webp)
 
 *图 20　期中烤第 18 题 · [回看 28:28](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1708)*
 
@@ -240,7 +240,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 请把你们的答案打在屏幕上。以下说法正确的是，不定项。三、二、一，价值不是口号，只不过有人拿它做口号。ABC。A、B是在同一课的，C不是，C在另外一课。
 
-[![第 11 课图 21　期中烤第 19 题](images/11/21.jpg)](images/11/21.jpg)
+[![第 11 课图 21　期中烤第 19 题](../../docs/assets/handouts/market-11/11/21.webp)](../../docs/assets/handouts/market-11/11/21.webp)
 
 *图 21　期中烤第 19 题 · [回看 29:38](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1778)*
 
@@ -252,7 +252,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 ## 市场传闻与矩形
 
-[![第 11 课图 22　期中烤第 20 题](images/11/22.jpg)](images/11/22.jpg)
+[![第 11 课图 22　期中烤第 20 题](../../docs/assets/handouts/market-11/11/22.webp)](../../docs/assets/handouts/market-11/11/22.webp)
 
 *图 22　期中烤第 20 题 · [回看 31:01](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1861)*
 
@@ -264,7 +264,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 你们不接近真相的人，再多的人坐在一起讨论也不可能接近真相。传闻对价格变化不会起到决定性的作用，它只会对大家心理上造成一些冲击。
 
-[![第 11 课图 23　期中烤第 21 题](images/11/23.jpg)](images/11/23.jpg)
+[![第 11 课图 23　期中烤第 21 题](../../docs/assets/handouts/market-11/11/23.webp)](../../docs/assets/handouts/market-11/11/23.webp)
 
 *图 23　期中烤第 21 题 · [回看 33:13](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=1993)*
 
@@ -278,7 +278,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 ## 坐庄集团与垃圾股
 
-[![第 11 课图 24　期中烤第 22 题](images/11/24.jpg)](images/11/24.jpg)
+[![第 11 课图 24　期中烤第 22 题](../../docs/assets/handouts/market-11/11/24.webp)](../../docs/assets/handouts/market-11/11/24.webp)
 
 *图 24　期中烤第 22 题 · [回看 35:35](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=2135)*
 
@@ -286,7 +286,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 价格到了一定水平的时候，除了负责拉升的人，其他人都在出货。这个拉升的人可能表面上亏很多钱，但团伙会分给他一份来补偿他损失，所以最后损失的只有跟风的外部人。选好了没有？三、二、一，又全选，又全选。这个就是丹尼尔·德鲁的模式，丹尼尔·德鲁的模式。
 
-[![第 11 课图 25　期中烤第 23 题](images/11/25.jpg)](images/11/25.jpg)
+[![第 11 课图 25　期中烤第 23 题](../../docs/assets/handouts/market-11/11/25.webp)](../../docs/assets/handouts/market-11/11/25.webp)
 
 *图 25　期中烤第 23 题 · [回看 36:17](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=2177)*
 
@@ -294,7 +294,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 ## 金银复合本位与摩根的崛起
 
-[![第 11 课图 26　期中烤第 24 题](images/11/26.jpg)](images/11/26.jpg)
+[![第 11 课图 26　期中烤第 24 题](../../docs/assets/handouts/market-11/11/26.webp)](../../docs/assets/handouts/market-11/11/26.webp)
 
 *图 26　期中烤第 24 题 · [回看 36:59](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=2219)*
 
@@ -302,7 +302,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 这个没听课应该是做不出来的，除非历史知识非常扎实。三、二、一，ABC。当时美国财政部是不够黄金的，不然也不会被围剿得那么厉害。
 
-[![第 11 课图 27　期中烤第 25 题](images/11/27.jpg)](images/11/27.jpg)
+[![第 11 课图 27　期中烤第 25 题](../../docs/assets/handouts/market-11/11/27.webp)](../../docs/assets/handouts/market-11/11/27.webp)
 
 *图 27　期中烤第 25 题 · [回看 37:42](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=2262)*
 
@@ -314,7 +314,7 @@ C为什么错？市场平均成本是均线，但是关键点跟均线没有必�
 
 ## 研究历史是为了理解现实
 
-[![第 11 课图 28　期中烤第 26 题](images/11/28.jpg)](images/11/28.jpg)
+[![第 11 课图 28　期中烤第 26 题](../../docs/assets/handouts/market-11/11/28.webp)](../../docs/assets/handouts/market-11/11/28.webp)
 
 *图 28　期中烤第 26 题 · [回看 39:57](https://www.bilibili.com/video/BV19Y4y1e7Sa/?t=2397)*
 

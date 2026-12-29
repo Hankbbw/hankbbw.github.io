@@ -4,7 +4,7 @@
 
 ## 鳄鱼法则
 
-[![第 3 课图 01　鳄鱼法则](images/03/01.jpg)](images/03/01.jpg)
+[![第 3 课图 01　鳄鱼法则](../../docs/assets/handouts/trader-vic-03/03/01.webp)](../../docs/assets/handouts/trader-vic-03/03/01.webp)
 
 *图 01　鳄鱼法则 · [回看 00:00](https://www.bilibili.com/video/BV1UK4y147rY/?t=0)*
 
@@ -18,7 +18,7 @@
 
 所以这个《专业投机原理》里面，第三课我认为是每一个交易者都必须懂得的一课。但是知易行难，你要做很难。我尽可能地告诉你为什么要这样子。
 
-[![第 3 课图 02　新手和老手](images/03/02.jpg)](images/03/02.jpg)
+[![第 3 课图 02　新手和老手](../../docs/assets/handouts/trader-vic-03/03/02.webp)](../../docs/assets/handouts/trader-vic-03/03/02.webp)
 
 *图 02　新手和老手 · [回看 02:00](https://www.bilibili.com/video/BV1UK4y147rY/?t=120)*
 
@@ -44,7 +44,7 @@
 
 ## 为回本而投入的钱再多也白搭
 
-[![第 3 课图 03　为回本而投入的钱再多也白搭](images/03/03.jpg)](images/03/03.jpg)
+[![第 3 课图 03　为回本而投入的钱再多也白搭](../../docs/assets/handouts/trader-vic-03/03/03.webp)](../../docs/assets/handouts/trader-vic-03/03/03.webp)
 
 *图 03　为回本而投入的钱再多也白搭 · [回看 06:06](https://www.bilibili.com/video/BV1UK4y147rY/?t=366)*
 
@@ -52,7 +52,7 @@
 
 假定一只鳄鱼咬住你的脚，它咬着你的脚，等待你挣扎。如果你用手臂试图挣脱你的脚，它的嘴巴一张一合，同时就咬住你的脚和手臂。你越挣扎，你就搭进去越多，越陷越深。
 
-[![第 3 课图 04　当你知道自己犯错时，立即了结出场](images/03/04.jpg)](images/03/04.jpg)
+[![第 3 课图 04　当你知道自己犯错时，立即了结出场](../../docs/assets/handouts/trader-vic-03/03/04.webp)](../../docs/assets/handouts/trader-vic-03/03/04.webp)
 
 *图 04　当你知道自己犯错时，立即了结出场 · [回看 06:51](https://www.bilibili.com/video/BV1UK4y147rY/?t=411)*
 
@@ -70,7 +70,7 @@
 
 好，然后你不要试图调整你的头寸，什么加仓、减仓、摊低成本、避险，什么做对冲啊，搞多几个期权、期货，本来就是一个品种亏了，然后搞几个品种就几个品种同时亏。不要做这些无谓的措施，你赶紧认赔出场就是了。
 
-[![第 3 课图 05　如果你不想在二级市场空手而归](images/03/05.jpg)](images/03/05.jpg)
+[![第 3 课图 05　如果你不想在二级市场空手而归](../../docs/assets/handouts/trader-vic-03/03/05.webp)](../../docs/assets/handouts/trader-vic-03/03/05.webp)
 
 *图 05　如果你不想在二级市场空手而归 · [回看 08:54](https://www.bilibili.com/video/BV1UK4y147rY/?t=534)*
 
@@ -78,7 +78,7 @@
 
 你们当然是从娱乐的角度来看，哎呀，股神都失手啦，是吧？活久见啊。你们这是娱乐角度看热闹，对于提高你们的专业水平没有任何价值，知道吧？我现在要讲专业的角度。
 
-[![第 3 课图 06　庄家吸货与股价](images/03/06.jpg)](images/03/06.jpg)
+[![第 3 课图 06　庄家吸货与股价](../../docs/assets/handouts/trader-vic-03/03/06.webp)](../../docs/assets/handouts/trader-vic-03/03/06.webp)
 
 *图 06　庄家吸货与股价 · [回看 09:30](https://www.bilibili.com/video/BV1UK4y147rY/?t=570)*
 
@@ -88,7 +88,7 @@
 
 ## 100年前的北伯灵顿铁路争夺战
 
-[![第 3 课图 07　100年前的北伯灵顿铁路争夺战](images/03/07.jpg)](images/03/07.jpg)
+[![第 3 课图 07　100年前的北伯灵顿铁路争夺战](../../docs/assets/handouts/trader-vic-03/03/07.webp)](../../docs/assets/handouts/trader-vic-03/03/07.webp)
 
 *图 07　100年前的北伯灵顿铁路争夺战 · [回看 10:14](https://www.bilibili.com/video/BV1UK4y147rY/?t=614)*
 
@@ -116,7 +116,7 @@
 
 摩根说，洛克菲勒，你们要收我的北太平洋铁路是不是？那我就派出我的首席操盘手出来运作，把这个北太平洋铁路从85直线拉升到160，让你洛克菲勒收不了。
 
-[![第 3 课图 08　北伯灵顿铁路争夺战的结果](images/03/08.jpg)](images/03/08.jpg)
+[![第 3 课图 08　北伯灵顿铁路争夺战的结果](../../docs/assets/handouts/trader-vic-03/03/08.webp)](../../docs/assets/handouts/trader-vic-03/03/08.webp)
 
 *图 08　北伯灵顿铁路争夺战的结果 · [回看 14:41](https://www.bilibili.com/video/BV1UK4y147rY/?t=881)*
 
@@ -134,7 +134,7 @@
 
 然后他们两个就开始抬价，他们抬价的行为影响到了美国很多利益集团的利益，所以老罗斯福上台的时候就开始反托拉斯、反垄断，把这个北方证券给拆了。后来把这个摩根也拆了，把洛克菲勒的石油集团也拆了。
 
-[![第 3 课图 09　美国反托拉斯](images/03/09.jpg)](images/03/09.jpg)
+[![第 3 课图 09　美国反托拉斯](../../docs/assets/handouts/trader-vic-03/03/09.webp)](../../docs/assets/handouts/trader-vic-03/03/09.webp)
 
 *图 09　美国反托拉斯 · [回看 17:22](https://www.bilibili.com/video/BV1UK4y147rY/?t=1042)*
 
@@ -144,7 +144,7 @@
 
 ## 100年后的北伯灵顿铁路
 
-[![第 3 课图 10　100年后的北伯灵顿铁路](images/03/10.jpg)](images/03/10.jpg)
+[![第 3 课图 10　100年后的北伯灵顿铁路](../../docs/assets/handouts/trader-vic-03/03/10.webp)](../../docs/assets/handouts/trader-vic-03/03/10.webp)
 
 *图 10　100年后的北伯灵顿铁路 · [回看 18:11](https://www.bilibili.com/video/BV1UK4y147rY/?t=1091)*
 
@@ -166,7 +166,7 @@
 
 川普一上台，管你什么环保不环保，他要赚钱，马上就铺设原油管道。所以北伯铁路就不是必选项。所以这些原油管道越来越多的时候，北伯铁路的生意就每况愈下了。这几年也没怎么去提到它怎么赚钱，运量，这货运量一直都是下降的。但没关系啊，巴菲特已经收回成本了。
 
-[![第 3 课图 11　巴菲特买入和宣布收购](images/03/11.jpg)](images/03/11.jpg)
+[![第 3 课图 11　巴菲特买入和宣布收购](../../docs/assets/handouts/trader-vic-03/03/11.webp)](../../docs/assets/handouts/trader-vic-03/03/11.webp)
 
 *图 11　巴菲特买入和宣布收购 · [回看 22:20](https://www.bilibili.com/video/BV1UK4y147rY/?t=1340)*
 
@@ -194,7 +194,7 @@
 
 川普这个人，其实你说他小气呢，也不是，你说他君子报仇十年未晚，也不是。反正在川普的任内，巴菲特吃尽苦头，股神就不神了，这几年都跑输标普500。
 
-[![第 3 课图 12　为什么巴菲特买北伯铁路如此成功？](images/03/12.jpg)](images/03/12.jpg)
+[![第 3 课图 12　为什么巴菲特买北伯铁路如此成功？](../../docs/assets/handouts/trader-vic-03/03/12.webp)](../../docs/assets/handouts/trader-vic-03/03/12.webp)
 
 *图 12　为什么巴菲特买北伯铁路如此成功？ · [回看 26:19](https://www.bilibili.com/video/BV1UK4y147rY/?t=1579)*
 
@@ -202,7 +202,7 @@
 
 ## 为什么巴菲特砍仓航空股？
 
-[![第 3 课图 13　为什么巴菲特砍仓航空股？](images/03/13.jpg)](images/03/13.jpg)
+[![第 3 课图 13　为什么巴菲特砍仓航空股？](../../docs/assets/handouts/trader-vic-03/03/13.webp)](../../docs/assets/handouts/trader-vic-03/03/13.webp)
 
 *图 13　为什么巴菲特砍仓航空股？ · [回看 26:52](https://www.bilibili.com/video/BV1UK4y147rY/?t=1612)*
 
@@ -210,13 +210,13 @@
 
 我是很清楚嘛，因为巴菲特遵循的是鳄鱼法则。然后为什么他要遵循鳄鱼法则呢？
 
-[![第 3 课图 14　再看铁路收购](images/03/14.jpg)](images/03/14.jpg)
+[![第 3 课图 14　再看铁路收购](../../docs/assets/handouts/trader-vic-03/03/14.webp)](../../docs/assets/handouts/trader-vic-03/03/14.webp)
 
 *图 14　再看铁路收购 · [回看 27:34](https://www.bilibili.com/video/BV1UK4y147rY/?t=1654)*
 
 因为他对航空股，或者说甚至说对美股，已经失去了定价权。我们对比一下刚才这个北伯铁路的操作，你可能会清晰一点。他建仓买入，然后真正要破位的时候，往下杀的时候，他宣布自己要把这个铁路私有化，然后这个铁路的股价就会上涨。
 
-[![第 3 课图 15　再看航空股](images/03/15.jpg)](images/03/15.jpg)
+[![第 3 课图 15　再看航空股](../../docs/assets/handouts/trader-vic-03/03/15.webp)](../../docs/assets/handouts/trader-vic-03/03/15.webp)
 
 *图 15　再看航空股 · [回看 27:51](https://www.bilibili.com/video/BV1UK4y147rY/?t=1671)*
 
@@ -228,7 +228,7 @@
 
 同样的巴菲特的选股方法，同样的操作策略，但是按照这个网上有一句经典对白，最近很红的，是95后跟这个后浪，跟前浪，包括我这种85后说的，就是什么？前辈，世界变了。世界变啦。所以巴菲特也清楚这一点，必须砍仓。这个就是他执行鳄鱼法则。
 
-[![第 3 课图 16　定价权与鳄鱼法则](images/03/16.jpg)](images/03/16.jpg)
+[![第 3 课图 16　定价权与鳄鱼法则](../../docs/assets/handouts/trader-vic-03/03/16.webp)](../../docs/assets/handouts/trader-vic-03/03/16.webp)
 
 *图 16　定价权与鳄鱼法则 · [回看 29:42](https://www.bilibili.com/video/BV1UK4y147rY/?t=1782)*
 
@@ -244,7 +244,7 @@
 
 但是你们，各位个人投资者朋友们，你们是不屑于遵守鳄鱼法则的。你们是相信这个世界上有神奇的方法，帮助你被鳄鱼咬住之后还能把鳄鱼给烤了吃的，然后去到处花钱找老师。
 
-[![第 3 课图 17　下一课《道氏理论》](images/03/17.jpg)](images/03/17.jpg)
+[![第 3 课图 17　下一课《道氏理论》](../../docs/assets/handouts/trader-vic-03/03/17.webp)](../../docs/assets/handouts/trader-vic-03/03/17.webp)
 
 *图 17　下一课《道氏理论》 · [回看 31:44](https://www.bilibili.com/video/BV1UK4y147rY/?t=1904)*
 

@@ -4,7 +4,7 @@
 
 ## 货币、信用与经济循环（上）
 
-[![第 14 课（上）图 01　货币、信用与经济循环（上）](images/14a/01.jpg)](images/14a/01.jpg)
+[![第 14 课（上）图 01　货币、信用与经济循环（上）](../../docs/assets/handouts/trader-vic-14a/14a/01.webp)](../../docs/assets/handouts/trader-vic-14a/14a/01.webp)
 
 *图 01　货币、信用与经济循环（上） · [回看 00:00](https://www.bilibili.com/video/BV1DK4y1a75s/?t=0)*
 
@@ -16,7 +16,7 @@
 
 ## 石油危机与政策
 
-[![第 14 课（上）图 02　石油危机与政策](images/14a/02.jpg)](images/14a/02.jpg)
+[![第 14 课（上）图 02　石油危机与政策](../../docs/assets/handouts/trader-vic-14a/14a/02.webp)](../../docs/assets/handouts/trader-vic-14a/14a/02.webp)
 
 *图 02　石油危机与政策 · [回看 01:18](https://www.bilibili.com/video/BV1DK4y1a75s/?t=78)*
 
@@ -40,7 +40,7 @@
 
 ## 一匹马和一辆拖车
 
-[![第 14 课（上）图 03　一匹马和一辆拖车](images/14a/03.jpg)](images/14a/03.jpg)
+[![第 14 课（上）图 03　一匹马和一辆拖车](../../docs/assets/handouts/trader-vic-14a/14a/03.webp)](../../docs/assets/handouts/trader-vic-14a/14a/03.webp)
 
 *图 03　一匹马和一辆拖车 · [回看 04:49](https://www.bilibili.com/video/BV1DK4y1a75s/?t=289)*
 
@@ -68,7 +68,7 @@
 
 ## 繁荣与衰退
 
-[![第 14 课（上）图 04　繁荣与衰退](images/14a/04.jpg)](images/14a/04.jpg)
+[![第 14 课（上）图 04　繁荣与衰退](../../docs/assets/handouts/trader-vic-14a/14a/04.webp)](../../docs/assets/handouts/trader-vic-14a/14a/04.webp)
 
 *图 04　繁荣与衰退 · [回看 09:00](https://www.bilibili.com/video/BV1DK4y1a75s/?t=540)*
 
@@ -94,7 +94,7 @@ Bubble。你们的金融教材里面、你们金融课堂里面是没有跟你�
 
 ## 一次经济或价格泡沫产生的基本要素
 
-[![第 14 课（上）图 05　一次经济或价格泡沫产生的基本要素](images/14a/05.jpg)](images/14a/05.jpg)
+[![第 14 课（上）图 05　一次经济或价格泡沫产生的基本要素](../../docs/assets/handouts/trader-vic-14a/14a/05.webp)](../../docs/assets/handouts/trader-vic-14a/14a/05.webp)
 
 *图 05　一次经济或价格泡沫产生的基本要素 · [回看 11:48](https://www.bilibili.com/video/BV1DK4y1a75s/?t=708)*
 
@@ -108,7 +108,7 @@ Bubble。你们的金融教材里面、你们金融课堂里面是没有跟你�
 
 然后信息要发达，要告诉大家有这个东西。比如说那两个人在炒那匹马，如果那个拿着2000多美元的那个大金主，他根本不知道有这匹马，他也不会过来买，对不对？信息要发达，要传出去。
 
-[![第 14 课（上）图 06　信贷、外部资金与政策](images/14a/06.jpg)](images/14a/06.jpg)
+[![第 14 课（上）图 06　信贷、外部资金与政策](../../docs/assets/handouts/trader-vic-14a/14a/06.webp)](../../docs/assets/handouts/trader-vic-14a/14a/06.webp)
 
 *图 06　信贷、外部资金与政策 · [回看 13:21](https://www.bilibili.com/video/BV1DK4y1a75s/?t=801)*
 

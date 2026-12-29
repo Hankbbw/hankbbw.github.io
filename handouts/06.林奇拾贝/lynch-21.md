@@ -4,7 +4,7 @@
 
 ## 旱则资舟，水则资车
 
-[![第 21 课图 01](images/21/01.jpg)](images/21/01.jpg)
+[![第 21 课图 01](../../docs/assets/handouts/lynch-21/21/01.webp)](../../docs/assets/handouts/lynch-21/21/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=0)*
 
@@ -26,7 +26,7 @@
 
 那么本课的话有三个重点，一个是汽车产业，一个是极致成本，还有特斯拉。然后在2023年2月11日之前，本课分享数大于1000的话，就解锁一个案例课，保时捷不是你的，是大众的。如果没有超过1000的分享的话就不解锁了，我们直接就跳到下一课去。那么课程内容全部用于教学，不含任何投资建议，请自主决策，自负盈亏。我们在谈的是商业模式，在谈怎么样去调研一个行业。
 
-[![第 21 课图 02](images/21/02.jpg)](images/21/02.jpg)
+[![第 21 课图 02](../../docs/assets/handouts/lynch-21/21/02.webp)](../../docs/assets/handouts/lynch-21/21/02.webp)
 
 *图 02 · [回看 04:56](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=296)*
 
@@ -34,17 +34,17 @@
 
 然后肯定会讲到通用电气，这个争议中的通用电气，这样一个公司去分析它的一个商业模型、盈利模式，以及从比较长的历史来看，当年的一些经营策略，当年的一些备受推崇的策略，究竟今天来看长期的效果是好还是坏，我们给一个评价。
 
-[![第 21 课图 03](images/21/03.jpg)](images/21/03.jpg)
+[![第 21 课图 03](../../docs/assets/handouts/lynch-21/21/03.webp)](../../docs/assets/handouts/lynch-21/21/03.webp)
 
 *图 03 · [回看 05:48](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=348)*
 
-[![第 21 课图 04](images/21/04.jpg)](images/21/04.jpg)
+[![第 21 课图 04](../../docs/assets/handouts/lynch-21/21/04.webp)](../../docs/assets/handouts/lynch-21/21/04.webp)
 
 *图 04 · [回看 06:02](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=362)*
 
 之前是有解锁了八个，12个，是吧？12个，那就是汽车业会多一个，那就是13个了，13个。那么同步的话，大家要学习我收藏夹里面的4加1系列公开课，《作手术录》《专投》《以短线交易秘诀为生》《卖艺》以及《与弈》，就是4加1，就按这个顺序学，就按这个顺序，从《作手术录》开始学。
 
-[![第 21 课图 05](images/21/05.jpg)](images/21/05.jpg)
+[![第 21 课图 05](../../docs/assets/handouts/lynch-21/21/05.webp)](../../docs/assets/handouts/lynch-21/21/05.webp)
 
 *图 05 · [回看 06:22](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=382)*
 
@@ -60,7 +60,7 @@
 
 再来，生意爆单的时候，你有没有把握及时扩大厂房面积，增加设备和扩招员工？爆单的时候你能不能马上上产能，把东西生产出来，按时交单、交货？不行的话你要赔钱的。过去三年有很多工厂就是没有这个产能，生产不出来，要赔钱了，接单接得很爽，是吧？好了，开始觉得有点难度了，是吧？苦笑了。
 
-[![第 21 课图 06](images/21/06.jpg)](images/21/06.jpg)
+[![第 21 课图 06](../../docs/assets/handouts/lynch-21/21/06.webp)](../../docs/assets/handouts/lynch-21/21/06.webp)
 
 *图 06 · [回看 08:39](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=519)*
 
@@ -72,7 +72,7 @@
 
 好，再来，刚才说的是有订单，很火爆，行情很好。那你开个工厂，每天那个生产线都要运作的，你没订单怎么办？这个你害怕了吧？你开个工厂招了一堆人，囤了一堆原材料，突然间订单没了。没订单，你有核心竞争力吗？核心技术吗？仅存的，这个行业里面仅存的一些订单，主流的剩下的客户，他会不会依然会买你货，取决于你有没有核心技术，有没有不可替代性。但是99%的工厂都是没有的，没有什么核心技术的。
 
-[![第 21 课图 07](images/21/07.jpg)](images/21/07.jpg)
+[![第 21 课图 07](../../docs/assets/handouts/lynch-21/21/07.webp)](../../docs/assets/handouts/lynch-21/21/07.webp)
 
 *图 07 · [回看 11:12](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=672)*
 
@@ -80,11 +80,11 @@
 
 然后最后一个才是灵魂拷问，你是不是靠开工厂养家？苦笑了吧，没话讲了吧？这个才是最大的风险，因为开工厂本身是一个高杠杆，然后低周转率的一个固定资产投资活动，以及它一个很专业的经营活动，本身就充满了风险。但是养家意味着你需要有稳定的现金流收入，这两个是矛盾的。但是很多人他认为自己开厂可以养家，因为他看到别人是这么做的，别人成功了。
 
-[![第 21 课图 08](images/21/08.jpg)](images/21/08.jpg)
+[![第 21 课图 08](../../docs/assets/handouts/lynch-21/21/08.webp)](../../docs/assets/handouts/lynch-21/21/08.webp)
 
 *图 08 · [回看 12:22](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=742)*
 
-[![第 21 课图 09](images/21/09.jpg)](images/21/09.jpg)
+[![第 21 课图 09](../../docs/assets/handouts/lynch-21/21/09.webp)](../../docs/assets/handouts/lynch-21/21/09.webp)
 
 *图 09 · [回看 12:38](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=758)*
 
@@ -100,7 +100,7 @@
 
 然后经销商，经销商有没有利润要求？也有利润要求，他也有成本，是吧？你要不要利润增长？你的股东有没有要求你利润增长啊？你也有成本的。这个是矛盾的，所以生意难做，是吧？
 
-[![第 21 课图 10](images/21/10.jpg)](images/21/10.jpg)
+[![第 21 课图 10](../../docs/assets/handouts/lynch-21/21/10.webp)](../../docs/assets/handouts/lynch-21/21/10.webp)
 
 *图 10 · [回看 14:45](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=885)*
 
@@ -140,7 +140,7 @@
 
 然后这里面有个转化率锥，不是说你来一个转化一个，来一个转化三个，转化率33%。还要研究你的曝光什么的，这也是钱，也是成本的。然后这里面最大的成本就是，如果你前面两个成本投得太高，非常高，然后这个流量的转化率比较低，你这个时候三个成本一起高，居高不下，你基本上你生产订单的获取成本超高，超标了，生意难做，就这样。
 
-[![第 21 课图 11](images/21/11.jpg)](images/21/11.jpg)
+[![第 21 课图 11](../../docs/assets/handouts/lynch-21/21/11.webp)](../../docs/assets/handouts/lynch-21/21/11.webp)
 
 *图 11 · [回看 23:30](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=1410)*
 
@@ -158,7 +158,7 @@
 
 但是关键是你自己还有一个租金，这块也是很大的一个成本，还有你利润。你利润不可能说只是保持不变，如果你要上市的话，人家会要求你利润年年增长的。明明是一个不合理的要求，但是当你去到了IPO的这个里程碑之后，你就会进入了一个认为这个是无可厚非的一个过程，所以是很多老板很痛的一个事情。这需要技术和管理。
 
-[![第 21 课图 12](images/21/12.jpg)](images/21/12.jpg)
+[![第 21 课图 12](../../docs/assets/handouts/lynch-21/21/12.webp)](../../docs/assets/handouts/lynch-21/21/12.webp)
 
 *图 12 · [回看 26:42](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=1602)*
 
@@ -166,7 +166,7 @@
 
 ## 工业品的生产成本可以通过大规模生产来降低
 
-[![第 21 课图 13](images/21/13.jpg)](images/21/13.jpg)
+[![第 21 课图 13](../../docs/assets/handouts/lynch-21/21/13.webp)](../../docs/assets/handouts/lynch-21/21/13.webp)
 
 *图 13 · [回看 27:26](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=1646)*
 
@@ -198,7 +198,7 @@
 
 因为这里涉及到什么是生产方式，什么是生产力，这些基本定义，大家以前在教科书里面看过几百遍，但是不是很理解是什么意思。我会具体告诉大家，生产方式、生产力，当然这不是一两句话就能概括的，但是我们可以抽取最核心的点。
 
-[![第 21 课图 14](images/21/14.jpg)](images/21/14.jpg)
+[![第 21 课图 14](../../docs/assets/handouts/lynch-21/21/14.webp)](../../docs/assets/handouts/lynch-21/21/14.webp)
 
 *图 14 · [回看 33:52](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=2032)*
 
@@ -212,7 +212,7 @@
 
 ## 世界汽车的产业的百年历程
 
-[![第 21 课图 15](images/21/15.jpg)](images/21/15.jpg)
+[![第 21 课图 15](../../docs/assets/handouts/lynch-21/21/15.webp)](../../docs/assets/handouts/lynch-21/21/15.webp)
 
 *图 15 · [回看 36:23](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=2183)*
 
@@ -226,7 +226,7 @@
 
 那么到了69年，69年的话，因为这个世界原油价格，在69年到90年之间产生过两次石油危机。两次石油危机，日本的工业刚好崛起，它是在大批量生产的基础上提出了精益化生产，生产什么？省油、廉价的车，替代美系车占领美国市场。
 
-[![第 21 课图 16](images/21/16.jpg)](images/21/16.jpg)
+[![第 21 课图 16](../../docs/assets/handouts/lynch-21/21/16.webp)](../../docs/assets/handouts/lynch-21/21/16.webp)
 
 *图 16 · [回看 38:55](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=2335)*
 
@@ -242,11 +242,11 @@
 
 ## 特斯拉主动降价
 
-[![第 21 课图 17](images/21/17.jpg)](images/21/17.jpg)
+[![第 21 课图 17](../../docs/assets/handouts/lynch-21/21/17.webp)](../../docs/assets/handouts/lynch-21/21/17.webp)
 
 *图 17 · [回看 41:22](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=2482)*
 
-[![第 21 课图 18](images/21/18.jpg)](images/21/18.jpg)
+[![第 21 课图 18](../../docs/assets/handouts/lynch-21/21/18.webp)](../../docs/assets/handouts/lynch-21/21/18.webp)
 
 *图 18 · [回看 41:50](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=2510)*
 
@@ -258,7 +258,7 @@
 
 所以你理解每个行业，你要了解这个行业或者这个细分领域，它的起源的一个政策、一个法案是什么。这个是全球各个成熟经济体里面都很清楚的，不是说只是在我们这边要研究规划，要研究政策。你在哪一个经济体都是一样的，因为企业也是追求确定性。
 
-[![第 21 课图 19](images/21/19.jpg)](images/21/19.jpg)
+[![第 21 课图 19](../../docs/assets/handouts/lynch-21/21/19.webp)](../../docs/assets/handouts/lynch-21/21/19.webp)
 
 *图 19 · [回看 44:31](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=2671)*
 
@@ -270,7 +270,7 @@
 
 然后这两个工程师以这个著名发明家、电力先驱尼古拉·特斯拉的名字命名的公司，特斯拉。尼古拉·特斯拉被誉为最接近神的男人。在动画里面最接近神的男人是沙加，在现实世界，被科学界认为，或者被美国商业界认为最接近神的男人是尼古拉·特斯拉。
 
-[![第 21 课图 20](images/21/20.jpg)](images/21/20.jpg)
+[![第 21 课图 20](../../docs/assets/handouts/lynch-21/21/20.webp)](../../docs/assets/handouts/lynch-21/21/20.webp)
 
 *图 20 · [回看 47:00](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=2820)*
 
@@ -286,7 +286,7 @@
 
 背景水印是它四台经典产品，09年Model S开卖，13年进入中国市场，15年Model X开卖，这是它的SUV，然后有了这些大车、高端车之后，它开始走走量的车。17年Model 3上市，18年上海超级工厂，2020年Model Y上市。上海超级工厂年产能超过75万辆，成为特斯拉全球最大超级工厂。当然它现在还有两个在建的，每天都在给它亏钱。
 
-[![第 21 课图 21](images/21/21.jpg)](images/21/21.jpg)
+[![第 21 课图 21](../../docs/assets/handouts/lynch-21/21/21.webp)](../../docs/assets/handouts/lynch-21/21/21.webp)
 
 *图 21 · [回看 50:10](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=3010)*
 
@@ -300,7 +300,7 @@
 
 然后他整天搞party，邀请那个施瓦辛格给他站台，州长哦，州长站台哦，是吧？一群人趋之若鹜地去看，这个品牌素材成本几乎为零，不用广告公司，他不需要公关成本。品牌渠道成本，他只要说我要搞一个展会，然后邀他朋友全部来一站，他的展会在哪里，那个就是他的渠道，宣传渠道。
 
-[![第 21 课图 22](images/21/22.jpg)](images/21/22.jpg)
+[![第 21 课图 22](../../docs/assets/handouts/lynch-21/21/22.webp)](../../docs/assets/handouts/lynch-21/21/22.webp)
 
 *图 22 · [回看 52:11](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=3131)*
 
@@ -322,13 +322,13 @@
 
 还有这经销商，很多汽车品牌都需要靠经销商来卖的，经销商要压货，那肯定是要给经销商一定利润空间的。那最可怕的是经销商如果资不抵债、资金链断裂的时候，那整个这个产销就崩溃了。最后就是传统流水线成本，就是被超级工厂这种立体流水线，不是，立体生产线，血脉压制，你知道吧？所以你通过这几课的内容你就知道，它一降价为什么其他厂商那么头痛。
 
-[![第 21 课图 23](images/21/23.jpg)](images/21/23.jpg)
+[![第 21 课图 23](../../docs/assets/handouts/lynch-21/21/23.webp)](../../docs/assets/handouts/lynch-21/21/23.webp)
 
 *图 23 · [回看 57:06](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=3426)*
 
 最后，对市场化供货的工厂之间的竞争，如果你无法同时实现订单生产和产品生产的极致成本，那么当对手做到的那一天，就是你倒闭的倒计时开始，就是那么残酷。因为当对手依靠极致成本放弃利润和你竞争的时候，你毫无还手之力。人家不要利润的时候，你只能不要命。请把这句话打在屏幕上，是吧？
 
-[![第 21 课图 24](images/21/24.jpg)](images/21/24.jpg)
+[![第 21 课图 24](../../docs/assets/handouts/lynch-21/21/24.webp)](../../docs/assets/handouts/lynch-21/21/24.webp)
 
 *图 24 · [回看 58:10](https://www.bilibili.com/video/BV1oy4y1X7jn/?t=3490)*
 

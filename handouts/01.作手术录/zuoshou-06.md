@@ -4,7 +4,7 @@
 
 ## 这个钱去哪里了？
 
-[![第 6 课图 01　股市里的钱去哪里了？](images/06/01.jpg)](images/06/01.jpg)
+[![第 6 课图 01　股市里的钱去哪里了？](../../docs/assets/handouts/zuoshou-06/06/01.webp)](../../docs/assets/handouts/zuoshou-06/06/01.webp)
 
 *图 01　股市里的钱去哪里了？ · [回看 00:13](https://www.bilibili.com/video/BV1Ft4y117hs/?t=13)*
 
@@ -12,13 +12,13 @@
 
 我这里还有一句话，大家要记住，股市是金融天才设计出来借钱不用还的机制。最后谁亏了，比如说浮亏也好，实现的实际亏损也好，谁亏就是谁还了这个钱。所以很多人问一个哲学问题，就是股市崩盘了，瞬间蒸发了多少多少万亿，这个钱去哪里了？还了债。某些人借钱不用还了，所以亏钱的人还了债。
 
-[![第 6 课图 02　炒股票赚了钱，如何不亏回去？](images/06/02.jpg)](images/06/02.jpg)
+[![第 6 课图 02　炒股票赚了钱，如何不亏回去？](../../docs/assets/handouts/zuoshou-06/06/02.webp)](../../docs/assets/handouts/zuoshou-06/06/02.webp)
 
 *图 02　炒股票赚了钱，如何不亏回去？ · [回看 01:20](https://www.bilibili.com/video/BV1Ft4y117hs/?t=80)*
 
 那炒股票赚了钱，如何不亏回去呢？很难啊，非常非常难。我不知道你们，可能深有感触，但是不知道为什么。我先给大家解释一下为什么，因为我是很清楚整个股票的食物链的，信息链、食物链。
 
-[![第 6 课图 03　怎么不亏](images/06/03.jpg)](images/06/03.jpg)
+[![第 6 课图 03　怎么不亏](../../docs/assets/handouts/zuoshou-06/06/03.webp)](../../docs/assets/handouts/zuoshou-06/06/03.webp)
 
 *图 03　怎么不亏 · [回看 01:38](https://www.bilibili.com/video/BV1Ft4y117hs/?t=98)*
 
@@ -26,13 +26,13 @@
 
 ## 如果把炒股票比作一门生意
 
-[![第 6 课图 04　进货和出货都在二级市场](images/06/04.jpg)](images/06/04.jpg)
+[![第 6 课图 04　进货和出货都在二级市场](../../docs/assets/handouts/zuoshou-06/06/04.webp)](../../docs/assets/handouts/zuoshou-06/06/04.webp)
 
 *图 04　进货和出货都在二级市场 · [回看 02:05](https://www.bilibili.com/video/BV1Ft4y117hs/?t=125)*
 
 如果把炒股票比作一门生意的话，那你个人投资者，就是散户或者韭菜，是从哪里进货的呢？二级市场。你有买有卖吧，对吧？那个人投资者从哪里出货呢？二级市场。也就是说，你会发现，进货跟出货是在同一个地方，跟同一群人在打交道。所以炒股难，就难在你要说服那些出货给你的人加价买回去。难不难？难吧。
 
-[![第 6 课图 05　从筹码供应商到散户](images/06/05.jpg)](images/06/05.jpg)
+[![第 6 课图 05　从筹码供应商到散户](../../docs/assets/handouts/zuoshou-06/06/05.webp)](../../docs/assets/handouts/zuoshou-06/06/05.webp)
 
 *图 05　从筹码供应商到散户 · [回看 02:47](https://www.bilibili.com/video/BV1Ft4y117hs/?t=167)*
 
@@ -56,7 +56,7 @@
 
 ## 在便利店买一罐可乐
 
-[![第 6 课图 06　信息食物链与便利店的可乐](images/06/06.jpg)](images/06/06.jpg)
+[![第 6 课图 06　信息食物链与便利店的可乐](../../docs/assets/handouts/zuoshou-06/06/06.webp)](../../docs/assets/handouts/zuoshou-06/06/06.webp)
 
 *图 06　信息食物链与便利店的可乐 · [回看 07:20](https://www.bilibili.com/video/BV1Ft4y117hs/?t=440)*
 
@@ -68,7 +68,7 @@
 
 杰西·利弗莫尔说，对亏损的头寸，千万不要在低位再次买进。为什么？因为你本身低位的时候很可能你就被套住了。你在散户这里，你觉得便宜你买，你在散户这个环节，没有新的一轮行情的前提之下，你在低位再买进，其实你是把其他散户砍出来的你接掉。只有当散户的击鼓传花环节结束的时候，这股票才会止跌的。
 
-[![第 6 课图 07　亏损头寸与摊低成本](images/06/07.jpg)](images/06/07.jpg)
+[![第 6 课图 07　亏损头寸与摊低成本](../../docs/assets/handouts/zuoshou-06/06/07.webp)](../../docs/assets/handouts/zuoshou-06/06/07.webp)
 
 *图 07　亏损头寸与摊低成本 · [回看 08:57](https://www.bilibili.com/video/BV1Ft4y117hs/?t=537)*
 
@@ -76,13 +76,13 @@
 
 ## 我当时抄底的一个经历
 
-[![第 6 课图 08　上证指数在两段行情中的走势对照](images/06/08.jpg)](images/06/08.jpg)
+[![第 6 课图 08　上证指数在两段行情中的走势对照](../../docs/assets/handouts/zuoshou-06/06/08.webp)](../../docs/assets/handouts/zuoshou-06/06/08.webp)
 
 *图 08　上证指数在两段行情中的走势对照 · [回看 09:13](https://www.bilibili.com/video/BV1Ft4y117hs/?t=553)*
 
 说说我的经历吧。物换星移几度秋啊。这个是2013年、14年，这个是2019年到2020年。其实现在也基本上很相似的一个阶段，很相似的一个阶段。我们很可能后面会面对一波波澜壮阔的行情，但是这个前提是上证指数的3288一定要升穿，你不升穿，你跟我说有大牛市，早点睡吧，知道吧？我要讲的是在这个大牛市前夕，我当时抄底的一个经历，抄底失败的一个经历。
 
-[![第 6 课图 09　2012年上证指数下跌中的几次反弹](images/06/09.jpg)](images/06/09.jpg)
+[![第 6 课图 09　2012年上证指数下跌中的几次反弹](../../docs/assets/handouts/zuoshou-06/06/09.webp)](../../docs/assets/handouts/zuoshou-06/06/09.webp)
 
 *图 09　2012年上证指数下跌中的几次反弹 · [回看 09:49](https://www.bilibili.com/video/BV1Ft4y117hs/?t=589)*
 
@@ -100,7 +100,7 @@
 
 ## 近一点的就原油了
 
-[![第 6 课图 10　原油下跌中的几轮抄底](images/06/10.jpg)](images/06/10.jpg)
+[![第 6 课图 10　原油下跌中的几轮抄底](../../docs/assets/handouts/zuoshou-06/06/10.webp)](../../docs/assets/handouts/zuoshou-06/06/10.webp)
 
 *图 10　原油下跌中的几轮抄底 · [回看 12:24](https://www.bilibili.com/video/BV1Ft4y117hs/?t=744)*
 
@@ -116,7 +116,7 @@
 
 ## 越跌越买
 
-[![第 6 课图 11　从200股到6400股](images/06/11.jpg)](images/06/11.jpg)
+[![第 6 课图 11　从200股到6400股](../../docs/assets/handouts/zuoshou-06/06/11.webp)](../../docs/assets/handouts/zuoshou-06/06/11.webp)
 
 *图 11　从200股到6400股 · [回看 14:09](https://www.bilibili.com/video/BV1Ft4y117hs/?t=849)*
 
@@ -134,7 +134,7 @@
 
 ## 急于求成
 
-[![第 6 课图 12　急于求成的投机者](images/06/12.jpg)](images/06/12.jpg)
+[![第 6 课图 12　急于求成的投机者](../../docs/assets/handouts/zuoshou-06/06/12.webp)](../../docs/assets/handouts/zuoshou-06/06/12.webp)
 
 *图 12　急于求成的投机者 · [回看 16:23](https://www.bilibili.com/video/BV1Ft4y117hs/?t=983)*
 
@@ -154,7 +154,7 @@
 
 ## 从账户里提出来的钱
 
-[![第 6 课图 13　平仓后取出一半的利润](images/06/13.jpg)](images/06/13.jpg)
+[![第 6 课图 13　平仓后取出一半的利润](../../docs/assets/handouts/zuoshou-06/06/13.webp)](../../docs/assets/handouts/zuoshou-06/06/13.webp)
 
 *图 13　平仓后取出一半的利润 · [回看 19:05](https://www.bilibili.com/video/BV1Ft4y117hs/?t=1145)*
 
@@ -170,7 +170,7 @@
 
 ## 把止盈和归零养成习惯
 
-[![第 6 课图 14　落袋，出金，把止盈和归零养成习惯](images/06/14.jpg)](images/06/14.jpg)
+[![第 6 课图 14　落袋，出金，把止盈和归零养成习惯](../../docs/assets/handouts/zuoshou-06/06/14.webp)](../../docs/assets/handouts/zuoshou-06/06/14.webp)
 
 *图 14　落袋，出金，把止盈和归零养成习惯 · [回看 21:17](https://www.bilibili.com/video/BV1Ft4y117hs/?t=1277)*
 

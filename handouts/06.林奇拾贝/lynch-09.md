@@ -4,7 +4,7 @@
 
 ## 全食超市赢在营销还是品控？
 
-[![第 9 课图 01](images/09/01.jpg)](images/09/01.jpg)
+[![第 9 课图 01](../../docs/assets/handouts/lynch-09/09/01.webp)](../../docs/assets/handouts/lynch-09/09/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=0)*
 
@@ -20,7 +20,7 @@
 
 ## 你们想象中的餐饮业是不是这样的？
 
-[![第 9 课图 02](images/09/02.jpg)](images/09/02.jpg)
+[![第 9 课图 02](../../docs/assets/handouts/lynch-09/09/02.webp)](../../docs/assets/handouts/lynch-09/09/02.webp)
 
 *图 02 · [回看 02:20](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=140)*
 
@@ -34,7 +34,7 @@
 
 ## 餐饮业比零售业要难得多
 
-[![第 9 课图 03](images/09/03.jpg)](images/09/03.jpg)
+[![第 9 课图 03](../../docs/assets/handouts/lynch-09/09/03.webp)](../../docs/assets/handouts/lynch-09/09/03.webp)
 
 *图 03 · [回看 04:09](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=249)*
 
@@ -50,19 +50,19 @@
 
 ## 值价校验
 
-[![第 9 课图 04](images/09/04.jpg)](images/09/04.jpg)
+[![第 9 课图 04](../../docs/assets/handouts/lynch-09/09/04.webp)](../../docs/assets/handouts/lynch-09/09/04.webp)
 
 *图 04 · [回看 06:20](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=380)*
 
 好，在正片开始之前的话呢，先讲一下，大家要先学完我收藏夹里面4+1个系列公开课。四个已完结系列是讲招式的，然后呢，《与弈》是讲内功的。务必学习啊，全部免费。
 
-[![第 9 课图 05](images/09/05.jpg)](images/09/05.jpg)
+[![第 9 课图 05](../../docs/assets/handouts/lynch-09/09/05.webp)](../../docs/assets/handouts/lynch-09/09/05.webp)
 
 *图 05 · [回看 06:38](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=398)*
 
 然后学习我的知识的话呢，一定要坚持四大基本原则。第一大就是家国原则，排第一的，净持仓方向与国家利益相一致。然后另外三大原则的话呢，我们会在长文专栏和这个免费公开课里面，会不断来渗透。
 
-[![第 9 课图 06](images/09/06.jpg)](images/09/06.jpg)
+[![第 9 课图 06](../../docs/assets/handouts/lynch-09/09/06.webp)](../../docs/assets/handouts/lynch-09/09/06.webp)
 
 *图 06 · [回看 07:00](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=420)*
 
@@ -70,17 +70,17 @@
 
 ## 餐饮的一和零
 
-[![第 9 课图 07](images/09/07.jpg)](images/09/07.jpg)
+[![第 9 课图 07](../../docs/assets/handouts/lynch-09/09/07.webp)](../../docs/assets/handouts/lynch-09/09/07.webp)
 
 *图 07 · [回看 07:35](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=455)*
 
-[![第 9 课图 08](images/09/08.jpg)](images/09/08.jpg)
+[![第 9 课图 08](../../docs/assets/handouts/lynch-09/09/08.webp)](../../docs/assets/handouts/lynch-09/09/08.webp)
 
 *图 08 · [回看 07:43](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=463)*
 
 那么我们已经讲完了这个零售业了，我们就开始讲这个餐饮业。同样我们会解锁一个模型。那么零售业解锁了四个模型，那餐饮业的话呢，我们这节课会解锁一个东西叫一和零。是不是一头雾水？然后，什么都想不出来。这是对你们这个一和零的状态的一个理解。但是这里说的餐饮的一和零，什么是一？什么是零？之后会讲。
 
-[![第 9 课图 09](images/09/09.jpg)](images/09/09.jpg)
+[![第 9 课图 09](../../docs/assets/handouts/lynch-09/09/09.webp)](../../docs/assets/handouts/lynch-09/09/09.webp)
 
 *图 09 · [回看 08:22](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=502)*
 
@@ -92,7 +92,7 @@
 
 那么你单纯看它的名字是超市，然后如果你把我刚才列出来的餐饮业的一个整个产业链的结构放出来，然后一对应，你会发现，其实这个美国全食超市，它其实是在做餐饮的。不要被这个名字所疑惑。这个老婆饼没有老婆，是吧？不能被这个名字迷惑。
 
-[![第 9 课图 10](images/09/10.jpg)](images/09/10.jpg)
+[![第 9 课图 10](../../docs/assets/handouts/lynch-09/09/10.webp)](../../docs/assets/handouts/lynch-09/09/10.webp)
 
 *图 10 · [回看 09:32](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=572)*
 
@@ -100,7 +100,7 @@
 
 你会看到，这个是不是很像饭堂？还有这里，放着一堆预制菜，那是当天预制，这样的一个噱头。
 
-[![第 9 课图 11](images/09/11.jpg)](images/09/11.jpg)
+[![第 9 课图 11](../../docs/assets/handouts/lynch-09/09/11.webp)](../../docs/assets/handouts/lynch-09/09/11.webp)
 
 *图 11 · [回看 10:16](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=616)*
 
@@ -112,7 +112,7 @@
 
 ## 高毛利和低成本那条边
 
-[![第 9 课图 12](images/09/12.jpg)](images/09/12.jpg)
+[![第 9 课图 12](../../docs/assets/handouts/lynch-09/09/12.webp)](../../docs/assets/handouts/lynch-09/09/12.webp)
 
 *图 12 · [回看 11:17](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=677)*
 
@@ -126,7 +126,7 @@
 
 ## 餐饮业最重要的是营销还是品控？
 
-[![第 9 课图 13](images/09/13.jpg)](images/09/13.jpg)
+[![第 9 课图 13](../../docs/assets/handouts/lynch-09/09/13.webp)](../../docs/assets/handouts/lynch-09/09/13.webp)
 
 *图 13 · [回看 12:42](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=762)*
 
@@ -134,7 +134,7 @@
 
 尤其是最近几年国内餐饮业很浮躁，会觉得只要起一个好名字，然后呢，搞一些互联网手段，就能够把一个品牌或者把一个店做起来。那更可怕的是呢，他会看到，其他人真的把它做起来了。他也没搞清楚究竟是，这个店做的东西品控特别好，还是说这个店特别会营销，搞不清楚。我们必须把这个问题放在餐饮业的第一课，把它搞清楚。
 
-[![第 9 课图 14](images/09/14.jpg)](images/09/14.jpg)
+[![第 9 课图 14](../../docs/assets/handouts/lynch-09/09/14.webp)](../../docs/assets/handouts/lynch-09/09/14.webp)
 
 *图 14 · [回看 13:36](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=816)*
 
@@ -148,7 +148,7 @@
 
 所以的话，他是健康管理大师还是营销大师呢？小伙伴们，大家怎么看？怎么看？可以打在屏幕上。
 
-[![第 9 课图 15](images/09/15.jpg)](images/09/15.jpg)
+[![第 9 课图 15](../../docs/assets/handouts/lynch-09/09/15.webp)](../../docs/assets/handouts/lynch-09/09/15.webp)
 
 *图 15 · [回看 15:11](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=911)*
 
@@ -158,7 +158,7 @@
 
 ## 舆论呢，对全食超市的评价是两极分化的
 
-[![第 9 课图 16](images/09/16.jpg)](images/09/16.jpg)
+[![第 9 课图 16](../../docs/assets/handouts/lynch-09/09/16.webp)](../../docs/assets/handouts/lynch-09/09/16.webp)
 
 *图 16 · [回看 15:52](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=952)*
 
@@ -170,7 +170,7 @@
 
 ## 全食超市的故事
 
-[![第 9 课图 17](images/09/17.jpg)](images/09/17.jpg)
+[![第 9 课图 17](../../docs/assets/handouts/lynch-09/09/17.webp)](../../docs/assets/handouts/lynch-09/09/17.webp)
 
 *图 17 · [回看 16:56](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=1016)*
 
@@ -190,7 +190,7 @@
 
 然后你说这个溢价有多夸张？我给你看一下，给你看一个世界名画。你看到没有？这个瓶子里面有水，有水，里面泡了三根芦笋。然后这样的一个瓶子卖5.99美元。你觉得贵还是不贵？打在屏幕上。三根芦笋，世界名画，这个是。这个是研究零售、研究餐饮，一定要认知的一幅图，世界名画。
 
-[![第 9 课图 18](images/09/18.jpg)](images/09/18.jpg)
+[![第 9 课图 18](../../docs/assets/handouts/lynch-09/09/18.webp)](../../docs/assets/handouts/lynch-09/09/18.webp)
 
 *图 18 · [回看 19:45](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=1185)*
 
@@ -210,7 +210,7 @@
 
 ## 顾客第一，员工第二，股东第三
 
-[![第 9 课图 19](images/09/19.jpg)](images/09/19.jpg)
+[![第 9 课图 19](../../docs/assets/handouts/lynch-09/09/19.webp)](../../docs/assets/handouts/lynch-09/09/19.webp)
 
 *图 19 · [回看 22:34](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=1354)*
 
@@ -224,7 +224,7 @@
 
 ## 从这个小众的素食者、节食者到这个主流的消费者
 
-[![第 9 课图 20](images/09/20.jpg)](images/09/20.jpg)
+[![第 9 课图 20](../../docs/assets/handouts/lynch-09/09/20.webp)](../../docs/assets/handouts/lynch-09/09/20.webp)
 
 *图 20 · [回看 24:03](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=1443)*
 
@@ -248,7 +248,7 @@
 
 ## 它败于价格战了
 
-[![第 9 课图 21](images/09/21.jpg)](images/09/21.jpg)
+[![第 9 课图 21](../../docs/assets/handouts/lynch-09/09/21.webp)](../../docs/assets/handouts/lynch-09/09/21.webp)
 
 *图 21 · [回看 27:52](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=1672)*
 
@@ -262,7 +262,7 @@
 
 那么在这个背景之下的话呢，这个约翰·麦基呢，就把这个全食超市，以137亿美元的价格，卖给了亚马逊的贝索斯。所以你会看到我们封面是亚马逊全食这样子。
 
-[![第 9 课图 22](images/09/22.jpg)](images/09/22.jpg)
+[![第 9 课图 22](../../docs/assets/handouts/lynch-09/09/22.webp)](../../docs/assets/handouts/lynch-09/09/22.webp)
 
 *图 22 · [回看 29:29](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=1769)*
 
@@ -282,7 +282,7 @@
 
 ## 全食超市的成功是源于营销还是品控？
 
-[![第 9 课图 23](images/09/23.jpg)](images/09/23.jpg)
+[![第 9 课图 23](../../docs/assets/handouts/lynch-09/09/23.webp)](../../docs/assets/handouts/lynch-09/09/23.webp)
 
 *图 23 · [回看 31:55](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=1915)*
 
@@ -294,7 +294,7 @@
 
 ## 我看完所有材料之后，发现了三个违和点
 
-[![第 9 课图 24](images/09/24.jpg)](images/09/24.jpg)
+[![第 9 课图 24](../../docs/assets/handouts/lynch-09/09/24.webp)](../../docs/assets/handouts/lynch-09/09/24.webp)
 
 *图 24 · [回看 32:51](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=1971)*
 
@@ -308,7 +308,7 @@
 
 ## 为什么他不专注于打造一个素食品牌？
 
-[![第 9 课图 25](images/09/25.jpg)](images/09/25.jpg)
+[![第 9 课图 25](../../docs/assets/handouts/lynch-09/09/25.webp)](../../docs/assets/handouts/lynch-09/09/25.webp)
 
 *图 25 · [回看 34:25](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=2065)*
 
@@ -320,7 +320,7 @@
 
 ## 第二个问题很关键
 
-[![第 9 课图 26](images/09/26.jpg)](images/09/26.jpg)
+[![第 9 课图 26](../../docs/assets/handouts/lynch-09/09/26.webp)](../../docs/assets/handouts/lynch-09/09/26.webp)
 
 *图 26 · [回看 35:31](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=2131)*
 
@@ -342,7 +342,7 @@
 
 你发现，理念，其实归根结底它是一种营销策略。我相信你此刻已经是很深刻地体会到，就它不断地倡导，倡导各种各样的东西，但是实际上它员工，他也做不到。员工做不到，不是因为这些员工自觉性差，不是因为他们不想要健康生活，而是这些员工不是它的这个健康理念的定位的客群。这些员工消费不起，理解了吧？
 
-[![第 9 课图 27](images/09/27.jpg)](images/09/27.jpg)
+[![第 9 课图 27](../../docs/assets/handouts/lynch-09/09/27.webp)](../../docs/assets/handouts/lynch-09/09/27.webp)
 
 *图 27 · [回看 38:44](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=2324)*
 
@@ -366,7 +366,7 @@
 
 ## 全食超市的理念，它肯定要靠品控来落实
 
-[![第 9 课图 28](images/09/28.jpg)](images/09/28.jpg)
+[![第 9 课图 28](../../docs/assets/handouts/lynch-09/09/28.webp)](../../docs/assets/handouts/lynch-09/09/28.webp)
 
 *图 28 · [回看 42:05](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=2525)*
 
@@ -396,7 +396,7 @@
 
 ## 它的品控是有问题的
 
-[![第 9 课图 29](images/09/29.jpg)](images/09/29.jpg)
+[![第 9 课图 29](../../docs/assets/handouts/lynch-09/09/29.webp)](../../docs/assets/handouts/lynch-09/09/29.webp)
 
 *图 29 · [回看 46:23](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=2783)*
 
@@ -404,7 +404,7 @@
 
 也就说呢，它有可能使到这个消费者摄入这个耐抗生素的细菌。现在这个官司还在打。
 
-[![第 9 课图 30](images/09/30.jpg)](images/09/30.jpg)
+[![第 9 课图 30](../../docs/assets/handouts/lynch-09/09/30.webp)](../../docs/assets/handouts/lynch-09/09/30.webp)
 
 *图 30 · [回看 47:08](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=2828)*
 
@@ -420,7 +420,7 @@
 
 ## 品控才是餐饮业成功的关键
 
-[![第 9 课图 31](images/09/31.jpg)](images/09/31.jpg)
+[![第 9 课图 31](../../docs/assets/handouts/lynch-09/09/31.webp)](../../docs/assets/handouts/lynch-09/09/31.webp)
 
 *图 31 · [回看 48:53](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=2933)*
 
@@ -430,7 +430,7 @@
 
 与营销相比，品控才是餐饮业成功的关键。因为吃进肚子里的东西如果品控不行的话，任何理念都不香了。请把红色这段话手抄给我。
 
-[![第 9 课图 32](images/09/32.jpg)](images/09/32.jpg)
+[![第 9 课图 32](../../docs/assets/handouts/lynch-09/09/32.webp)](../../docs/assets/handouts/lynch-09/09/32.webp)
 
 *图 32 · [回看 50:18](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=3018)*
 
@@ -444,7 +444,7 @@
 
 ## 履行社会责任，以谋求降本增收
 
-[![第 9 课图 33](images/09/33.jpg)](images/09/33.jpg)
+[![第 9 课图 33](../../docs/assets/handouts/lynch-09/09/33.webp)](../../docs/assets/handouts/lynch-09/09/33.webp)
 
 *图 33 · [回看 52:03](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=3123)*
 
@@ -470,7 +470,7 @@
 
 品控，我讲了整整一节课。品控出问题，你营销再厉害，都要卖，都要把企业给卖掉，客户离你而去。品控就是餐饮业企业家最大的社会责任。所以结论呢，餐饮业比零售业难多了，难得多了，因为品控是很难的。品控是一，其他都是零，有了开头的一，后面的零才有意义。记住了。
 
-[![第 9 课图 34](images/09/34.jpg)](images/09/34.jpg)
+[![第 9 课图 34](../../docs/assets/handouts/lynch-09/09/34.webp)](../../docs/assets/handouts/lynch-09/09/34.webp)
 
 *图 34 · [回看 55:32](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=3332)*
 
@@ -480,13 +480,13 @@
 
 本身下游的人就无理要求了，好吃、便宜、服务好。在你上游品控又做不好，你单靠零售环节，怎么可能做到？
 
-[![第 9 课图 35](images/09/35.jpg)](images/09/35.jpg)
+[![第 9 课图 35](../../docs/assets/handouts/lynch-09/09/35.webp)](../../docs/assets/handouts/lynch-09/09/35.webp)
 
 *图 35 · [回看 56:48](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=3408)*
 
 好，那么，除了有这个分享超过600，解锁星巴克与瑞幸之外，我们知道后面会讲到彼得·林奇的Taco Bell。这个是墨西哥口味的煎饼果子店，但是呢，是他的林奇五十的其中一只，五十分之一，很重要。
 
-[![第 9 课图 36](images/09/36.jpg)](images/09/36.jpg)
+[![第 9 课图 36](../../docs/assets/handouts/lynch-09/09/36.webp)](../../docs/assets/handouts/lynch-09/09/36.webp)
 
 *图 36 · [回看 57:14](https://www.bilibili.com/video/BV1Xd4y1X7qz/?t=3434)*
 

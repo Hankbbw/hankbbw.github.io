@@ -4,7 +4,7 @@
 
 ## 在低集中度的行业，要自己主动卷起来
 
-[![第 14 课图 01](images/14/01.jpg)](images/14/01.jpg)
+[![第 14 课图 01](../../docs/assets/handouts/lynch-14/14/01.webp)](../../docs/assets/handouts/lynch-14/14/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=0)*
 
@@ -14,7 +14,7 @@
 
 那我们今天的课题呢，叫做没有冰淇淋的人生，只不过是一段孤独的旅程。但是呢，重点是讲店不在多，而在于密。好，这个才是我们的真正的封面，真正的封面。奇衡DK《林奇拾贝》系列，学做生意，学坐标原则，走在图形前面。
 
-[![第 14 课图 02](images/14/02.jpg)](images/14/02.jpg)
+[![第 14 课图 02](../../docs/assets/handouts/lynch-14/14/02.webp)](../../docs/assets/handouts/lynch-14/14/02.webp)
 
 *图 02 · [回看 01:20](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=80)*
 
@@ -32,7 +32,7 @@
 
 ## 人体所需才是餐饮创业的立足之地
 
-[![第 14 课图 03](images/14/03.jpg)](images/14/03.jpg)
+[![第 14 课图 03](../../docs/assets/handouts/lynch-14/14/03.webp)](../../docs/assets/handouts/lynch-14/14/03.webp)
 
 *图 03 · [回看 03:59](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=239)*
 
@@ -44,11 +44,11 @@
 
 为什么我要讲这个？你说这个有什么用啊？鬼不知道要吃饭了。有些人他创业他去卖什么？卖一些很小众的零食，果子之类的东西。看到网红店的网红品牌就加盟。千万不要搞这个。你一定要拿这本《中国居民膳食指南》。这个让你少跳点坑，少走点弯路。搞清楚每天要摄入什么。请学完收藏夹里面的一加四个系列公开课。
 
-[![第 14 课图 04](images/14/04.jpg)](images/14/04.jpg)
+[![第 14 课图 04](../../docs/assets/handouts/lynch-14/14/04.webp)](../../docs/assets/handouts/lynch-14/14/04.webp)
 
 *图 04 · [回看 05:54](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=354)*
 
-[![第 14 课图 05](images/14/05.jpg)](images/14/05.jpg)
+[![第 14 课图 05](../../docs/assets/handouts/lynch-14/14/05.webp)](../../docs/assets/handouts/lynch-14/14/05.webp)
 
 *图 05 · [回看 06:02](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=362)*
 
@@ -56,19 +56,19 @@
 
 那么本系列的话呢，主要是讲值价校验的坐标原则。你要调研，要了解清楚这门生意，知道它的发展趋势，你就能知道它现在究竟值多少钱。你不要整天想着，拿个什么公式套进去，算一算，没有通用的公式。你把各行各业搞清楚。
 
-[![第 14 课图 06](images/14/06.jpg)](images/14/06.jpg)
+[![第 14 课图 06](../../docs/assets/handouts/lynch-14/14/06.webp)](../../docs/assets/handouts/lynch-14/14/06.webp)
 
 *图 06 · [回看 06:49](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=409)*
 
 那么，Do your research，这是Peter Lynch他的一个非常重要的一个主张，我是非常认可的。你只有充分地调研，了解清楚这个生意的来龙去脉，你才能够知道它的真正的价值所在，你才能够跟它的价格进行校验，知道高估低估。最忌讳是什么？不问苍生问鬼神。
 
-[![第 14 课图 07](images/14/07.jpg)](images/14/07.jpg)
+[![第 14 课图 07](../../docs/assets/handouts/lynch-14/14/07.webp)](../../docs/assets/handouts/lynch-14/14/07.webp)
 
 *图 07 · [回看 07:18](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=438)*
 
 我们看到，第七个课的话会多了一个模型。这模型怎么回事？你看图可能一下子也看不出来，但这个却是餐饮开店的必杀技。那复习一下，那个餐饮的起点是农业，餐饮的终点是零售。也就说呢，你是把一些原材料加工，提供服务卖出去。
 
-[![第 14 课图 08](images/14/08.jpg)](images/14/08.jpg)
+[![第 14 课图 08](../../docs/assets/handouts/lynch-14/14/08.webp)](../../docs/assets/handouts/lynch-14/14/08.webp)
 
 *图 08 · [回看 07:32](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=452)*
 
@@ -76,7 +76,7 @@
 
 ## 没有冰淇淋，人生只不过是一段孤独的旅程
 
-[![第 14 课图 09](images/14/09.jpg)](images/14/09.jpg)
+[![第 14 课图 09](../../docs/assets/handouts/lynch-14/14/09.webp)](../../docs/assets/handouts/lynch-14/14/09.webp)
 
 *图 09 · [回看 08:20](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=500)*
 
@@ -92,7 +92,7 @@
 
 知道吧？这是很奇怪的一个点。然后高压环境之下需要多巴胺经济的调节，这个可以理解。压力大，压力大你需要吃些甜的，释放一下压力。所以到冰淇淋呢就出现了反季节的消费，就是不是说夏天才吃冰淇淋。我本人是最喜欢在冬天吃冰淇淋的。有没有在冬天吃冰淇淋的爱好者？有的话，请扣一下1。冬天吃冰淇淋太爽了。
 
-[![第 14 课图 10](images/14/10.jpg)](images/14/10.jpg)
+[![第 14 课图 10](../../docs/assets/handouts/lynch-14/14/10.webp)](../../docs/assets/handouts/lynch-14/14/10.webp)
 
 *图 10 · [回看 11:33](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=693)*
 
@@ -112,7 +112,7 @@
 
 18世纪全球贸易崛起，所以冰淇淋是一种定向改良的基本款，用来搭售其他配料，比如说牛奶冰淇淋、巧克力冰淇淋和今天你们看到的茅台冰淇淋。请把这句话手抄一遍给我，知道吗？冰淇淋它是相当于一种销售渠道。这种销售渠道上面，它的配料才是它真正要卖的东西。要给你们建立这样的一个基本认识。
 
-[![第 14 课图 11](images/14/11.jpg)](images/14/11.jpg)
+[![第 14 课图 11](../../docs/assets/handouts/lynch-14/14/11.webp)](../../docs/assets/handouts/lynch-14/14/11.webp)
 
 *图 11 · [回看 15:14](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=914)*
 
@@ -130,7 +130,7 @@
 
 这个是什么？这是冷链存储和配方原料的一个区别。所以软硬就区别在这里，也就是成本。人家觉得软冰淇淋，它的体验好，然后呢，它确实是用了成本在里面的。但是硬冰淇淋，你只要百度一下搜索一下都知道了，它成本其实很低的。你卖个天价，大家觉得，你收我智商税啊。
 
-[![第 14 课图 12](images/14/12.jpg)](images/14/12.jpg)
+[![第 14 课图 12](../../docs/assets/handouts/lynch-14/14/12.webp)](../../docs/assets/handouts/lynch-14/14/12.webp)
 
 *图 12 · [回看 18:21](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=1101)*
 
@@ -156,7 +156,7 @@
 
 然后，渠道的正常利润15%。好了，超过的部分都是什么？智商税。超过的部分都是智商税。所以你看到，在冰箱里面拿出来的，几十块钱的一根冰棍，这个就看你情况了，对吧？每个人有自己的爱好。
 
-[![第 14 课图 13](images/14/13.jpg)](images/14/13.jpg)
+[![第 14 课图 13](../../docs/assets/handouts/lynch-14/14/13.webp)](../../docs/assets/handouts/lynch-14/14/13.webp)
 
 *图 13 · [回看 22:12](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=1332)*
 
@@ -174,7 +174,7 @@
 
 今年要求新开发的这个产品，价格大概都是不会超过20来块钱，把价格压下去。不然他们低价的区间的这些什么奶茶、果茶，什么茶都好了，反正是人可以调制出来的东西，低价的区间全部都会被雪王给占据他的市场。他不降价，他高价在空中飘，本身就没有那么大的市场，所以不降价是卖不动了，智商税是不可持续的。
 
-[![第 14 课图 14](images/14/14.jpg)](images/14/14.jpg)
+[![第 14 课图 14](../../docs/assets/handouts/lynch-14/14/14.webp)](../../docs/assets/handouts/lynch-14/14/14.webp)
 
 *图 14 · [回看 25:17](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=1517)*
 
@@ -190,7 +190,7 @@
 
 ## 长期冷藏使配方、口感永远是个谜
 
-[![第 14 课图 15](images/14/15.jpg)](images/14/15.jpg)
+[![第 14 课图 15](../../docs/assets/handouts/lynch-14/14/15.webp)](../../docs/assets/handouts/lynch-14/14/15.webp)
 
 *图 15 · [回看 27:18](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=1638)*
 
@@ -210,7 +210,7 @@
 
 所以本身现制冰淇淋，这种软冰淇淋对量产冰淇淋就有血脉压制。而这个现制冰淇淋就是针对量产冰淇淋的弱点开发出来的。我们一步一步推，我们是有逻辑的。我们不会凭空地讲，哇，DQ 怎么怎么样。我们先把整个冰淇淋给你梳理了。
 
-[![第 14 课图 16](images/14/16.jpg)](images/14/16.jpg)
+[![第 14 课图 16](../../docs/assets/handouts/lynch-14/14/16.webp)](../../docs/assets/handouts/lynch-14/14/16.webp)
 
 *图 16 · [回看 30:11](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=1811)*
 
@@ -220,7 +220,7 @@
 
 那为什么这个雪糕刺客卖得贵，引发大家的一个反感呢？刚才已经解释过了。那么 DQ 成立之初就创立了这个新的品类。记住了，现制冰淇淋、软冰淇淋，这个开山之祖是谁呀？Dairy Queen，就是这个冰雪皇后。
 
-[![第 14 课图 17](images/14/17.jpg)](images/14/17.jpg)
+[![第 14 课图 17](../../docs/assets/handouts/lynch-14/14/17.webp)](../../docs/assets/handouts/lynch-14/14/17.webp)
 
 *图 17 · [回看 31:44](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=1904)*
 
@@ -240,7 +240,7 @@
 
 压力大，吃冰淇淋，肥宅快乐糕。所以那个美军当时都不理解，这帮人怎么回事啊？每天坚持去飞行，是吧？然后他们上司突然有一天发现，有个油箱掉在地上，打开一看，里面不是油，而是冰淇淋。他怒了。
 
-[![第 14 课图 18](images/14/18.jpg)](images/14/18.jpg)
+[![第 14 课图 18](../../docs/assets/handouts/lynch-14/14/18.webp)](../../docs/assets/handouts/lynch-14/14/18.webp)
 
 *图 18 · [回看 34:10](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2050)*
 
@@ -278,7 +278,7 @@ DQ 除了不打性价比的价格战之外，还对新品研发不上心。因�
 
 ## 为什么 DQ 要卖给巴菲特呢
 
-[![第 14 课图 19](images/14/19.jpg)](images/14/19.jpg)
+[![第 14 课图 19](../../docs/assets/handouts/lynch-14/14/19.webp)](../../docs/assets/handouts/lynch-14/14/19.webp)
 
 *图 19 · [回看 39:54](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2394)*
 
@@ -286,7 +286,7 @@ DQ 除了不打性价比的价格战之外，还对新品研发不上心。因�
 
 所以为了完成三点一线闭环，一个餐饮品牌可能会不断地转手。这你会看到为什么买来卖去，买来卖去，就是这样了，就是这样了，要找到这个三点一线的闭环。这也是大家创业的难点所在。所以很多人说，那么我开个店，然后过一下岁月静好的日子，不可能，想太多了。
 
-[![第 14 课图 20](images/14/20.jpg)](images/14/20.jpg)
+[![第 14 课图 20](../../docs/assets/handouts/lynch-14/14/20.webp)](../../docs/assets/handouts/lynch-14/14/20.webp)
 
 *图 20 · [回看 40:38](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2438)*
 
@@ -294,7 +294,7 @@ DQ 隶属于巴菲特执掌的伯克希尔·哈撒韦，目前全球已拥有七
 
 ## DQ 有两名最贵的临时工
 
-[![第 14 课图 21](images/14/21.jpg)](images/14/21.jpg)
+[![第 14 课图 21](../../docs/assets/handouts/lynch-14/14/21.webp)](../../docs/assets/handouts/lynch-14/14/21.webp)
 
 *图 21 · [回看 41:03](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2463)*
 
@@ -302,7 +302,7 @@ DQ 隶属于巴菲特执掌的伯克希尔·哈撒韦，目前全球已拥有七
 
 虽然在视频的后面，巴菲特在这个移动的售卖窗成功地给比尔·盖茨展示了一杯倒杯不洒的 DQ，但是这个名场面让我印象深刻，陷入了深深思考。我才意识到它原来是一个营销的手法，而不是真的展示它的雪糕究竟有多浓稠。
 
-[![第 14 课图 22](images/14/22.jpg)](images/14/22.jpg)
+[![第 14 课图 22](../../docs/assets/handouts/lynch-14/14/22.webp)](../../docs/assets/handouts/lynch-14/14/22.webp)
 
 *图 22 · [回看 41:44](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2504)*
 
@@ -310,13 +310,13 @@ DQ 隶属于巴菲特执掌的伯克希尔·哈撒韦，目前全球已拥有七
 
 ## 如何通过开店开出护城河呢
 
-[![第 14 课图 23](images/14/23.jpg)](images/14/23.jpg)
+[![第 14 课图 23](../../docs/assets/handouts/lynch-14/14/23.webp)](../../docs/assets/handouts/lynch-14/14/23.webp)
 
 *图 23 · [回看 42:29](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2549)*
 
 好了，这个时候才进入了我们这一课的主题。讲到拼命地开店，如何通过开店开出护城河呢？这个你们可能会陷入一个知识的盲区。你就开店开店了，疯狂开店就行了吗？但是你会担心，疯狂开店之后我饱和了呀，我饱和了没有增长了呀。然后你又怕，你不开店也怕，你开店也怕，是吧？
 
-[![第 14 课图 24](images/14/24.jpg)](images/14/24.jpg)
+[![第 14 课图 24](../../docs/assets/handouts/lynch-14/14/24.webp)](../../docs/assets/handouts/lynch-14/14/24.webp)
 
 *图 24 · [回看 42:54](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2574)*
 
@@ -330,7 +330,7 @@ DQ 隶属于巴菲特执掌的伯克希尔·哈撒韦，目前全球已拥有七
 
 然后雪王跳出来了，这个我熟啊，密集开店是吧？它两年开两万家店，两年开到两万家店，严谨点。好了，饱和布店。饱和布店是你做餐饮的出路。
 
-[![第 14 课图 25](images/14/25.jpg)](images/14/25.jpg)
+[![第 14 课图 25](../../docs/assets/handouts/lynch-14/14/25.webp)](../../docs/assets/handouts/lynch-14/14/25.webp)
 
 *图 25 · [回看 44:20](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2660)*
 
@@ -354,7 +354,7 @@ DQ 隶属于巴菲特执掌的伯克希尔·哈撒韦，目前全球已拥有七
 
 但是你作为执行方，你跟我讲你要融资，你要具体计划的时候，你跟我讲这个，我是不 buy 的，因为我要更细致的。这个才为什么讲得那么后，这个比较高级的层面才会讲。你要在目标市场定位好之后，你要密集开店，饱和。你这样来开，你的店就值钱了，你的品牌就值钱了，你就能找到融资了。
 
-[![第 14 课图 26](images/14/26.jpg)](images/14/26.jpg)
+[![第 14 课图 26](../../docs/assets/handouts/lynch-14/14/26.webp)](../../docs/assets/handouts/lynch-14/14/26.webp)
 
 *图 26 · [回看 47:52](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2872)*
 
@@ -362,7 +362,7 @@ DQ 隶属于巴菲特执掌的伯克希尔·哈撒韦，目前全球已拥有七
 
 ## 在绝对密度的面前
 
-[![第 14 课图 27](images/14/27.jpg)](images/14/27.jpg)
+[![第 14 课图 27](../../docs/assets/handouts/lynch-14/14/27.webp)](../../docs/assets/handouts/lynch-14/14/27.webp)
 
 *图 27 · [回看 48:29](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2909)*
 
@@ -374,7 +374,7 @@ DQ 隶属于巴菲特执掌的伯克希尔·哈撒韦，目前全球已拥有七
 
 ## 雪王、雪后自己卷起来，让对手卷无可卷
 
-[![第 14 课图 28](images/14/28.jpg)](images/14/28.jpg)
+[![第 14 课图 28](../../docs/assets/handouts/lynch-14/14/28.webp)](../../docs/assets/handouts/lynch-14/14/28.webp)
 
 *图 28 · [回看 49:30](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=2970)*
 
@@ -386,13 +386,13 @@ DQ 隶属于巴菲特执掌的伯克希尔·哈撒韦，目前全球已拥有七
 
 ## 快者封神，胜者为王
 
-[![第 14 课图 29](images/14/29.jpg)](images/14/29.jpg)
+[![第 14 课图 29](../../docs/assets/handouts/lynch-14/14/29.webp)](../../docs/assets/handouts/lynch-14/14/29.webp)
 
 *图 29 · [回看 50:50](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=3050)*
 
 好，然后最终，最后了，在低集中度的行业要自己卷起来，让对手卷无可卷。餐饮在目标市场饱和布店，快者封神，胜者为王。大家都比惨，但是最后什么？最后就加价，把对手给葬了。这就是“逼死你死”，对吧？
 
-[![第 14 课图 30](images/14/30.jpg)](images/14/30.jpg)
+[![第 14 课图 30](../../docs/assets/handouts/lynch-14/14/30.webp)](../../docs/assets/handouts/lynch-14/14/30.webp)
 
 *图 30 · [回看 51:13](https://www.bilibili.com/video/BV1i14y1j7Xg/?t=3073)*
 

@@ -4,13 +4,13 @@
 
 ## 你拿到这个行情，你怎么看？
 
-[![第 17 课图 01　第十七课练习课](images/17/01.jpg)](images/17/01.jpg)
+[![第 17 课图 01　第十七课练习课](../../docs/assets/handouts/short-term-17/17/01.webp)](../../docs/assets/handouts/short-term-17/17/01.webp)
 
 *图 01　第十七课练习课 · [回看 00:01](https://player.bilibili.com/player.html?bvid=BV1Zb4y1X75C&aid=629524117&cid=306922474&autoplay=0&t=1)*
 
 大家好，我是收盘之后最才华横溢的奇衡DK-Capital，DK跟Capital之间是有一小横的。继续为大家讲这个《以短线交易秘诀为生》。那么第17课的话呢，打算做一个练习课，然后也尝试一下这个互动课的一个课程，试一下。因为我最喜欢给粉丝打零分了，哈哈哈哈。
 
-[![第 17 课图 02　A50 指数期货当月连续](images/17/02.jpg)](images/17/02.jpg)
+[![第 17 课图 02　A50 指数期货当月连续](../../docs/assets/handouts/short-term-17/17/02.webp)](../../docs/assets/handouts/short-term-17/17/02.webp)
 
 *图 02　A50 指数期货当月连续 · [回看 00:35](https://player.bilibili.com/player.html?bvid=BV1Zb4y1X75C&aid=629524117&cid=306922474&autoplay=0&t=35)*
 
@@ -27,7 +27,7 @@
 
 ## 那究竟要怎么观察呢？
 
-[![第 17 课图 03　A50 指数期货当月连续](images/17/03.jpg)](images/17/03.jpg)
+[![第 17 课图 03　A50 指数期货当月连续](../../docs/assets/handouts/short-term-17/17/03.webp)](../../docs/assets/handouts/short-term-17/17/03.webp)
 
 *图 03　A50 指数期货当月连续 · [回看 00:02](https://player.bilibili.com/player.html?bvid=BV1Zb4y1X75C&aid=629524117&cid=306924227&autoplay=0&t=2)*
 
@@ -37,7 +37,7 @@
 
 ## 上涨趋势有没有发生什么变化呢？
 
-[![第 17 课图 04　高点、低点和年线](images/17/04.jpg)](images/17/04.jpg)
+[![第 17 课图 04　高点、低点和年线](../../docs/assets/handouts/short-term-17/17/04.webp)](../../docs/assets/handouts/short-term-17/17/04.webp)
 
 *图 04　高点、低点和年线 · [回看 00:00](https://player.bilibili.com/player.html?bvid=BV1Zb4y1X75C&aid=629524117&cid=306926992&autoplay=0&t=0)*
 
@@ -56,7 +56,7 @@
 
 ## 它究竟是转下跌还是怎么样呢？
 
-[![第 17 课图 05　右端的回落](images/17/05.jpg)](images/17/05.jpg)
+[![第 17 课图 05　右端的回落](../../docs/assets/handouts/short-term-17/17/05.webp)](../../docs/assets/handouts/short-term-17/17/05.webp)
 
 *图 05　右端的回落 · [回看 00:02](https://player.bilibili.com/player.html?bvid=BV1Zb4y1X75C&aid=629524117&cid=306935394&autoplay=0&t=2)*
 
@@ -81,7 +81,7 @@
 
 ## 它有两种可能性
 
-[![第 17 课图 06　两个方向](images/17/06.jpg)](images/17/06.jpg)
+[![第 17 课图 06　两个方向](../../docs/assets/handouts/short-term-17/17/06.webp)](../../docs/assets/handouts/short-term-17/17/06.webp)
 
 *图 06　两个方向 · [回看 00:02](https://player.bilibili.com/player.html?bvid=BV1Zb4y1X75C&aid=629524117&cid=306941366&autoplay=0&t=2)*
 
@@ -100,7 +100,7 @@
 
 ## 仓位怎么处理
 
-[![第 17 课图 07　上涨和回落](images/17/07.jpg)](images/17/07.jpg)
+[![第 17 课图 07　上涨和回落](../../docs/assets/handouts/short-term-17/17/07.webp)](../../docs/assets/handouts/short-term-17/17/07.webp)
 
 *图 07　上涨和回落 · [回看 00:03](https://player.bilibili.com/player.html?bvid=BV1Zb4y1X75C&aid=629524117&cid=306941376&autoplay=0&t=3)*
 

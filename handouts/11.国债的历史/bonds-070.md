@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/7032681935683977736/)
 
-[![第 070 课图 01　原课件](images/070-01.jpg)](images/070-01.jpg)
+[![第 070 课图 01　原课件](../../docs/assets/handouts/bonds-070/070-01.webp)](../../docs/assets/handouts/bonds-070/070-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7032681935683977736/?t=0)*
 
@@ -10,7 +10,7 @@
 
 上节课讲到如何把这个国债卖出去。
 
-[![第 070 课图 02　原课件](images/070-02.jpg)](images/070-02.jpg)
+[![第 070 课图 02　原课件](../../docs/assets/handouts/bonds-070/070-02.webp)](../../docs/assets/handouts/bonds-070/070-02.webp)
 
 *图 02 · [回看 00:24](https://www.toutiao.com/video/7032681935683977736/?t=24)*
 
@@ -22,7 +22,7 @@
 
 你说有没有抢购呢？有，确实是有，八厘息这个南方联盟的国债本来没人买的，突然间多人买了。
 
-[![第 070 课图 03　原课件](images/070-03.jpg)](images/070-03.jpg)
+[![第 070 课图 03　原课件](../../docs/assets/handouts/bonds-070/070-03.webp)](../../docs/assets/handouts/bonds-070/070-03.webp)
 
 *图 03 · [回看 01:39](https://www.toutiao.com/video/7032681935683977736/?t=99)*
 

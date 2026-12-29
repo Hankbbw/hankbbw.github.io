@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.17 · [今日头条原视频 ↗](https://www.toutiao.com/video/7019982877303505422/)
 
-[![第 048 课图 01　原课件](images/048-01.jpg)](images/048-01.jpg)
+[![第 048 课图 01　原课件](../../docs/assets/handouts/bonds-048/048-01.webp)](../../docs/assets/handouts/bonds-048/048-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7019982877303505422/?t=0)*
 
@@ -10,13 +10,13 @@
 
 我们《奇衡涨知识》，《国债历史》继续给大家更新。
 
-[![第 048 课图 02　原课件](images/048-02.jpg)](images/048-02.jpg)
+[![第 048 课图 02　原课件](../../docs/assets/handouts/bonds-048/048-02.webp)](../../docs/assets/handouts/bonds-048/048-02.webp)
 
 *图 02 · [回看 00:22](https://www.toutiao.com/video/7019982877303505422/?t=22)*
 
 维多利亚王朝的黄金时代，第一小节，“欧洲的祖母”维多利亚女王。长按点赞，强烈推荐。
 
-[![第 048 课图 03　原课件](images/048-03.jpg)](images/048-03.jpg)
+[![第 048 课图 03　原课件](../../docs/assets/handouts/bonds-048/048-03.webp)](../../docs/assets/handouts/bonds-048/048-03.webp)
 
 *图 03 · [回看 00:34](https://www.toutiao.com/video/7019982877303505422/?t=34)*
 
@@ -36,7 +36,7 @@
 
 所以其实，这个我们要客观地看待，既要讲一个历史人物的好的一面，也要讲她不好的一面，这样才是全面地讲。
 
-[![第 048 课图 04　原课件](images/048-04.jpg)](images/048-04.jpg)
+[![第 048 课图 04　原课件](../../docs/assets/handouts/bonds-048/048-04.webp)](../../docs/assets/handouts/bonds-048/048-04.webp)
 
 *图 04 · [回看 03:27](https://www.toutiao.com/video/7019982877303505422/?t=207)*
 

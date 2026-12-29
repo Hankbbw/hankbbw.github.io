@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.28 · [今日头条原视频 ↗](https://www.toutiao.com/video/7035494924195725838/)
 
-[![第 073 课图 01　原课件](images/073-01.jpg)](images/073-01.jpg)
+[![第 073 课图 01　原课件](../../docs/assets/handouts/bonds-073/073-01.webp)](../../docs/assets/handouts/bonds-073/073-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7035494924195725838/?t=0)*
 
 哈喽，小伙伴们大家好，我是收盘之后最才华横溢的奇衡DK-Capital，DK跟Capital之间是有一小横的。继续讲这个奇衡涨知识《国债历史》这本书，南北战争绿币和灰币第十节。这节课叫做南方同盟说：英法，我挟持了你们的棉花，快来帮我！究竟它能不能成功呢？长按点赞，强烈推荐。
 
-[![第 073 课图 02　原课件](images/073-02.jpg)](images/073-02.jpg)
+[![第 073 课图 02　原课件](../../docs/assets/handouts/bonds-073/073-02.webp)](../../docs/assets/handouts/bonds-073/073-02.webp)
 
 *图 02 · [回看 00:25](https://www.toutiao.com/video/7035494924195725838/?t=25)*
 

@@ -4,7 +4,7 @@
 
 ## 什么是多空力度？
 
-[![第 6 课图 01　什么是多空力度？](images/06/01.jpg)](images/06/01.jpg)
+[![第 6 课图 01　什么是多空力度？](../../docs/assets/handouts/short-term-06/06/01.webp)](../../docs/assets/handouts/short-term-06/06/01.webp)
 
 *图 01　什么是多空力度？ · [回看 00:00](https://www.bilibili.com/video/BV13t4y1Y72w/?t=0)*
 
@@ -20,7 +20,7 @@
 
 整个课程最后一页是精华，你坚持看到最后才会明白这一课讲什么，也才能够明白第五课我没有讲的一些潜在的东西是什么。第五课讲的是分形，第四课也讲的是分形，但实际上分形是一个有未来函数的一个结构。你单纯用分形的话，那么你很快就会变成百万富翁的了。前提是你拿着一千万来入市，你使用分形很快就变成百万富翁了，知道吧？
 
-[![第 6 课图 02　底分形十三次，次次有你抄底](images/06/02.jpg)](images/06/02.jpg)
+[![第 6 课图 02　底分形十三次，次次有你抄底](../../docs/assets/handouts/short-term-06/06/02.webp)](../../docs/assets/handouts/short-term-06/06/02.webp)
 
 *图 02　底分形十三次，次次有你抄底 · [回看 02:32](https://www.bilibili.com/video/BV13t4y1Y72w/?t=152)*
 
@@ -46,7 +46,7 @@
 
 我们知道我们要研究周期的时候，这个是时间嘛，你要用空间去研究时间。你如果要研究空间的时候，你才用时间去研究空间。你用时间去研究时间，用空间去研究空间，这个就是你亏钱的原因。我们交易员，我们这节课开始讲到周期了，但是呢你会发现，我是用空间来讲时间的，跟这个time这个概念没有什么关系。
 
-[![第 6 课图 03　收盘价和多空双方](images/06/03.jpg)](images/06/03.jpg)
+[![第 6 课图 03　收盘价和多空双方](../../docs/assets/handouts/short-term-06/06/03.webp)](../../docs/assets/handouts/short-term-06/06/03.webp)
 
 *图 03　收盘价和多空双方 · [回看 06:49](https://www.bilibili.com/video/BV13t4y1Y72w/?t=409)*
 
@@ -66,7 +66,7 @@
 
 ## 模型五是威廉力度
 
-[![第 6 课图 04　威廉力度](images/06/04.jpg)](images/06/04.jpg)
+[![第 6 课图 04　威廉力度](../../docs/assets/handouts/short-term-06/06/04.webp)](../../docs/assets/handouts/short-term-06/06/04.webp)
 
 *图 04　威廉力度 · [回看 09:59](https://www.bilibili.com/video/BV13t4y1Y72w/?t=599)*
 
@@ -90,7 +90,7 @@
 
 好，我揭晓一下。这个大概60年前的这个技术，你会发现在没有方向的时候它是没用的。所以你使用这种最原始版本的技术的时候，你看书看完那段话之后，你要知道一个前提，就是你必须要在有方向的市场里面，才使用这种最原始的威廉力度。
 
-[![第 6 课图 05　在空头市场再见识一下威廉力度](images/06/05.jpg)](images/06/05.jpg)
+[![第 6 课图 05　在空头市场再见识一下威廉力度](../../docs/assets/handouts/short-term-06/06/05.webp)](../../docs/assets/handouts/short-term-06/06/05.webp)
 
 *图 05　在空头市场再见识一下威廉力度 · [回看 14:11](https://www.bilibili.com/video/BV13t4y1Y72w/?t=851)*
 
@@ -110,7 +110,7 @@
 
 ## 奇衡力度，改良型威廉力度
 
-[![第 6 课图 06　奇衡力度](images/06/06.jpg)](images/06/06.jpg)
+[![第 6 课图 06　奇衡力度](../../docs/assets/handouts/short-term-06/06/06.webp)](../../docs/assets/handouts/short-term-06/06/06.webp)
 
 *图 06　奇衡力度 · [回看 16:16](https://www.bilibili.com/video/BV13t4y1Y72w/?t=976)*
 
@@ -126,7 +126,7 @@
 
 那你们刚才会看到，这个空头市场里面威廉力度，威廉力度在空头市场里面会预示着怎么样的一个惯性的一个大小，对吧？短线惯性的大小。
 
-[![第 6 课图 07　奇衡力度在空头市场呢？](images/06/07.jpg)](images/06/07.jpg)
+[![第 6 课图 07　奇衡力度在空头市场呢？](../../docs/assets/handouts/short-term-06/06/07.webp)](../../docs/assets/handouts/short-term-06/06/07.webp)
 
 *图 07　奇衡力度在空头市场呢？ · [回看 18:57](https://www.bilibili.com/video/BV13t4y1Y72w/?t=1137)*
 
@@ -140,7 +140,7 @@
 
 ## 《短线交易秘诀》呢，是交易者的宝藏
 
-[![第 6 课图 08　《短线交易秘诀》是交易者的宝藏](images/06/08.jpg)](images/06/08.jpg)
+[![第 6 课图 08　《短线交易秘诀》是交易者的宝藏](../../docs/assets/handouts/short-term-06/06/08.webp)](../../docs/assets/handouts/short-term-06/06/08.webp)
 
 *图 08　《短线交易秘诀》是交易者的宝藏 · [回看 20:05](https://www.bilibili.com/video/BV13t4y1Y72w/?t=1205)*
 
@@ -162,7 +162,7 @@
 
 ## 你在多头控场的格局里面找底分形
 
-[![第 6 课图 09　长下影线](images/06/09.jpg)](images/06/09.jpg)
+[![第 6 课图 09　长下影线](../../docs/assets/handouts/short-term-06/06/09.webp)](../../docs/assets/handouts/short-term-06/06/09.webp)
 
 *图 09　长下影线 · [回看 22:45](https://www.bilibili.com/video/BV13t4y1Y72w/?t=1365)*
 

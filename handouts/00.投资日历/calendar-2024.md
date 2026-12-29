@@ -4,7 +4,7 @@
 
 ## 为了写全年的风险管理代码，迟了三个钟头
 
-[![2024 年课件 01　投资日历 · 拖家带口也要涨知识](images/2024/01.png)](images/2024/01.png)
+[![2024 年课件 01　投资日历 · 拖家带口也要涨知识](../../docs/assets/handouts/calendar-2024/2024/01.webp)](../../docs/assets/handouts/calendar-2024/2024/01.webp)
 
 *图 01　投资日历 · 拖家带口也要涨知识 · [回看 00:00](https://www.bilibili.com/video/BV1GQ4y177oL/?t=0)*
 
@@ -20,7 +20,7 @@
 
 以后等我老了，每年等我更新这个日历的粉丝就会叫我元旦老人。元旦老人出没了，扣在屏幕上，元旦老人！
 
-[![2024 年课件 02　年初寄语，红色的 U](images/2024/02.png)](images/2024/02.png)
+[![2024 年课件 02　年初寄语，红色的 U](../../docs/assets/handouts/calendar-2024/2024/02.webp)](../../docs/assets/handouts/calendar-2024/2024/02.webp)
 
 *图 02　年初寄语，红色的 U · [回看 02:35](https://www.bilibili.com/video/BV1GQ4y177oL/?t=155)*
 
@@ -28,7 +28,7 @@
 
 2023 年没有完成的 U，始终都会完成。尽管面对很多很多的不确定性、很多很多的风险，大家要有这个信心。就像人生一样，每一位小伙伴一定会成功的，前提是你要坚持到底。
 
-[![2024 年课件 03　春节长文，去粗取精、去伪存真](images/2024/03.png)](images/2024/03.png)
+[![2024 年课件 03　春节长文，去粗取精、去伪存真](../../docs/assets/handouts/calendar-2024/2024/03.webp)](../../docs/assets/handouts/calendar-2024/2024/03.webp)
 
 *图 03　春节长文，去粗取精、去伪存真 · [回看 03:27](https://www.bilibili.com/video/BV1GQ4y177oL/?t=207)*
 
@@ -40,7 +40,7 @@
 
 ## 一月，AI PC 会让谁变成昨天的诺基亚？
 
-[![2024 年课件 04　一月，经济普查与三个红圈](images/2024/04.png)](images/2024/04.png)
+[![2024 年课件 04　一月，经济普查与三个红圈](../../docs/assets/handouts/calendar-2024/2024/04.webp)](../../docs/assets/handouts/calendar-2024/2024/04.webp)
 
 *图 04　一月，经济普查与三个红圈 · [回看 04:59](https://www.bilibili.com/video/BV1GQ4y177oL/?t=299)*
 
@@ -64,7 +64,7 @@
 
 ## 二月，情人节变成了见家长节
 
-[![2024 年课件 05　二月，情人节与移动通信大会](images/2024/05.png)](images/2024/05.png)
+[![2024 年课件 05　二月，情人节与移动通信大会](../../docs/assets/handouts/calendar-2024/2024/05.webp)](../../docs/assets/handouts/calendar-2024/2024/05.webp)
 
 *图 05　二月，情人节与移动通信大会 · [回看 09:27](https://www.bilibili.com/video/BV1GQ4y177oL/?t=567)*
 
@@ -94,7 +94,7 @@
 
 ## 三月，把旧文章里的 5G 换成 6G
 
-[![2024 年课件 06　三月，两会与通信技术](images/2024/06.png)](images/2024/06.png)
+[![2024 年课件 06　三月，两会与通信技术](../../docs/assets/handouts/calendar-2024/2024/06.webp)](../../docs/assets/handouts/calendar-2024/2024/06.webp)
 
 *图 06　三月，两会与通信技术 · [回看 15:56](https://www.bilibili.com/video/BV1GQ4y177oL/?t=956)*
 
@@ -104,7 +104,7 @@
 
 一直到 3 月 23 号才有东西看了，华为春季旗舰新品发布会，全球 6G 技术大会。6G 又出现了一次。所以我看，2024 年是通信技术更新换代的酝酿年。技术标准先定下来，定下来之后，大家就努力去生产、更新换代了。那这个 6G 怎么看呢？
 
-[![2024 年课件 07　从 5G 到 6G，改写一篇旧文章](images/2024/07.png)](images/2024/07.png)
+[![2024 年课件 07　从 5G 到 6G，改写一篇旧文章](../../docs/assets/handouts/calendar-2024/2024/07.webp)](../../docs/assets/handouts/calendar-2024/2024/07.webp)
 
 *图 07　从 5G 到 6G，改写一篇旧文章 · [回看 17:47](https://www.bilibili.com/video/BV1GQ4y177oL/?t=1067)*
 
@@ -126,7 +126,7 @@
 
 ## 四月和五月，电动车、半导体和县域经济
 
-[![2024 年课件 08　四月，电动车大会](images/2024/08.png)](images/2024/08.png)
+[![2024 年课件 08　四月，电动车大会](../../docs/assets/handouts/calendar-2024/2024/08.webp)](../../docs/assets/handouts/calendar-2024/2024/08.webp)
 
 *图 08　四月，电动车大会 · [回看 21:50](https://www.bilibili.com/video/BV1GQ4y177oL/?t=1310)*
 
@@ -140,7 +140,7 @@
 
 然后 4 月 30 号，全国交通安全反思日。一季度没有好好开车的，要反思了。
 
-[![2024 年课件 09　五月，电子展和电信日](images/2024/09.png)](images/2024/09.png)
+[![2024 年课件 09　五月，电子展和电信日](../../docs/assets/handouts/calendar-2024/2024/09.webp)](../../docs/assets/handouts/calendar-2024/2024/09.webp)
 
 *图 09　五月，电子展和电信日 · [回看 24:33](https://www.bilibili.com/video/BV1GQ4y177oL/?t=1473)*
 
@@ -158,7 +158,7 @@
 
 ## 六月，研究咖啡为什么要看一年的牛奶？
 
-[![2024 年课件 10　六月，牛奶日与深中通道](images/2024/10.png)](images/2024/10.png)
+[![2024 年课件 10　六月，牛奶日与深中通道](../../docs/assets/handouts/calendar-2024/2024/10.webp)](../../docs/assets/handouts/calendar-2024/2024/10.webp)
 
 *图 10　六月，牛奶日与深中通道 · [回看 28:28](https://www.bilibili.com/video/BV1GQ4y177oL/?t=1708)*
 
@@ -176,7 +176,7 @@
 
 ## 七至十二月，奥运会、秋季发布会和美国大选
 
-[![2024 年课件 11　七月，奥运会开幕和首场比赛](images/2024/11.png)](images/2024/11.png)
+[![2024 年课件 11　七月，奥运会开幕和首场比赛](../../docs/assets/handouts/calendar-2024/2024/11.webp)](../../docs/assets/handouts/calendar-2024/2024/11.webp)
 
 *图 11　七月，奥运会开幕和首场比赛 · [回看 31:29](https://www.bilibili.com/video/BV1GQ4y177oL/?t=1889)*
 
@@ -184,13 +184,13 @@
 
 你不理解为什么要这样子？因为到时候全球管钱的人都去看奥运会，都不上班了。华尔街那帮人为什么放假看奥运会？人家去看现场，看现场也不坐在普通观众席。人家这是一个社交活动。请把“社交活动”打在屏幕上。为什么会场会有不同级别的票？尤其世界杯、欧洲杯，这些就更明显了。
 
-[![2024 年课件 12　八月，立秋与二季度货币报告](images/2024/12.png)](images/2024/12.png)
+[![2024 年课件 12　八月，立秋与二季度货币报告](../../docs/assets/handouts/calendar-2024/2024/12.webp)](../../docs/assets/handouts/calendar-2024/2024/12.webp)
 
 *图 12　八月，立秋与二季度货币报告 · [回看 32:36](https://www.bilibili.com/video/BV1GQ4y177oL/?t=1956)*
 
 八月份也是个比较清淡的时间点，奥运会要开到 11 号。留意一下 2024 年二季度的货币报告就 OK 了。还有 8 月 7 号，立秋，这一天留意一下。八月份是狮子座的人的生日，当然下半月是处女座。
 
-[![2024 年课件 13　九月，秋季新品发布会](images/2024/13.png)](images/2024/13.png)
+[![2024 年课件 13　九月，秋季新品发布会](../../docs/assets/handouts/calendar-2024/2024/13.webp)](../../docs/assets/handouts/calendar-2024/2024/13.webp)
 
 *图 13　九月，秋季新品发布会 · [回看 33:09](https://www.bilibili.com/video/BV1GQ4y177oL/?t=1989)*
 
@@ -198,19 +198,19 @@
 
 你会发现 2024 年的中秋节跟国庆节是分开的，假期被切成两段。当然，年假足够多的小伙伴可以把它连起来。请把“哈哈”打在屏幕上。有点难度，我看一下，十八、十九……哎呀，不是很熟悉，不知道你们的制度是什么样子的。我对请假没什么经验。
 
-[![2024 年课件 14　十月，国庆假期与高血压日](images/2024/14.png)](images/2024/14.png)
+[![2024 年课件 14　十月，国庆假期与高血压日](../../docs/assets/handouts/calendar-2024/2024/14.webp)](../../docs/assets/handouts/calendar-2024/2024/14.webp)
 
 *图 14　十月，国庆假期与高血压日 · [回看 34:32](https://www.bilibili.com/video/BV1GQ4y177oL/?t=2072)*
 
 到了九月份，奥运会一过，全球的目光就会聚焦到美国大选。十月份国庆回来，世界高血压日，是吧？九月、十月、十一月，整个世界的焦点都会放在美丽国、漂亮国，看那两个活宝吵架。
 
-[![2024 年课件 15　十一月，美国大选与货币报告](images/2024/15.png)](images/2024/15.png)
+[![2024 年课件 15　十一月，美国大选与货币报告](../../docs/assets/handouts/calendar-2024/2024/15.webp)](../../docs/assets/handouts/calendar-2024/2024/15.webp)
 
 *图 15　十一月，美国大选与货币报告 · [回看 34:57](https://www.bilibili.com/video/BV1GQ4y177oL/?t=2097)*
 
 十一月份有 2024 年三季度的货币报告，留意一下。为什么很多地方都空着呢？因为这两个活宝打架没打出个结果，很多东西提前研究没什么意义。
 
-[![2024 年课件 16　十二月，澳门回归 25 周年](images/2024/16.png)](images/2024/16.png)
+[![2024 年课件 16　十二月，澳门回归 25 周年](../../docs/assets/handouts/calendar-2024/2024/16.webp)](../../docs/assets/handouts/calendar-2024/2024/16.webp)
 
 *图 16　十二月，澳门回归 25 周年 · [回看 35:24](https://www.bilibili.com/video/BV1GQ4y177oL/?t=2124)*
 

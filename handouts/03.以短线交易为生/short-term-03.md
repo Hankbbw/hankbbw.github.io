@@ -4,7 +4,7 @@
 
 ## 如何去管理我们内心的疯狂
 
-[![第 3 课图 01　阿卡姆疯人院](images/03/01.jpg)](images/03/01.jpg)
+[![第 3 课图 01　阿卡姆疯人院](../../docs/assets/handouts/short-term-03/03/01.webp)](../../docs/assets/handouts/short-term-03/03/01.webp)
 
 *图 01　阿卡姆疯人院 · [回看 00:00](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=0)*
 
@@ -24,7 +24,7 @@
 
 ## 授之以渔，三点水的“渔”
 
-[![第 3 课图 02　威廉指标学习心得](images/03/02.jpg)](images/03/02.jpg)
+[![第 3 课图 02　威廉指标学习心得](../../docs/assets/handouts/short-term-03/03/02.webp)](../../docs/assets/handouts/short-term-03/03/02.webp)
 
 *图 02　威廉指标学习心得 · [回看 03:37](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=217)*
 
@@ -52,7 +52,7 @@
 
 ## 我生来一无所有，不愿死时贫困潦倒
 
-[![第 3 课图 03　索罗斯](images/03/03.jpg)](images/03/03.jpg)
+[![第 3 课图 03　索罗斯](../../docs/assets/handouts/short-term-03/03/03.webp)](../../docs/assets/handouts/short-term-03/03/03.webp)
 
 *图 03　索罗斯 · [回看 07:55](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=475)*
 
@@ -68,7 +68,7 @@
 
 ## 我是怎么选择的？
 
-[![第 3 课图 04　奇衡 DK-CAPITAL](images/03/04.jpg)](images/03/04.jpg)
+[![第 3 课图 04　奇衡 DK-CAPITAL](../../docs/assets/handouts/short-term-03/03/04.webp)](../../docs/assets/handouts/short-term-03/03/04.webp)
 
 *图 04　奇衡 DK-CAPITAL · [回看 10:23](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=623)*
 
@@ -80,7 +80,7 @@
 
 ## 你什么时候要保持清醒，什么时候要一起疯
 
-[![第 3 课图 05　为什么我把二级市场比作疯人院？](images/03/05.jpg)](images/03/05.jpg)
+[![第 3 课图 05　为什么我把二级市场比作疯人院？](../../docs/assets/handouts/short-term-03/03/05.webp)](../../docs/assets/handouts/short-term-03/03/05.webp)
 
 *图 05　为什么我把二级市场比作疯人院？ · [回看 11:48](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=708)*
 
@@ -104,7 +104,7 @@
 
 ## 为什么绝大多数人注定会输呀？
 
-[![第 3 课图 06　为什么绝大多数人注定会输？](images/03/06.jpg)](images/03/06.jpg)
+[![第 3 课图 06　为什么绝大多数人注定会输？](../../docs/assets/handouts/short-term-03/03/06.webp)](../../docs/assets/handouts/short-term-03/03/06.webp)
 
 *图 06　为什么绝大多数人注定会输？ · [回看 16:12](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=972)*
 
@@ -142,7 +142,7 @@
 
 ## 你总会遭受到一连串的损失
 
-[![第 3 课图 07　交易价值与自己的判断](images/03/07.jpg)](images/03/07.jpg)
+[![第 3 课图 07　交易价值与自己的判断](../../docs/assets/handouts/short-term-03/03/07.webp)](../../docs/assets/handouts/short-term-03/03/07.webp)
 
 *图 07　交易价值与自己的判断 · [回看 22:54](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=1374)*
 
@@ -160,7 +160,7 @@
 
 赚钱是，第一个，你自己的性格是怎么样子？第二个，你自己的财力是怎么样子？比如说我，股指期货14年二季度我能扛住14笔亏损，继续执行。你可能扛三笔之后，你本金已经受不了了。个人性格、财力以及你的经验。经验很重要，经验会决定了你这个忍耐能力。说了，蝙蝠侠忍辱负重，永远躲在黑暗中，知道吧？内心向着光明，这个黑暗骑士精神跟做交易是一脉相承的。
 
-[![第 3 课图 08　为什么要仓位管理？](images/03/08.jpg)](images/03/08.jpg)
+[![第 3 课图 08　为什么要仓位管理？](../../docs/assets/handouts/short-term-03/03/08.webp)](../../docs/assets/handouts/short-term-03/03/08.webp)
 
 *图 08　为什么要仓位管理？ · [回看 25:54](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=1554)*
 
@@ -176,13 +176,13 @@
 
 ## 二级市场赢家的心境
 
-[![第 3 课图 09　二级市场的赢家心境是哪种？](images/03/09.jpg)](images/03/09.jpg)
+[![第 3 课图 09　二级市场的赢家心境是哪种？](../../docs/assets/handouts/short-term-03/03/09.webp)](../../docs/assets/handouts/short-term-03/03/09.webp)
 
 *图 09　二级市场的赢家心境是哪种？ · [回看 28:17](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=1697)*
 
 好，又来课间练习了。你觉得二级市场的赢家心境是哪一种？第一种，这笔交易有至少50%的获利空间，目前所有信息都指向有利的方向，起码赚100万！这是第一种。第二种是，这是一笔亏损的交易，而且还可能会亏更多。好，把你们的答案打在屏幕上，第一种还是第二种？二级市场赢家的心境究竟是怎么样子？答好没有啊？三、二、一。
 
-[![第 3 课图 10　赢家不按照个人喜恶行动](images/03/10.jpg)](images/03/10.jpg)
+[![第 3 课图 10　赢家不按照个人喜恶行动](../../docs/assets/handouts/short-term-03/03/10.webp)](../../docs/assets/handouts/short-term-03/03/10.webp)
 
 *图 10　赢家不按照个人喜恶行动 · [回看 29:02](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=1742)*
 
@@ -214,7 +214,7 @@
 
 赢家之所以能在数次灾难中活下来，是因为他按照规则行事，而不会通过预测行情来行动。他能在数次灾难中活下来，是为什么呢？是因为赢家在发生灾难的时候，及时坐上第一只救生艇。
 
-[![第 3 课图 11　结语](images/03/11.jpg)](images/03/11.jpg)
+[![第 3 课图 11　结语](../../docs/assets/handouts/short-term-03/03/11.webp)](../../docs/assets/handouts/short-term-03/03/11.webp)
 
 *图 11　结语 · [回看 34:36](https://www.bilibili.com/video/BV1kT4y1F7Eg/?t=2076)*
 

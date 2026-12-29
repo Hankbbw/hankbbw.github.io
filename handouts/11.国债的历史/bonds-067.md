@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/7032680373796635144/)
 
-[![第 067 课图 01　原课件](images/067-01.jpg)](images/067-01.jpg)
+[![第 067 课图 01　原课件](../../docs/assets/handouts/bonds-067/067-01.webp)](../../docs/assets/handouts/bonds-067/067-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7032680373796635144/?t=0)*
 
@@ -10,7 +10,7 @@
 
 南北战争呢大家看历史呢比较多关注它一些战争层面的、政治层面的东西，但实际上它是一个很重要的一个金融的实验。我们来回顾这个历史啊讲到第四课，那么这节课呢是讲这个林肯如何让北方债看起来稳。长按点赞强烈推荐。
 
-[![第 067 课图 02　原课件](images/067-02.jpg)](images/067-02.jpg)
+[![第 067 课图 02　原课件](../../docs/assets/handouts/bonds-067/067-02.webp)](../../docs/assets/handouts/bonds-067/067-02.webp)
 
 *图 02 · [回看 00:40](https://www.toutiao.com/video/7032680373796635144/?t=40)*
 
@@ -30,7 +30,7 @@
 
 所以我们看到啊，从战争一开始林肯把他的绿底美元跟这个金本位脱钩、跟黄金脱钩，然后呢用绿底美元来计价的这个北方的这个国债是可以稳住的。
 
-[![第 067 课图 03　原课件](images/067-03.jpg)](images/067-03.jpg)
+[![第 067 课图 03　原课件](../../docs/assets/handouts/bonds-067/067-03.webp)](../../docs/assets/handouts/bonds-067/067-03.webp)
 
 *图 03 · [回看 03:16](https://www.toutiao.com/video/7032680373796635144/?t=196)*
 

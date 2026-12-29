@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.09 · [今日头条原视频 ↗](https://www.toutiao.com/video/6982594756333273608/)
 
-[![第 018 课图 01　原课件](images/018-01.jpg)](images/018-01.jpg)
+[![第 018 课图 01　原课件](../../docs/assets/handouts/bonds-018/018-01.webp)](../../docs/assets/handouts/bonds-018/018-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6982594756333273608/?t=0)*
 
 好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK跟Capital之间是有一小横的。国债的历史，继续讲，主线剧情部分，国债诞生与考验。第二，私债时代，国王的花式违约。长按点赞就是强烈推荐，让好的视频推荐到更多的观众。
 
-[![第 018 课图 02　原课件](images/018-02.jpg)](images/018-02.jpg)
+[![第 018 课图 02　原课件](../../docs/assets/handouts/bonds-018/018-02.webp)](../../docs/assets/handouts/bonds-018/018-02.webp)
 
 *图 02 · [回看 00:26](https://www.toutiao.com/video/6982594756333273608/?t=26)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.05.02 · [今日头条原视频 ↗](https://www.toutiao.com/video/7093059684764123661/)
 
-[![第 115 课图 01　原课件](images/115-01.jpg)](images/115-01.jpg)
+[![第 115 课图 01　原课件](../../docs/assets/handouts/bonds-115/115-01.webp)](../../docs/assets/handouts/bonds-115/115-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7093059684764123661/?t=0)*
 
@@ -10,7 +10,7 @@
 
 继续讲这个奇衡涨知识，《国债的历史》这本书，我们开始了新的篇章，沙俄国债何去何从。可能今天的一些事情，从这个回顾这段历史的话呢，有所深刻的理解。那么第一节的题目叫做“王朝没了，国债还在？不，自认倒霉吧列强！”长按点赞，强烈推荐。
 
-[![第 115 课图 02　原课件](images/115-02.jpg)](images/115-02.jpg)
+[![第 115 课图 02　原课件](../../docs/assets/handouts/bonds-115/115-02.webp)](../../docs/assets/handouts/bonds-115/115-02.webp)
 
 *图 02 · [回看 00:37](https://www.toutiao.com/video/7093059684764123661/?t=37)*
 
@@ -38,7 +38,7 @@
 
 那么1917年11月7日就爆发了十月革命，苏维埃政权呢最终取得了伟大的胜利。12月25号俄国就退出了第一次世界大战，因为损失太惨重了，他国内的问题也没解决，为他人做嫁衣。其实真正在打的就是英法德三家在打，真正在打，其他都是被卷入这个战争。
 
-[![第 115 课图 03　原课件](images/115-03.jpg)](images/115-03.jpg)
+[![第 115 课图 03　原课件](../../docs/assets/handouts/bonds-115/115-03.webp)](../../docs/assets/handouts/bonds-115/115-03.webp)
 
 *图 03 · [回看 06:24](https://www.toutiao.com/video/7093059684764123661/?t=384)*
 

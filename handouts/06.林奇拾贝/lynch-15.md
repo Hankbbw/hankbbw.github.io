@@ -4,7 +4,7 @@
 
 ## 总结一下零售餐饮业的主线剧情
 
-[![第 15 课图 01](images/15/01.jpg)](images/15/01.jpg)
+[![第 15 课图 01](../../docs/assets/handouts/lynch-15/15/01.webp)](../../docs/assets/handouts/lynch-15/15/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1XK411U7oz/?t=0)*
 
@@ -14,7 +14,7 @@
 
 所以如果你离开了主线剧情的话，我不知道你做餐饮究竟是为了做什么，多元化经营？你看炸鸡叔就是其中一种多元化经营，他做炸鸡，但是不是靠炸鸡生意赚钱的，他是卖面粉的。但是我们是好人啊，我们是要正儿八经地研究这个生意，研究这个创业之路，对吧？所以我们才要坚持学习，对吧？
 
-[![第 15 课图 02](images/15/02.jpg)](images/15/02.jpg)
+[![第 15 课图 02](../../docs/assets/handouts/lynch-15/15/02.webp)](../../docs/assets/handouts/lynch-15/15/02.webp)
 
 *图 02 · [回看 01:10](https://www.bilibili.com/video/BV1XK411U7oz/?t=70)*
 
@@ -24,7 +24,7 @@
 
 ## 卖出的艺术
 
-[![第 15 课图 03](images/15/03.jpg)](images/15/03.jpg)
+[![第 15 课图 03](../../docs/assets/handouts/lynch-15/15/03.webp)](../../docs/assets/handouts/lynch-15/15/03.webp)
 
 *图 03 · [回看 02:01](https://www.bilibili.com/video/BV1XK411U7oz/?t=121)*
 
@@ -32,7 +32,7 @@
 
 但是很多小伙伴就把我的长文当作爽文，把我的视频当作这个美剧，这样来追求片刻的痛快。但是没有说反复地去学习和钻研，提炼出自己可用的技能，非常可惜，对吧？
 
-[![第 15 课图 04](images/15/04.jpg)](images/15/04.jpg)
+[![第 15 课图 04](../../docs/assets/handouts/lynch-15/15/04.webp)](../../docs/assets/handouts/lynch-15/15/04.webp)
 
 *图 04 · [回看 03:02](https://www.bilibili.com/video/BV1XK411U7oz/?t=182)*
 
@@ -44,7 +44,7 @@
 
 ## 这两家核心竞争力在哪里呢
 
-[![第 15 课图 05](images/15/05.jpg)](images/15/05.jpg)
+[![第 15 课图 05](../../docs/assets/handouts/lynch-15/15/05.webp)](../../docs/assets/handouts/lynch-15/15/05.webp)
 
 *图 05 · [回看 03:52](https://www.bilibili.com/video/BV1XK411U7oz/?t=232)*
 
@@ -56,7 +56,7 @@
 
 ## 在区域饱和布店起家的
 
-[![第 15 课图 06](images/15/06.jpg)](images/15/06.jpg)
+[![第 15 课图 06](../../docs/assets/handouts/lynch-15/15/06.webp)](../../docs/assets/handouts/lynch-15/15/06.webp)
 
 *图 06 · [回看 05:27](https://www.bilibili.com/video/BV1XK411U7oz/?t=327)*
 
@@ -64,7 +64,7 @@
 
 它把合肥一带这个区域密度提升了，但是在全国来说，它扩张的空间还是很大的。不过，在完成跨区域扩张之前，它的一个价值，对于这个投资人，或者说产业来说，产业方来说，还是有待观察。
 
-[![第 15 课图 07](images/15/07.jpg)](images/15/07.jpg)
+[![第 15 课图 07](../../docs/assets/handouts/lynch-15/15/07.webp)](../../docs/assets/handouts/lynch-15/15/07.webp)
 
 *图 07 · [回看 06:11](https://www.bilibili.com/video/BV1XK411U7oz/?t=371)*
 
@@ -74,7 +74,7 @@
 
 ## 喜茶、奈雪的茶和书亦烧仙草
 
-[![第 15 课图 08](images/15/08.jpg)](images/15/08.jpg)
+[![第 15 课图 08](../../docs/assets/handouts/lynch-15/15/08.webp)](../../docs/assets/handouts/lynch-15/15/08.webp)
 
 *图 08 · [回看 07:02](https://www.bilibili.com/video/BV1XK411U7oz/?t=422)*
 
@@ -86,7 +86,7 @@
 
 ## 老对手，星巴克、瑞幸
 
-[![第 15 课图 09](images/15/09.jpg)](images/15/09.jpg)
+[![第 15 课图 09](../../docs/assets/handouts/lynch-15/15/09.webp)](../../docs/assets/handouts/lynch-15/15/09.webp)
 
 *图 09 · [回看 08:20](https://www.bilibili.com/video/BV1XK411U7oz/?t=500)*
 
@@ -98,7 +98,7 @@
 
 那就很尴尬了，变成你中有我，我中有你，大家就怎么办？激烈的竞争。所以如果你一开始就砸钱，在自己的目标市场里面不要留空间给你的竞争对手，这样子你的护城河就起来了。所以你听了这节课，你解锁了这节课，你才知道这个知识。请把“学到了”打在屏幕上。
 
-[![第 15 课图 10](images/15/10.jpg)](images/15/10.jpg)
+[![第 15 课图 10](../../docs/assets/handouts/lynch-15/15/10.webp)](../../docs/assets/handouts/lynch-15/15/10.webp)
 
 *图 10 · [回看 10:07](https://www.bilibili.com/video/BV1XK411U7oz/?t=607)*
 
@@ -106,7 +106,7 @@
 
 ## 卤制品才是今天的主角
 
-[![第 15 课图 11](images/15/11.jpg)](images/15/11.jpg)
+[![第 15 课图 11](../../docs/assets/handouts/lynch-15/15/11.webp)](../../docs/assets/handouts/lynch-15/15/11.webp)
 
 *图 11 · [回看 10:25](https://www.bilibili.com/video/BV1XK411U7oz/?t=625)*
 
@@ -116,7 +116,7 @@
 
 周黑鸭之前还坚持做直营，过去两三年的时候才开始开放加盟，加速开店。然后煌上煌之前一直是占领这个枢纽，但是对它这个消费贡献最大的那种类型的布店的区域，或者说布店的点，没有重视。
 
-[![第 15 课图 12](images/15/12.jpg)](images/15/12.jpg)
+[![第 15 课图 12](../../docs/assets/handouts/lynch-15/15/12.webp)](../../docs/assets/handouts/lynch-15/15/12.webp)
 
 *图 12 · [回看 12:04](https://www.bilibili.com/video/BV1XK411U7oz/?t=724)*
 
@@ -130,7 +130,7 @@
 
 然后季节性，卤制品不明显，地域性不明显，毛利高，店面，小店。前面讲超市的时候已经讲过，你超市里面你不做卤制品，你是放弃了一大块的利润蛋糕。超市里面卤制品是可以提升你的超市平均的一个毛利率的。
 
-[![第 15 课图 13](images/15/13.jpg)](images/15/13.jpg)
+[![第 15 课图 13](../../docs/assets/handouts/lynch-15/15/13.webp)](../../docs/assets/handouts/lynch-15/15/13.webp)
 
 *图 13 · [回看 13:42](https://www.bilibili.com/video/BV1XK411U7oz/?t=822)*
 
@@ -162,7 +162,7 @@
 
 ## 饱和布店的逻辑起点是什么呢
 
-[![第 15 课图 14](images/15/14.jpg)](images/15/14.jpg)
+[![第 15 课图 14](../../docs/assets/handouts/lynch-15/15/14.webp)](../../docs/assets/handouts/lynch-15/15/14.webp)
 
 *图 14 · [回看 18:59](https://www.bilibili.com/video/BV1XK411U7oz/?t=1139)*
 
@@ -182,7 +182,7 @@
 
 ## 同城密集开店才是正路
 
-[![第 15 课图 15](images/15/15.jpg)](images/15/15.jpg)
+[![第 15 课图 15](../../docs/assets/handouts/lynch-15/15/15.webp)](../../docs/assets/handouts/lynch-15/15/15.webp)
 
 *图 15 · [回看 21:40](https://www.bilibili.com/video/BV1XK411U7oz/?t=1300)*
 
@@ -198,7 +198,7 @@
 
 ## 那为什么同城密集开店呢
 
-[![第 15 课图 16](images/15/16.jpg)](images/15/16.jpg)
+[![第 15 课图 16](../../docs/assets/handouts/lynch-15/15/16.webp)](../../docs/assets/handouts/lynch-15/15/16.webp)
 
 *图 16 · [回看 23:57](https://www.bilibili.com/video/BV1XK411U7oz/?t=1437)*
 
@@ -226,7 +226,7 @@ GE 后来在 Jack Welch 的管理之下，业绩增长是因为他使用了金�
 
 ## 走别人的路，让别人无路可走
 
-[![第 15 课图 17](images/15/17.jpg)](images/15/17.jpg)
+[![第 15 课图 17](../../docs/assets/handouts/lynch-15/15/17.webp)](../../docs/assets/handouts/lynch-15/15/17.webp)
 
 *图 17 · [回看 28:12](https://www.bilibili.com/video/BV1XK411U7oz/?t=1692)*
 
@@ -252,7 +252,7 @@ GE 后来在 Jack Welch 的管理之下，业绩增长是因为他使用了金�
 
 饱和布店是要烧钱的，看烧谁的钱。如果你的融资成本比较低，那就是你的优势。你可以占据特定区域里面绝大部分的市场，然后挤占对手的生存空间。不是说不允许别人进入，而是说我允许你进，你开了之后你是不赚钱的。这个就是饱和布店的护城河的妙处。
 
-[![第 15 课图 18](images/15/18.jpg)](images/15/18.jpg)
+[![第 15 课图 18](../../docs/assets/handouts/lynch-15/15/18.webp)](../../docs/assets/handouts/lynch-15/15/18.webp)
 
 *图 18 · [回看 32:43](https://www.bilibili.com/video/BV1XK411U7oz/?t=1963)*
 
@@ -280,7 +280,7 @@ GE 后来在 Jack Welch 的管理之下，业绩增长是因为他使用了金�
 
 但是这种不正当的竞争，我其实把它定义为不正当竞争的。如果你在创业做生意的过程当中，你的对手会频繁地这样去对付你。所以你什么，我去开个店岁月静好，静静地卖杯咖啡，开玩笑，市场不允许啊！
 
-[![第 15 课图 19](images/15/19.jpg)](images/15/19.jpg)
+[![第 15 课图 19](../../docs/assets/handouts/lynch-15/15/19.webp)](../../docs/assets/handouts/lynch-15/15/19.webp)
 
 *图 19 · [回看 36:55](https://www.bilibili.com/video/BV1XK411U7oz/?t=2215)*
 
@@ -290,7 +290,7 @@ GE 后来在 Jack Welch 的管理之下，业绩增长是因为他使用了金�
 
 ## 扩张门店要轻，建供应链要重
 
-[![第 15 课图 20](images/15/20.jpg)](images/15/20.jpg)
+[![第 15 课图 20](../../docs/assets/handouts/lynch-15/15/20.webp)](../../docs/assets/handouts/lynch-15/15/20.webp)
 
 *图 20 · [回看 38:18](https://www.bilibili.com/video/BV1XK411U7oz/?t=2298)*
 
@@ -304,7 +304,7 @@ GE 后来在 Jack Welch 的管理之下，业绩增长是因为他使用了金�
 
 ## 零售餐饮业的生命周期各环节
 
-[![第 15 课图 21](images/15/21.jpg)](images/15/21.jpg)
+[![第 15 课图 21](../../docs/assets/handouts/lynch-15/15/21.webp)](../../docs/assets/handouts/lynch-15/15/21.webp)
 
 *图 21 · [回看 39:53](https://www.bilibili.com/video/BV1XK411U7oz/?t=2393)*
 
@@ -356,7 +356,7 @@ GE 后来在 Jack Welch 的管理之下，业绩增长是因为他使用了金�
 
 所以给你剧透了，你知道这个过程的话，你就不会盲目地探索，节省了你很多次破产的一个机会。请把“学到了”打在屏幕上。
 
-[![第 15 课图 22](images/15/22.jpg)](images/15/22.jpg)
+[![第 15 课图 22](../../docs/assets/handouts/lynch-15/15/22.webp)](../../docs/assets/handouts/lynch-15/15/22.webp)
 
 *图 22 · [回看 48:38](https://www.bilibili.com/video/BV1XK411U7oz/?t=2918)*
 

@@ -4,7 +4,7 @@
 
 ## 餐饮业就是这个《羊了个羊》的第二关
 
-[![第 11 课图 01](images/11/01.jpg)](images/11/01.jpg)
+[![第 11 课图 01](../../docs/assets/handouts/lynch-11/11/01.webp)](../../docs/assets/handouts/lynch-11/11/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=0)*
 
@@ -30,7 +30,7 @@
 
 ## 像有AR一样
 
-[![第 11 课图 02](images/11/02.jpg)](images/11/02.jpg)
+[![第 11 课图 02](../../docs/assets/handouts/lynch-11/11/02.webp)](../../docs/assets/handouts/lynch-11/11/02.webp)
 
 *图 02 · [回看 04:47](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=287)*
 
@@ -66,7 +66,7 @@
 
 ## 零售的尽头是餐饮，餐饮的尽头是零售
 
-[![第 11 课图 03](images/11/03.jpg)](images/11/03.jpg)
+[![第 11 课图 03](../../docs/assets/handouts/lynch-11/11/03.webp)](../../docs/assets/handouts/lynch-11/11/03.webp)
 
 *图 03 · [回看 12:29](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=749)*
 
@@ -82,7 +82,7 @@
 
 如果哪一天每家公司自己都做饭堂，管饭，那么餐饮业会遭受沉重的打击。当然有的人会说：“哎呀，那个饭堂也会吃腻的嘛。”那你是没有吃过这个现代化的饭堂。
 
-[![第 11 课图 04](images/11/04.jpg)](images/11/04.jpg)
+[![第 11 课图 04](../../docs/assets/handouts/lynch-11/11/04.webp)](../../docs/assets/handouts/lynch-11/11/04.webp)
 
 *图 04 · [回看 14:46](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=886)*
 
@@ -98,7 +98,7 @@
 
 那么这个火锅呢，是大家问得最多的。当然这个是一个沙井盖，千万不要混淆视听，这是一个沙井盖。第一个问题，这个期待火锅店类型，海底捞、湊湊的。首先，因为我们是长知识，我们一直在讲长知识，我们尽量不要写错字。
 
-[![第 11 课图 05](images/11/05.jpg)](images/11/05.jpg)
+[![第 11 课图 05](../../docs/assets/handouts/lynch-11/11/05.webp)](../../docs/assets/handouts/lynch-11/11/05.webp)
 
 *图 05 · [回看 16:33](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=993)*
 
@@ -106,7 +106,7 @@
 
 火锅是一种食材自助水煮的，客户既是厨师也是服务员，然后还有人说这样服务好的，餐饮细分类别，是吧？我描述得很精准的。火锅店本身的可复制性非常强，具备连锁基因，但是它缺乏护城河。但是很多人没有认识到这一点，总觉得很赚钱，所以就不断有人想当这个店长。这是一个火锅这个细分市场的一个基本的概况。
 
-[![第 11 课图 06](images/11/06.jpg)](images/11/06.jpg)
+[![第 11 课图 06](../../docs/assets/handouts/lynch-11/11/06.webp)](../../docs/assets/handouts/lynch-11/11/06.webp)
 
 *图 06 · [回看 17:57](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=1077)*
 
@@ -132,7 +132,7 @@
 
 ## 海底捞盈利模式
 
-[![第 11 课图 07](images/11/07.jpg)](images/11/07.jpg)
+[![第 11 课图 07](../../docs/assets/handouts/lynch-11/11/07.webp)](../../docs/assets/handouts/lynch-11/11/07.webp)
 
 *图 07 · [回看 23:21](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=1401)*
 
@@ -162,7 +162,7 @@
 
 ## 和府捞面、杨国福麻辣烫
 
-[![第 11 课图 08](images/11/08.jpg)](images/11/08.jpg)
+[![第 11 课图 08](../../docs/assets/handouts/lynch-11/11/08.webp)](../../docs/assets/handouts/lynch-11/11/08.webp)
 
 *图 08 · [回看 28:46](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=1726)*
 
@@ -192,7 +192,7 @@
 
 ## 烘焙、饮料与聚会经济
 
-[![第 11 课图 09](images/11/09.jpg)](images/11/09.jpg)
+[![第 11 课图 09](../../docs/assets/handouts/lynch-11/11/09.webp)](../../docs/assets/handouts/lynch-11/11/09.webp)
 
 *图 09 · [回看 34:55](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2095)*
 
@@ -200,13 +200,13 @@
 
 大家也开始像成年人一样，不过90后已经是很多都是成年人了。我说他们当年的在大学的时候就开始像成年人一样，不过在大学的时候也已经是成年人了。我应该改成像社会人一样，变成90后，这个表述比较严谨。
 
-[![第 11 课图 10](images/11/10.jpg)](images/11/10.jpg)
+[![第 11 课图 10](../../docs/assets/handouts/lynch-11/11/10.webp)](../../docs/assets/handouts/lynch-11/11/10.webp)
 
 *图 10 · [回看 35:52](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2152)*
 
 每次我看到我的一些朋友拿着红酒杯晃啊晃啊，说是为了把酒精挥发掉的时候，我就很想给他们点一杯葡萄汁或者葡萄味的气泡水。现在的话呢，不用烦了，我们都改喝脱醇红酒了。所以酒精并不是社交所必需的。那些酒精更像是什么？吐真剂，喝了之后，喝得有点嗨，然后就开始说真话了。有点像《哈利·波特》里面的吐真剂，同意的请扣一下1。
 
-[![第 11 课图 11](images/11/11.jpg)](images/11/11.jpg)
+[![第 11 课图 11](../../docs/assets/handouts/lynch-11/11/11.webp)](../../docs/assets/handouts/lynch-11/11/11.webp)
 
 *图 11 · [回看 36:27](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2187)*
 
@@ -222,7 +222,7 @@
 
 反正这种小酒馆大排档呢就不符合这种要求。营业时间受限，一堆人坐在那里又不走，又只是一部分年龄段的人，人均消费也很难提上去。当然卖酒的是弱成瘾性产品。你看了知识点五的话，我脑子里面就只有一个BGM，噔噔噔噔，是吧？
 
-[![第 11 课图 12](images/11/12.jpg)](images/11/12.jpg)
+[![第 11 课图 12](../../docs/assets/handouts/lynch-11/11/12.webp)](../../docs/assets/handouts/lynch-11/11/12.webp)
 
 *图 12 · [回看 39:31](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2371)*
 
@@ -234,7 +234,7 @@
 
 然后速溶啊、胶囊啊、瓶装啊，小伙伴想听。其实，这是同一家公司搞出来的，就是雀巢。他怕你觉得那个袋装速溶咖啡low了，所以他换成胶囊啊，换成瓶装啊，各种各样的模式，让你没有发现，或者说换一个思路，卖同一个东西。新瓶装旧酒，都是同一家公司搞出来的。
 
-[![第 11 课图 13](images/11/13.jpg)](images/11/13.jpg)
+[![第 11 课图 13](../../docs/assets/handouts/lynch-11/11/13.webp)](../../docs/assets/handouts/lynch-11/11/13.webp)
 
 *图 13 · [回看 41:38](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2498)*
 
@@ -246,7 +246,7 @@
 
 ## 他们有没有共同的供应商
 
-[![第 11 课图 14](images/11/14.jpg)](images/11/14.jpg)
+[![第 11 课图 14](../../docs/assets/handouts/lynch-11/11/14.webp)](../../docs/assets/handouts/lynch-11/11/14.webp)
 
 *图 14 · [回看 43:35](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2615)*
 
@@ -254,7 +254,7 @@
 
 那如果这些新的品牌不开的话呢，探店的UP主们怎么办？现在我都看流行探店UP主们就改行自己去开店了，挑战开店第几天，还有挑战摆摊第几天这样。
 
-[![第 11 课图 15](images/11/15.jpg)](images/11/15.jpg)
+[![第 11 课图 15](../../docs/assets/handouts/lynch-11/11/15.webp)](../../docs/assets/handouts/lynch-11/11/15.webp)
 
 *图 15 · [回看 44:19](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2659)*
 
@@ -262,7 +262,7 @@
 
 也是这个品类的，鸡肉这个品类的，鸡肉加工的品类的，炸鸡，餐饮连锁。但实际上呢，这位小伙伴思考问题的角度错了。你看到一个赛道上面有一堆品牌都活得好好的，你这个时候你要思考的不是为什么这样，而是你要去思考他们有没有共同的供应商。我可以明确告诉你。德克士、肯德基和金拱门的鸡肉供应商都是同一家。你自己去研究，知道吗？所以你提问题的角度不要错了，否则的话，你就算得到答案，也没有用。
 
-[![第 11 课图 16](images/11/16.jpg)](images/11/16.jpg)
+[![第 11 课图 16](../../docs/assets/handouts/lynch-11/11/16.webp)](../../docs/assets/handouts/lynch-11/11/16.webp)
 
 *图 16 · [回看 45:34](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2734)*
 
@@ -276,7 +276,7 @@
 
 萨莉亚的话呢，就以前小时候的时候，拍拖的时候，就会去一下。他主要是自己做上游，他有这个种小麦的，中央厨房统一处理半成品省掉部分厨师成本。几分钟就能上菜，翻台率也大大提升。关键是你以为意大利菜很高端。实际上没那么复杂，成本没那么高。日料和西餐都是超高毛利的品类。不然为什么那么多人在开店做这些事情？一堆人在做这个寿司、日料这些东西。一堆人在开西餐厅。知道吗？
 
-[![第 11 课图 17](images/11/17.jpg)](images/11/17.jpg)
+[![第 11 课图 17](../../docs/assets/handouts/lynch-11/11/17.webp)](../../docs/assets/handouts/lynch-11/11/17.webp)
 
 *图 17 · [回看 48:20](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2900)*
 
@@ -284,7 +284,7 @@
 
 如果你看过它烤熟之前的样子，你就知道它是…其实那种意式的披萨就是一个加大版的饺子皮。你说一块饺子皮的成本去了哪里？理解了吧？意粉也是很便宜的，意粉我通常都是自己在家煮来吃。
 
-[![第 11 课图 18](images/11/18.jpg)](images/11/18.jpg)
+[![第 11 课图 18](../../docs/assets/handouts/lynch-11/11/18.webp)](../../docs/assets/handouts/lynch-11/11/18.webp)
 
 *图 18 · [回看 49:00](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=2940)*
 
@@ -296,7 +296,7 @@
 
 然后，Omakase，好像打漏了一个A，是吧？反正就那意思了。就有一个师傅在那里，现做给你吃，一本正经的。然后你坐在下面，除了付费之外，你是没有的选，吃什么没的选，做什么你吃什么。
 
-[![第 11 课图 19](images/11/19.jpg)](images/11/19.jpg)
+[![第 11 课图 19](../../docs/assets/handouts/lynch-11/11/19.webp)](../../docs/assets/handouts/lynch-11/11/19.webp)
 
 *图 19 · [回看 50:34](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3034)*
 
@@ -310,7 +310,7 @@
 
 ## 谁能够占领渠道，谁就赢了
 
-[![第 11 课图 20](images/11/20.jpg)](images/11/20.jpg)
+[![第 11 课图 20](../../docs/assets/handouts/lynch-11/11/20.webp)](../../docs/assets/handouts/lynch-11/11/20.webp)
 
 *图 20 · [回看 52:36](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3156)*
 
@@ -320,7 +320,7 @@
 
 但是你有这个品类，人家也可以做出来，又不是独家的。所以这种同质品的话只讲渠道，谁能够占领渠道，谁就赢了。然后运动鞋是不能吃的，记得啊。
 
-[![第 11 课图 21](images/11/21.jpg)](images/11/21.jpg)
+[![第 11 课图 21](../../docs/assets/handouts/lynch-11/11/21.webp)](../../docs/assets/handouts/lynch-11/11/21.webp)
 
 *图 21 · [回看 54:12](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3252)*
 
@@ -328,7 +328,7 @@
 
 然后记住，珠宝是不能当饭吃的，一语双关。我个人不喜欢买珠宝，因为这个东西，它的加工费在里面占了大头，它的毛利就是这样提上来。其实他加工，他也没把这个加工费完全给到真正做加工那个人。这个才是最头大的事情。
 
-[![第 11 课图 22](images/11/22.jpg)](images/11/22.jpg)
+[![第 11 课图 22](../../docs/assets/handouts/lynch-11/11/22.webp)](../../docs/assets/handouts/lynch-11/11/22.webp)
 
 *图 22 · [回看 55:09](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3309)*
 
@@ -336,7 +336,7 @@
 
 那么我们会在后面讲Dairy Queen，就是冰雪王后的时候，会把雪王跟雪后放在同一课，大家要期待，是大课，放在里面一起讲，讲透一点。好，还有一个小伙伴是关心盒马鲜生的，但是我一向强调你一定要去实地调研。我看到这句话就有点懵了，“我没去过盒马鲜生，只是在互联网上云参观过”。其实你这句话就可以说成，我没去过盒马鲜生就OK了，对吧？
 
-[![第 11 课图 23](images/11/23.jpg)](images/11/23.jpg)
+[![第 11 课图 23](../../docs/assets/handouts/lynch-11/11/23.webp)](../../docs/assets/handouts/lynch-11/11/23.webp)
 
 *图 23 · [回看 56:04](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3364)*
 
@@ -344,7 +344,7 @@
 
 我才不关心它为什么没有成为中国的山姆店呢。你说你完全把它跟这山姆店进行一个对比，还有很大的距离，还有很大的进步空间。
 
-[![第 11 课图 24](images/11/24.jpg)](images/11/24.jpg)
+[![第 11 课图 24](../../docs/assets/handouts/lynch-11/11/24.webp)](../../docs/assets/handouts/lynch-11/11/24.webp)
 
 *图 24 · [回看 57:09](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3429)*
 
@@ -354,7 +354,7 @@
 
 那做餐饮，最头大的一点是什么？你的最终的竞争对手是谁啊？是你的消费者本身。为什么这么说？人家忙，才来你这里买一口吃的。人家完全可以回家自己煮的。炸鸡排谁不会呀？买个鸡排，放油，放进去炸，捞起来，晾一下，吃。
 
-[![第 11 课图 25](images/11/25.jpg)](images/11/25.jpg)
+[![第 11 课图 25](../../docs/assets/handouts/lynch-11/11/25.webp)](../../docs/assets/handouts/lynch-11/11/25.webp)
 
 *图 25 · [回看 58:34](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3514)*
 
@@ -364,7 +364,7 @@
 
 ## 最后没有人愿意加盟，怎么破局呢
 
-[![第 11 课图 26](images/11/26.jpg)](images/11/26.jpg)
+[![第 11 课图 26](../../docs/assets/handouts/lynch-11/11/26.webp)](../../docs/assets/handouts/lynch-11/11/26.webp)
 
 *图 26 · [回看 59:26](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3566)*
 
@@ -376,35 +376,35 @@
 
 ## 我们复习一下
 
-[![第 11 课图 27](images/11/27.jpg)](images/11/27.jpg)
+[![第 11 课图 27](../../docs/assets/handouts/lynch-11/11/27.webp)](../../docs/assets/handouts/lynch-11/11/27.webp)
 
 *图 27 · [回看 60:43](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3643)*
 
-[![第 11 课图 28](images/11/28.jpg)](images/11/28.jpg)
+[![第 11 课图 28](../../docs/assets/handouts/lynch-11/11/28.webp)](../../docs/assets/handouts/lynch-11/11/28.webp)
 
 *图 28 · [回看 60:50](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3650)*
 
 今天讲到这里了。我们复习一下了，过一遍。第一课的模型、第二课的模型，这些你可能在微观经济学里面学过，但是你不知道它什么意思，考试完了之后就还给老师了。就是在大学借用了一会儿这些知识，然后毕业前准时归还给老师。但是你发现你看完这个视频之后，你就会对这些东西特别理解。
 
-[![第 11 课图 29](images/11/29.jpg)](images/11/29.jpg)
+[![第 11 课图 29](../../docs/assets/handouts/lynch-11/11/29.webp)](../../docs/assets/handouts/lynch-11/11/29.webp)
 
 *图 29 · [回看 61:17](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3677)*
 
 第三课，零售业不可能三角。可以用来解决零售环节、开店环节的99%的一个问题。然后三角形与三角形之间，也是可以组装跟相互博弈的。这个在我们的系列课程里面和案例课里面都会有。在这个奇衡DK-林奇拾贝的收藏夹里面有。
 
-[![第 11 课图 30](images/11/30.jpg)](images/11/30.jpg)
+[![第 11 课图 30](../../docs/assets/handouts/lynch-11/11/30.webp)](../../docs/assets/handouts/lynch-11/11/30.webp)
 
 *图 30 · [回看 61:41](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3701)*
 
 然后第四课，讲的是这种供需的漏斗。你创业也好，打工也好，怎么都好，投资也好，你一定要卡位，卡在这个窄环节，然后在里面建护城河。单纯的卡位，你不建护城河也是不行。然后你在其他地方拼命建护城河，最终人家一戳，轻轻一戳，就毁了。
 
-[![第 11 课图 31](images/11/31.jpg)](images/11/31.jpg)
+[![第 11 课图 31](../../docs/assets/handouts/lynch-11/11/31.webp)](../../docs/assets/handouts/lynch-11/11/31.webp)
 
 *图 31 · [回看 62:09](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3729)*
 
 那第五课讲的是什么？品控。品控是1，其他是0。你没有品控，其他都不行。很多餐饮业坏就坏在品控那里。
 
-[![第 11 课图 32](images/11/32.jpg)](images/11/32.jpg)
+[![第 11 课图 32](../../docs/assets/handouts/lynch-11/11/32.webp)](../../docs/assets/handouts/lynch-11/11/32.webp)
 
 *图 32 · [回看 62:24](https://www.bilibili.com/video/BV1SB4y1J7Mw/?t=3744)*
 

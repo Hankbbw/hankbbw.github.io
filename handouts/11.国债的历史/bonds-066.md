@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.14 · [今日头条原视频 ↗](https://www.toutiao.com/video/7030089011846709768/)
 
-[![第 066 课图 01　原课件](images/066-01.jpg)](images/066-01.jpg)
+[![第 066 课图 01　原课件](../../docs/assets/handouts/bonds-066/066-01.webp)](../../docs/assets/handouts/bonds-066/066-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7030089011846709768/?t=0)*
 
 好，小伙伴们大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK 跟 Capital 之间是有小横的。继续给大家讲这个奇衡涨知识，国债历史，南北战争绿币和灰币，第三节，如何一开始就看出林肯有胜算呢？长按点赞强烈推荐。
 
-[![第 066 课图 02　原课件](images/066-02.jpg)](images/066-02.jpg)
+[![第 066 课图 02　原课件](../../docs/assets/handouts/bonds-066/066-02.webp)](../../docs/assets/handouts/bonds-066/066-02.webp)
 
 *图 02 · [回看 00:22](https://www.toutiao.com/video/7030089011846709768/?t=22)*
 

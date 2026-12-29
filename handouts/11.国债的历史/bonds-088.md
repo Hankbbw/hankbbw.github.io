@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.25 · [今日头条原视频 ↗](https://www.toutiao.com/video/7045644507659895310/)
 
-[![第 088 课图 01　原课件](images/088-01.jpg)](images/088-01.jpg)
+[![第 088 课图 01　原课件](../../docs/assets/handouts/bonds-088/088-01.webp)](../../docs/assets/handouts/bonds-088/088-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7045644507659895310/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那么第十四节呢，就是拿金禄公债去开银行——看资金和资本的区别。然后你知道这个区别之后的话，你才能够理解西南战争为什么会爆发的。长按点赞，强烈推荐。
 
-[![第 088 课图 02　原课件](images/088-02.jpg)](images/088-02.jpg)
+[![第 088 课图 02　原课件](../../docs/assets/handouts/bonds-088/088-02.webp)](../../docs/assets/handouts/bonds-088/088-02.webp)
 
 *图 02 · [回看 00:35](https://www.toutiao.com/video/7045644507659895310/?t=35)*
 
@@ -30,7 +30,7 @@
 
 所以本来发行这个公债是为了吸收纸币的，但是呢，这个日本明治政府在这种使用公债来发行纸币的货币试验3.0的这个过程当中呢，通过发公债反而来增加了市场上流通的纸币，它带来的就是通货膨胀。通货膨胀引爆了这个西南战争。
 
-[![第 088 课图 03　原课件](images/088-03.jpg)](images/088-03.jpg)
+[![第 088 课图 03　原课件](../../docs/assets/handouts/bonds-088/088-03.webp)](../../docs/assets/handouts/bonds-088/088-03.webp)
 
 *图 03 · [回看 04:12](https://www.toutiao.com/video/7045644507659895310/?t=252)*
 

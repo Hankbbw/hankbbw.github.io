@@ -4,7 +4,7 @@
 
 ## 量价关系
 
-[![第 24 课图 01　量价关系](images/24/01.jpg)](images/24/01.jpg)
+[![第 24 课图 01　量价关系](../../docs/assets/handouts/short-term-24/24/01.webp)](../../docs/assets/handouts/short-term-24/24/01.webp)
 
 *图 01　量价关系 · [回看 00:00](https://www.bilibili.com/video/BV1cy4y1W7Lz/?t=0)*
 
@@ -36,7 +36,7 @@
 
 一般来说，在这个缩量的环境我才会关注一个品种。在放量的环境的话，其实成交量放大了之后很多信息都被干扰了，也没什么可以看的。所以一般来说我会关注这个K线图，而不会关注成交量。但是因为很多人也想学，所以我还是要按照这个书本的进度来讲一讲这一章里面一些内容。
 
-[![第 24 课图 02　交易者的痛苦](images/24/02.jpg)](images/24/02.jpg)
+[![第 24 课图 02　交易者的痛苦](../../docs/assets/handouts/short-term-24/24/02.webp)](../../docs/assets/handouts/short-term-24/24/02.webp)
 
 *图 02　交易者的痛苦 · [回看 05:03](https://www.bilibili.com/video/BV1cy4y1W7Lz/?t=303)*
 
@@ -48,7 +48,7 @@
 
 ## 大约一半的交易者会蒙受损失，这个是不对的
 
-[![第 24 课图 03　交易者的人数](images/24/03.jpg)](images/24/03.jpg)
+[![第 24 课图 03　交易者的人数](../../docs/assets/handouts/short-term-24/24/03.webp)](../../docs/assets/handouts/short-term-24/24/03.webp)
 
 *图 03　交易者的人数 · [回看 06:29](https://www.bilibili.com/video/BV1cy4y1W7Lz/?t=389)*
 
@@ -62,7 +62,7 @@
 
 ## 为什么是过去两周，不是一周半，不是三周呢？
 
-[![第 24 课图 04　成交量的交易规则](images/24/04.jpg)](images/24/04.jpg)
+[![第 24 课图 04　成交量的交易规则](../../docs/assets/handouts/short-term-24/24/04.webp)](../../docs/assets/handouts/short-term-24/24/04.webp)
 
 *图 04　成交量的交易规则 · [回看 08:26](https://www.bilibili.com/video/BV1cy4y1W7Lz/?t=506)*
 
@@ -84,7 +84,7 @@
 
 ## 我把他的观点演绎一下
 
-[![第 24 课图 05　价量关系](images/24/05.jpg)](images/24/05.jpg)
+[![第 24 课图 05　价量关系](../../docs/assets/handouts/short-term-24/24/05.webp)](../../docs/assets/handouts/short-term-24/24/05.webp)
 
 *图 05　价量关系 · [回看 11:43](https://www.bilibili.com/video/BV1cy4y1W7Lz/?t=703)*
 
@@ -98,7 +98,7 @@
 
 然后价新低量新低，不认为这个跌势会反转，因为这个下跌是不需要量的。也就是说，下跌的过程当中如果是缩量的，那么很难说它会反转。
 
-[![第 24 课图 06　推理演绎](images/24/06.jpg)](images/24/06.jpg)
+[![第 24 课图 06　推理演绎](../../docs/assets/handouts/short-term-24/24/06.webp)](../../docs/assets/handouts/short-term-24/24/06.webp)
 
 *图 06　推理演绎 · [回看 13:46](https://www.bilibili.com/video/BV1cy4y1W7Lz/?t=826)*
 
@@ -116,7 +116,7 @@
 
 ## 你不能以成交量作为买卖的判断依据
 
-[![第 24 课图 07　结语](images/24/07.jpg)](images/24/07.jpg)
+[![第 24 课图 07　结语](../../docs/assets/handouts/short-term-24/24/07.webp)](../../docs/assets/handouts/short-term-24/24/07.webp)
 
 *图 07　结语 · [回看 15:53](https://www.bilibili.com/video/BV1cy4y1W7Lz/?t=953)*
 

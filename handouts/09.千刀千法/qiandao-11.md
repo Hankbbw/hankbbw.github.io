@@ -4,7 +4,7 @@
 
 ## 销售痛点
 
-[![第 11 课图 01　Silk Hosiery](images/11/01.jpg)](images/11/01.jpg)
+[![第 11 课图 01　Silk Hosiery](../../docs/assets/handouts/qiandao-11/11/01.webp)](../../docs/assets/handouts/qiandao-11/11/01.webp)
 
 *图 01　Silk Hosiery · [回看 00:00](https://www.bilibili.com/video/BV11a5E6PEro/?t=0)*
 
@@ -26,13 +26,13 @@
 
 如果你不储备反直觉的常识，那么你将困于反常识的直觉。
 
-[![第 11 课图 02　反直觉的常识](images/11/02.jpg)](images/11/02.jpg)
+[![第 11 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-11/11/02.webp)](../../docs/assets/handouts/qiandao-11/11/02.webp)
 
 *图 02　反直觉的常识 · [回看 03:34](https://www.bilibili.com/video/BV11a5E6PEro/?t=214)*
 
 往往是过后才捶胸顿足，后悔，那已经很晚了，还不如提前积累一些反直觉的常识，迟早用得上。书到用时方恨少。
 
-[![第 11 课图 03　四大原则](images/11/03.jpg)](images/11/03.jpg)
+[![第 11 课图 03　四大原则](../../docs/assets/handouts/qiandao-11/11/03.webp)](../../docs/assets/handouts/qiandao-11/11/03.webp)
 
 *图 03　四大原则 · [回看 03:55](https://www.bilibili.com/video/BV11a5E6PEro/?t=235)*
 
@@ -42,7 +42,7 @@
 
 ## 彼得·林奇与丝袜
 
-[![第 11 课图 04　彼得·林奇与 L’eggs](images/11/04.jpg)](images/11/04.jpg)
+[![第 11 课图 04　彼得·林奇与 L’eggs](../../docs/assets/handouts/qiandao-11/11/04.webp)](../../docs/assets/handouts/qiandao-11/11/04.webp)
 
 *图 04　彼得·林奇与 L’eggs · [回看 04:24](https://www.bilibili.com/video/BV11a5E6PEro/?t=264)*
 
@@ -66,7 +66,7 @@
 
 ## 裙摆假说
 
-[![第 11 课图 05　裙摆假说](images/11/05.jpg)](images/11/05.jpg)
+[![第 11 课图 05　裙摆假说](../../docs/assets/handouts/qiandao-11/11/05.webp)](../../docs/assets/handouts/qiandao-11/11/05.webp)
 
 *图 05　裙摆假说 · [回看 08:10](https://www.bilibili.com/video/BV11a5E6PEro/?t=490)*
 
@@ -100,7 +100,7 @@
 
 ## 陌生人的门廊
 
-[![第 11 课图 06　过剩与新市场](images/11/06.jpg)](images/11/06.jpg)
+[![第 11 课图 06　过剩与新市场](../../docs/assets/handouts/qiandao-11/11/06.webp)](../../docs/assets/handouts/qiandao-11/11/06.webp)
 
 *图 06　过剩与新市场 · [回看 15:16](https://www.bilibili.com/video/BV11a5E6PEro/?t=916)*
 
@@ -112,7 +112,7 @@
 
 来，我们做阅读理解。
 
-[![第 11 课图 07　丝袜的潜在客户](images/11/07.jpg)](images/11/07.jpg)
+[![第 11 课图 07　丝袜的潜在客户](../../docs/assets/handouts/qiandao-11/11/07.webp)](../../docs/assets/handouts/qiandao-11/11/07.webp)
 
 *图 07　丝袜的潜在客户 · [回看 16:42](https://www.bilibili.com/video/BV11a5E6PEro/?t=1002)*
 
@@ -140,7 +140,7 @@
 
 ## 边界感
 
-[![第 11 课图 08　门廊边缘](images/11/08.jpg)](images/11/08.jpg)
+[![第 11 课图 08　门廊边缘](../../docs/assets/handouts/qiandao-11/11/08.webp)](../../docs/assets/handouts/qiandao-11/11/08.webp)
 
 *图 08　门廊边缘 · [回看 21:15](https://www.bilibili.com/video/BV11a5E6PEro/?t=1275)*
 
@@ -168,7 +168,7 @@
 
 ## 客户异议与社交网络
 
-[![第 11 课图 09　客户异议](images/11/09.jpg)](images/11/09.jpg)
+[![第 11 课图 09　客户异议](../../docs/assets/handouts/qiandao-11/11/09.webp)](../../docs/assets/handouts/qiandao-11/11/09.webp)
 
 *图 09　客户异议 · [回看 26:08](https://www.bilibili.com/video/BV11a5E6PEro/?t=1568)*
 
@@ -176,7 +176,7 @@
 
 所以这是需要一番拉锯的。可能你会觉得拉锯有什么重要？拉锯就是一来一回、一来一回，通过讲明自己的来意，来说明这个是来建立一种社交关系的，不是说要急着要跟你去成交，或者说要迫使你成交，或者怎么样子，不会给到对方一个压力。
 
-[![第 11 课图 10　团体展示销售](images/11/10.jpg)](images/11/10.jpg)
+[![第 11 课图 10　团体展示销售](../../docs/assets/handouts/qiandao-11/11/10.webp)](../../docs/assets/handouts/qiandao-11/11/10.webp)
 
 *图 10　团体展示销售 · [回看 27:15](https://www.bilibili.com/video/BV11a5E6PEro/?t=1635)*
 

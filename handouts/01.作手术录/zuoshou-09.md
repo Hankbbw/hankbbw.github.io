@@ -4,7 +4,7 @@
 
 ## 什么时候行情是无法回头呢？
 
-[![第 9 课图 01　行情无法回头的时候](images/09/01.jpg)](images/09/01.jpg)
+[![第 9 课图 01　行情无法回头的时候](../../docs/assets/handouts/zuoshou-09/09/01.webp)](../../docs/assets/handouts/zuoshou-09/09/01.webp)
 
 *图 01　行情无法回头的时候 · [回看 00:05](https://www.bilibili.com/video/BV1Qk4y167FM/?t=5)*
 
@@ -22,7 +22,7 @@
 
 ## A是B的参照物
 
-[![第 9 课图 02　A是B的参照物](images/09/02.jpg)](images/09/02.jpg)
+[![第 9 课图 02　A是B的参照物](../../docs/assets/handouts/zuoshou-09/09/02.webp)](../../docs/assets/handouts/zuoshou-09/09/02.webp)
 
 *图 02　A是B的参照物 · [回看 02:19](https://www.bilibili.com/video/BV1Qk4y167FM/?t=139)*
 
@@ -34,7 +34,7 @@
 
 ## 格雷厄姆力
 
-[![第 9 课图 03　格雷厄姆力与一价定律](images/09/03.jpg)](images/09/03.jpg)
+[![第 9 课图 03　格雷厄姆力与一价定律](../../docs/assets/handouts/zuoshou-09/09/03.webp)](../../docs/assets/handouts/zuoshou-09/09/03.webp)
 
 *图 03　格雷厄姆力与一价定律 · [回看 03:27](https://www.bilibili.com/video/BV1Qk4y167FM/?t=207)*
 
@@ -60,7 +60,7 @@
 
 ## 小麦跟黑麦
 
-[![第 9 课图 04　小麦与黑麦的比价](images/09/04.jpg)](images/09/04.jpg)
+[![第 9 课图 04　小麦与黑麦的比价](../../docs/assets/handouts/zuoshou-09/09/04.webp)](../../docs/assets/handouts/zuoshou-09/09/04.webp)
 
 *图 04　小麦与黑麦的比价 · [回看 07:15](https://www.bilibili.com/video/BV1Qk4y167FM/?t=435)*
 
@@ -86,7 +86,7 @@
 
 ## 两次进场做多小麦
 
-[![第 9 课图 05　利弗莫尔两次进场做多小麦](images/09/05.jpg)](images/09/05.jpg)
+[![第 9 课图 05　利弗莫尔两次进场做多小麦](../../docs/assets/handouts/zuoshou-09/09/05.webp)](../../docs/assets/handouts/zuoshou-09/09/05.webp)
 
 *图 05　利弗莫尔两次进场做多小麦 · [回看 10:30](https://www.bilibili.com/video/BV1Qk4y167FM/?t=630)*
 
@@ -96,7 +96,7 @@
 
 这个时候他就不是盯着小麦的K线图了，而是盯着黑麦的K线图，盯着黑麦的K线图来做止盈。
 
-[![第 9 课图 06　小麦与黑麦各回落28美分后的反弹](images/09/06.jpg)](images/09/06.jpg)
+[![第 9 课图 06　小麦与黑麦各回落28美分后的反弹](../../docs/assets/handouts/zuoshou-09/09/06.webp)](../../docs/assets/handouts/zuoshou-09/09/06.webp)
 
 *图 06　小麦与黑麦各回落28美分后的反弹 · [回看 11:15](https://www.bilibili.com/video/BV1Qk4y167FM/?t=675)*
 
@@ -108,7 +108,7 @@
 
 ## 领头羊的涨幅居然小于同类品种
 
-[![第 9 课图 07　黑麦落后于小麦](images/09/07.jpg)](images/09/07.jpg)
+[![第 9 课图 07　黑麦落后于小麦](../../docs/assets/handouts/zuoshou-09/09/07.webp)](../../docs/assets/handouts/zuoshou-09/09/07.webp)
 
 *图 07　黑麦落后于小麦 · [回看 12:17](https://www.bilibili.com/video/BV1Qk4y167FM/?t=737)*
 
@@ -124,7 +124,7 @@
 
 很多人不是的，很多人是做了这个小麦，有浮盈之后就到处吹嘘自己多厉害，很低位就开始做多了，然后要看到哪里哪里哪里。这个就是亏钱的人最重要的一个特征。
 
-[![第 9 课图 08　黑麦为什么没有收复失地？](images/09/08.jpg)](images/09/08.jpg)
+[![第 9 课图 08　黑麦为什么没有收复失地？](../../docs/assets/handouts/zuoshou-09/09/08.webp)](../../docs/assets/handouts/zuoshou-09/09/08.webp)
 
 *图 08　黑麦为什么没有收复失地？ · [回看 13:55](https://www.bilibili.com/video/BV1Qk4y167FM/?t=835)*
 
@@ -152,7 +152,7 @@
 
 ## 反手做空
 
-[![第 9 课图 09　反手做空与五月小麦的2美元关键点](images/09/09.jpg)](images/09/09.jpg)
+[![第 9 课图 09　反手做空与五月小麦的2美元关键点](../../docs/assets/handouts/zuoshou-09/09/09.webp)](../../docs/assets/handouts/zuoshou-09/09/09.webp)
 
 *图 09　反手做空与五月小麦的2美元关键点 · [回看 17:15](https://www.bilibili.com/video/BV1Qk4y167FM/?t=1035)*
 
@@ -174,7 +174,7 @@
 
 ## 看看自己在哪个段位
 
-[![第 9 课图 10　从初段到神段，交易者的十个段位](images/09/10.jpg)](images/09/10.jpg)
+[![第 9 课图 10　从初段到神段，交易者的十个段位](../../docs/assets/handouts/zuoshou-09/09/10.webp)](../../docs/assets/handouts/zuoshou-09/09/10.webp)
 
 *图 10　从初段到神段，交易者的十个段位 · [回看 19:59](https://www.bilibili.com/video/BV1Qk4y167FM/?t=1199)*
 

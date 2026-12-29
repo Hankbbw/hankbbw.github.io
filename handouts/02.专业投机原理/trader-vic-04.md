@@ -4,7 +4,7 @@
 
 ## 批判地继承道氏理论
 
-[![第 4 课图 01　批判地继承道氏理论](images/04/01.jpg)](images/04/01.jpg)
+[![第 4 课图 01　批判地继承道氏理论](../../docs/assets/handouts/trader-vic-04/04/01.webp)](../../docs/assets/handouts/trader-vic-04/04/01.webp)
 
 *图 01　批判地继承道氏理论 · [回看 00:00](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=0)*
 
@@ -20,7 +20,7 @@
 
 ## 三大基本假设
 
-[![第 4 课图 02　三大基本假设](images/04/02.jpg)](images/04/02.jpg)
+[![第 4 课图 02　三大基本假设](../../docs/assets/handouts/trader-vic-04/04/02.webp)](../../docs/assets/handouts/trader-vic-04/04/02.webp)
 
 *图 02　三大基本假设 · [回看 02:12](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=132)*
 
@@ -46,7 +46,7 @@
 
 ## 道氏读图术
 
-[![第 4 课图 03　道氏读图术](images/04/03.jpg)](images/04/03.jpg)
+[![第 4 课图 03　道氏读图术](../../docs/assets/handouts/trader-vic-04/04/03.webp)](../../docs/assets/handouts/trader-vic-04/04/03.webp)
 
 *图 03　道氏读图术 · [回看 05:18](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=318)*
 
@@ -64,7 +64,7 @@
 
 哦，你刚刚才说它可能一年之内，也可能数年之久哦。也就是说可能一天就走完主要趋势了，对不对？所以这个定理二也是废了，大家可以不用看了。
 
-[![第 4 课图 04　主要走势与多头、空头市场](images/04/04.jpg)](images/04/04.jpg)
+[![第 4 课图 04　主要走势与多头、空头市场](../../docs/assets/handouts/trader-vic-04/04/04.webp)](../../docs/assets/handouts/trader-vic-04/04/04.webp)
 
 *图 04　主要走势与多头、空头市场 · [回看 07:18](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=438)*
 
@@ -80,7 +80,7 @@
 
 但是你怎么算好像都不够两年哦。所以定理四也不用管它了。你定一个长于两年，那个就是一个扯淡。
 
-[![第 4 课图 05　次级折返走势](images/04/05.jpg)](images/04/05.jpg)
+[![第 4 课图 05　次级折返走势](../../docs/assets/handouts/trader-vic-04/04/05.webp)](../../docs/assets/handouts/trader-vic-04/04/05.webp)
 
 *图 05　次级折返走势 · [回看 09:13](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=553)*
 
@@ -94,7 +94,7 @@
 
 ## 两种指数相互确认
 
-[![第 4 课图 06　两种指数相互确认](images/04/06.jpg)](images/04/06.jpg)
+[![第 4 课图 06　两种指数相互确认](../../docs/assets/handouts/trader-vic-04/04/06.webp)](../../docs/assets/handouts/trader-vic-04/04/06.webp)
 
 *图 06　两种指数相互确认 · [回看 10:40](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=640)*
 
@@ -104,7 +104,7 @@
 
 记住了，道氏理论只有定理六是有用的，其他可以不管了。不然的话你会学得懵了。你真的在研究什么叫短期趋势、中期趋势、长期趋势，你会疯掉的，你会出家的。
 
-[![第 4 课图 07　深证成指与上证指数](images/04/07.jpg)](images/04/07.jpg)
+[![第 4 课图 07　深证成指与上证指数](../../docs/assets/handouts/trader-vic-04/04/07.webp)](../../docs/assets/handouts/trader-vic-04/04/07.webp)
 
 *图 07　深证成指与上证指数 · [回看 11:36](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=696)*
 
@@ -116,7 +116,7 @@
 
 ## 道氏理论的起源
 
-[![第 4 课图 08　道氏理论的起源](images/04/08.jpg)](images/04/08.jpg)
+[![第 4 课图 08　道氏理论的起源](../../docs/assets/handouts/trader-vic-04/04/08.webp)](../../docs/assets/handouts/trader-vic-04/04/08.webp)
 
 *图 08　道氏理论的起源 · [回看 12:46](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=766)*
 
@@ -128,7 +128,7 @@
 
 所以人家一开始只是一个信息咨询公司，知道吧？并没有神化成为一个猜涨跌的公司。那创业总会有一个品牌，有一个噱头，要讲故事，道氏理论就是他们创业的故事。
 
-[![第 4 课图 09　道氏理论的发展](images/04/09.jpg)](images/04/09.jpg)
+[![第 4 课图 09　道氏理论的发展](../../docs/assets/handouts/trader-vic-04/04/09.webp)](../../docs/assets/handouts/trader-vic-04/04/09.webp)
 
 *图 09　道氏理论的发展 · [回看 14:16](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=856)*
 
@@ -144,7 +144,7 @@
 
 ## 有效市场假说
 
-[![第 4 课图 10　有效市场假说](images/04/10.jpg)](images/04/10.jpg)
+[![第 4 课图 10　有效市场假说](../../docs/assets/handouts/trader-vic-04/04/10.webp)](../../docs/assets/handouts/trader-vic-04/04/10.webp)
 
 *图 10　有效市场假说 · [回看 15:57](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=957)*
 
@@ -160,7 +160,7 @@
 
 市场就是因为我是处于一个信息孤岛，我想买一个可乐，但是我应该去哪里买呢？是吧？我不知道。那我就去市场，市场里面有各种各样的供应方，那我就去询价，这个就知道供求了，知道吧？
 
-[![第 4 课图 11　纳入成交量](images/04/11.jpg)](images/04/11.jpg)
+[![第 4 课图 11　纳入成交量](../../docs/assets/handouts/trader-vic-04/04/11.webp)](../../docs/assets/handouts/trader-vic-04/04/11.webp)
 
 *图 11　纳入成交量 · [回看 18:23](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=1103)*
 
@@ -168,7 +168,7 @@
 
 其实这个雷亚他通过道氏理论去这个资本市场里面赚到的钱，他根本不是因为道氏理论，他是因为成交量，他引入了成交量。
 
-[![第 4 课图 12　图中的成交量](images/04/12.jpg)](images/04/12.jpg)
+[![第 4 课图 12　图中的成交量](../../docs/assets/handouts/trader-vic-04/04/12.webp)](../../docs/assets/handouts/trader-vic-04/04/12.webp)
 
 *图 12　图中的成交量 · [回看 19:21](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=1161)*
 
@@ -182,7 +182,7 @@
 
 ## 股指的真正作用
 
-[![第 4 课图 13　股指的真正作用](images/04/13.jpg)](images/04/13.jpg)
+[![第 4 课图 13　股指的真正作用](../../docs/assets/handouts/trader-vic-04/04/13.webp)](../../docs/assets/handouts/trader-vic-04/04/13.webp)
 
 *图 13　股指的真正作用 · [回看 20:39](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=1239)*
 
@@ -204,13 +204,13 @@
 
 那么今天这节课就教大家怎么看资金流进流出的，这个是我对道氏理论在实操意义上面的一个提炼。
 
-[![第 4 课图 14　两市指数叠图](images/04/14.jpg)](images/04/14.jpg)
+[![第 4 课图 14　两市指数叠图](../../docs/assets/handouts/trader-vic-04/04/14.webp)](../../docs/assets/handouts/trader-vic-04/04/14.webp)
 
 *图 14　两市指数叠图 · [回看 23:18](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=1398)*
 
 再回到我们的股指，什么时候上证升穿3288，跟这个深证一起运行在2019年的高点上方的时候，就表明全面牛市就开始了。大家拭目以待。
 
-[![第 4 课图 15　下一课《趋势的定义》](images/04/15.jpg)](images/04/15.jpg)
+[![第 4 课图 15　下一课《趋势的定义》](../../docs/assets/handouts/trader-vic-04/04/15.webp)](../../docs/assets/handouts/trader-vic-04/04/15.webp)
 
 *图 15　下一课《趋势的定义》 · [回看 23:35](https://www.bilibili.com/video/BV1Ak4y1B7ku/?t=1415)*
 

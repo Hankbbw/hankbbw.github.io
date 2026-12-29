@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.06 · [今日头条原视频 ↗](https://www.toutiao.com/video/7015956024414700068/)
 
-[![第 040 课图 01　原课件](images/040-01.jpg)](images/040-01.jpg)
+[![第 040 课图 01　原课件](../../docs/assets/handouts/bonds-040/040-01.webp)](../../docs/assets/handouts/bonds-040/040-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7015956024414700068/?t=0)*
 
 好，法国看到今天各种币，他会说，哎，你们这些都是小儿科。因为法国说当年18世纪的时候，我才是这个撒币减债的一个鼻祖。这怎么回事呢？这节课给大家解锁这个知识。我是奇衡 DK-Capital，长按点赞强烈推荐。
 
-[![第 040 课图 02　原课件](images/040-02.jpg)](images/040-02.jpg)
+[![第 040 课图 02　原课件](../../docs/assets/handouts/bonds-040/040-02.webp)](../../docs/assets/handouts/bonds-040/040-02.webp)
 
 *图 02 · [回看 00:26](https://www.toutiao.com/video/7015956024414700068/?t=26)*
 
@@ -36,7 +36,7 @@
 
 所以你会突然间醒悟，为什么会存在这些币，尤其是这些币的期货？然后为什么这些币的波动会那么大？分分钟一夜一堆人爆仓，为什么会这样子？就是因为在美国那边现在纽交所是可以用美国国债来作为保证金的。大家要知道这个常识。
 
-[![第 040 课图 03　原课件](images/040-03.jpg)](images/040-03.jpg)
+[![第 040 课图 03　原课件](../../docs/assets/handouts/bonds-040/040-03.webp)](../../docs/assets/handouts/bonds-040/040-03.webp)
 
 *图 03 · [回看 05:26](https://www.toutiao.com/video/7015956024414700068/?t=326)*
 

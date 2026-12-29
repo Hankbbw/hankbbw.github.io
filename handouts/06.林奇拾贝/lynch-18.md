@@ -4,7 +4,7 @@
 
 ## 开银行，不是说你有钱就行了
 
-[![第 18 课图 01](images/18/01.jpg)](images/18/01.jpg)
+[![第 18 课图 01](../../docs/assets/handouts/lynch-18/18/01.webp)](../../docs/assets/handouts/lynch-18/18/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=0)*
 
@@ -14,7 +14,7 @@
 
 这个主人翁在第五季就遭遇了剧情杀。怎么把他弄下线的呢？就是用开银行。开银行之前，意气风发的亿万富翁。他的助手问他，啊，你要开银行啊？亿万富翁Bobby说呢，是啊，我要开银行。然后他助手就调侃他，哦，你打算去抢银行吧，开一家来抢，是吧？
 
-[![第 18 课图 02](images/18/02.jpg)](images/18/02.jpg)
+[![第 18 课图 02](../../docs/assets/handouts/lynch-18/18/02.webp)](../../docs/assets/handouts/lynch-18/18/02.webp)
 
 *图 02 · [回看 01:26](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=86)*
 
@@ -22,11 +22,11 @@
 
 他犯了什么事呢？就是在美国，某一些植物的种植业，我们就不点名了，某些植物的种植业是不合法的。然后他为了吸储，就是吸取这个储蓄以及放贷，就沾上了这种不合法的植物种植业，然后就完蛋了，是吧？然后违法了，还要被捕，而且这是板上钉钉的事情，走投无路了。所以他只能够把自己80亿的美元的身家，以20亿左右贱卖给了他的对手。
 
-[![第 18 课图 03](images/18/03.jpg)](images/18/03.jpg)
+[![第 18 课图 03](../../docs/assets/handouts/lynch-18/18/03.webp)](../../docs/assets/handouts/lynch-18/18/03.webp)
 
 *图 03 · [回看 02:26](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=146)*
 
-[![第 18 课图 04](images/18/04.jpg)](images/18/04.jpg)
+[![第 18 课图 04](../../docs/assets/handouts/lynch-18/18/04.webp)](../../docs/assets/handouts/lynch-18/18/04.webp)
 
 *图 04 · [回看 02:48](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=168)*
 
@@ -34,7 +34,7 @@
 
 可以推广到金融领域的其他行业，都是这样的。凡是要消耗资本金的，要么你很有钱，要么很有钱的人支持你。你如果这两个条件达不到的话，你又想做金融，那你就老老实实去打工。
 
-[![第 18 课图 05](images/18/05.jpg)](images/18/05.jpg)
+[![第 18 课图 05](../../docs/assets/handouts/lynch-18/18/05.webp)](../../docs/assets/handouts/lynch-18/18/05.webp)
 
 *图 05 · [回看 03:34](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=214)*
 
@@ -42,7 +42,7 @@
 
 ## 这生意只要有钱就能赚更多的钱？
 
-[![第 18 课图 06](images/18/06.jpg)](images/18/06.jpg)
+[![第 18 课图 06](../../docs/assets/handouts/lynch-18/18/06.webp)](../../docs/assets/handouts/lynch-18/18/06.webp)
 
 *图 06 · [回看 04:18](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=258)*
 
@@ -54,7 +54,7 @@
 
 你看一看这个漂亮国的一些大公司，上市公司，看一看它前十大股东，基本上就这三家在争前三，然后有时候是巴菲特的伯克希尔·哈撒韦，有的时候。强调一下，本课内容，全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 18 课图 07](images/18/07.jpg)](images/18/07.jpg)
+[![第 18 课图 07](../../docs/assets/handouts/lynch-18/18/07.webp)](../../docs/assets/handouts/lynch-18/18/07.webp)
 
 *图 07 · [回看 06:08](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=368)*
 
@@ -66,7 +66,7 @@
 
 ## 守住这三个原则
 
-[![第 18 课图 08](images/18/08.jpg)](images/18/08.jpg)
+[![第 18 课图 08](../../docs/assets/handouts/lynch-18/18/08.webp)](../../docs/assets/handouts/lynch-18/18/08.webp)
 
 *图 08 · [回看 07:32](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=452)*
 
@@ -76,7 +76,7 @@
 
 那么这个系列的课程主要重点讲的是坐标原则，就值价校验。就是我平时去做调研，尤其是这个公司，公司跟商品不一样，公司的话，它是一门生意。你需要去调研，去了解清楚，然后再跟市场对它的看法做比较，你才能够知道市场对还是错。
 
-[![第 18 课图 09](images/18/09.jpg)](images/18/09.jpg)
+[![第 18 课图 09](../../docs/assets/handouts/lynch-18/18/09.webp)](../../docs/assets/handouts/lynch-18/18/09.webp)
 
 *图 09 · [回看 08:48](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=528)*
 
@@ -84,7 +84,7 @@
 
 ## 银行业的正确打开顺序
 
-[![第 18 课图 10](images/18/10.jpg)](images/18/10.jpg)
+[![第 18 课图 10](../../docs/assets/handouts/lynch-18/18/10.webp)](../../docs/assets/handouts/lynch-18/18/10.webp)
 
 *图 10 · [回看 09:16](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=556)*
 
@@ -92,7 +92,7 @@
 
 你先把区位、产业和储备，储备就包含了抵押物跟质押物，已经包含在里面了。你搞清楚这三个东西，那么其他一些指标是结果。你没有办法通过结果来预测下一个结果，但是你可以通过结果产生的机制，来判断后面有没有更好的结果，或者说会不会变得更坏。这个是可以的，但是你没办法通过结果的数字来判断这个结果未来会怎么样子。
 
-[![第 18 课图 11](images/18/11.jpg)](images/18/11.jpg)
+[![第 18 课图 11](../../docs/assets/handouts/lynch-18/18/11.webp)](../../docs/assets/handouts/lynch-18/18/11.webp)
 
 *图 11 · [回看 10:26](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=626)*
 
@@ -100,7 +100,7 @@
 
 表面上看风险小了，实际上在损害它的客户群体，这个是不可取的。那么开银行通常会有什么样的风险呢？我们来看一下漂亮国过去几十年遇到的事情。比如说你会遇到生意难做，突然间全球的价格就变得混乱了，因为你刚好在70年代就会遇到布雷顿森林体系崩溃，然后漂亮国处于这个十年的滞胀。
 
-[![第 18 课图 12](images/18/12.jpg)](images/18/12.jpg)
+[![第 18 课图 12](../../docs/assets/handouts/lynch-18/18/12.webp)](../../docs/assets/handouts/lynch-18/18/12.webp)
 
 *图 12 · [回看 11:27](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=687)*
 
@@ -110,7 +110,7 @@
 
 也就是说你把钱借回来，根本都赚不回这个钱的利息，存款利息，拆借利息。所以到了1989年的时候，美国的这种储贷协会，就相当于地方银行，就没了一半。历史上叫储贷危机。
 
-[![第 18 课图 13](images/18/13.jpg)](images/18/13.jpg)
+[![第 18 课图 13](../../docs/assets/handouts/lynch-18/18/13.webp)](../../docs/assets/handouts/lynch-18/18/13.webp)
 
 *图 13 · [回看 13:29](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=809)*
 
@@ -122,7 +122,7 @@
 
 然后请把“房地产景气度持续提升”打在屏幕上。这个房产是美国的重要的抵押物，一个人的信用主要就是看他有没有这个抵押物。这个抵押物是什么？就是他的房产，在美国。那么这个过程当中，80年代里根就减税，相当于给企业、中小企业发钱。
 
-[![第 18 课图 14](images/18/14.jpg)](images/18/14.jpg)
+[![第 18 课图 14](../../docs/assets/handouts/lynch-18/18/14.webp)](../../docs/assets/handouts/lynch-18/18/14.webp)
 
 *图 14 · [回看 15:42](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=942)*
 
@@ -130,7 +130,7 @@
 
 那么在这个过程当中，这10年里面的话，90年代这10年的话，美国银行业的不良率是持续下降的。不单只不良率持续下降，你能想象当时这个漂亮国的这个政府居然还有盈余，年度盈余，然后还开始还这个国债。然后你以为一切都向好的时候，到了08年发生这个次贷危机。
 
-[![第 18 课图 15](images/18/15.jpg)](images/18/15.jpg)
+[![第 18 课图 15](../../docs/assets/handouts/lynch-18/18/15.webp)](../../docs/assets/handouts/lynch-18/18/15.webp)
 
 *图 15 · [回看 16:46](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=1006)*
 
@@ -142,7 +142,7 @@
 
 ## 直接叫做Bank of America
 
-[![第 18 课图 16](images/18/16.jpg)](images/18/16.jpg)
+[![第 18 课图 16](../../docs/assets/handouts/lynch-18/18/16.webp)](../../docs/assets/handouts/lynch-18/18/16.webp)
 
 *图 16 · [回看 18:36](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=1116)*
 
@@ -164,13 +164,13 @@
 
 ## 区位，location，产业，industry，还有储备，reserve
 
-[![第 18 课图 17](images/18/17.jpg)](images/18/17.jpg)
+[![第 18 课图 17](../../docs/assets/handouts/lynch-18/18/17.webp)](../../docs/assets/handouts/lynch-18/18/17.webp)
 
 *图 17 · [回看 22:32](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=1352)*
 
 好，银行业的正确打开顺序，区位，location，产业，industry，还有储备，reserve。储备里面的话，当然会包括了抵押物和质押物。抵押跟质押的区别是什么？抵押跟质押的区别是什么？Collateral跟pledge区别是什么？质押是可以包括知识产权的，抵押的话大多数不动产，基本上有个概念就行。
 
-[![第 18 课图 18](images/18/18.jpg)](images/18/18.jpg)
+[![第 18 课图 18](../../docs/assets/handouts/lynch-18/18/18.webp)](../../docs/assets/handouts/lynch-18/18/18.webp)
 
 *图 18 · [回看 23:08](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=1388)*
 
@@ -182,7 +182,7 @@
 
 好，那个加州，加利福尼亚州的话，全美第二大国际金融中心，有粮、有工业、有黄金，你还担心没金融吗？举足轻重，这个州，对于漂亮国来说。好，那讲了区位之后，加利福尼亚州还有什么东西？美国银行发家就是在加利福尼亚州，它的第一个产业就是军工。军工这个说法不完全对，其实它是先进制造业全产业链，这个表述才对。
 
-[![第 18 课图 19](images/18/19.jpg)](images/18/19.jpg)
+[![第 18 课图 19](../../docs/assets/handouts/lynch-18/18/19.webp)](../../docs/assets/handouts/lynch-18/18/19.webp)
 
 *图 19 · [回看 25:26](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=1526)*
 
@@ -192,7 +192,7 @@
 
 ## 你只有理解了硅谷，你才能够理解大湾区
 
-[![第 18 课图 20](images/18/20.jpg)](images/18/20.jpg)
+[![第 18 课图 20](../../docs/assets/handouts/lynch-18/18/20.webp)](../../docs/assets/handouts/lynch-18/18/20.webp)
 
 *图 20 · [回看 26:52](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=1612)*
 
@@ -208,7 +208,7 @@
 
 然后后来有了互联网之后，那么硅谷的话就不再单纯去做那个硬件了，还会做软件。那么到了21世纪初的话，软件基本上做到尽头了，就出现了什么？工业，工业4.0。那么你们看完这个硅谷的昨天与今天之后，你就要更加地有信心，知道吧？对国家有信心。
 
-[![第 18 课图 21](images/18/21.jpg)](images/18/21.jpg)
+[![第 18 课图 21](../../docs/assets/handouts/lynch-18/18/21.webp)](../../docs/assets/handouts/lynch-18/18/21.webp)
 
 *图 21 · [回看 31:28](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=1888)*
 
@@ -218,7 +218,7 @@
 
 ## 遇到危机的时候你凭什么能活下来？
 
-[![第 18 课图 22](images/18/22.jpg)](images/18/22.jpg)
+[![第 18 课图 22](../../docs/assets/handouts/lynch-18/18/22.webp)](../../docs/assets/handouts/lynch-18/18/22.webp)
 
 *图 22 · [回看 32:46](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=1966)*
 
@@ -226,7 +226,7 @@
 
 现在唯一的问题就在于，你赚钱，赚钱，然后遇到危机的时候你凭什么能活下来？为什么在2011年，它出现危机的时候，伯克希尔·哈撒韦愿意买它的优先股？为什么？救助它，为什么？那为什么巴菲特会救助高盛，而不救助雷曼兄弟呢？
 
-[![第 18 课图 23](images/18/23.jpg)](images/18/23.jpg)
+[![第 18 课图 23](../../docs/assets/handouts/lynch-18/18/23.webp)](../../docs/assets/handouts/lynch-18/18/23.webp)
 
 *图 23 · [回看 33:47](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=2027)*
 
@@ -252,7 +252,7 @@
 
 ## 零售业不可能三角
 
-[![第 18 课图 24](images/18/24.jpg)](images/18/24.jpg)
+[![第 18 课图 24](../../docs/assets/handouts/lynch-18/18/24.webp)](../../docs/assets/handouts/lynch-18/18/24.webp)
 
 *图 24 · [回看 39:02](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=2342)*
 
@@ -260,7 +260,7 @@
 
 好，这个叫做金融业不可能三角。所谓的不可能三角，都是最多只能够得到两个，必须放弃其中一个。但是金融业有一个很大的特殊性，尤其是银行。银行你要做百年老店的话，你是不能够放弃安全性的。
 
-[![第 18 课图 25](images/18/25.jpg)](images/18/25.jpg)
+[![第 18 课图 25](../../docs/assets/handouts/lynch-18/18/25.webp)](../../docs/assets/handouts/lynch-18/18/25.webp)
 
 *图 25 · [回看 39:39](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=2379)*
 
@@ -282,7 +282,7 @@
 
 所以你安全性必须要有一个背后的一个财团支持，实业的财团支持才行。所以你掌握了这一页PPT之后，你就一眼就能够看明白每一个银行的情况，研究它的区位，研究它服务的产业是什么。
 
-[![第 18 课图 26](images/18/26.jpg)](images/18/26.jpg)
+[![第 18 课图 26](../../docs/assets/handouts/lynch-18/18/26.webp)](../../docs/assets/handouts/lynch-18/18/26.webp)
 
 *图 26 · [回看 44:00](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=2640)*
 
@@ -290,13 +290,13 @@
 
 好，在11月26号之前，本课分享数大于800，解锁先锋、黑石与贝莱德。你随便翻一翻别人的这个前十大股东列表，你都会发现就是三个公司的排列组合。怎么回事呢？好像全美国优质资产都在这三家的账目上，怎么回事？如果你分享数大于800，我就讲。否则的话我就继续跳下去讲下一个主课了，好吧？
 
-[![第 18 课图 27](images/18/27.jpg)](images/18/27.jpg)
+[![第 18 课图 27](../../docs/assets/handouts/lynch-18/18/27.webp)](../../docs/assets/handouts/lynch-18/18/27.webp)
 
 *图 27 · [回看 45:12](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=2712)*
 
 我们最后过一下，这个是我们在讲的系列。坚持学习，以前学过的模型。好，今天讲到这里。
 
-[![第 18 课图 28](images/18/28.jpg)](images/18/28.jpg)
+[![第 18 课图 28](../../docs/assets/handouts/lynch-18/18/28.webp)](../../docs/assets/handouts/lynch-18/18/28.webp)
 
 *图 28 · [回看 45:28](https://www.bilibili.com/video/BV1VG4y1Z79N/?t=2728)*
 

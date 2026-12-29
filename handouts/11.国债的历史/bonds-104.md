@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.03.27 · [今日头条原视频 ↗](https://www.toutiao.com/video/7079656337524654622/)
 
-[![第 104 课图 01　原课件](images/104-01.jpg)](images/104-01.jpg)
+[![第 104 课图 01　原课件](../../docs/assets/handouts/bonds-104/104-01.webp)](../../docs/assets/handouts/bonds-104/104-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7079656337524654622/?t=0)*
 
@@ -10,7 +10,7 @@
 
 长按点赞，强烈推荐。
 
-[![第 104 课图 02　原课件](images/104-02.jpg)](images/104-02.jpg)
+[![第 104 课图 02　原课件](../../docs/assets/handouts/bonds-104/104-02.webp)](../../docs/assets/handouts/bonds-104/104-02.webp)
 
 *图 02 · [回看 00:25](https://www.toutiao.com/video/7079656337524654622/?t=25)*
 
@@ -22,7 +22,7 @@
 
 但没想到德国一战被打败了。打败了怎么办呢？赫弗里希说，我没考虑过这个问题，是吧？
 
-[![第 104 课图 03　原课件](images/104-03.jpg)](images/104-03.jpg)
+[![第 104 课图 03　原课件](../../docs/assets/handouts/bonds-104/104-03.webp)](../../docs/assets/handouts/bonds-104/104-03.webp)
 
 *图 03 · [回看 01:45](https://www.toutiao.com/video/7079656337524654622/?t=105)*
 
@@ -32,7 +32,7 @@
 
 但是呢，这样一个提法呢就导致了很多事情在战争过程当中乱来。
 
-[![第 104 课图 04　原课件](images/104-04.jpg)](images/104-04.jpg)
+[![第 104 课图 04　原课件](../../docs/assets/handouts/bonds-104/104-04.webp)](../../docs/assets/handouts/bonds-104/104-04.webp)
 
 *图 04 · [回看 02:28](https://www.toutiao.com/video/7079656337524654622/?t=148)*
 

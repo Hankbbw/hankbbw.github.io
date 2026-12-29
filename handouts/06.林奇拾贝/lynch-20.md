@@ -4,7 +4,7 @@
 
 ## 最后的贷款人最后会把钱给谁？
 
-[![第 20 课图 01](images/20/01.jpg)](images/20/01.jpg)
+[![第 20 课图 01](../../docs/assets/handouts/lynch-20/20/01.webp)](../../docs/assets/handouts/lynch-20/20/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=0)*
 
@@ -20,7 +20,7 @@
 
 ## 致经历了2022年的你们
 
-[![第 20 课图 02](images/20/02.jpg)](images/20/02.jpg)
+[![第 20 课图 02](../../docs/assets/handouts/lynch-20/20/02.webp)](../../docs/assets/handouts/lynch-20/20/02.webp)
 
 *图 02 · [回看 02:40](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=160)*
 
@@ -46,29 +46,29 @@
 
 ## 你别指望国王总能按时足额还本付息
 
-[![第 20 课图 03](images/20/03.jpg)](images/20/03.jpg)
+[![第 20 课图 03](../../docs/assets/handouts/lynch-20/20/03.webp)](../../docs/assets/handouts/lynch-20/20/03.webp)
 
 *图 03 · [回看 07:28](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=448)*
 
 你要学完我收藏夹里面的4加1，自己去收藏夹里面找，这些都是很经典的。你们很多时候都喜欢留言问我问题，但是那些留言区我一看就知道你没有把4加1看完，没有把4加1看完的话你是很难理解我的有一些观点的。
 
-[![第 20 课图 04](images/20/04.jpg)](images/20/04.jpg)
+[![第 20 课图 04](../../docs/assets/handouts/lynch-20/20/04.webp)](../../docs/assets/handouts/lynch-20/20/04.webp)
 
 *图 04 · [回看 07:52](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=472)*
 
 四大基本原则，我要求粉丝学习我课程的话，在应用上一定要坚持四大基本原则。排在第一位的是家国原则，你的净持仓方向要与国家利益相一致。不要学了一些知识之后就给国家添麻烦，我们要坚定不移地跟国家站在一起，知道吧？下面息价原则、取舍原则、坐标原则，这三个原则是应用上，应用层面的。
 
-[![第 20 课图 05](images/20/05.jpg)](images/20/05.jpg)
+[![第 20 课图 05](../../docs/assets/handouts/lynch-20/20/05.webp)](../../docs/assets/handouts/lynch-20/20/05.webp)
 
 *图 05 · [回看 08:30](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=510)*
 
 那么本系列的话主要是讲这个值价校验。那么说到《林奇拾贝》，我们讲的就是彼得·林奇。那么我们这个系列的话，是林奇13年里面，讲了零售、餐饮，讲了这个金融业。我最看重的就是什么？调研。这个系列课程就是回答大家一个问题，调研的时候究竟调研什么？这些就是从这个课程里面总结出来的一些模型。
 
-[![第 20 课图 06](images/20/06.jpg)](images/20/06.jpg)
+[![第 20 课图 06](../../docs/assets/handouts/lynch-20/20/06.webp)](../../docs/assets/handouts/lynch-20/20/06.webp)
 
 *图 06 · [回看 09:04](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=544)*
 
-[![第 20 课图 07](images/20/07.jpg)](images/20/07.jpg)
+[![第 20 课图 07](../../docs/assets/handouts/lynch-20/20/07.webp)](../../docs/assets/handouts/lynch-20/20/07.webp)
 
 *图 07 · [回看 09:10](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=550)*
 
@@ -78,7 +78,7 @@
 
 ## Too Big to Fail but Fail
 
-[![第 20 课图 08](images/20/08.jpg)](images/20/08.jpg)
+[![第 20 课图 08](../../docs/assets/handouts/lynch-20/20/08.webp)](../../docs/assets/handouts/lynch-20/20/08.webp)
 
 *图 08 · [回看 10:06](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=606)*
 
@@ -90,7 +90,7 @@
 
 ## 次贷危机的背景
 
-[![第 20 课图 09](images/20/09.jpg)](images/20/09.jpg)
+[![第 20 课图 09](../../docs/assets/handouts/lynch-20/20/09.webp)](../../docs/assets/handouts/lynch-20/20/09.webp)
 
 *图 09 · [回看 11:39](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=699)*
 
@@ -100,7 +100,7 @@
 
 那么它刺激低收入人群去买房，那么它的楼市就繁荣了，房价上涨了。房价上涨的话会产生一个幻觉，什么？银行或者其他金融机构会认为，放房贷风险很低。这是当时的一个情况。然后银行还是学了一点现代金融知识的，分散。它把这些有问题的贷款分散，再打包，搞成新的一个证券，打包卖出去，这叫什么？资产证券化。
 
-[![第 20 课图 10](images/20/10.jpg)](images/20/10.jpg)
+[![第 20 课图 10](../../docs/assets/handouts/lynch-20/20/10.webp)](../../docs/assets/handouts/lynch-20/20/10.webp)
 
 *图 10 · [回看 13:55](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=835)*
 
@@ -112,7 +112,7 @@
 
 导致那些假设这些人还房贷的这些资产证券化产品，突然间没了现金流。因为它假设下个月、下个月、下个月都会有这些购房者来还房贷，结果他们把钥匙一插，没了。资产证券化产品它的抵押物只剩下什么？就房子。然后如果房价跌的话，当时发生的情况就是，要处置这些抵押物也非常难。
 
-[![第 20 课图 11](images/20/11.jpg)](images/20/11.jpg)
+[![第 20 课图 11](../../docs/assets/handouts/lynch-20/20/11.webp)](../../docs/assets/handouts/lynch-20/20/11.webp)
 
 *图 11 · [回看 16:20](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=980)*
 
@@ -128,7 +128,7 @@
 
 ## 次贷危机的起点是微软的反垄断立案
 
-[![第 20 课图 12](images/20/12.jpg)](images/20/12.jpg)
+[![第 20 课图 12](../../docs/assets/handouts/lynch-20/20/12.webp)](../../docs/assets/handouts/lynch-20/20/12.webp)
 
 *图 12 · [回看 18:43](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=1123)*
 
@@ -148,7 +148,7 @@
 
 ## 零首付、浮动利率、次级房贷
 
-[![第 20 课图 13](images/20/13.jpg)](images/20/13.jpg)
+[![第 20 课图 13](../../docs/assets/handouts/lynch-20/20/13.webp)](../../docs/assets/handouts/lynch-20/20/13.webp)
 
 *图 13 · [回看 23:17](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=1397)*
 
@@ -170,7 +170,7 @@
 
 好了，08年3月，第五大投行贝尔斯登宣告进ICU。摩根大通说，你不行，你不能进ICU。以前我课上讲过了，贝尔斯登是干嘛的？是用来调控白银价格的。那么现在谁调控白银价格啊？就是收购了贝尔斯登的摩根大通在双引号“调控”白银价格。
 
-[![第 20 课图 14](images/20/14.jpg)](images/20/14.jpg)
+[![第 20 课图 14](../../docs/assets/handouts/lynch-20/20/14.webp)](../../docs/assets/handouts/lynch-20/20/14.webp)
 
 *图 14 · [回看 28:15](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=1695)*
 
@@ -182,7 +182,7 @@
 
 ## 房利美跟房地美的前世今生
 
-[![第 20 课图 15](images/20/15.jpg)](images/20/15.jpg)
+[![第 20 课图 15](../../docs/assets/handouts/lynch-20/20/15.webp)](../../docs/assets/handouts/lynch-20/20/15.webp)
 
 *图 15 · [回看 30:06](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=1806)*
 
@@ -194,7 +194,7 @@
 
 那么合作建房是怎么回事呢？引入私人资本去建这个公共住房。这个时候谁登场了？就是川普的老爸，就是做这个的，跟政府合作建房的开发商。然后川普说这个建这个房不赚钱，川普就搞什么？就把这个老旧的美国建筑改装成酒店卖出来。这里插一个知识点。
 
-[![第 20 课图 16](images/20/16.jpg)](images/20/16.jpg)
+[![第 20 课图 16](../../docs/assets/handouts/lynch-20/20/16.webp)](../../docs/assets/handouts/lynch-20/20/16.webp)
 
 *图 16 · [回看 32:22](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=1942)*
 
@@ -210,7 +210,7 @@
 
 ## 彼得·林奇、巴菲特时代的房利美、房地美
 
-[![第 20 课图 17](images/20/17.jpg)](images/20/17.jpg)
+[![第 20 课图 17](../../docs/assets/handouts/lynch-20/20/17.webp)](../../docs/assets/handouts/lynch-20/20/17.webp)
 
 *图 17 · [回看 35:14](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2114)*
 
@@ -220,7 +220,7 @@
 
 那么第四个是它买下抵押贷款等于什么？对于这些小银行来说，等于联邦政府兜底了，它不用承担这个风险。这就消除了银行信用风险和利率风险，使得银行不必担心客户拖欠贷款，或者说还贷期间利率上涨。第五，它特色是什么呢？是它使美国成为世界上仅有的两个提供30年固定利率住房抵押贷款的国家之一。
 
-[![第 20 课图 18](images/20/18.jpg)](images/20/18.jpg)
+[![第 20 课图 18](../../docs/assets/handouts/lynch-20/20/18.webp)](../../docs/assets/handouts/lynch-20/20/18.webp)
 
 *图 18 · [回看 36:54](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2214)*
 
@@ -228,13 +228,13 @@
 
 ## 好贷与次贷
 
-[![第 20 课图 19](images/20/19.jpg)](images/20/19.jpg)
+[![第 20 课图 19](../../docs/assets/handouts/lynch-20/20/19.webp)](../../docs/assets/handouts/lynch-20/20/19.webp)
 
 *图 19 · [回看 37:36](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2256)*
 
 然后2004年到2008年的话，好贷与次贷，房利美和房地美，它主要是做什么？优质抵押贷款和次贷里面比较优质的。那华尔街的话专门收这个什么？次贷，越烂的他们越收，尤其是零首付浮动利率次级房贷，拿来打包，下一张看。
 
-[![第 20 课图 20](images/20/20.jpg)](images/20/20.jpg)
+[![第 20 课图 20](../../docs/assets/handouts/lynch-20/20/20.webp)](../../docs/assets/handouts/lynch-20/20/20.webp)
 
 *图 20 · [回看 38:05](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2285)*
 
@@ -246,7 +246,7 @@
 
 那么零首付、浮动利率、次级房贷本身是什么？是一个必输的设计。所以整个次级房贷流转产业链就玩起了什么？击鼓传花呀。首先银行放贷，打包债权转让，回款之后继续放贷，其实这个没毛病。如果银行坚持这样做没毛病。
 
-[![第 20 课图 21](images/20/21.jpg)](images/20/21.jpg)
+[![第 20 课图 21](../../docs/assets/handouts/lynch-20/20/21.webp)](../../docs/assets/handouts/lynch-20/20/21.webp)
 
 *图 21 · [回看 40:31](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2431)*
 
@@ -254,7 +254,7 @@
 
 好了，设计对白什么？买吧，信用评级没事就行了，是吧？在这个层面来说它也没错。那问题来了，信用评级机构它不是很客观地去评价，是收钱办事的，就相当于这个比赛的评委是收钱的。三家说什么？买吧，怕出事的话买个保险就行了。
 
-[![第 20 课图 22](images/20/22.jpg)](images/20/22.jpg)
+[![第 20 课图 22](../../docs/assets/handouts/lynch-20/20/22.webp)](../../docs/assets/handouts/lynch-20/20/22.webp)
 
 *图 22 · [回看 41:36](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2496)*
 
@@ -270,11 +270,11 @@
 
 ## 专治Too Big to Fail的亨利·保尔森
 
-[![第 20 课图 23](images/20/23.jpg)](images/20/23.jpg)
+[![第 20 课图 23](../../docs/assets/handouts/lynch-20/20/23.webp)](../../docs/assets/handouts/lynch-20/20/23.webp)
 
 *图 23 · [回看 44:00](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2640)*
 
-[![第 20 课图 24](images/20/24.jpg)](images/20/24.jpg)
+[![第 20 课图 24](../../docs/assets/handouts/lynch-20/20/24.webp)](../../docs/assets/handouts/lynch-20/20/24.webp)
 
 *图 24 · [回看 44:33](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2673)*
 
@@ -286,7 +286,7 @@
 
 那么保尔森认为你在监管上面你要做什么呢？防止他们相互关联，防止他们规模太大，降低这两种情况出现的可能性。那保尔森是个怎么样的人呢？你从这句话你就可以知道。他说过，在高盛，15%到20%的人创造了公司80%的价值，所以很多人可以裁掉，又不会影响公司业绩。
 
-[![第 20 课图 25](images/20/25.jpg)](images/20/25.jpg)
+[![第 20 课图 25](../../docs/assets/handouts/lynch-20/20/25.webp)](../../docs/assets/handouts/lynch-20/20/25.webp)
 
 *图 25 · [回看 46:44](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2804)*
 
@@ -294,7 +294,7 @@
 
 ## 雷曼兄弟为什么会倒掉？
 
-[![第 20 课图 26](images/20/26.jpg)](images/20/26.jpg)
+[![第 20 课图 26](../../docs/assets/handouts/lynch-20/20/26.webp)](../../docs/assets/handouts/lynch-20/20/26.webp)
 
 *图 26 · [回看 47:40](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2860)*
 
@@ -302,7 +302,7 @@
 
 雷曼自己估，至少高估了370亿美元。后来其他的机构帮它估的话，估到500多亿美元。本来巴克莱银行是准备收购雷曼的，但是英国政府否决了这个收购案。你会看到，他在著作里面会记录当时发生的一些情况，当事人，我们倾向于这个会更可信，比较直观，是吧？
 
-[![第 20 课图 27](images/20/27.jpg)](images/20/27.jpg)
+[![第 20 课图 27](../../docs/assets/handouts/lynch-20/20/27.webp)](../../docs/assets/handouts/lynch-20/20/27.webp)
 
 *图 27 · [回看 48:50](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=2930)*
 
@@ -310,19 +310,19 @@
 
 但是当时纽约联储的主席盖特纳马上就否决了摩根士丹利的前CEO的一个想法。那么他这个反应大家都懂了，就意味着连纽约联储，美联储里面最大的一个分支，都可能扛不住雷曼兄弟的真正的有毒资产规模。那么你想，美国国内的哪一家金融机构还敢出手，对吧？它逼得沃伦·巴菲特被迫承认自己不会用智能手机，没有接到雷曼兄弟的电话，求助电话，所以没有救它。
 
-[![第 20 课图 28](images/20/28.jpg)](images/20/28.jpg)
+[![第 20 课图 28](../../docs/assets/handouts/lynch-20/20/28.webp)](../../docs/assets/handouts/lynch-20/20/28.webp)
 
 *图 28 · [回看 50:30](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=3030)*
 
 那么当这个保尔森跟英国沟通的时候，他发现英国担心巴克莱出事，担心这个风险转嫁到巴克莱，导致了英国银行业崩盘。好，这里有一个阅读理解，请问他说，不会让英国纳税者为我们买单，这个纳税者是指普通老百姓，还是指英国掌握了绝大多数财富的少数人？打在屏幕上。是老百姓还是富人，这个纳税人？
 
-[![第 20 课图 29](images/20/29.jpg)](images/20/29.jpg)
+[![第 20 课图 29](../../docs/assets/handouts/lynch-20/20/29.webp)](../../docs/assets/handouts/lynch-20/20/29.webp)
 
 *图 29 · [回看 51:14](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=3074)*
 
 好，所以保尔森就马上意识到，哦，英国不救，那雷曼就死翘翘了。然后他放弃救雷曼的理由也是不想这个纳税人承担巨大的损失。所以我总结，这个次贷危机里面为什么雷曼兄弟没有人救助呢？简单来说就是漂亮国给腐国丢了一个手雷，简称“丢雷”。那么腐国捡起来扔回到漂亮国的坦克里面，然后手雷炸了。
 
-[![第 20 课图 30](images/20/30.jpg)](images/20/30.jpg)
+[![第 20 课图 30](../../docs/assets/handouts/lynch-20/20/30.webp)](../../docs/assets/handouts/lynch-20/20/30.webp)
 
 *图 30 · [回看 51:38](https://www.bilibili.com/video/BV1Ag411n7Pm/?t=3098)*
 

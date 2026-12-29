@@ -4,7 +4,7 @@
 
 ## 扩张门店要轻，建供应链要重
 
-[![第 8 课图 01](images/08/01.jpg)](images/08/01.jpg)
+[![第 8 课图 01](../../docs/assets/handouts/lynch-08/08/01.webp)](../../docs/assets/handouts/lynch-08/08/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV11P411V7oA/?t=0)*
 
@@ -22,35 +22,35 @@
 
 ## 本课主要解决三个问题
 
-[![第 8 课图 02](images/08/02.jpg)](images/08/02.jpg)
+[![第 8 课图 02](../../docs/assets/handouts/lynch-08/08/02.webp)](../../docs/assets/handouts/lynch-08/08/02.webp)
 
 *图 02 · [回看 02:19](https://www.bilibili.com/video/BV11P411V7oA/?t=139)*
 
 本课主要解决三个问题。第一个，为什么沃尔玛和彼得·林奇都hold不住的家装建材行业，而家得宝可以hold得住？第二个问题是家得宝凭什么打败劳氏成为美国家装建材行业的龙头？第三个问题是家得宝的模式，是不是在任何地方都能够复制的呢？不是的。
 
-[![第 8 课图 03](images/08/03.jpg)](images/08/03.jpg)
+[![第 8 课图 03](../../docs/assets/handouts/lynch-08/08/03.webp)](../../docs/assets/handouts/lynch-08/08/03.webp)
 
 *图 03 · [回看 02:40](https://www.bilibili.com/video/BV11P411V7oA/?t=160)*
 
 理解这三个问题。那么大家要学习我收藏夹里面的4加1个系列公开课，全系列免费。那么前面4个系列是学招式的，然后《与弈》的话是学内功的，大家一定要坚持学完。那么学习我的知识的话，要坚持我要求的四大基本原则，排在第一位的就是家国原则。你的净持仓方向与国家利益要相一致。不要学习了这些知识之后给国家添麻烦，我们要站在国家的同一边。
 
-[![第 8 课图 04](images/08/04.jpg)](images/08/04.jpg)
+[![第 8 课图 04](../../docs/assets/handouts/lynch-08/08/04.webp)](../../docs/assets/handouts/lynch-08/08/04.webp)
 
 *图 04 · [回看 02:55](https://www.bilibili.com/video/BV11P411V7oA/?t=175)*
 
 然后息价原则、取舍原则和坐标原则，三个重要的原则会在我的所有课程与这个专栏里面去渗透。那么本课，本系列重点讲坐标原则里面的值价校验。那彼得·林奇呢最强调的就是调研了。那么调研学什么呢？一定要学建立这个坐标的参照系，来值价校验。
 
-[![第 8 课图 05](images/08/05.jpg)](images/08/05.jpg)
+[![第 8 课图 05](../../docs/assets/handouts/lynch-08/08/05.webp)](../../docs/assets/handouts/lynch-08/08/05.webp)
 
 *图 05 · [回看 03:29](https://www.bilibili.com/video/BV11P411V7oA/?t=209)*
 
-[![第 8 课图 06](images/08/06.jpg)](images/08/06.jpg)
+[![第 8 课图 06](../../docs/assets/handouts/lynch-08/08/06.webp)](../../docs/assets/handouts/lynch-08/08/06.webp)
 
 *图 06 · [回看 03:49](https://www.bilibili.com/video/BV11P411V7oA/?t=229)*
 
 本课的精读框架是什么案例，什么模式，怎么应用，最后猝不及防地来一个课后练习。那么本课是两个大系列里面的第一部分，我们本课要讲零售业的最后一课。那么当我们讲完林奇十三年之后，我们就会开聂夫30年，John Neff，同样精彩。
 
-[![第 8 课图 07](images/08/07.jpg)](images/08/07.jpg)
+[![第 8 课图 07](../../docs/assets/handouts/lynch-08/08/07.webp)](../../docs/assets/handouts/lynch-08/08/07.webp)
 
 *图 07 · [回看 04:06](https://www.bilibili.com/video/BV11P411V7oA/?t=246)*
 
@@ -58,13 +58,13 @@
 
 ## 为什么沃尔玛和彼得·林奇都hold不住家装建材行业？
 
-[![第 8 课图 08](images/08/08.jpg)](images/08/08.jpg)
+[![第 8 课图 08](../../docs/assets/handouts/lynch-08/08/08.webp)](../../docs/assets/handouts/lynch-08/08/08.webp)
 
 *图 08 · [回看 04:16](https://www.bilibili.com/video/BV11P411V7oA/?t=256)*
 
 好，彼得·林奇家得宝案例精读，重视程度是26林奇。你会看到，麦哲伦基金50只重仓百货零售业股票里面，其中一个，红框里面的，Home Depot建材，就是家得宝。
 
-[![第 8 课图 09](images/08/09.jpg)](images/08/09.jpg)
+[![第 8 课图 09](../../docs/assets/handouts/lynch-08/08/09.webp)](../../docs/assets/handouts/lynch-08/08/09.webp)
 
 *图 09 · [回看 04:31](https://www.bilibili.com/video/BV11P411V7oA/?t=271)*
 
@@ -74,19 +74,19 @@
 
 那么同样的，不是说山姆店栽跟头，林奇也栽跟头。他在卖飞排行榜里面，这个家得宝是排第二的。为什么会这样呢？因为这个家装行业、建材行业不好理解。存在一个山姆店攻不下的零售细分市场。你学懂了这个细分市场，有助于你理解整个零售业。刚才已经讲过了，这个山姆店已经搁置了进军这个家装行业。你看它想什么？建材、销售、安装、金融一系列，是吧？
 
-[![第 8 课图 10](images/08/10.jpg)](images/08/10.jpg)
+[![第 8 课图 10](../../docs/assets/handouts/lynch-08/08/10.webp)](../../docs/assets/handouts/lynch-08/08/10.webp)
 
 *图 10 · [回看 05:22](https://www.bilibili.com/video/BV11P411V7oA/?t=322)*
 
 那么那是因为什么？美国的家装行业经过百年发展，形成了世界上第一大家居建材零售商，家得宝。那第二大呢就是劳氏。导致呢这个山姆店呢，连粥都没得吃了，想进这个细分领域。
 
-[![第 8 课图 11](images/08/11.jpg)](images/08/11.jpg)
+[![第 8 课图 11](../../docs/assets/handouts/lynch-08/08/11.webp)](../../docs/assets/handouts/lynch-08/08/11.webp)
 
 *图 11 · [回看 05:55](https://www.bilibili.com/video/BV11P411V7oA/?t=355)*
 
 那彼得·林奇的话呢，他的卖飞排行榜里面，第一名是玩具反斗城，第二名就是这个家得宝了。拿了一年之后就换了，换了之后怎么样？后续15年来了26个林奇。
 
-[![第 8 课图 12](images/08/12.jpg)](images/08/12.jpg)
+[![第 8 课图 12](../../docs/assets/handouts/lynch-08/08/12.webp)](../../docs/assets/handouts/lynch-08/08/12.webp)
 
 *图 12 · [回看 06:16](https://www.bilibili.com/video/BV11P411V7oA/?t=376)*
 
@@ -128,7 +128,7 @@
 
 ## 家得宝的发展过程
 
-[![第 8 课图 13](images/08/13.jpg)](images/08/13.jpg)
+[![第 8 课图 13](../../docs/assets/handouts/lynch-08/08/13.webp)](../../docs/assets/handouts/lynch-08/08/13.webp)
 
 *图 13 · [回看 11:38](https://www.bilibili.com/video/BV11P411V7oA/?t=698)*
 
@@ -158,7 +158,7 @@
 
 ## 零售业不可能三角
 
-[![第 8 课图 14](images/08/14.jpg)](images/08/14.jpg)
+[![第 8 课图 14](../../docs/assets/handouts/lynch-08/08/14.webp)](../../docs/assets/handouts/lynch-08/08/14.webp)
 
 *图 14 · [回看 15:38](https://www.bilibili.com/video/BV11P411V7oA/?t=938)*
 
@@ -180,7 +180,7 @@
 
 ## DIY等于没服务，等于低成本
 
-[![第 8 课图 15](images/08/15.jpg)](images/08/15.jpg)
+[![第 8 课图 15](../../docs/assets/handouts/lynch-08/08/15.webp)](../../docs/assets/handouts/lynch-08/08/15.webp)
 
 *图 15 · [回看 18:27](https://www.bilibili.com/video/BV11P411V7oA/?t=1107)*
 
@@ -190,7 +190,7 @@
 
 低成本，它省了非常非常多的服务员，然后还不断地向你营销说它服务很好。你服务好的话呢，应该煮好了塞到我嘴边，这个才叫服务好。当然这个是很极端的，你起码帮我煮。所有自助的，自己烤肉，自己涮，这些都是没有服务的，不谈什么服务好。
 
-[![第 8 课图 16](images/08/16.jpg)](images/08/16.jpg)
+[![第 8 课图 16](../../docs/assets/handouts/lynch-08/08/16.webp)](../../docs/assets/handouts/lynch-08/08/16.webp)
 
 *图 16 · [回看 19:43](https://www.bilibili.com/video/BV11P411V7oA/?t=1183)*
 
@@ -216,13 +216,13 @@
 
 ## 家得宝凭什么打败劳氏？
 
-[![第 8 课图 17](images/08/17.jpg)](images/08/17.jpg)
+[![第 8 课图 17](../../docs/assets/handouts/lynch-08/08/17.webp)](../../docs/assets/handouts/lynch-08/08/17.webp)
 
 *图 17 · [回看 23:21](https://www.bilibili.com/video/BV11P411V7oA/?t=1401)*
 
 好，第二个问题，家得宝凭什么打败劳氏，成为美国家装建材行业龙头呢？当然这个封面是纯粹搞笑的，是碰巧看到了。劳氏简称叫LOW。当然这个是它的一个简称啊，真正原因肯定不是因为这么肤浅的一个答案。
 
-[![第 8 课图 18](images/08/18.jpg)](images/08/18.jpg)
+[![第 8 课图 18](../../docs/assets/handouts/lynch-08/08/18.webp)](../../docs/assets/handouts/lynch-08/08/18.webp)
 
 *图 18 · [回看 23:48](https://www.bilibili.com/video/BV11P411V7oA/?t=1428)*
 
@@ -232,7 +232,7 @@
 
 ## 客户分类也是一模一样的
 
-[![第 8 课图 19](images/08/19.jpg)](images/08/19.jpg)
+[![第 8 课图 19](../../docs/assets/handouts/lynch-08/08/19.webp)](../../docs/assets/handouts/lynch-08/08/19.webp)
 
 *图 19 · [回看 24:39](https://www.bilibili.com/video/BV11P411V7oA/?t=1479)*
 
@@ -246,7 +246,7 @@
 
 所以家得宝是一个to B的逻辑。但是呢，劳氏呢，在2018年以前的话呢，都主要是对这个个人消费者去服务的，依靠众多的店面来做这个大量人群。所以的话呢，它做to B是比这个家得宝呢，是晚了十年的。所以它主要还是to C的逻辑。这十年呢，沧海桑田呢。
 
-[![第 8 课图 20](images/08/20.jpg)](images/08/20.jpg)
+[![第 8 课图 20](../../docs/assets/handouts/lynch-08/08/20.webp)](../../docs/assets/handouts/lynch-08/08/20.webp)
 
 *图 20 · [回看 26:37](https://www.bilibili.com/video/BV11P411V7oA/?t=1597)*
 
@@ -268,13 +268,13 @@
 
 ## 家得宝的模式为什么没有能在中国市场复制呢？
 
-[![第 8 课图 21](images/08/21.jpg)](images/08/21.jpg)
+[![第 8 课图 21](../../docs/assets/handouts/lynch-08/08/21.webp)](../../docs/assets/handouts/lynch-08/08/21.webp)
 
 *图 21 · [回看 29:20](https://www.bilibili.com/video/BV11P411V7oA/?t=1760)*
 
 好，最后一个问题了，家得宝的模式为什么没有能在中国市场复制呢？家得宝和劳氏分别占有这个美国30%和19%的市场份额，而中国最大的家装公司仅占国内市场份额的2%。但是家得宝07年进入中国市场，12年就撤退了。给大家讲一讲国内家装建材市场的发展。
 
-[![第 8 课图 22](images/08/22.jpg)](images/08/22.jpg)
+[![第 8 课图 22](../../docs/assets/handouts/lynch-08/08/22.webp)](../../docs/assets/handouts/lynch-08/08/22.webp)
 
 *图 22 · [回看 29:41](https://www.bilibili.com/video/BV11P411V7oA/?t=1781)*
 
@@ -296,7 +296,7 @@
 
 ## 零售业三个阶段
 
-[![第 8 课图 23](images/08/23.jpg)](images/08/23.jpg)
+[![第 8 课图 23](../../docs/assets/handouts/lynch-08/08/23.webp)](../../docs/assets/handouts/lynch-08/08/23.webp)
 
 *图 23 · [回看 32:27](https://www.bilibili.com/video/BV11P411V7oA/?t=1947)*
 
@@ -334,7 +334,7 @@
 
 ## 这个行业变迁背后的力量是内卷
 
-[![第 8 课图 24](images/08/24.jpg)](images/08/24.jpg)
+[![第 8 课图 24](../../docs/assets/handouts/lynch-08/08/24.webp)](../../docs/assets/handouts/lynch-08/08/24.webp)
 
 *图 24 · [回看 37:44](https://www.bilibili.com/video/BV11P411V7oA/?t=2264)*
 
@@ -342,7 +342,7 @@
 
 正是因为人人都要赢，人人都要最好的，所以大家都输了。大家去竞争了。那么这个竞争这个东西呢，是亚当·斯密最初把它建模搞出来的，内卷之父。
 
-[![第 8 课图 25](images/08/25.jpg)](images/08/25.jpg)
+[![第 8 课图 25](../../docs/assets/handouts/lynch-08/08/25.webp)](../../docs/assets/handouts/lynch-08/08/25.webp)
 
 *图 25 · [回看 38:12](https://www.bilibili.com/video/BV11P411V7oA/?t=2292)*
 
@@ -358,7 +358,7 @@
 
 然后沃伦·巴菲特说，没有你讲的那么复杂。我以这个投资为例，投资总是反人性的，所以投资成功的秘诀是什么？没人性。同意请扣1啊。
 
-[![第 8 课图 26](images/08/26.jpg)](images/08/26.jpg)
+[![第 8 课图 26](../../docs/assets/handouts/lynch-08/08/26.webp)](../../docs/assets/handouts/lynch-08/08/26.webp)
 
 *图 26 · [回看 40:08](https://www.bilibili.com/video/BV11P411V7oA/?t=2408)*
 
@@ -388,7 +388,7 @@
 
 ## 如果有人直接在第一阶段就跳到了第三阶段去布局
 
-[![第 8 课图 27](images/08/27.jpg)](images/08/27.jpg)
+[![第 8 课图 27](../../docs/assets/handouts/lynch-08/08/27.webp)](../../docs/assets/handouts/lynch-08/08/27.webp)
 
 *图 27 · [回看 44:13](https://www.bilibili.com/video/BV11P411V7oA/?t=2653)*
 
@@ -402,7 +402,7 @@
 
 ## 我的反内卷心法是什么？
 
-[![第 8 课图 28](images/08/28.jpg)](images/08/28.jpg)
+[![第 8 课图 28](../../docs/assets/handouts/lynch-08/08/28.webp)](../../docs/assets/handouts/lynch-08/08/28.webp)
 
 *图 28 · [回看 46:01](https://www.bilibili.com/video/BV11P411V7oA/?t=2761)*
 
@@ -414,7 +414,7 @@
 
 你必须要找一个你能够打得赢的维度，去不断地建立优势，你哪怕预先，超前地去到下一个维度。
 
-[![第 8 课图 29](images/08/29.jpg)](images/08/29.jpg)
+[![第 8 课图 29](../../docs/assets/handouts/lynch-08/08/29.webp)](../../docs/assets/handouts/lynch-08/08/29.webp)
 
 *图 29 · [回看 47:07](https://www.bilibili.com/video/BV11P411V7oA/?t=2827)*
 
@@ -426,7 +426,7 @@
 
 ## 亚马逊是穿越者
 
-[![第 8 课图 30](images/08/30.jpg)](images/08/30.jpg)
+[![第 8 课图 30](../../docs/assets/handouts/lynch-08/08/30.webp)](../../docs/assets/handouts/lynch-08/08/30.webp)
 
 *图 30 · [回看 48:10](https://www.bilibili.com/video/BV11P411V7oA/?t=2890)*
 
@@ -434,13 +434,13 @@
 
 然后它的门店，从过去主要是做这个清点库存，到什么？不用它搞什么库存了，搞配送了，不用门店搞。专注于服务客户，专注于C端的零售。所以门店也会改革，这个线上线下一体化的一个改革，从07年开始布局了，所以它比劳氏早了10年。
 
-[![第 8 课图 31](images/08/31.jpg)](images/08/31.jpg)
+[![第 8 课图 31](../../docs/assets/handouts/lynch-08/08/31.webp)](../../docs/assets/handouts/lynch-08/08/31.webp)
 
 *图 31 · [回看 49:04](https://www.bilibili.com/video/BV11P411V7oA/?t=2944)*
 
 然后14年的时候，还进行一个供应链布局的多元化发展，拼命地投，拼命地并购。对线上的订单进行配送的交付中心，还有电器啊，什么木板啊这些的配送，来服务好他们的专业客户，把总交付时间降到五天以下，降低门店的缺货率和库存管理成本，提升了客户的交付体验，主要是专业客户。人家做生意的，很重要，效率很重要，他不像个人消费者。
 
-[![第 8 课图 32](images/08/32.jpg)](images/08/32.jpg)
+[![第 8 课图 32](../../docs/assets/handouts/lynch-08/08/32.webp)](../../docs/assets/handouts/lynch-08/08/32.webp)
 
 *图 32 · [回看 49:40](https://www.bilibili.com/video/BV11P411V7oA/?t=2980)*
 
@@ -450,7 +450,7 @@
 
 ## 课后练习
 
-[![第 8 课图 33](images/08/33.jpg)](images/08/33.jpg)
+[![第 8 课图 33](../../docs/assets/handouts/lynch-08/08/33.webp)](../../docs/assets/handouts/lynch-08/08/33.webp)
 
 *图 33 · [回看 50:22](https://www.bilibili.com/video/BV11P411V7oA/?t=3022)*
 
@@ -468,7 +468,7 @@
 
 ## 供需漏斗
 
-[![第 8 课图 34](images/08/34.jpg)](images/08/34.jpg)
+[![第 8 课图 34](../../docs/assets/handouts/lynch-08/08/34.webp)](../../docs/assets/handouts/lynch-08/08/34.webp)
 
 *图 34 · [回看 52:45](https://www.bilibili.com/video/BV11P411V7oA/?t=3165)*
 
@@ -476,7 +476,7 @@
 
 然后这个漏斗会出现在后面讲的每一个行业里面去。如果你能找到这样一个漏斗状态的一个环节的公司，一个赛道，一个行业，那么你就知道，值得你去重点去研究了。
 
-[![第 8 课图 35](images/08/35.jpg)](images/08/35.jpg)
+[![第 8 课图 35](../../docs/assets/handouts/lynch-08/08/35.webp)](../../docs/assets/handouts/lynch-08/08/35.webp)
 
 *图 35 · [回看 53:33](https://www.bilibili.com/video/BV11P411V7oA/?t=3213)*
 

@@ -2,19 +2,19 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.02.26 · [今日头条原视频 ↗](https://www.toutiao.com/video/7068912379257422350/)
 
-[![第 097 课图 01　原课件](images/097-01.jpg)](images/097-01.jpg)
+[![第 097 课图 01　原课件](../../docs/assets/handouts/bonds-097/097-01.webp)](../../docs/assets/handouts/bonds-097/097-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7068912379257422350/?t=0)*
 
 好，小伙伴们大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK 跟 Capital 之间是有一小横的。继续讲这个奇衡涨知识的《国债历史》这本书啊，讲到了伦敦外债市场这一章的第三集，为什么要到国外发行本币的国债呢？你们有什么想法，打在屏幕上，弹幕来一波啊。然后不要忘了长按点赞强烈推荐，好吧？
 
-[![第 097 课图 02　原课件](images/097-02.jpg)](images/097-02.jpg)
+[![第 097 课图 02　原课件](../../docs/assets/handouts/bonds-097/097-02.webp)](../../docs/assets/handouts/bonds-097/097-02.webp)
 
 *图 02 · [回看 00:28](https://www.toutiao.com/video/7068912379257422350/?t=28)*
 
 好，要复习一个很重要的观点呢，就是自古弱国无外交啊，因为我们现在是面对这个西方的列强啊，而西方列强呢自古以来他的所谓的外交呢，他首先谈的是军火生意。军火生意的意思就是，要么先把军火用在你身上，你输了要你赔款，要么是先要你买军火，不打仗，直接绕过打仗那一环。所以你面对的对手是这样子的，你要知道历史的真相。
 
-[![第 097 课图 03　原课件](images/097-03.jpg)](images/097-03.jpg)
+[![第 097 课图 03　原课件](../../docs/assets/handouts/bonds-097/097-03.webp)](../../docs/assets/handouts/bonds-097/097-03.webp)
 
 *图 03 · [回看 01:01](https://www.toutiao.com/video/7068912379257422350/?t=61)*
 
@@ -40,7 +40,7 @@
 
 那么为了发行成功呢，他需要转嫁这个外汇汇率波动的风险，直接发行本国货币的外债的同时寻找减轻汇兑风险的中间人。
 
-[![第 097 课图 04　原课件](images/097-04.jpg)](images/097-04.jpg)
+[![第 097 课图 04　原课件](../../docs/assets/handouts/bonds-097/097-04.webp)](../../docs/assets/handouts/bonds-097/097-04.webp)
 
 *图 04 · [回看 05:12](https://www.toutiao.com/video/7068912379257422350/?t=312)*
 

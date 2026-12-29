@@ -4,7 +4,7 @@
 
 ## 以出货为目的进货
 
-[![第 1 课图 01　做生意的第一要义，以出货为目的进货](images/01/01.jpg)](images/01/01.jpg)
+[![第 1 课图 01　做生意的第一要义，以出货为目的进货](../../docs/assets/handouts/neff-01/01/01.webp)](../../docs/assets/handouts/neff-01/01/01.webp)
 
 *图 01　做生意的第一要义，以出货为目的进货 · [回看 00:00](https://www.bilibili.com/video/BV1eF41167JU/?t=0)*
 
@@ -32,7 +32,7 @@ You are not buying it to like it. You are buying it to sell it. 请把这句话�
 
 ## 约翰·聂夫的秘密
 
-[![第 1 课图 02　约翰·聂夫的秘密](images/01/02.jpg)](images/01/02.jpg)
+[![第 1 课图 02　约翰·聂夫的秘密](../../docs/assets/handouts/neff-01/01/02.webp)](../../docs/assets/handouts/neff-01/01/02.webp)
 
 *图 02　约翰·聂夫的秘密 · [回看 04:11](https://www.bilibili.com/video/BV1eF41167JU/?t=251)*
 
@@ -54,7 +54,7 @@ A，约翰·聂夫会把奇衡 DK 收藏夹的“4+1+1”一字不落地咽下�
 
 ## 四大基本原则
 
-[![第 1 课图 03　家国原则、息价原则、取舍原则、坐标原则](images/01/03.jpg)](images/01/03.jpg)
+[![第 1 课图 03　家国原则、息价原则、取舍原则、坐标原则](../../docs/assets/handouts/neff-01/01/03.webp)](../../docs/assets/handouts/neff-01/01/03.webp)
 
 *图 03　家国原则、息价原则、取舍原则、坐标原则 · [回看 06:10](https://www.bilibili.com/video/BV1eF41167JU/?t=370)*
 
@@ -66,7 +66,7 @@ A，约翰·聂夫会把奇衡 DK 收藏夹的“4+1+1”一字不落地咽下�
 
 ## 奇衡 DK 过山车理论
 
-[![第 1 课图 04　千禧力量](images/01/04.jpg)](images/01/04.jpg)
+[![第 1 课图 04　千禧力量](../../docs/assets/handouts/neff-01/01/04.webp)](../../docs/assets/handouts/neff-01/01/04.webp)
 
 *图 04　千禧力量 · [回看 08:00](https://www.bilibili.com/video/BV1eF41167JU/?t=480)*
 
@@ -102,7 +102,7 @@ A，约翰·聂夫会把奇衡 DK 收藏夹的“4+1+1”一字不落地咽下�
 
 ## 商业模式与盈利模式
 
-[![第 1 课图 05　假如你想做二手车生意](images/01/05.jpg)](images/01/05.jpg)
+[![第 1 课图 05　假如你想做二手车生意](../../docs/assets/handouts/neff-01/01/05.webp)](../../docs/assets/handouts/neff-01/01/05.webp)
 
 *图 05　假如你想做二手车生意 · [回看 14:22](https://www.bilibili.com/video/BV1eF41167JU/?t=862)*
 
@@ -128,7 +128,7 @@ A，约翰·聂夫会把奇衡 DK 收藏夹的“4+1+1”一字不落地咽下�
 
 ## 你要做什么准备工作？
 
-[![第 1 课图 06　第一步做什么？](images/01/06.jpg)](images/01/06.jpg)
+[![第 1 课图 06　第一步做什么？](../../docs/assets/handouts/neff-01/01/06.webp)](../../docs/assets/handouts/neff-01/01/06.webp)
 
 *图 06　第一步做什么？ · [回看 17:33](https://www.bilibili.com/video/BV1eF41167JU/?t=1053)*
 
@@ -148,7 +148,7 @@ D，赶紧打听收车和卖车的渠道。
 
 ## 4P 营销理论
 
-[![第 1 课图 07　产品、价格、推广、渠道](images/01/07.jpg)](images/01/07.jpg)
+[![第 1 课图 07　产品、价格、推广、渠道](../../docs/assets/handouts/neff-01/01/07.webp)](../../docs/assets/handouts/neff-01/01/07.webp)
 
 *图 07　产品、价格、推广、渠道 · [回看 19:03](https://www.bilibili.com/video/BV1eF41167JU/?t=1143)*
 
@@ -178,7 +178,7 @@ D，赶紧打听收车和卖车的渠道。
 
 ## 乐事薯片
 
-[![第 1 课图 08　乐事薯片，赫尔曼·莱](images/01/08.jpg)](images/01/08.jpg)
+[![第 1 课图 08　乐事薯片，赫尔曼·莱](../../docs/assets/handouts/neff-01/01/08.webp)](../../docs/assets/handouts/neff-01/01/08.webp)
 
 *图 08　乐事薯片，赫尔曼·莱 · [回看 23:01](https://www.bilibili.com/video/BV1eF41167JU/?t=1381)*
 
@@ -218,7 +218,7 @@ D，赶紧打听收车和卖车的渠道。
 
 ## 做生意，首先应该了解市场
 
-[![第 1 课图 09　哪个最重要？](images/01/09.jpg)](images/01/09.jpg)
+[![第 1 课图 09　哪个最重要？](../../docs/assets/handouts/neff-01/01/09.webp)](../../docs/assets/handouts/neff-01/01/09.webp)
 
 *图 09　哪个最重要？ · [回看 29:21](https://www.bilibili.com/video/BV1eF41167JU/?t=1761)*
 
@@ -268,7 +268,7 @@ D，赶紧打听收车和卖车的渠道。
 
 ## 输家看货，赢家看人
 
-[![第 1 课图 10　输家看货，赢家看人](images/01/10.jpg)](images/01/10.jpg)
+[![第 1 课图 10　输家看货，赢家看人](../../docs/assets/handouts/neff-01/01/10.webp)](../../docs/assets/handouts/neff-01/01/10.webp)
 
 *图 10　输家看货，赢家看人 · [回看 36:25](https://www.bilibili.com/video/BV1eF41167JU/?t=2185)*
 
@@ -294,7 +294,7 @@ D，赶紧打听收车和卖车的渠道。
 
 好，那第一课讲到这里啦，To be continued。
 
-[![第 1 课图 11　当你以为过山车只有一种](images/01/11.jpg)](images/01/11.jpg)
+[![第 1 课图 11　当你以为过山车只有一种](../../docs/assets/handouts/neff-01/01/11.webp)](../../docs/assets/handouts/neff-01/01/11.webp)
 
 *图 11　当你以为过山车只有一种 · [回看 40:38](https://www.bilibili.com/video/BV1eF41167JU/?t=2438)*
 

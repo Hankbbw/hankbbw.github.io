@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.01.09 · [今日头条原视频 ↗](https://www.toutiao.com/video/7051040368703472136/)
 
-[![第 092 课图 01　原课件](images/092-01.jpg)](images/092-01.jpg)
+[![第 092 课图 01　原课件](../../docs/assets/handouts/bonds-092/092-01.webp)](../../docs/assets/handouts/bonds-092/092-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7051040368703472136/?t=0)*
 
 好，小伙伴们大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK跟Capital之间是有一小横的。继续讲这个奇衡涨知识的《国债的历史》，这部分啊讲到这个明治维新与国债的第18课，如何平息这个西南战争之后的通胀呢？大隈和松方吵起来了，这两个人是谁呢？啊究竟为了什么吵起来呢？长按点赞强烈推荐。
 
-[![第 092 课图 02　原课件](images/092-02.jpg)](images/092-02.jpg)
+[![第 092 课图 02　原课件](../../docs/assets/handouts/bonds-092/092-02.webp)](../../docs/assets/handouts/bonds-092/092-02.webp)
 
 *图 02 · [回看 00:27](https://www.toutiao.com/video/7051040368703472136/?t=27)*
 
@@ -22,13 +22,13 @@
 
 好，历史背景。
 
-[![第 092 课图 03　原课件](images/092-03.jpg)](images/092-03.jpg)
+[![第 092 课图 03　原课件](../../docs/assets/handouts/bonds-092/092-03.webp)](../../docs/assets/handouts/bonds-092/092-03.webp)
 
 *图 03 · [回看 02:20](https://www.toutiao.com/video/7051040368703472136/?t=140)*
 
 西南战争1877年，这个日本呢为了筹集战费，从15家国立银行借款并动用纸币准备金，在很短时间之内增发了近50%的不可兑换纸币，就印钞票，导致了纸币贬值、物价狂涨、进口增加、金银大量的外流，通货膨胀发展迅速。这是当时的一个背景。
 
-[![第 092 课图 04　原课件](images/092-04.jpg)](images/092-04.jpg)
+[![第 092 课图 04　原课件](../../docs/assets/handouts/bonds-092/092-04.webp)](../../docs/assets/handouts/bonds-092/092-04.webp)
 
 *图 04 · [回看 02:49](https://www.toutiao.com/video/7051040368703472136/?t=169)*
 
@@ -38,7 +38,7 @@
 
 好，那背景知识我们要学习一下了。
 
-[![第 092 课图 05　原课件](images/092-05.jpg)](images/092-05.jpg)
+[![第 092 课图 05　原课件](../../docs/assets/handouts/bonds-092/092-05.webp)](../../docs/assets/handouts/bonds-092/092-05.webp)
 
 *图 05 · [回看 03:45](https://www.toutiao.com/video/7051040368703472136/?t=225)*
 
@@ -50,7 +50,7 @@
 
 那么正币对经济体的作用或影响，它是对这个资本的自由流动，它是一个载体。因为只有在各国都承认的一般等价物在这个载体上，你的财富才能够在各国之间流动，大致上的意思是这样的，有这样一个背景知识。
 
-[![第 092 课图 06　原课件](images/092-06.jpg)](images/092-06.jpg)
+[![第 092 课图 06　原课件](../../docs/assets/handouts/bonds-092/092-06.webp)](../../docs/assets/handouts/bonds-092/092-06.webp)
 
 *图 06 · [回看 05:19](https://www.toutiao.com/video/7051040368703472136/?t=319)*
 
@@ -72,7 +72,7 @@
 
 当时两方就是吵啊争吵。那么蒙代尔不可能三角已经揭示了，你如果要保留这个货币自主权，要汇率稳定，要资本自由流动，三者必须要舍弃一个。那怎么办呢？最终是怎么处理呢？
 
-[![第 092 课图 07　原课件](images/092-07.jpg)](images/092-07.jpg)
+[![第 092 课图 07　原课件](../../docs/assets/handouts/bonds-092/092-07.webp)](../../docs/assets/handouts/bonds-092/092-07.webp)
 
 *图 07 · [回看 09:07](https://www.toutiao.com/video/7051040368703472136/?t=547)*
 

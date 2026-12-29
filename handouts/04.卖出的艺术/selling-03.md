@@ -4,7 +4,7 @@
 
 ## 酒干倘卖无？
 
-[![第 3 课图 01　白酒为例　酒干倘卖无？](images/03/01.jpg)](images/03/01.jpg)
+[![第 3 课图 01　白酒为例　酒干倘卖无？](../../docs/assets/handouts/selling-03/03/01.webp)](../../docs/assets/handouts/selling-03/03/01.webp)
 
 *图 01　白酒为例　酒干倘卖无？ · [回看 00:00](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=0)*
 
@@ -34,7 +34,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 3 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/03/v292.jpg)](images/03/v292.jpg)
+[![第 3 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-03/03/v292.webp)](../../docs/assets/handouts/selling-03/03/v292.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 04:52](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=292)*
 
@@ -48,7 +48,7 @@
 
 你看不懂这句话就表明你需要学习。你看不懂这句话就表明其实你的仓位管理，还有你的交易择时，都是有缺陷的。
 
-[![第 3 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/03/v415.jpg)](images/03/v415.jpg)
+[![第 3 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-03/03/v415.webp)](../../docs/assets/handouts/selling-03/03/v415.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 06:55](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=415)*
 
@@ -62,7 +62,7 @@
 
 ## 我为什么看空不做空？
 
-[![第 3 课图 04　20200718我为什么看空不做空？](images/03/02.jpg)](images/03/02.jpg)
+[![第 3 课图 04　20200718我为什么看空不做空？](../../docs/assets/handouts/selling-03/03/02.webp)](../../docs/assets/handouts/selling-03/03/02.webp)
 
 *图 04　20200718我为什么看空不做空？ · [回看 08:37](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=517)*
 
@@ -92,7 +92,7 @@
 
 ## 汝所见，皆故意为汝所见
 
-[![第 3 课图 05　支撑线和阻力线以及突破和回调](images/03/03.jpg)](images/03/03.jpg)
+[![第 3 课图 05　支撑线和阻力线以及突破和回调](../../docs/assets/handouts/selling-03/03/03.webp)](../../docs/assets/handouts/selling-03/03/03.webp)
 
 *图 05　支撑线和阻力线以及突破和回调 · [回看 13:21](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=801)*
 
@@ -132,7 +132,7 @@
 
 ## 回踩年线
 
-[![第 3 课图 06　回踩年线](images/03/04.jpg)](images/03/04.jpg)
+[![第 3 课图 06　回踩年线](../../docs/assets/handouts/selling-03/03/04.webp)](../../docs/assets/handouts/selling-03/03/04.webp)
 
 *图 06　回踩年线 · [回看 19:46](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=1186)*
 
@@ -152,7 +152,7 @@
 
 最简单的，这些所谓的教科书上面有没有教你怎么判断这个回调的B浪反弹究竟有多大规模，有没有教你判断？没有，是不是？它只是教你止损，就发现这个B浪没走完你就止损呗。结果你不断地学会了一招，就是止损。
 
-[![第 3 课图 07　反弹与年线](images/03/05.jpg)](images/03/05.jpg)
+[![第 3 课图 07　反弹与年线](../../docs/assets/handouts/selling-03/03/05.webp)](../../docs/assets/handouts/selling-03/03/05.webp)
 
 *图 07　反弹与年线 · [回看 22:34](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=1354)*
 
@@ -174,7 +174,7 @@
 
 很多人说，“我不想承受波澜，我只想长期持有赚钱。”做梦吧，梦里什么都有。
 
-[![第 3 课图 08　回踩年线之后创新高](images/03/v1531.jpg)](images/03/v1531.jpg)
+[![第 3 课图 08　回踩年线之后创新高](../../docs/assets/handouts/selling-03/03/v1531.webp)](../../docs/assets/handouts/selling-03/03/v1531.webp)
 
 *图 08　回踩年线之后创新高 · [回看 25:31](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=1531)*
 
@@ -188,7 +188,7 @@
 
 ## 合成做空
 
-[![第 3 课图 09　做空就一定要借股票？错，合成做空。](images/03/06.jpg)](images/03/06.jpg)
+[![第 3 课图 09　做空就一定要借股票？错，合成做空。](../../docs/assets/handouts/selling-03/03/06.webp)](../../docs/assets/handouts/selling-03/03/06.webp)
 
 *图 09　做空就一定要借股票？错，合成做空。 · [回看 26:53](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=1613)*
 
@@ -206,7 +206,7 @@
 
 所以实际上你说专门去借白酒的股票去空，这是不现实的。高手都会用合成的方式去做。这个也只是开拓大家的视野，大家可能很少会进入到这种组合投资或者组合对冲这些领域，我也开拓一下视野，给大家讲一下。如果听不懂的话也没关系，大多数的个人投资者用不到这些技术。然后里面不含任何投资建议，自主决策，自负盈亏。
 
-[![第 3 课图 10　白酒整体来看呢？](images/03/07.jpg)](images/03/07.jpg)
+[![第 3 课图 10　白酒整体来看呢？](../../docs/assets/handouts/selling-03/03/07.webp)](../../docs/assets/handouts/selling-03/03/07.webp)
 
 *图 10　白酒整体来看呢？ · [回看 30:04](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=1804)*
 
@@ -216,7 +216,7 @@
 
 ## 赢家的自我修养
 
-[![第 3 课图 11　赢家的自我修养　独处、沉默、不卑不亢、情绪稳定](images/03/08.jpg)](images/03/08.jpg)
+[![第 3 课图 11　赢家的自我修养　独处、沉默、不卑不亢、情绪稳定](../../docs/assets/handouts/selling-03/03/08.webp)](../../docs/assets/handouts/selling-03/03/08.webp)
 
 *图 11　赢家的自我修养　独处、沉默、不卑不亢、情绪稳定 · [回看 30:47](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=1847)*
 
@@ -232,7 +232,7 @@
 
 然后要保持情绪的稳定，在糟糕的情绪当中，你不要交易了。很多人一天心情不好的时候，在那里激情交易，或者说咆哮交易。比如说，“今天非常生气，要去市场赢一把，开心一下。”嘿，你去市场里面被别人开心一下就有。
 
-[![第 3 课图 12　专注于“游戏”本身而不是“利润”](images/03/09.jpg)](images/03/09.jpg)
+[![第 3 课图 12　专注于“游戏”本身而不是“利润”](../../docs/assets/handouts/selling-03/03/09.webp)](../../docs/assets/handouts/selling-03/03/09.webp)
 
 *图 12　专注于“游戏”本身而不是“利润” · [回看 33:09](https://www.bilibili.com/video/BV1NX4y1w7tQ/?t=1989)*
 

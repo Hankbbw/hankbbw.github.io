@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.07.21 · [今日头条原视频 ↗](https://www.toutiao.com/video/6987048784882565645/)
 
-[![第 022 课图 01　原课件](images/022-01.jpg)](images/022-01.jpg)
+[![第 022 课图 01　原课件](../../docs/assets/handouts/bonds-022/022-01.webp)](../../docs/assets/handouts/bonds-022/022-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6987048784882565645/?t=0)*
 
@@ -12,7 +12,7 @@
 
 为什么酝酿都要讲一集呢？因为太经典了。南海泡沫跟密西西比泡沫，你理解了这两个泡沫，你就能够理解虚拟经济的运行究竟背后是什么原因。然后呢，你也可以理解这个股市的牛熊转换背后是什么动因。
 
-[![第 022 课图 02　原课件](images/022-02.jpg)](images/022-02.jpg)
+[![第 022 课图 02　原课件](../../docs/assets/handouts/bonds-022/022-02.webp)](../../docs/assets/handouts/bonds-022/022-02.webp)
 
 *图 02 · [回看 00:38](https://www.toutiao.com/video/6987048784882565645/?t=38)*
 
@@ -50,7 +50,7 @@
 
 而且这部门当时只是征收一些短期的税，短期的税去支撑短期的债务。但是短期债务到期没得还，怎么办呢？大家想到了只能够借新还旧，把它展期，对不对。所以的话呢，为了展期成功，这些部门的债务是由政府做担保的。
 
-[![第 022 课图 03　原课件](images/022-03.jpg)](images/022-03.jpg)
+[![第 022 课图 03　原课件](../../docs/assets/handouts/bonds-022/022-03.webp)](../../docs/assets/handouts/bonds-022/022-03.webp)
 
 *图 03 · [回看 07:35](https://www.toutiao.com/video/6987048784882565645/?t=455)*
 

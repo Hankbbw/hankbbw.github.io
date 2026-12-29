@@ -4,7 +4,7 @@
 
 ## 怎样才能避免股票玩你
 
-[![第 8 课图 01　心机苹果](images/08/01.jpg)](images/08/01.jpg)
+[![第 8 课图 01　心机苹果](../../docs/assets/handouts/zuoshou-08/08/01.webp)](../../docs/assets/handouts/zuoshou-08/08/01.webp)
 
 *图 01　心机苹果 · [回看 00:05](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=5)*
 
@@ -20,7 +20,7 @@
 
 ## 棉花这一战
 
-[![第 8 课图 02　利弗莫尔买进两万包棉花](images/08/02.jpg)](images/08/02.jpg)
+[![第 8 课图 02　利弗莫尔买进两万包棉花](../../docs/assets/handouts/zuoshou-08/08/02.webp)](../../docs/assets/handouts/zuoshou-08/08/02.webp)
 
 *图 02　利弗莫尔买进两万包棉花 · [回看 02:08](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=128)*
 
@@ -54,7 +54,7 @@
 
 ## 他不再买进了
 
-[![第 8 课图 03　棉花交易的几个回合](images/08/03.jpg)](images/08/03.jpg)
+[![第 8 课图 03　棉花交易的几个回合](../../docs/assets/handouts/zuoshou-08/08/03.webp)](../../docs/assets/handouts/zuoshou-08/08/03.webp)
 
 *图 03　棉花交易的几个回合 · [回看 09:39](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=579)*
 
@@ -64,7 +64,7 @@
 
 ## 心机苹果
 
-[![第 8 课图 04　看多的人不敢买的时候](images/08/04.jpg)](images/08/04.jpg)
+[![第 8 课图 04　看多的人不敢买的时候](../../docs/assets/handouts/zuoshou-08/08/04.webp)](../../docs/assets/handouts/zuoshou-08/08/04.webp)
 
 *图 04　看多的人不敢买的时候 · [回看 10:40](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=640)*
 
@@ -106,7 +106,7 @@
 
 ## 堆积在同一个价位上
 
-[![第 8 课图 05　把头寸堆积在同一个价位上](images/08/05.jpg)](images/08/05.jpg)
+[![第 8 课图 05　把头寸堆积在同一个价位上](../../docs/assets/handouts/zuoshou-08/08/05.webp)](../../docs/assets/handouts/zuoshou-08/08/05.webp)
 
 *图 05　把头寸堆积在同一个价位上 · [回看 18:10](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=1090)*
 
@@ -124,7 +124,7 @@
 
 ## 三笔交易
 
-[![第 8 课图 06　三笔交易的进场与退出](images/08/06.jpg)](images/08/06.jpg)
+[![第 8 课图 06　三笔交易的进场与退出](../../docs/assets/handouts/zuoshou-08/08/06.webp)](../../docs/assets/handouts/zuoshou-08/08/06.webp)
 
 *图 06　三笔交易的进场与退出 · [回看 20:32](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=1232)*
 
@@ -134,7 +134,7 @@
 
 ## 为什么要分笔管理呢？
 
-[![第 8 课图 07　为什么要分笔管理？](images/08/07.jpg)](images/08/07.jpg)
+[![第 8 课图 07　为什么要分笔管理？](../../docs/assets/handouts/zuoshou-08/08/07.webp)](../../docs/assets/handouts/zuoshou-08/08/07.webp)
 
 *图 07　为什么要分笔管理？ · [回看 21:15](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=1275)*
 
@@ -146,7 +146,7 @@
 
 ## 我怎么做多原油
 
-[![第 8 课图 08　原油的四次抄底与右侧试仓](images/08/08.jpg)](images/08/08.jpg)
+[![第 8 课图 08　原油的四次抄底与右侧试仓](../../docs/assets/handouts/zuoshou-08/08/08.webp)](../../docs/assets/handouts/zuoshou-08/08/08.webp)
 
 *图 08　原油的四次抄底与右侧试仓 · [回看 22:00](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=1320)*
 
@@ -176,7 +176,7 @@
 
 你如果是，“哇，我认为这个20是便宜了”，就all in买进去，这个叫赌博，这个叫赌博。然后久赌必输。
 
-[![第 8 课图 09　从棉花到小麦](images/08/09.jpg)](images/08/09.jpg)
+[![第 8 课图 09　从棉花到小麦](../../docs/assets/handouts/zuoshou-08/08/09.webp)](../../docs/assets/handouts/zuoshou-08/08/09.webp)
 
 *图 09　从棉花到小麦 · [回看 25:48](https://www.bilibili.com/video/BV1Xg4y1B7KF/?t=1548)*
 

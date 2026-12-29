@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/6975829135906210311/)
 
-[![第 009 课图 01　原课件](images/009-01.jpg)](images/009-01.jpg)
+[![第 009 课图 01　原课件](../../docs/assets/handouts/bonds-009/009-01.webp)](../../docs/assets/handouts/bonds-009/009-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6975829135906210311/?t=0)*
 
@@ -10,7 +10,7 @@
 
 今天的题目是美国敢不敢债务违约呢？话说到了今年的7月份，美国的债务上限又到了，然后现在他们想发新的国债比较艰难，所以他要通过各种各样的手段去让其他国家去买他的国债。那么这个问题的话呢直接就涉及到历史上发生过一些事情。
 
-[![第 009 课图 02　原课件](images/009-02.jpg)](images/009-02.jpg)
+[![第 009 课图 02　原课件](../../docs/assets/handouts/bonds-009/009-02.webp)](../../docs/assets/handouts/bonds-009/009-02.webp)
 
 *图 02 · [回看 00:35](https://www.toutiao.com/video/6975829135906210311/?t=35)*
 
@@ -18,7 +18,7 @@
 
 那么我们会看一看历史的阶段。
 
-[![第 009 课图 03　原课件](images/009-03.jpg)](images/009-03.jpg)
+[![第 009 课图 03　原课件](../../docs/assets/handouts/bonds-009/009-03.webp)](../../docs/assets/handouts/bonds-009/009-03.webp)
 
 *图 03 · [回看 00:47](https://www.toutiao.com/video/6975829135906210311/?t=47)*
 
@@ -34,7 +34,7 @@
 
 你说在两者之间比较，其实拿破仑的败局从这个机制开始就已经决定了。因为你的成本高，你打不起持久战，你耗不起。尽管你发明了所有大炮齐射一个方向这样的一个战术，但是你耗不起，你军费的筹集远远不及这个英国的这个筹资的能力。所以你会看到，拿破仑面对英国那边呢是不断地失败又不断地卷土重来，不断地失败不断地卷土重来，就像有无限子弹那样子。
 
-[![第 009 课图 04　原课件](images/009-04.jpg)](images/009-04.jpg)
+[![第 009 课图 04　原课件](../../docs/assets/handouts/bonds-009/009-04.webp)](../../docs/assets/handouts/bonds-009/009-04.webp)
 
 *图 04 · [回看 03:36](https://www.toutiao.com/video/6975829135906210311/?t=216)*
 

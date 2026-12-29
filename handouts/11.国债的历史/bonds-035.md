@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.09.25 · [今日头条原视频 ↗](https://www.toutiao.com/video/7011787732053656078/)
 
-[![第 035 课图 01　原课件](images/035-01.jpg)](images/035-01.jpg)
+[![第 035 课图 01　原课件](../../docs/assets/handouts/bonds-035/035-01.webp)](../../docs/assets/handouts/bonds-035/035-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7011787732053656078/?t=0)*
 
@@ -12,7 +12,7 @@
 
 那么这节课呢，就是美国独立战争是如何推动这个英国财政改革的。长按点赞强烈推荐。
 
-[![第 035 课图 02　原课件](images/035-02.jpg)](images/035-02.jpg)
+[![第 035 课图 02　原课件](../../docs/assets/handouts/bonds-035/035-02.webp)](../../docs/assets/handouts/bonds-035/035-02.webp)
 
 *图 02 · [回看 01:00](https://www.toutiao.com/video/7011787732053656078/?t=60)*
 
@@ -22,7 +22,7 @@
 
 一计不成又一计，英国国会来了，终于通过了一个搞死自己的一个《茶税法》，试图扫除这个荷兰产的这个茶叶。简单来说呢，他要保护这个垄断的利润，但是激发了更大一个矛盾。
 
-[![第 035 课图 03　原课件](images/035-03.jpg)](images/035-03.jpg)
+[![第 035 课图 03　原课件](../../docs/assets/handouts/bonds-035/035-03.webp)](../../docs/assets/handouts/bonds-035/035-03.webp)
 
 *图 03 · [回看 02:05](https://www.toutiao.com/video/7011787732053656078/?t=125)*
 
@@ -48,7 +48,7 @@
 
 然后他英国统一公债的这个利率就上涨了。
 
-[![第 035 课图 04　原课件](images/035-04.jpg)](images/035-04.jpg)
+[![第 035 课图 04　原课件](../../docs/assets/handouts/bonds-035/035-04.webp)](../../docs/assets/handouts/bonds-035/035-04.webp)
 
 *图 04 · [回看 05:45](https://www.toutiao.com/video/7011787732053656078/?t=345)*
 

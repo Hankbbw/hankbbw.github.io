@@ -4,7 +4,7 @@
 
 ## “投机”投的是什么机？
 
-[![第 2 课图 01　“投机”投的是什么机？](images/02/01.jpg)](images/02/01.jpg)
+[![第 2 课图 01　“投机”投的是什么机？](../../docs/assets/handouts/trader-vic-02/02/01.webp)](../../docs/assets/handouts/trader-vic-02/02/01.webp)
 
 *图 01　“投机”投的是什么机？ · [回看 00:00](https://www.bilibili.com/video/BV18v41167Mi/?t=0)*
 
@@ -18,7 +18,7 @@
 
 这个第二课讲的是，投机投的是什么机？这个名字比较简单粗暴，主要是不想故作高深。每节课解决一个问题，然后又留下一个问题，哈哈。
 
-[![第 2 课图 02　维克多·斯波朗迪](images/02/02.jpg)](images/02/02.jpg)
+[![第 2 课图 02　维克多·斯波朗迪](../../docs/assets/handouts/trader-vic-02/02/02.webp)](../../docs/assets/handouts/trader-vic-02/02/02.webp)
 
 *图 02　维克多·斯波朗迪 · [回看 01:27](https://www.bilibili.com/video/BV18v41167Mi/?t=87)*
 
@@ -32,7 +32,7 @@
 
 ## 维克多的入市动机
 
-[![第 2 课图 03　维克多的入市动机](images/02/03.jpg)](images/02/03.jpg)
+[![第 2 课图 03　维克多的入市动机](../../docs/assets/handouts/trader-vic-02/02/03.webp)](../../docs/assets/handouts/trader-vic-02/02/03.webp)
 
 *图 03　维克多的入市动机 · [回看 03:05](https://www.bilibili.com/video/BV18v41167Mi/?t=185)*
 
@@ -46,7 +46,7 @@
 
 读过《专业投机原理》的交易员，我问他这个问题，他会怎么回答呢？比如说，哎，你为什么要应聘交易员？他会说，我渴望自由。是不是档次不一样了？档次完全不一样好不好？知道了，学到了，所以一定要读书啊，书到用时方恨少。
 
-[![第 2 课图 04　投机是一场依靠实力的运气管理](images/02/04.jpg)](images/02/04.jpg)
+[![第 2 课图 04　投机是一场依靠实力的运气管理](../../docs/assets/handouts/trader-vic-02/02/04.webp)](../../docs/assets/handouts/trader-vic-02/02/04.webp)
 
 *图 04　投机是一场依靠实力的运气管理 · [回看 04:59](https://www.bilibili.com/video/BV18v41167Mi/?t=299)*
 
@@ -68,7 +68,7 @@
 
 ## 维克多是如何定义“投机”的呢？
 
-[![第 2 课图 05　维克多是如何定义“投机”的呢？](images/02/05.jpg)](images/02/05.jpg)
+[![第 2 课图 05　维克多是如何定义“投机”的呢？](../../docs/assets/handouts/trader-vic-02/02/05.webp)](../../docs/assets/handouts/trader-vic-02/02/05.webp)
 
 *图 05　维克多是如何定义“投机”的呢？ · [回看 07:38](https://www.bilibili.com/video/BV18v41167Mi/?t=458)*
 
@@ -76,7 +76,7 @@
 
 任何市场同时都存在三种价格趋势。短期趋势，它可能持续数天至数个星期。中期趋势，它可能持续数个星期至数个月。长期趋势，它可能持续数个月至数年。
 
-[![第 2 课图 06　基于波动周期的角色界定](images/02/06.jpg)](images/02/06.jpg)
+[![第 2 课图 06　基于波动周期的角色界定](../../docs/assets/handouts/trader-vic-02/02/06.webp)](../../docs/assets/handouts/trader-vic-02/02/06.webp)
 
 *图 06　基于波动周期的角色界定 · [回看 08:20](https://www.bilibili.com/video/BV18v41167Mi/?t=500)*
 
@@ -94,7 +94,7 @@
 
 你不要说打开个账户给别人看，你看我浮盈多少多少，但是真正要花钱的时候，哎，这个还是等打折的时候再买吧。这种生活就是我十年前的生活，现在我绝对不会这样，我必须要考虑到流动性，所以投机跟交易我也会做。
 
-[![第 2 课图 07　《专业投机原理》的应用范围](images/02/07.jpg)](images/02/07.jpg)
+[![第 2 课图 07　《专业投机原理》的应用范围](../../docs/assets/handouts/trader-vic-02/02/07.webp)](../../docs/assets/handouts/trader-vic-02/02/07.webp)
 
 *图 07　《专业投机原理》的应用范围 · [回看 10:27](https://www.bilibili.com/video/BV18v41167Mi/?t=627)*
 
@@ -112,7 +112,7 @@
 
 ## 如果希望精通扑克
 
-[![第 2 课图 08　如果希望精通扑克](images/02/08.jpg)](images/02/08.jpg)
+[![第 2 课图 08　如果希望精通扑克](../../docs/assets/handouts/trader-vic-02/02/08.webp)](../../docs/assets/handouts/trader-vic-02/02/08.webp)
 
 *图 08　如果希望精通扑克 · [回看 12:53](https://www.bilibili.com/video/BV18v41167Mi/?t=773)*
 
@@ -122,7 +122,7 @@
 
 里面那些人分两派，然后每个人都有特异功能。但是有一点肯定是的，有赌博的地方一定有出千。要么是开赌场的人出千，要么是赌客出千。开赌场的人是反对赌客出千的，赌客也很反感赌场出千，反正就相爱相杀咯。你没有赌场，赌客也没有存在意义，没有赌客，赌场也没有存在意义。但是大家都互相出千，也互相反感对方出千。
 
-[![第 2 课图 09　市场、天平与倾斜](images/02/09.jpg)](images/02/09.jpg)
+[![第 2 课图 09　市场、天平与倾斜](../../docs/assets/handouts/trader-vic-02/02/09.webp)](../../docs/assets/handouts/trader-vic-02/02/09.webp)
 
 *图 09　市场、天平与倾斜 · [回看 14:06](https://www.bilibili.com/video/BV18v41167Mi/?t=846)*
 
@@ -142,7 +142,7 @@
 
 ## 从群主发红包到群主退群
 
-[![第 2 课图 10　从群主发红包到群主退群](images/02/10.jpg)](images/02/10.jpg)
+[![第 2 课图 10　从群主发红包到群主退群](../../docs/assets/handouts/trader-vic-02/02/10.webp)](../../docs/assets/handouts/trader-vic-02/02/10.webp)
 
 *图 10　从群主发红包到群主退群 · [回看 15:51](https://www.bilibili.com/video/BV18v41167Mi/?t=951)*
 
@@ -164,7 +164,7 @@
 
 ## 止损位和自己愿意亏多少
 
-[![第 2 课图 11　止损位和自己愿意亏多少](images/02/11.jpg)](images/02/11.jpg)
+[![第 2 课图 11　止损位和自己愿意亏多少](../../docs/assets/handouts/trader-vic-02/02/11.webp)](../../docs/assets/handouts/trader-vic-02/02/11.webp)
 
 *图 11　止损位和自己愿意亏多少 · [回看 18:08](https://www.bilibili.com/video/BV18v41167Mi/?t=1088)*
 
@@ -182,7 +182,7 @@
 
 一旦你决定了这项价格，市场要触及这项价格的时候，你没有任何理由阻止你出场，你马上出场就对了。这是最根本的法则，就是迅速认赔。在金融市场中发生重大亏损，通常都是大家违背了这项法则。
 
-[![第 2 课图 12　下一课《鳄鱼法则》](images/02/12.jpg)](images/02/12.jpg)
+[![第 2 课图 12　下一课《鳄鱼法则》](../../docs/assets/handouts/trader-vic-02/02/12.webp)](../../docs/assets/handouts/trader-vic-02/02/12.webp)
 
 *图 12　下一课《鳄鱼法则》 · [回看 20:08](https://www.bilibili.com/video/BV18v41167Mi/?t=1208)*
 

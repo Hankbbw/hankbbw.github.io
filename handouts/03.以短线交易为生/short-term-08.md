@@ -4,7 +4,7 @@
 
 ## 短线交易的利润来自哪里？
 
-[![第 8 课图 01　短线交易的利润来自哪里？](images/08/01.jpg)](images/08/01.jpg)
+[![第 8 课图 01　短线交易的利润来自哪里？](../../docs/assets/handouts/short-term-08/08/01.webp)](../../docs/assets/handouts/short-term-08/08/01.webp)
 
 *图 01　短线交易的利润来自哪里？ · [回看 00:00](https://www.bilibili.com/video/BV1JK4y177EB/?t=0)*
 
@@ -26,7 +26,7 @@
 
 这个封面是，波动来自实实在在的盘口博弈，来自定价权和控股权的争夺。整个课程就围绕着这两句话来讲的。先来做一下题，看一下你们掌握程度是怎么样子。对于你们在二级市场里面赚的钱，是从哪里来的？请大家选一下，单选题。
 
-[![第 8 课图 02　交易股票和期货的利润来自哪里？](images/08/02.jpg)](images/08/02.jpg)
+[![第 8 课图 02　交易股票和期货的利润来自哪里？](../../docs/assets/handouts/short-term-08/08/02.webp)](../../docs/assets/handouts/short-term-08/08/02.webp)
 
 *图 02　交易股票和期货的利润来自哪里？ · [回看 03:03](https://www.bilibili.com/video/BV1JK4y177EB/?t=183)*
 
@@ -50,7 +50,7 @@
 
 想好了没有？A、B、C选哪一个？你们选了打在屏幕上。选好没有？选好了我来讲喽。交易的大忌，第一个就是你不要根据不可证伪的东西去交易。
 
-[![第 8 课图 03　根据不可证伪的东西交易](images/08/03.jpg)](images/08/03.jpg)
+[![第 8 课图 03　根据不可证伪的东西交易](../../docs/assets/handouts/short-term-08/08/03.webp)](../../docs/assets/handouts/short-term-08/08/03.webp)
 
 *图 03　根据不可证伪的东西交易 · [回看 06:29](https://www.bilibili.com/video/BV1JK4y177EB/?t=389)*
 
@@ -92,7 +92,7 @@
 
 ## 大忌二，就是根据现货供求来做交易
 
-[![第 8 课图 04　根据现货供求交易](images/08/04.jpg)](images/08/04.jpg)
+[![第 8 课图 04　根据现货供求交易](../../docs/assets/handouts/short-term-08/08/04.webp)](../../docs/assets/handouts/short-term-08/08/04.webp)
 
 *图 04　根据现货供求交易 · [回看 13:25](https://www.bilibili.com/video/BV1JK4y177EB/?t=805)*
 
@@ -114,7 +114,7 @@
 
 ## 螺纹钢期货就是国内的小期指
 
-[![第 8 课图 05　螺纹钢走势](images/08/05.jpg)](images/08/05.jpg)
+[![第 8 课图 05　螺纹钢走势](../../docs/assets/handouts/short-term-08/08/05.webp)](../../docs/assets/handouts/short-term-08/08/05.webp)
 
 *图 05　螺纹钢走势 · [回看 16:45](https://www.bilibili.com/video/BV1JK4y177EB/?t=1005)*
 
@@ -136,7 +136,7 @@
 
 所以当有人跳出来跟你说，“我用供需平衡表来做期货”的时候，你离这个人远一点，不然你怎么死都不知道。供需平衡表你看一看就行了，是否紧缺，你在盘面一看就知道了。
 
-[![第 8 课图 06　螺纹钢的早期交易](images/08/06.jpg)](images/08/06.jpg)
+[![第 8 课图 06　螺纹钢的早期交易](../../docs/assets/handouts/short-term-08/08/06.webp)](../../docs/assets/handouts/short-term-08/08/06.webp)
 
 *图 06　螺纹钢的早期交易 · [回看 21:02](https://www.bilibili.com/video/BV1JK4y177EB/?t=1262)*
 
@@ -144,7 +144,7 @@
 
 ## 何谓神仙打架呢？
 
-[![第 8 课图 07　为了定价权](images/08/07.jpg)](images/08/07.jpg)
+[![第 8 课图 07　为了定价权](../../docs/assets/handouts/short-term-08/08/07.webp)](../../docs/assets/handouts/short-term-08/08/07.webp)
 
 *图 07　为了定价权 · [回看 21:25](https://www.bilibili.com/video/BV1JK4y177EB/?t=1285)*
 
@@ -190,7 +190,7 @@
 
 ## 还为了控股权
 
-[![第 8 课图 08　为了控股权](images/08/08.jpg)](images/08/08.jpg)
+[![第 8 课图 08　为了控股权](../../docs/assets/handouts/short-term-08/08/08.webp)](../../docs/assets/handouts/short-term-08/08/08.webp)
 
 *图 08　为了控股权 · [回看 28:35](https://www.bilibili.com/video/BV1JK4y177EB/?t=1715)*
 
@@ -214,7 +214,7 @@
 
 那我当时算了一下，判断了一下那家保险巨头还是要继续买的，从它的尽职调查那块的一个思路，详情你可以去看我这篇文章。然后判断出来，控股权还是要的。你这家保险巨头去买其他几家，你要付出200亿的一个代价，总市值200亿。但是这边有一个90亿的，你为什么不买90亿这个？
 
-[![第 8 课图 09　次日开盘集合竞价](images/08/09.jpg)](images/08/09.jpg)
+[![第 8 课图 09　次日开盘集合竞价](../../docs/assets/handouts/short-term-08/08/09.webp)](../../docs/assets/handouts/short-term-08/08/09.webp)
 
 *图 09　次日开盘集合竞价 · [回看 32:15](https://www.bilibili.com/video/BV1JK4y177EB/?t=1935)*
 
@@ -234,7 +234,7 @@
 
 ## 承认神仙打架的存在并不否定内在价值
 
-[![第 8 课图 10　定价权和控股权](images/08/10.jpg)](images/08/10.jpg)
+[![第 8 课图 10　定价权和控股权](../../docs/assets/handouts/short-term-08/08/10.webp)](../../docs/assets/handouts/short-term-08/08/10.webp)
 
 *图 10　定价权和控股权 · [回看 34:30](https://www.bilibili.com/video/BV1JK4y177EB/?t=2070)*
 
@@ -246,7 +246,7 @@
 
 ## 获利是需要时间的累积的
 
-[![第 8 课图 11　获利需要时间累积](images/08/11.jpg)](images/08/11.jpg)
+[![第 8 课图 11　获利需要时间累积](../../docs/assets/handouts/short-term-08/08/11.webp)](../../docs/assets/handouts/short-term-08/08/11.webp)
 
 *图 11　获利需要时间累积 · [回看 35:38](https://www.bilibili.com/video/BV1JK4y177EB/?t=2138)*
 
@@ -258,7 +258,7 @@
 
 ## 该不该持仓过夜呢？
 
-[![第 8 课图 12　该不该持仓过夜？](images/08/12.jpg)](images/08/12.jpg)
+[![第 8 课图 12　该不该持仓过夜？](../../docs/assets/handouts/short-term-08/08/12.webp)](../../docs/assets/handouts/short-term-08/08/12.webp)
 
 *图 12　该不该持仓过夜？ · [回看 36:46](https://www.bilibili.com/video/BV1JK4y177EB/?t=2206)*
 
@@ -268,7 +268,7 @@
 
 你说现在比如说有些创业板，还有科创板，它才正负20%的一个波幅，所以才比较大的空间。你单纯正负10%的波幅，你做日内没意思。
 
-[![第 8 课图 13　交易者的自我修养](images/08/13.jpg)](images/08/13.jpg)
+[![第 8 课图 13　交易者的自我修养](../../docs/assets/handouts/short-term-08/08/13.webp)](../../docs/assets/handouts/short-term-08/08/13.webp)
 
 *图 13　交易者的自我修养 · [回看 37:50](https://www.bilibili.com/video/BV1JK4y177EB/?t=2270)*
 
@@ -284,7 +284,7 @@
 
 ## 如何选择最好的短线进场点呢？
 
-[![第 8 课图 14　如何选择最好的短线进场点？](images/08/14.jpg)](images/08/14.jpg)
+[![第 8 课图 14　如何选择最好的短线进场点？](../../docs/assets/handouts/short-term-08/08/14.webp)](../../docs/assets/handouts/short-term-08/08/14.webp)
 
 *图 14　如何选择最好的短线进场点？ · [回看 39:09](https://www.bilibili.com/video/BV1JK4y177EB/?t=2349)*
 
@@ -312,7 +312,7 @@
 
 你知道卒字怎么写吗？就死那个卒。如果你做空的时候遇到多头主力反扑的时候，卒。所以发现双方势均力敌，大幅波动的时候你就撤退，就不要玩了，你打不过的。地球很危险，回火星吧。
 
-[![第 8 课图 15　威廉起爆点](images/08/15.jpg)](images/08/15.jpg)
+[![第 8 课图 15　威廉起爆点](../../docs/assets/handouts/short-term-08/08/15.webp)](../../docs/assets/handouts/short-term-08/08/15.webp)
 
 *图 15　威廉起爆点 · [回看 43:21](https://www.bilibili.com/video/BV1JK4y177EB/?t=2601)*
 

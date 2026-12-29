@@ -4,7 +4,7 @@
 
 ## 原著第一章与本课的脉络
 
-[![第 2 课图 01](images/02/01.jpg)](images/02/01.jpg)
+[![第 2 课图 01](../../docs/assets/handouts/market-02/02/01.webp)](../../docs/assets/handouts/market-02/02/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1C44y1p7LE/?t=0)*
 
@@ -14,7 +14,7 @@
 
 第一个图是华尔街当年，Wall Street 当年的样子，真的是有一个 wall。第二幅图是英荷争霸，英荷争霸。第三幅图是郁金香泡沫。第四幅图是郁金香泡沫破灭之后，那画家画了一幅图，就是猴子在郁金香上面撒尿，代表泡沫破灭之后郁金香一文不值。但是整体课程内容，这些只是线索，真正是怎么样子的，我们一一呈现。
 
-[![第 2 课图 02](images/02/02.jpg)](images/02/02.jpg)
+[![第 2 课图 02](../../docs/assets/handouts/market-02/02/02.webp)](../../docs/assets/handouts/market-02/02/02.webp)
 
 *图 02 · [回看 01:46](https://www.bilibili.com/video/BV1C44y1p7LE/?t=106)*
 
@@ -24,7 +24,7 @@
 
 第四就是北美史上首起操纵案了，这个绕不过，是第一章的精华。然后里面要引出比较实务的知识，就是四大操纵手法。阳光之下没有新鲜事，这个没有新鲜事指的是什么？就是说万变不离其宗，就是四大操纵手法。最后讲一讲汉密尔顿主义，为了引出第三课。
 
-[![第 2 课图 03](images/02/03.jpg)](images/02/03.jpg)
+[![第 2 课图 03](../../docs/assets/handouts/market-02/02/03.webp)](../../docs/assets/handouts/market-02/02/03.webp)
 
 *图 03 · [回看 03:24](https://www.bilibili.com/video/BV1C44y1p7LE/?t=204)*
 
@@ -32,7 +32,7 @@
 
 第三个是《以短线交易秘诀为生》，收藏夹里面二十七课加一个考试，看你考试考多少分，自己考一下。学什么呢？学怎么样调整自己的站位，这个很重要。第四个，《卖艺》《卖出的艺术》，这个更重要了。学什么呢？学怎么样出场。这个是招式，最基本的四个系列，你们要学就反复刷这个视频就OK了。
 
-[![第 2 课图 04](images/02/04.jpg)](images/02/04.jpg)
+[![第 2 课图 04](../../docs/assets/handouts/market-02/02/04.webp)](../../docs/assets/handouts/market-02/02/04.webp)
 
 *图 04 · [回看 04:19](https://www.bilibili.com/video/BV1C44y1p7LE/?t=259)*
 
@@ -42,11 +42,11 @@
 
 ## 圣诞老人为什么是守护神？
 
-[![第 2 课图 05](images/02/05.jpg)](images/02/05.jpg)
+[![第 2 课图 05](../../docs/assets/handouts/market-02/02/05.webp)](../../docs/assets/handouts/market-02/02/05.webp)
 
 *图 05 · [回看 05:18](https://www.bilibili.com/video/BV1C44y1p7LE/?t=318)*
 
-[![第 2 课图 06](images/02/06.jpg)](images/02/06.jpg)
+[![第 2 课图 06](../../docs/assets/handouts/market-02/02/06.webp)](../../docs/assets/handouts/market-02/02/06.webp)
 
 *图 06 · [回看 05:29](https://www.bilibili.com/video/BV1C44y1p7LE/?t=329)*
 
@@ -56,13 +56,13 @@
 
 选一下，看一下哪个答案。A，因为圣诞老人喜欢送礼物给小朋友。B，因为圣诞老人身体健康，长命百岁。C，因为圣诞老人会御橇飞行，走遍全球。D，因为圣诞老人拥有无穷无尽的财富。你选哪个？来吧。学习这个课程的话，智商要充满值才能够开始。请把答案打在屏幕上，打在屏幕上。
 
-[![第 2 课图 07](images/02/07.jpg)](images/02/07.jpg)
+[![第 2 课图 07](../../docs/assets/handouts/market-02/02/07.webp)](../../docs/assets/handouts/market-02/02/07.webp)
 
 *图 07 · [回看 06:53](https://www.bilibili.com/video/BV1C44y1p7LE/?t=413)*
 
 荷兰人一登陆就开始搞钱了。搞钱这个词，当年的荷兰人就很有共鸣，他是重商主义的一群人。他登陆纽约，新阿姆斯特丹，当年叫新阿姆斯特丹，后来叫纽约。十七年了，教堂都没有一个。有人说这样不妥，于是荷兰人就建了一座圣尼古拉斯教堂。
 
-[![第 2 课图 08](images/02/08.jpg)](images/02/08.jpg)
+[![第 2 课图 08](../../docs/assets/handouts/market-02/02/08.webp)](../../docs/assets/handouts/market-02/02/08.webp)
 
 *图 08 · [回看 07:37](https://www.bilibili.com/video/BV1C44y1p7LE/?t=457)*
 
@@ -74,7 +74,7 @@
 
 所以圣诞老人在荷兰人的心目当中，他是拥有无穷无尽的财富，不是因为他喜欢送礼物，知道吧？所以我们想象当中的圣诞老人是长这个样子，白发、红帽，背着个袋子，袋子里面都是礼物。但是荷兰人眼中的圣诞老人是什么样子呢？
 
-[![第 2 课图 09](images/02/09.jpg)](images/02/09.jpg)
+[![第 2 课图 09](../../docs/assets/handouts/market-02/02/09.webp)](../../docs/assets/handouts/market-02/02/09.webp)
 
 *图 09 · [回看 09:22](https://www.bilibili.com/video/BV1C44y1p7LE/?t=562)*
 
@@ -86,7 +86,7 @@
 
 ## 杰斐逊主义
 
-[![第 2 课图 10](images/02/10.jpg)](images/02/10.jpg)
+[![第 2 课图 10](../../docs/assets/handouts/market-02/02/10.webp)](../../docs/assets/handouts/market-02/02/10.webp)
 
 *图 10 · [回看 11:09](https://www.bilibili.com/video/BV1C44y1p7LE/?t=669)*
 
@@ -120,7 +120,7 @@
 
 ## 荷兰人为什么一心搞钱？
 
-[![第 2 课图 11](images/02/11.jpg)](images/02/11.jpg)
+[![第 2 课图 11](../../docs/assets/handouts/market-02/02/11.webp)](../../docs/assets/handouts/market-02/02/11.webp)
 
 *图 11 · [回看 17:38](https://www.bilibili.com/video/BV1C44y1p7LE/?t=1058)*
 
@@ -128,7 +128,7 @@
 
 这一题有一些干扰，有一些干扰，也是为了引出大家学习金融史的时候普遍产生的某一个误区，在这个高阶课程里面要给大家讲一讲。
 
-[![第 2 课图 12](images/02/12.jpg)](images/02/12.jpg)
+[![第 2 课图 12](../../docs/assets/handouts/market-02/02/12.webp)](../../docs/assets/handouts/market-02/02/12.webp)
 
 *图 12 · [回看 18:33](https://www.bilibili.com/video/BV1C44y1p7LE/?t=1113)*
 
@@ -142,7 +142,7 @@
 
 ## 郁金香为什么会被炒作？
 
-[![第 2 课图 13](images/02/13.jpg)](images/02/13.jpg)
+[![第 2 课图 13](../../docs/assets/handouts/market-02/02/13.webp)](../../docs/assets/handouts/market-02/02/13.webp)
 
 *图 13 · [回看 20:46](https://www.bilibili.com/video/BV1C44y1p7LE/?t=1246)*
 
@@ -170,7 +170,7 @@
 
 ## 郁金香泡沫是如何破灭的？
 
-[![第 2 课图 14](images/02/14.jpg)](images/02/14.jpg)
+[![第 2 课图 14](../../docs/assets/handouts/market-02/02/14.webp)](../../docs/assets/handouts/market-02/02/14.webp)
 
 *图 14 · [回看 26:57](https://www.bilibili.com/video/BV1C44y1p7LE/?t=1617)*
 
@@ -186,7 +186,7 @@
 
 但是你学过这个课程的话你就知道，它以后换成另外一种花，或者说它换成了一个头像，标价几百万，你也知道它整个过程大致上是怎么样子的。这些模式是重重复复的，阳光之下没有新鲜事，知道吧？
 
-[![第 2 课图 15](images/02/15.jpg)](images/02/15.jpg)
+[![第 2 课图 15](../../docs/assets/handouts/market-02/02/15.webp)](../../docs/assets/handouts/market-02/02/15.webp)
 
 *图 15 · [回看 29:21](https://www.bilibili.com/video/BV1C44y1p7LE/?t=1761)*
 
@@ -206,13 +206,13 @@
 
 ## 贝壳串珠与毛皮
 
-[![第 2 课图 16](images/02/16.jpg)](images/02/16.jpg)
+[![第 2 课图 16](../../docs/assets/handouts/market-02/02/16.webp)](../../docs/assets/handouts/market-02/02/16.webp)
 
 *图 16 · [回看 32:23](https://www.bilibili.com/video/BV1C44y1p7LE/?t=1943)*
 
 天下操纵出荷兰，发扬于英美，记住这句话。你想知道关于这个二级市场的各种各样的手段，你翻一翻荷兰的历史就行了。
 
-[![第 2 课图 17](images/02/17.jpg)](images/02/17.jpg)
+[![第 2 课图 17](../../docs/assets/handouts/market-02/02/17.webp)](../../docs/assets/handouts/market-02/02/17.webp)
 
 *图 17 · [回看 32:36](https://www.bilibili.com/video/BV1C44y1p7LE/?t=1956)*
 
@@ -220,7 +220,7 @@
 
 当年英国、荷兰这些人跑到北美，在曼哈顿相当多的土地都是用这些串珠向当地的印第安人买的。你想象一下这些串珠实际上多值钱，对不对？但是一般等价物它是有时效性的，但是美洲大陆早期流通的就是这些货币，贝壳串珠。叫什么？Wampum，Wampum。这里就涉及到市场为什么需要中央银行这一个点，我们探讨一下。
 
-[![第 2 课图 18](images/02/18.jpg)](images/02/18.jpg)
+[![第 2 课图 18](../../docs/assets/handouts/market-02/02/18.webp)](../../docs/assets/handouts/market-02/02/18.webp)
 
 *图 18 · [回看 33:40](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2020)*
 
@@ -232,7 +232,7 @@
 
 贝壳串珠正常情况之下跟荷兰币的汇率是这样的，六颗白色的等于一个斯图弗，等于0.05个荷兰盾。早期是这样，比较稳定。
 
-[![第 2 课图 19](images/02/19.jpg)](images/02/19.jpg)
+[![第 2 课图 19](../../docs/assets/handouts/market-02/02/19.webp)](../../docs/assets/handouts/market-02/02/19.webp)
 
 *图 19 · [回看 35:13](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2113)*
 
@@ -242,7 +242,7 @@
 
 一般等价物有两个作用，你不要说人家觉得有价值就叫作一般等价物。它一个作用是支付，刚才说了，买毛皮的时候，支付了一个对价。另外一个作用是抵债，这两个很重要。
 
-[![第 2 课图 20](images/02/20.jpg)](images/02/20.jpg)
+[![第 2 课图 20](../../docs/assets/handouts/market-02/02/20.webp)](../../docs/assets/handouts/market-02/02/20.webp)
 
 *图 20 · [回看 36:35](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2195)*
 
@@ -250,7 +250,7 @@
 
 印第安人对毛皮提价。为什么提价？你这个白珠多了，就要提价了。那问题来了，在北美洲本地的荷兰人用白珠来收毛皮的成本大幅提升了，但是他收到毛皮之后，本来卖多少个斯图弗，还是卖多少个斯图弗。也就是说成本高了，但是没有办法转嫁出去，售价没办法提升，导致本地的荷兰商人巨亏。
 
-[![第 2 课图 21](images/02/21.jpg)](images/02/21.jpg)
+[![第 2 课图 21](../../docs/assets/handouts/market-02/02/21.webp)](../../docs/assets/handouts/market-02/02/21.webp)
 
 *图 21 · [回看 37:54](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2274)*
 
@@ -268,7 +268,7 @@ D选项，控制贝壳串珠的流通量，打压印第安人出售毛皮的价�
 
 ## 菲利普斯的逼仓
 
-[![第 2 课图 22](images/02/22.jpg)](images/02/22.jpg)
+[![第 2 课图 22](../../docs/assets/handouts/market-02/02/22.webp)](../../docs/assets/handouts/market-02/02/22.webp)
 
 *图 22 · [回看 39:34](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2374)*
 
@@ -282,7 +282,7 @@ D选项，控制贝壳串珠的流通量，打压印第安人出售毛皮的价�
 
 这一招叫作 corner，逼仓，四大基本操纵手法之一。怎么个 corner 法？很形象吧？把流通盘买下来，放到桶里面，埋在地下，流通的串珠越来越少，他手上有，抬高串珠价格，从而控制这个串珠计价的主要商品。
 
-[![第 2 课图 23](images/02/23.jpg)](images/02/23.jpg)
+[![第 2 课图 23](../../docs/assets/handouts/market-02/02/23.webp)](../../docs/assets/handouts/market-02/02/23.webp)
 
 *图 23 · [回看 42:05](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2525)*
 
@@ -302,7 +302,7 @@ Corner的定义是，通过秘密囤积某种商品，达到买断特定时间�
 
 ## 四大基本操纵手段
 
-[![第 2 课图 24](images/02/24.jpg)](images/02/24.jpg)
+[![第 2 课图 24](../../docs/assets/handouts/market-02/02/24.webp)](../../docs/assets/handouts/market-02/02/24.webp)
 
 *图 24 · [回看 45:42](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2742)*
 
@@ -320,13 +320,13 @@ Corner的定义是，通过秘密囤积某种商品，达到买断特定时间�
 
 ## 汉密尔顿主义
 
-[![第 2 课图 25](images/02/25.jpg)](images/02/25.jpg)
+[![第 2 课图 25](../../docs/assets/handouts/market-02/02/25.webp)](../../docs/assets/handouts/market-02/02/25.webp)
 
 *图 25 · [回看 48:23](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2903)*
 
 按照汉密尔顿主义，他对刚才我说的那些内容的描述，就是人性本恶，需要以恶制恶。你单看这句话你不理解什么意思，你代入到当时的环境，其实它大概意思就是资本很坏，很会操纵，所以需要加强监管。一说通俗的话你就理解了。
 
-[![第 2 课图 26](images/02/26.jpg)](images/02/26.jpg)
+[![第 2 课图 26](../../docs/assets/handouts/market-02/02/26.webp)](../../docs/assets/handouts/market-02/02/26.webp)
 
 *图 26 · [回看 48:50](https://www.bilibili.com/video/BV1C44y1p7LE/?t=2930)*
 
@@ -342,7 +342,7 @@ Corner的定义是，通过秘密囤积某种商品，达到买断特定时间�
 
 为什么这个又是二级市场的考点呢？为什么呢？跑一个人出来说要加强对华尔街的监管，那你知道，你要考虑一下这个人是不是一个汉密尔顿主义者。然后汉密尔顿主义者他就是认为自己是美国的精英阶层，然后他会有整一套价值观在里面。但是他也是一心地发展工业化，发展金融业。就这样的一个状况。
 
-[![第 2 课图 27](images/02/27.jpg)](images/02/27.jpg)
+[![第 2 课图 27](../../docs/assets/handouts/market-02/02/27.webp)](../../docs/assets/handouts/market-02/02/27.webp)
 
 *图 27 · [回看 51:40](https://www.bilibili.com/video/BV1C44y1p7LE/?t=3100)*
 
@@ -350,7 +350,7 @@ Corner的定义是，通过秘密囤积某种商品，达到买断特定时间�
 
 杰斐逊他也不是说认为这个东西没道理，他也懂。所以他抛出了一个方案，就是旋转门计划可以，但是汉密尔顿也要让步，要放弃把纽约定为美国的首都。汉密尔顿选择了要钱，不要权，完成这个旋转门计划。
 
-[![第 2 课图 28](images/02/28.jpg)](images/02/28.jpg)
+[![第 2 课图 28](../../docs/assets/handouts/market-02/02/28.webp)](../../docs/assets/handouts/market-02/02/28.webp)
 
 *图 28 · [回看 53:03](https://www.bilibili.com/video/BV1C44y1p7LE/?t=3183)*
 
@@ -358,7 +358,7 @@ Corner的定义是，通过秘密囤积某种商品，达到买断特定时间�
 
 所以这本书《伟大的博弈》，它其实就是讲华尔街的崛起，它过程当中有遇到过什么问题，它有什么是值得学习的地方，然后有什么缺陷，值得我们去借鉴、去回避它，要警惕。所以这个课程就慢慢地进入了主线剧情了。
 
-[![第 2 课图 29](images/02/29.jpg)](images/02/29.jpg)
+[![第 2 课图 29](../../docs/assets/handouts/market-02/02/29.webp)](../../docs/assets/handouts/market-02/02/29.webp)
 
 *图 29 · [回看 53:58](https://www.bilibili.com/video/BV1C44y1p7LE/?t=3238)*
 

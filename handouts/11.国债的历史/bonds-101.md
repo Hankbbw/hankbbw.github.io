@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.03.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/7077114256575070756/)
 
-[![第 101 课图 01　原课件](images/101-01.jpg)](images/101-01.jpg)
+[![第 101 课图 01　原课件](../../docs/assets/handouts/bonds-101/101-01.webp)](../../docs/assets/handouts/bonds-101/101-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7077114256575070756/?t=0)*
 
@@ -10,7 +10,7 @@
 
 可以发现什么呀？我们来看一下。
 
-[![第 101 课图 02　原课件](images/101-02.jpg)](images/101-02.jpg)
+[![第 101 课图 02　原课件](../../docs/assets/handouts/bonds-101/101-02.webp)](../../docs/assets/handouts/bonds-101/101-02.webp)
 
 *图 02 · [回看 00:18](https://www.toutiao.com/video/7077114256575070756/?t=18)*
 
@@ -24,7 +24,7 @@
 
 尤其是战争的时候啊，欧洲大陆发生战争的时候，欧洲大陆的钱就跑到伦敦那里。
 
-[![第 101 课图 03　原课件](images/101-03.jpg)](images/101-03.jpg)
+[![第 101 课图 03　原课件](../../docs/assets/handouts/bonds-101/101-03.webp)](../../docs/assets/handouts/bonds-101/101-03.webp)
 
 *图 03 · [回看 02:11](https://www.toutiao.com/video/7077114256575070756/?t=131)*
 

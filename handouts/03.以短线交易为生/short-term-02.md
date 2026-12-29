@@ -4,7 +4,7 @@
 
 ## 交易的方向绝对不是预测
 
-[![第 2 课图 01　交易仓位管理](images/02/01.jpg)](images/02/01.jpg)
+[![第 2 课图 01　交易仓位管理](../../docs/assets/handouts/short-term-02/02/01.webp)](../../docs/assets/handouts/short-term-02/02/01.webp)
 
 *图 01　交易仓位管理 · [回看 00:00](https://www.bilibili.com/video/BV1Xv411k7xG/?t=0)*
 
@@ -18,7 +18,7 @@
 
 ## 我是如何走上投资之路的
 
-[![第 2 课图 02　我是如何走上投资之路的？](images/02/02.jpg)](images/02/02.jpg)
+[![第 2 课图 02　我是如何走上投资之路的？](../../docs/assets/handouts/short-term-02/02/02.webp)](../../docs/assets/handouts/short-term-02/02/02.webp)
 
 *图 02　我是如何走上投资之路的？ · [回看 02:05](https://www.bilibili.com/video/BV1Xv411k7xG/?t=125)*
 
@@ -28,7 +28,7 @@
 
 你看到“自由”两个字很向往，是不是？你看到这段话里面重点是个“苦”字，你知道吗？你看写《以交易为生》这本书的人叫什么名字？叫亚历山大，看到没有？看清楚了。交易是很苦的，但是这个苦换来的是什么？是自由。它自由体现在哪里呢？我最大的感受就是，你不用为了钱去做自己不愿意做的事情，这个是财富自由的一个很重要的一点。
 
-[![第 2 课图 03　下跌中的持仓](images/02/03.jpg)](images/02/03.jpg)
+[![第 2 课图 03　下跌中的持仓](../../docs/assets/handouts/short-term-02/02/03.webp)](../../docs/assets/handouts/short-term-02/02/03.webp)
 
 *图 03　下跌中的持仓 · [回看 03:53](https://www.bilibili.com/video/BV1Xv411k7xG/?t=233)*
 
@@ -68,7 +68,7 @@
 
 ## 威廉信封
 
-[![第 2 课图 04　威廉信封](images/02/04.jpg)](images/02/04.jpg)
+[![第 2 课图 04　威廉信封](../../docs/assets/handouts/short-term-02/02/04.webp)](../../docs/assets/handouts/short-term-02/02/04.webp)
 
 *图 04　威廉信封 · [回看 10:33](https://www.bilibili.com/video/BV1Xv411k7xG/?t=633)*
 
@@ -96,7 +96,7 @@
 
 ## 每个信封的数学期望
 
-[![第 2 课图 05　第一回合的数学期望](images/02/05.jpg)](images/02/05.jpg)
+[![第 2 课图 05　第一回合的数学期望](../../docs/assets/handouts/short-term-02/02/05.webp)](../../docs/assets/handouts/short-term-02/02/05.webp)
 
 *图 05　第一回合的数学期望 · [回看 15:08](https://www.bilibili.com/video/BV1Xv411k7xG/?t=908)*
 
@@ -114,7 +114,7 @@
 
 ## 这个空信封还会升值
 
-[![第 2 课图 06　第二回合的信封与权利金](images/02/06.jpg)](images/02/06.jpg)
+[![第 2 课图 06　第二回合的信封与权利金](../../docs/assets/handouts/short-term-02/02/06.webp)](../../docs/assets/handouts/short-term-02/02/06.webp)
 
 *图 06　第二回合的信封与权利金 · [回看 18:26](https://www.bilibili.com/video/BV1Xv411k7xG/?t=1106)*
 
@@ -136,7 +136,7 @@
 
 ## 熬到最后，你就赢了
 
-[![第 2 课图 07　五次、三次和一次机会](images/02/07.jpg)](images/02/07.jpg)
+[![第 2 课图 07　五次、三次和一次机会](../../docs/assets/handouts/short-term-02/02/07.webp)](../../docs/assets/handouts/short-term-02/02/07.webp)
 
 *图 07　五次、三次和一次机会 · [回看 21:19](https://www.bilibili.com/video/BV1Xv411k7xG/?t=1279)*
 
@@ -150,7 +150,7 @@
 
 ## 拉瑞·威廉姆斯是怎么抽信封的呢？
 
-[![第 2 课图 08　拉瑞·威廉姆斯怎么抽信封？](images/02/08.jpg)](images/02/08.jpg)
+[![第 2 课图 08　拉瑞·威廉姆斯怎么抽信封？](../../docs/assets/handouts/short-term-02/02/08.webp)](../../docs/assets/handouts/short-term-02/02/08.webp)
 
 *图 08　拉瑞·威廉姆斯怎么抽信封？ · [回看 23:06](https://www.bilibili.com/video/BV1Xv411k7xG/?t=1386)*
 
@@ -168,7 +168,7 @@
 
 ## 我要有钱一直买到你涨为止
 
-[![第 2 课图 09　威廉信封的意义](images/02/09.jpg)](images/02/09.jpg)
+[![第 2 课图 09　威廉信封的意义](../../docs/assets/handouts/short-term-02/02/09.webp)](../../docs/assets/handouts/short-term-02/02/09.webp)
 
 *图 09　威廉信封的意义 · [回看 25:50](https://www.bilibili.com/video/BV1Xv411k7xG/?t=1550)*
 
@@ -182,7 +182,7 @@
 
 化解掉之后，当这个市场发生牛市的时候，局部牛市的时候，它一定会乖离它的主要成本区，比如说年线。那么你如果把自己的仓位锁定在平均的一个成本区，或者说中长期平均成本区，那么当这个市场发生短期乖离的时候，这个乖离的部分就是你的利润了。
 
-[![第 2 课图 10　我要有钱一直买到你涨为止](images/02/10.jpg)](images/02/10.jpg)
+[![第 2 课图 10　我要有钱一直买到你涨为止](../../docs/assets/handouts/short-term-02/02/10.webp)](../../docs/assets/handouts/short-term-02/02/10.webp)
 
 *图 10　我要有钱一直买到你涨为止 · [回看 27:57](https://www.bilibili.com/video/BV1Xv411k7xG/?t=1677)*
 

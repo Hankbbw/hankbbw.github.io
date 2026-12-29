@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.04.04 · [今日头条原视频 ↗](https://www.toutiao.com/video/7082413878520316452/)
 
-[![第 112 课图 01　原课件](images/112-01.jpg)](images/112-01.jpg)
+[![第 112 课图 01　原课件](../../docs/assets/handouts/bonds-112/112-01.webp)](../../docs/assets/handouts/bonds-112/112-01.webp)
 
 *图 01 · [回看 00:01](https://www.toutiao.com/video/7082413878520316452/?t=1)*
 
@@ -10,7 +10,7 @@
 
 接续讲这个奇衡涨知识的国债历史这本书，魏玛共和国的超级通货膨胀，第十节，真正止住魏玛大通胀的是道斯计划。什么是道斯计划呢？长按点赞，强烈推荐。
 
-[![第 112 课图 02　原课件](images/112-02.jpg)](images/112-02.jpg)
+[![第 112 课图 02　原课件](../../docs/assets/handouts/bonds-112/112-02.webp)](../../docs/assets/handouts/bonds-112/112-02.webp)
 
 *图 02 · [回看 00:22](https://www.toutiao.com/video/7082413878520316452/?t=22)*
 
@@ -22,7 +22,7 @@
 
 其实真正法国内心深处在要钱和要命之间的话呢，因为在欧洲大陆的争霸，法国对德国是想要命的。但是英国呢跟美国呢想要钱多一点。这个才是当时的一个博弈的格局。
 
-[![第 112 课图 03　原课件](images/112-03.jpg)](images/112-03.jpg)
+[![第 112 课图 03　原课件](../../docs/assets/handouts/bonds-112/112-03.webp)](../../docs/assets/handouts/bonds-112/112-03.webp)
 
 *图 03 · [回看 02:06](https://www.toutiao.com/video/7082413878520316452/?t=126)*
 

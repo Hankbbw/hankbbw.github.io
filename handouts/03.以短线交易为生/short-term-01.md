@@ -4,7 +4,7 @@
 
 ## 把两本书融合到一起讲
 
-[![第 1 课图 01　拉瑞·威廉姆斯](images/01/01.jpg)](images/01/01.jpg)
+[![第 1 课图 01　拉瑞·威廉姆斯](../../docs/assets/handouts/short-term-01/01/01.webp)](../../docs/assets/handouts/short-term-01/01/01.webp)
 
 *图 01　拉瑞·威廉姆斯 · [回看 00:00](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 整套课程的学习目的是什么呢？
 
-[![第 1 课图 02　整套课程的学习目的](images/01/02.jpg)](images/01/02.jpg)
+[![第 1 课图 02　整套课程的学习目的](../../docs/assets/handouts/short-term-01/01/02.webp)](../../docs/assets/handouts/short-term-01/01/02.webp)
 
 *图 02　整套课程的学习目的 · [回看 04:04](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=244)*
 
@@ -48,7 +48,7 @@
 
 ## 先摆出他的风光史先
 
-[![第 1 课图 03　拉瑞·威廉姆斯的经历](images/01/03.jpg)](images/01/03.jpg)
+[![第 1 课图 03　拉瑞·威廉姆斯的经历](../../docs/assets/handouts/short-term-01/01/03.webp)](../../docs/assets/handouts/short-term-01/01/03.webp)
 
 *图 03　拉瑞·威廉姆斯的经历 · [回看 07:50](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=470)*
 
@@ -72,7 +72,7 @@
 
 当然后来我觉得手工交易太累了，还是应该用算法、用机器来分担一下，所以后面就用了另外一种逻辑。但是如果是手工交易、主观交易的话，威廉指标是我第一个选择。
 
-[![第 1 课图 04　威廉指标 WR](images/01/04.jpg)](images/01/04.jpg)
+[![第 1 课图 04　威廉指标 WR](../../docs/assets/handouts/short-term-01/01/04.webp)](../../docs/assets/handouts/short-term-01/01/04.webp)
 
 *图 04　威廉指标 WR · [回看 11:57](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=717)*
 
@@ -90,7 +90,7 @@
 
 你真正到这个实盘操作的时候，你就面对这些很细节的问题，但是教科书是没有讲清楚的。所以你知道超买超卖是没有意义的。这是传统用法。为什么没有意义呢？我给你看。
 
-[![第 1 课图 05　黄金五分钟走势图](images/01/05.jpg)](images/01/05.jpg)
+[![第 1 课图 05　黄金五分钟走势图](../../docs/assets/handouts/short-term-01/01/05.webp)](../../docs/assets/handouts/short-term-01/01/05.webp)
 
 *图 05　黄金五分钟走势图 · [回看 14:36](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=876)*
 
@@ -100,7 +100,7 @@
 
 这个叫什么？这个是超卖的一个钝化现象。也就是说它本身处于一个下跌趋势的时候，本身处于这个级别，五分钟级别下跌趋势的时候，你如果超卖的时候去买进，很有可能其实是逆着当前的趋势来做的。
 
-[![第 1 课图 06　威廉指标的波幅破位](images/01/06.jpg)](images/01/06.jpg)
+[![第 1 课图 06　威廉指标的波幅破位](../../docs/assets/handouts/short-term-01/01/06.webp)](../../docs/assets/handouts/short-term-01/01/06.webp)
 
 *图 06　威廉指标的波幅破位 · [回看 16:10](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=970)*
 
@@ -126,13 +126,13 @@
 
 ## 我们先判断这个整体的趋势
 
-[![第 1 课图 07　直接去盘面看](images/01/07.jpg)](images/01/07.jpg)
+[![第 1 课图 07　直接去盘面看](../../docs/assets/handouts/short-term-01/01/07.webp)](../../docs/assets/handouts/short-term-01/01/07.webp)
 
 *图 07　直接去盘面看 · [回看 19:46](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1186)*
 
 好了，我们直接去盘面看看这个威廉指标。然后强调一下，仅做教学案例，不含任何的投资建议。请自主决策，盈亏自负。盈亏自负，不要作为投资建议。
 
-[![第 1 课图 08　铜的价格走势](images/01/08.jpg)](images/01/08.jpg)
+[![第 1 课图 08　铜的价格走势](../../docs/assets/handouts/short-term-01/01/08.webp)](../../docs/assets/handouts/short-term-01/01/08.webp)
 
 *图 08　铜的价格走势 · [回看 20:02](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1202)*
 
@@ -140,7 +140,7 @@
 
 我们看到前面这一段，从横盘到下跌，这个是19年到今年这个三月份，三月底的一个行情。那么从3月20号前后开始，其实这个铜呢，低点不断的在抬高，然后呢高点不断的创出新高，最近才创了一个新高。所以毫无疑问，这个铜是处于上涨趋势中的。
 
-[![第 1 课图 09　威廉指标与价格](images/01/09.jpg)](images/01/09.jpg)
+[![第 1 课图 09　威廉指标与价格](../../docs/assets/handouts/short-term-01/01/09.webp)](../../docs/assets/handouts/short-term-01/01/09.webp)
 
 *图 09　威廉指标与价格 · [回看 20:59](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1259)*
 
@@ -148,7 +148,7 @@
 
 我们看到下面可以把这个威廉指标给调出来。我是不会看超买超卖的。因为当超卖的时候或者超买的时候发生这个单边趋势会导致这个技术指标是钝化。钝化之后呢，你就很容易逆势而为，然后亏到裤衩都不剩。有过这样的经历的，喜欢逆势而为的，在屏幕上扣一下1。
 
-[![第 1 课图 10　放大看中轴穿越](images/01/10.jpg)](images/01/10.jpg)
+[![第 1 课图 10　放大看中轴穿越](../../docs/assets/handouts/short-term-01/01/10.webp)](../../docs/assets/handouts/short-term-01/01/10.webp)
 
 *图 10　放大看中轴穿越 · [回看 22:09](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1329)*
 
@@ -160,7 +160,7 @@
 
 ## 找哪个位置去止损呢？
 
-[![第 1 课图 11　五分钟走势图](images/01/11.jpg)](images/01/11.jpg)
+[![第 1 课图 11　五分钟走势图](../../docs/assets/handouts/short-term-01/01/11.webp)](../../docs/assets/handouts/short-term-01/01/11.webp)
 
 *图 11　五分钟走势图 · [回看 23:50](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1430)*
 
@@ -168,13 +168,13 @@
 
 找哪个位置止损？找最近的一个高点，好吧？比如说你在这里空进去，比如说这里破了，破了你在这里空进去，空的话是3.1327，那么你一般都是找3.14左右去止损。如果升穿3.14，你就认了吧，你也亏不了多少。你不认的话呢，万一它去到3.16，去到3.2，那你就不是认赔了，是认栽了，知道不？
 
-[![第 1 课图 12　反弹高点](images/01/12.jpg)](images/01/12.jpg)
+[![第 1 课图 12　反弹高点](../../docs/assets/handouts/short-term-01/01/12.webp)](../../docs/assets/handouts/short-term-01/01/12.webp)
 
 *图 12　反弹高点 · [回看 24:37](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1477)*
 
 那么到现在为止的话呢，比如说这个威廉指标呢，它还是运行在50上方了，运行在50上方。所以的话呢，那你设好一个止损之后就空进去。空进去的话，如果你有浮盈扩大，你可以把这个3.14移动到3.13。那如果你成本是3.13，那你基本上这笔单就不会亏钱了。做交易就要这样做。
 
-[![第 1 课图 13　切换交易周期](images/01/13.jpg)](images/01/13.jpg)
+[![第 1 课图 13　切换交易周期](../../docs/assets/handouts/short-term-01/01/13.webp)](../../docs/assets/handouts/short-term-01/01/13.webp)
 
 *图 13　切换交易周期 · [回看 25:06](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1506)*
 
@@ -186,7 +186,7 @@
 
 所以的话比如说，你前面的也没做到，也没关系，是吧？很多人呢，他空进去了，然后呢就到处说：“我空进去，你看我浮盈扩大。”但是这种是没有任何参照价值的。有效的、有参照价值的技术指标，一定是能够告诉你，现在应不应该进场。这个才是有效的指标，知道吧？
 
-[![第 1 课图 14　回抽与下跌](images/01/14.jpg)](images/01/14.jpg)
+[![第 1 课图 14　回抽与下跌](../../docs/assets/handouts/short-term-01/01/14.webp)](../../docs/assets/handouts/short-term-01/01/14.webp)
 
 *图 14　回抽与下跌 · [回看 26:09](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1569)*
 
@@ -198,7 +198,7 @@
 
 ## 你不要用你的钱来表达你的多空观点
 
-[![第 1 课图 15　大豆当月连续](images/01/15.jpg)](images/01/15.jpg)
+[![第 1 课图 15　大豆当月连续](../../docs/assets/handouts/short-term-01/01/15.webp)](../../docs/assets/handouts/short-term-01/01/15.webp)
 
 *图 15　大豆当月连续 · [回看 28:14](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1694)*
 
@@ -208,7 +208,7 @@
 
 ## 再看一个A50
 
-[![第 1 课图 16　A50 的小周期](images/01/16.jpg)](images/01/16.jpg)
+[![第 1 课图 16　A50 的小周期](../../docs/assets/handouts/short-term-01/01/16.webp)](../../docs/assets/handouts/short-term-01/01/16.webp)
 
 *图 16　A50 的小周期 · [回看 29:10](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1750)*
 
@@ -218,7 +218,7 @@
 
 你哪怕五分钟，五分钟的这个趋势持续的比较长也可以。但是如果你的趋势很快就变化了，或者波动很大的，那么威廉指标就不太适合了。你会看到这里经常会出现来回发信号，但是实际上这个A50，它的重心没有太大的变化。
 
-[![第 1 课图 17　A50 的日线](images/01/17.jpg)](images/01/17.jpg)
+[![第 1 课图 17　A50 的日线](../../docs/assets/handouts/short-term-01/01/17.webp)](../../docs/assets/handouts/short-term-01/01/17.webp)
 
 *图 17　A50 的日线 · [回看 30:41](https://www.bilibili.com/video/BV1Vr4y1w7yB/?t=1841)*
 

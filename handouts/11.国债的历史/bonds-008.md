@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.19 · [今日头条原视频 ↗](https://www.toutiao.com/video/6975170896054977032/)
 
-[![第 008 课图 01　原课件](images/008-01.jpg)](images/008-01.jpg)
+[![第 008 课图 01　原课件](../../docs/assets/handouts/bonds-008/008-01.webp)](../../docs/assets/handouts/bonds-008/008-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6975170896054977032/?t=0)*
 
@@ -10,7 +10,7 @@
 
 今天讲到这个国债的流动性，就要讲一下杨百万的国库券套利。传奇股民。
 
-[![第 008 课图 02　原课件](images/008-02.jpg)](images/008-02.jpg)
+[![第 008 课图 02　原课件](../../docs/assets/handouts/bonds-008/008-02.webp)](../../docs/assets/handouts/bonds-008/008-02.webp)
 
 *图 02 · [回看 00:19](https://www.toutiao.com/video/6975170896054977032/?t=19)*
 
@@ -18,7 +18,7 @@
 
 那今天的话呢，就结合这个我们第一代股民杨百万，他的国库券套利是怎么做的，来谈一谈这个国债的流动性对发债的重要性。
 
-[![第 008 课图 03　原课件](images/008-03.jpg)](images/008-03.jpg)
+[![第 008 课图 03　原课件](../../docs/assets/handouts/bonds-008/008-03.webp)](../../docs/assets/handouts/bonds-008/008-03.webp)
 
 *图 03 · [回看 00:40](https://www.toutiao.com/video/6975170896054977032/?t=40)*
 

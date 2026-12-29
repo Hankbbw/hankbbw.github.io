@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.23 · [今日头条原视频 ↗](https://www.toutiao.com/video/7022255087103771144/)
 
-[![第 052 课图 01　原课件](images/052-01.jpg)](images/052-01.jpg)
+[![第 052 课图 01　原课件](../../docs/assets/handouts/bonds-052/052-01.webp)](../../docs/assets/handouts/bonds-052/052-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7022255087103771144/?t=0)*
 
@@ -18,13 +18,13 @@
 
 那么他们具体争论在怎么样的一个背景之下？我们深入地讲一讲。
 
-[![第 052 课图 02　原课件](images/052-02.jpg)](images/052-02.jpg)
+[![第 052 课图 02　原课件](../../docs/assets/handouts/bonds-052/052-02.webp)](../../docs/assets/handouts/bonds-052/052-02.webp)
 
 *图 02 · [回看 01:07](https://www.toutiao.com/video/7022255087103771144/?t=67)*
 
 我们继续讲这个维多利亚王朝的黄金时代，第五课，200多年前英国就争论过，这个关税收还是不收了。所以这个问题不是当代的问题，是200多年前的问题。我们看一看当时发生了什么情况。长按点赞，强烈推荐。
 
-[![第 052 课图 03　原课件](images/052-03.jpg)](images/052-03.jpg)
+[![第 052 课图 03　原课件](../../docs/assets/handouts/bonds-052/052-03.webp)](../../docs/assets/handouts/bonds-052/052-03.webp)
 
 *图 03 · [回看 01:26](https://www.toutiao.com/video/7022255087103771144/?t=86)*
 

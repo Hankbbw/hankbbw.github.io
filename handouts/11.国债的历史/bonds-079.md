@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.11 · [今日头条原视频 ↗](https://www.toutiao.com/video/7040386056667169311/)
 
-[![第 079 课图 01　原课件](images/079-01.jpg)](images/079-01.jpg)
+[![第 079 课图 01　原课件](../../docs/assets/handouts/bonds-079/079-01.webp)](../../docs/assets/handouts/bonds-079/079-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7040386056667169311/?t=0)*
 
@@ -12,7 +12,7 @@
 
 我们开始了。
 
-[![第 079 课图 02　原课件](images/079-02.jpg)](images/079-02.jpg)
+[![第 079 课图 02　原课件](../../docs/assets/handouts/bonds-079/079-02.webp)](../../docs/assets/handouts/bonds-079/079-02.webp)
 
 *图 02 · [回看 00:47](https://www.toutiao.com/video/7040386056667169311/?t=47)*
 

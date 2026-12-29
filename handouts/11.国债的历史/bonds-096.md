@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.02.26 · [今日头条原视频 ↗](https://www.toutiao.com/video/7068911792520430117/)
 
-[![第 096 课图 01　原课件](images/096-01.jpg)](images/096-01.jpg)
+[![第 096 课图 01　原课件](../../docs/assets/handouts/bonds-096/096-01.webp)](../../docs/assets/handouts/bonds-096/096-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7068911792520430117/?t=0)*
 
 好，小伙伴们大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK跟Capital之间是有一小横的。继续讲这个奇衡涨知识，《国债的历史》这本书，伦敦外债市场这个篇章的第二集。大国战争，200年前和今天的区别是什么呢？你们可以把你们的想法打在屏幕上。当然了要记得长按点赞，强烈推荐。
 
-[![第 096 课图 02　原课件](images/096-02.jpg)](images/096-02.jpg)
+[![第 096 课图 02　原课件](../../docs/assets/handouts/bonds-096/096-02.webp)](../../docs/assets/handouts/bonds-096/096-02.webp)
 
 *图 02 · [回看 00:26](https://www.toutiao.com/video/7068911792520430117/?t=26)*
 
@@ -30,7 +30,7 @@
 
 那国与国之间呢就开始搞起贸易来了，在其他地方打，比如说金融战，其他维度去打。
 
-[![第 096 课图 03　原课件](images/096-03.jpg)](images/096-03.jpg)
+[![第 096 课图 03　原课件](../../docs/assets/handouts/bonds-096/096-03.webp)](../../docs/assets/handouts/bonds-096/096-03.webp)
 
 *图 03 · [回看 02:56](https://www.toutiao.com/video/7068911792520430117/?t=176)*
 

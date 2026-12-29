@@ -4,7 +4,7 @@
 
 ## 你了解银行吗？
 
-[![第 16 课图 01](images/16/01.jpg)](images/16/01.jpg)
+[![第 16 课图 01](../../docs/assets/handouts/lynch-16/16/01.webp)](../../docs/assets/handouts/lynch-16/16/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV14e4y117S6/?t=0)*
 
@@ -30,7 +30,7 @@
 
 这个你说难不难？打在屏幕上。很难。所以为什么我要先讲零售，再讲餐饮，再讲银行？一个比一个难，知道吧？好，这个才是本课的真正的封面。第八课，为什么你想过开个店，却没敢想去开个银行呢？这是本课的课题。
 
-[![第 16 课图 02](images/16/02.jpg)](images/16/02.jpg)
+[![第 16 课图 02](../../docs/assets/handouts/lynch-16/16/02.webp)](../../docs/assets/handouts/lynch-16/16/02.webp)
 
 *图 02 · [回看 04:06](https://www.bilibili.com/video/BV14e4y117S6/?t=246)*
 
@@ -42,7 +42,7 @@
 
 可能有些小伙伴不是太习惯没有这个开场白，那我们还是补一下吧。小伙伴们大家好，我是收盘之后最才华横溢的奇衡DK-Capital，DK跟Capital之间是有条小横的。好，那这个是我收藏夹里面的五个已完结的免费公开课。
 
-[![第 16 课图 03](images/16/03.jpg)](images/16/03.jpg)
+[![第 16 课图 03](../../docs/assets/handouts/lynch-16/16/03.webp)](../../docs/assets/handouts/lynch-16/16/03.webp)
 
 *图 03 · [回看 05:42](https://www.bilibili.com/video/BV14e4y117S6/?t=342)*
 
@@ -50,7 +50,7 @@
 
 ## 学习什么时候开始都是对的
 
-[![第 16 课图 04](images/16/04.jpg)](images/16/04.jpg)
+[![第 16 课图 04](../../docs/assets/handouts/lynch-16/16/04.webp)](../../docs/assets/handouts/lynch-16/16/04.webp)
 
 *图 04 · [回看 06:26](https://www.bilibili.com/video/BV14e4y117S6/?t=386)*
 
@@ -58,17 +58,17 @@
 
 这个是放在第一位的。你不要学了这些知识之后就去做坏事，没有好结果的，知道吧？好，息价原则、取舍原则和坐标原则，这是具体的术。那么本系列的话，主要是讲值价校验，就是坐标原则。那么讲到值价校验的话，最出名的有两个人，一个叫做Peter Lynch，一个叫做John Neff。
 
-[![第 16 课图 05](images/16/05.jpg)](images/16/05.jpg)
+[![第 16 课图 05](../../docs/assets/handouts/lynch-16/16/05.webp)](../../docs/assets/handouts/lynch-16/16/05.webp)
 
 *图 05 · [回看 07:00](https://www.bilibili.com/video/BV14e4y117S6/?t=420)*
 
-[![第 16 课图 06](images/16/06.jpg)](images/16/06.jpg)
+[![第 16 课图 06](../../docs/assets/handouts/lynch-16/16/06.webp)](../../docs/assets/handouts/lynch-16/16/06.webp)
 
 *图 06 · [回看 07:18](https://www.bilibili.com/video/BV14e4y117S6/?t=438)*
 
 那么我们讲Peter Lynch，Do your research，一定要做调研。然后这个是，课程会总结一些模型，这些模型是可以复用的，是基本不变的那一面，简称基本面。你只有掌握了这些知识，才能走在图形前面。不要整天猜未来，你要走在它前面。
 
-[![第 16 课图 07](images/16/07.jpg)](images/16/07.jpg)
+[![第 16 课图 07](../../docs/assets/handouts/lynch-16/16/07.webp)](../../docs/assets/handouts/lynch-16/16/07.webp)
 
 *图 07 · [回看 07:38](https://www.bilibili.com/video/BV14e4y117S6/?t=458)*
 
@@ -78,7 +78,7 @@
 
 ## 零售银行，Retail Banking
 
-[![第 16 课图 08](images/16/08.jpg)](images/16/08.jpg)
+[![第 16 课图 08](../../docs/assets/handouts/lynch-16/16/08.webp)](../../docs/assets/handouts/lynch-16/16/08.webp)
 
 *图 08 · [回看 08:17](https://www.bilibili.com/video/BV14e4y117S6/?t=497)*
 
@@ -90,7 +90,7 @@
 
 然后负债业务、资产业务、中间业务，这些就是它赚钱的主要的一个明细。但是你会发现，讲完这一页之后，你都不理解银行是什么。同意请扣一下1。你不信啊？你以为你理解了？
 
-[![第 16 课图 09](images/16/09.jpg)](images/16/09.jpg)
+[![第 16 课图 09](../../docs/assets/handouts/lynch-16/16/09.webp)](../../docs/assets/handouts/lynch-16/16/09.webp)
 
 *图 09 · [回看 09:55](https://www.bilibili.com/video/BV14e4y117S6/?t=595)*
 
@@ -102,7 +102,7 @@
 
 ## 零售银行业与零售业的共同点是什么？
 
-[![第 16 课图 10](images/16/10.jpg)](images/16/10.jpg)
+[![第 16 课图 10](../../docs/assets/handouts/lynch-16/16/10.webp)](../../docs/assets/handouts/lynch-16/16/10.webp)
 
 *图 10 · [回看 11:04](https://www.bilibili.com/video/BV14e4y117S6/?t=664)*
 
@@ -122,7 +122,7 @@
 
 它一个网点，比如说20人的编制，它运气好的，它经营几十亿的一个存款都是可以的，上百亿都可以。这个坪效不是你做其他零售或者做餐饮可以达到的，这是它的特殊性。
 
-[![第 16 课图 11](images/16/11.jpg)](images/16/11.jpg)
+[![第 16 课图 11](../../docs/assets/handouts/lynch-16/16/11.webp)](../../docs/assets/handouts/lynch-16/16/11.webp)
 
 *图 11 · [回看 13:59](https://www.bilibili.com/video/BV14e4y117S6/?t=839)*
 
@@ -132,7 +132,7 @@
 
 但绝大多数人日常接触的就是零售银行，但是银行最初不是以零售银行的形态来诞生的，所以我们要了解它的历史。它的起源，这个bank明明是英语里面是岸的意思，那为什么又叫做银行呢，是吧？
 
-[![第 16 课图 12](images/16/12.jpg)](images/16/12.jpg)
+[![第 16 课图 12](../../docs/assets/handouts/lynch-16/16/12.webp)](../../docs/assets/handouts/lynch-16/16/12.webp)
 
 *图 12 · [回看 14:44](https://www.bilibili.com/video/BV14e4y117S6/?t=884)*
 
@@ -162,7 +162,7 @@
 
 ## 先有商流和物流，后有储蓄和资金流
 
-[![第 16 课图 13](images/16/13.jpg)](images/16/13.jpg)
+[![第 16 课图 13](../../docs/assets/handouts/lynch-16/16/13.webp)](../../docs/assets/handouts/lynch-16/16/13.webp)
 
 *图 13 · [回看 19:08](https://www.bilibili.com/video/BV14e4y117S6/?t=1148)*
 
@@ -186,7 +186,7 @@
 
 这个贸易路线一变，金融中心马上就衰落了，威尼斯。好，那讲到意大利的话，一定要讲这个美第奇家族。美第奇家族的话，它是一种很典型的这个银行家族。
 
-[![第 16 课图 14](images/16/14.jpg)](images/16/14.jpg)
+[![第 16 课图 14](../../docs/assets/handouts/lynch-16/16/14.webp)](../../docs/assets/handouts/lynch-16/16/14.webp)
 
 *图 14 · [回看 23:00](https://www.bilibili.com/video/BV14e4y117S6/?t=1380)*
 
@@ -246,7 +246,7 @@
 
 那么你听完这节课之后，你的思想会得到一个很大的一个提升。有没有提升啊？有提升把提升打在屏幕上。好，真正的现代银行业崛起于荷兰，但是没有能延续荷兰的霸业。为什么呢？这页PPT给你研究一下。
 
-[![第 16 课图 15](images/16/15.jpg)](images/16/15.jpg)
+[![第 16 课图 15](../../docs/assets/handouts/lynch-16/16/15.webp)](../../docs/assets/handouts/lynch-16/16/15.webp)
 
 *图 15 · [回看 33:17](https://www.bilibili.com/video/BV14e4y117S6/?t=1997)*
 
@@ -276,7 +276,7 @@
 
 ## 金融业不可能三角
 
-[![第 16 课图 16](images/16/16.jpg)](images/16/16.jpg)
+[![第 16 课图 16](../../docs/assets/handouts/lynch-16/16/16.webp)](../../docs/assets/handouts/lynch-16/16/16.webp)
 
 *图 16 · [回看 38:24](https://www.bilibili.com/video/BV14e4y117S6/?t=2304)*
 
@@ -292,7 +292,7 @@
 
 ## 你的债务人从国王变更为议会
 
-[![第 16 课图 17](images/16/17.jpg)](images/16/17.jpg)
+[![第 16 课图 17](../../docs/assets/handouts/lynch-16/16/17.webp)](../../docs/assets/handouts/lynch-16/16/17.webp)
 
 *图 17 · [回看 40:19](https://www.bilibili.com/video/BV14e4y117S6/?t=2419)*
 
@@ -318,7 +318,7 @@
 
 ## 理想贷款利率和实际贷款利率常常不一致
 
-[![第 16 课图 18](images/16/18.jpg)](images/16/18.jpg)
+[![第 16 课图 18](../../docs/assets/handouts/lynch-16/16/18.webp)](../../docs/assets/handouts/lynch-16/16/18.webp)
 
 *图 18 · [回看 44:14](https://www.bilibili.com/video/BV14e4y117S6/?t=2654)*
 
@@ -326,11 +326,11 @@
 
 就意味着你有时候会亏钱的，有一些放贷放出去会亏钱。你必须要有手段怎么把它，有其他方法把它赚回来。那么讲到利率市场化的话，有一个很重要的一个样本，就是美国20世纪70年代的利率市场化。这个人是当时的美国总统尼克松。
 
-[![第 16 课图 19](images/16/19.jpg)](images/16/19.jpg)
+[![第 16 课图 19](../../docs/assets/handouts/lynch-16/16/19.webp)](../../docs/assets/handouts/lynch-16/16/19.webp)
 
 *图 19 · [回看 44:48](https://www.bilibili.com/video/BV14e4y117S6/?t=2688)*
 
-[![第 16 课图 20](images/16/20.jpg)](images/16/20.jpg)
+[![第 16 课图 20](../../docs/assets/handouts/lynch-16/16/20.webp)](../../docs/assets/handouts/lynch-16/16/20.webp)
 
 *图 20 · [回看 44:57](https://www.bilibili.com/video/BV14e4y117S6/?t=2697)*
 
@@ -354,7 +354,7 @@
 
 ## 漂亮国的利率闸门
 
-[![第 16 课图 21](images/16/21.jpg)](images/16/21.jpg)
+[![第 16 课图 21](../../docs/assets/handouts/lynch-16/16/21.webp)](../../docs/assets/handouts/lynch-16/16/21.webp)
 
 *图 21 · [回看 48:04](https://www.bilibili.com/video/BV14e4y117S6/?t=2884)*
 
@@ -366,7 +366,7 @@ Q条例规定，美联储成员银行不能对活期存款支付利息。人家�
 
 那么它弊端是50年代之后，商业银行它的吸储的利率低于其他金融机构。这其他金融机构以美林证券为代表，美林证券当年开发出了一些结构化的票据，以相当高的利率把这个储蓄从商业银行转移到了自己的这个保证金账户。
 
-[![第 16 课图 22](images/16/22.jpg)](images/16/22.jpg)
+[![第 16 课图 22](../../docs/assets/handouts/lynch-16/16/22.webp)](../../docs/assets/handouts/lynch-16/16/22.webp)
 
 *图 22 · [回看 49:47](https://www.bilibili.com/video/BV14e4y117S6/?t=2987)*
 
@@ -388,7 +388,7 @@ Q条例规定，美联储成员银行不能对活期存款支付利息。人家�
 
 ## 利率管制的两难
 
-[![第 16 课图 23](images/16/23.jpg)](images/16/23.jpg)
+[![第 16 课图 23](../../docs/assets/handouts/lynch-16/16/23.webp)](../../docs/assets/handouts/lynch-16/16/23.webp)
 
 *图 23 · [回看 53:10](https://www.bilibili.com/video/BV14e4y117S6/?t=3190)*
 
@@ -402,7 +402,7 @@ Q条例规定，美联储成员银行不能对活期存款支付利息。人家�
 
 也就是说你开一个银行，可能在运营10个亿，那不好意思，你自己账上另外还要有10个亿以上。理解吗？祖传的银两是你开银行成功的基础。
 
-[![第 16 课图 24](images/16/24.jpg)](images/16/24.jpg)
+[![第 16 课图 24](../../docs/assets/handouts/lynch-16/16/24.webp)](../../docs/assets/handouts/lynch-16/16/24.webp)
 
 *图 24 · [回看 55:08](https://www.bilibili.com/video/BV14e4y117S6/?t=3308)*
 

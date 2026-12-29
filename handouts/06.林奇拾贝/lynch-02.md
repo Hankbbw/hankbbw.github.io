@@ -4,7 +4,7 @@
 
 ## 如何走在图形的前面
 
-[![第 2 课图 01](images/02/01.jpg)](images/02/01.jpg)
+[![第 2 课图 01](../../docs/assets/handouts/lynch-02/02/01.webp)](../../docs/assets/handouts/lynch-02/02/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=0)*
 
@@ -22,7 +22,7 @@
 
 坪效，这个是你谈到零售，谈到连锁，谈到这个餐饮，都非常非常重要。只要你涉及到店面，都非常重要。你们去看一下这个《小铺不小》，第一课。好，羊毛出在羊身上，这个是全课的精华，但是你现在还不知道为什么它是全课精华，是吧？好，那我们知道了这个课程是林奇著作的精读和注释，什么案例，什么模式，怎么应用？那么专场案例是没有课后练习的。
 
-[![第 2 课图 02](images/02/02.jpg)](images/02/02.jpg)
+[![第 2 课图 02](../../docs/assets/handouts/lynch-02/02/02.webp)](../../docs/assets/handouts/lynch-02/02/02.webp)
 
 *图 02 · [回看 03:34](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=214)*
 
@@ -30,7 +30,7 @@
 
 ## 羊毛出在羊身上
 
-[![第 2 课图 03](images/02/03.jpg)](images/02/03.jpg)
+[![第 2 课图 03](../../docs/assets/handouts/lynch-02/02/03.webp)](../../docs/assets/handouts/lynch-02/02/03.webp)
 
 *图 03 · [回看 03:50](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=230)*
 
@@ -72,7 +72,7 @@
 
 好，来了，我们先还原一下麦当劳创业故事。为什么会从这个单纯的这个做餐厅，慢慢变成了又搞餐厅、又搞商业地产，搞各种各样的东西？明明是个餐厅，为什么变成双主业？
 
-[![第 2 课图 04](images/02/04.jpg)](images/02/04.jpg)
+[![第 2 课图 04](../../docs/assets/handouts/lynch-02/02/04.webp)](../../docs/assets/handouts/lynch-02/02/04.webp)
 
 *图 04 · [回看 10:48](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=648)*
 
@@ -102,7 +102,7 @@
 
 ## 雷·克罗克
 
-[![第 2 课图 05](images/02/05.jpg)](images/02/05.jpg)
+[![第 2 课图 05](../../docs/assets/handouts/lynch-02/02/05.webp)](../../docs/assets/handouts/lynch-02/02/05.webp)
 
 *图 05 · [回看 15:51](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=951)*
 
@@ -122,7 +122,7 @@
 
 ## 快速扩张，从哪里获得资金？
 
-[![第 2 课图 06](images/02/06.jpg)](images/02/06.jpg)
+[![第 2 课图 06](../../docs/assets/handouts/lynch-02/02/06.webp)](../../docs/assets/handouts/lynch-02/02/06.webp)
 
 *图 06 · [回看 19:29](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=1169)*
 
@@ -142,7 +142,7 @@
 
 ## 哪个环节不赚钱？
 
-[![第 2 课图 07](images/02/07.jpg)](images/02/07.jpg)
+[![第 2 课图 07](../../docs/assets/handouts/lynch-02/02/07.webp)](../../docs/assets/handouts/lynch-02/02/07.webp)
 
 *图 07 · [回看 22:49](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=1369)*
 
@@ -172,7 +172,7 @@
 
 ## 麦当劳现金流动
 
-[![第 2 课图 08](images/02/08.jpg)](images/02/08.jpg)
+[![第 2 课图 08](../../docs/assets/handouts/lynch-02/02/08.webp)](../../docs/assets/handouts/lynch-02/02/08.webp)
 
 *图 08 · [回看 27:47](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=1667)*
 
@@ -242,7 +242,7 @@
 
 ## 游戏规则制定权
 
-[![第 2 课图 09](images/02/09.jpg)](images/02/09.jpg)
+[![第 2 课图 09](../../docs/assets/handouts/lynch-02/02/09.webp)](../../docs/assets/handouts/lynch-02/02/09.webp)
 
 *图 09 · [回看 41:29](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=2489)*
 
@@ -258,7 +258,7 @@
 
 ## 卖授权来分享店群的高利润
 
-[![第 2 课图 10](images/02/10.jpg)](images/02/10.jpg)
+[![第 2 课图 10](../../docs/assets/handouts/lynch-02/02/10.webp)](../../docs/assets/handouts/lynch-02/02/10.webp)
 
 *图 10 · [回看 43:20](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=2600)*
 
@@ -286,7 +286,7 @@
 
 ## 用常识来回答问题
 
-[![第 2 课图 11](images/02/11.jpg)](images/02/11.jpg)
+[![第 2 课图 11](../../docs/assets/handouts/lynch-02/02/11.webp)](../../docs/assets/handouts/lynch-02/02/11.webp)
 
 *图 11 · [回看 47:24](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=2844)*
 
@@ -302,7 +302,7 @@
 
 因为他要掩盖一个真相，就是它卖的这个15美分汉堡，当然现在已经很贵了，很赚钱。不然的话他没办法用特许经营的手段，去分这个钱，知道吗？所以你看到财务报表上面的那四项，什么10%、40%、40%、50%那些，虽然是四个不同的项目，但其实它的利润都是来自于这个卖汉堡、开店。
 
-[![第 2 课图 12](images/02/12.jpg)](images/02/12.jpg)
+[![第 2 课图 12](../../docs/assets/handouts/lynch-02/02/12.webp)](../../docs/assets/handouts/lynch-02/02/12.webp)
 
 *图 12 · [回看 50:09](https://www.bilibili.com/video/BV1ir4y1L7yz/?t=3009)*
 

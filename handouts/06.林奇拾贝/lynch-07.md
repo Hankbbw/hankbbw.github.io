@@ -4,7 +4,7 @@
 
 ## 零售业不可能三角
 
-[![第 7 课图 01](images/07/01.jpg)](images/07/01.jpg)
+[![第 7 课图 01](../../docs/assets/handouts/lynch-07/07/01.webp)](../../docs/assets/handouts/lynch-07/07/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=0)*
 
@@ -30,7 +30,7 @@
 
 ## 大众眼中的7-11
 
-[![第 7 课图 02](images/07/02.jpg)](images/07/02.jpg)
+[![第 7 课图 02](../../docs/assets/handouts/lynch-07/07/02.webp)](../../docs/assets/handouts/lynch-07/07/02.webp)
 
 *图 02 · [回看 03:22](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=202)*
 
@@ -44,7 +44,7 @@
 
 ## 我眼中的7-11的话，它不是一家便利店
 
-[![第 7 课图 03](images/07/03.jpg)](images/07/03.jpg)
+[![第 7 课图 03](../../docs/assets/handouts/lynch-07/07/03.webp)](../../docs/assets/handouts/lynch-07/07/03.webp)
 
 *图 03 · [回看 04:35](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=275)*
 
@@ -68,7 +68,7 @@
 
 但是，7-11店为什么能打赢普通的便利店呢？因为7-11店，它除了货架加柜台之外，还加了自助设备。请把自助设备打在屏幕上。有了自助设备的话，7-11店可以卖更多高毛利的半成品、预制菜，还有纯服务，比如说充值啊什么的那些。
 
-[![第 7 课图 04](images/07/04.jpg)](images/07/04.jpg)
+[![第 7 课图 04](../../docs/assets/handouts/lynch-07/07/04.webp)](../../docs/assets/handouts/lynch-07/07/04.webp)
 
 *图 04 · [回看 07:50](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=470)*
 
@@ -138,7 +138,7 @@
 
 ## 它的模型是这样的，一个漏斗
 
-[![第 7 课图 05](images/07/05.jpg)](images/07/05.jpg)
+[![第 7 课图 05](../../docs/assets/handouts/lynch-07/07/05.webp)](../../docs/assets/handouts/lynch-07/07/05.webp)
 
 *图 05 · [回看 16:40](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=1000)*
 
@@ -170,7 +170,7 @@
 
 ## 前面PPT是静态策略，后面的是动态策略
 
-[![第 7 课图 06](images/07/06.jpg)](images/07/06.jpg)
+[![第 7 课图 06](../../docs/assets/handouts/lynch-07/07/06.webp)](../../docs/assets/handouts/lynch-07/07/06.webp)
 
 *图 06 · [回看 20:50](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=1250)*
 
@@ -210,7 +210,7 @@
 
 ## 迂回去占据这个必须放弃的那个点
 
-[![第 7 课图 07](images/07/07.jpg)](images/07/07.jpg)
+[![第 7 课图 07](../../docs/assets/handouts/lynch-07/07/07.webp)](../../docs/assets/handouts/lynch-07/07/07.webp)
 
 *图 07 · [回看 25:53](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=1553)*
 
@@ -224,7 +224,7 @@
 
 ## 这是7-11的方案
 
-[![第 7 课图 08](images/07/08.jpg)](images/07/08.jpg)
+[![第 7 课图 08](../../docs/assets/handouts/lynch-07/07/08.webp)](../../docs/assets/handouts/lynch-07/07/08.webp)
 
 *图 08 · [回看 27:15](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=1635)*
 
@@ -232,7 +232,7 @@
 
 然后它放弃了什么？放弃低成本，因为它要开店，开得很密集，把你店开到门口，还要在你门口开几家店，这样的密集程度，把它对手给挤压，挤压掉。那么对7-11来说的话，在占边做到极致之后，就要考虑降低成本了。
 
-[![第 7 课图 09](images/07/09.jpg)](images/07/09.jpg)
+[![第 7 课图 09](../../docs/assets/handouts/lynch-07/07/09.webp)](../../docs/assets/handouts/lynch-07/07/09.webp)
 
 *图 09 · [回看 27:59](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=1679)*
 
@@ -270,7 +270,7 @@
 
 ## 铃木敏文的两步走解决方案
 
-[![第 7 课图 10](images/07/10.jpg)](images/07/10.jpg)
+[![第 7 课图 10](../../docs/assets/handouts/lynch-07/07/10.webp)](../../docs/assets/handouts/lynch-07/07/10.webp)
 
 *图 10 · [回看 32:11](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=1931)*
 
@@ -290,7 +290,7 @@
 
 它一定要提高零售价，尽可能地想办法压低采购价。但是店你不够多，你不可能压低采购价。所以在新扩张区域，它是采取要高毛利、要高周转，然后放弃这个低成本的。
 
-[![第 7 课图 11](images/07/11.jpg)](images/07/11.jpg)
+[![第 7 课图 11](../../docs/assets/handouts/lynch-07/07/11.webp)](../../docs/assets/handouts/lynch-07/07/11.webp)
 
 *图 11 · [回看 34:29](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=2069)*
 
@@ -336,7 +336,7 @@
 
 用这节课的知识，以及上节课《零售价不涨，会员价涨》的知识，来辅助判断。所以的话，我们每节课都是讲应用的。
 
-[![第 7 课图 12](images/07/12.jpg)](images/07/12.jpg)
+[![第 7 课图 12](../../docs/assets/handouts/lynch-07/07/12.webp)](../../docs/assets/handouts/lynch-07/07/12.webp)
 
 *图 12 · [回看 39:40](https://www.bilibili.com/video/BV1kV4y1W7aY/?t=2380)*
 

@@ -4,7 +4,7 @@
 
 ## 卖牲口还是卖肉
 
-[![第 5 课图 01　卖牲口还是卖肉](images/05/01.jpg)](images/05/01.jpg)
+[![第 5 课图 01　卖牲口还是卖肉](../../docs/assets/handouts/qiandao-05/05/01.webp)](../../docs/assets/handouts/qiandao-05/05/01.webp)
 
 *图 01　卖牲口还是卖肉 · [回看 00:00](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=0)*
 
@@ -20,7 +20,7 @@
 
 然后你会看到这个黄色小闪电佩戴的攻略在动态置顶帖。然后在开始讲之前，必须讲，课程全部内容仅用于教学，不含任何投资建议。请自主决策，自负盈亏。在以下内容开始之前，先把“坚持学习”打在屏幕上，这个弹幕。
 
-[![第 5 课图 02　反直觉的常识](images/05/02.jpg)](images/05/02.jpg)
+[![第 5 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-05/05/02.webp)](../../docs/assets/handouts/qiandao-05/05/02.webp)
 
 *图 02　反直觉的常识 · [回看 02:38](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=158)*
 
@@ -32,7 +32,7 @@
 
 那么依然先讲一下我们的原则。
 
-[![第 5 课图 03　四大原则](images/05/03.jpg)](images/05/03.jpg)
+[![第 5 课图 03　四大原则](../../docs/assets/handouts/qiandao-05/05/03.webp)](../../docs/assets/handouts/qiandao-05/05/03.webp)
 
 *图 03　四大原则 · [回看 03:59](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=239)*
 
@@ -40,7 +40,7 @@
 
 ## 加工牛肉
 
-[![第 5 课图 04　加工牛肉与运输](images/05/04.jpg)](images/05/04.jpg)
+[![第 5 课图 04　加工牛肉与运输](../../docs/assets/handouts/qiandao-05/05/04.webp)](../../docs/assets/handouts/qiandao-05/05/04.webp)
 
 *图 04　加工牛肉与运输 · [回看 04:26](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=266)*
 
@@ -62,7 +62,7 @@ From the Civil War until the 1920s, Chicago was the country’s largest meat pac
 
 ## 斯威夫特
 
-[![第 5 课图 05　斯威夫特](images/05/05.jpg)](images/05/05.jpg)
+[![第 5 课图 05　斯威夫特](../../docs/assets/handouts/qiandao-05/05/05.webp)](../../docs/assets/handouts/qiandao-05/05/05.webp)
 
 *图 05　斯威夫特 · [回看 08:15](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=495)*
 
@@ -92,13 +92,13 @@ From the Civil War until the 1920s, Chicago was the country’s largest meat pac
 
 也就是说，他实现了从货源直接运输到目标市场，就是说，应该是这个客源。从货源到客源，或者说，从货场到客场。就商流链里面的知识，奇衡DK商流链的知识。从货场到客场，或者说从这个货源到客场之间的直达。100年，100年前。很多东西不是现在创新的。
 
-[![第 5 课图 06　冷藏运输](images/05/06.jpg)](images/05/06.jpg)
+[![第 5 课图 06　冷藏运输](../../docs/assets/handouts/qiandao-05/05/06.webp)](../../docs/assets/handouts/qiandao-05/05/06.webp)
 
 *图 06　冷藏运输 · [回看 15:17](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=917)*
 
 第一个运输熟牛肉，而不是活牛的人。他运用火车将熟牛肉从中西部运送出来。他这种冷鲜，不是他自己发明的，而是他雇佣工程师去发明的这种冷藏火车皮。那么他自己是受到什么启发呢？就是说在冬天，他发现冬天运输的这个牛肉，就没那么容易变质。那夏天运输的这个牛肉就容易变质。那么他想，夏天我在火车皮里面放冰块，不行吗？这个就是他最原始的想法。
 
-[![第 5 课图 07　JBS 与 Swift](images/05/07.jpg)](images/05/07.jpg)
+[![第 5 课图 07　JBS 与 Swift](../../docs/assets/handouts/qiandao-05/05/07.webp)](../../docs/assets/handouts/qiandao-05/05/07.webp)
 
 *图 07　JBS 与 Swift · [回看 16:06](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=966)*
 
@@ -110,7 +110,7 @@ From the Civil War until the 1920s, Chicago was the country’s largest meat pac
 
 ## 第一头小牛
 
-[![第 5 课图 08　第一头小牛](images/05/08.jpg)](images/05/08.jpg)
+[![第 5 课图 08　第一头小牛](../../docs/assets/handouts/qiandao-05/05/08.webp)](../../docs/assets/handouts/qiandao-05/05/08.webp)
 
 *图 08　第一头小牛 · [回看 16:51](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=1011)*
 
@@ -148,7 +148,7 @@ From the Civil War until the 1920s, Chicago was the country’s largest meat pac
 
 ## 从后院起步
 
-[![第 5 课图 09　从后院起步](images/05/09.jpg)](images/05/09.jpg)
+[![第 5 课图 09　从后院起步](../../docs/assets/handouts/qiandao-05/05/09.webp)](../../docs/assets/handouts/qiandao-05/05/09.webp)
 
 *图 09　从后院起步 · [回看 23:42](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=1422)*
 
@@ -196,7 +196,7 @@ From the Civil War until the 1920s, Chicago was the country’s largest meat pac
 
 ## 创业历程
 
-[![第 5 课图 10　斯威夫特的创业历程](images/05/10.jpg)](images/05/10.jpg)
+[![第 5 课图 10　斯威夫特的创业历程](../../docs/assets/handouts/qiandao-05/05/10.webp)](../../docs/assets/handouts/qiandao-05/05/10.webp)
 
 *图 10　斯威夫特的创业历程 · [回看 34:12](https://www.bilibili.com/video/BV1FSA8zVE8s/?t=2052)*
 

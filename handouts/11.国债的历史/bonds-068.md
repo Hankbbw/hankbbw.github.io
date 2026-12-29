@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/7032680877335249422/)
 
-[![第 068 课图 01　原课件](images/068-01.jpg)](images/068-01.jpg)
+[![第 068 课图 01　原课件](../../docs/assets/handouts/bonds-068/068-01.webp)](../../docs/assets/handouts/bonds-068/068-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7032680877335249422/?t=0)*
 
 好，小伙伴们大家好，我是收盘之后最才华横溢的奇衡 DK-Capital，DK 跟 Capital 之间是有小横的。继续讲这个奇衡涨知识的国债历史部分，讲南北战争，绿币和灰币，这是北方和南方各自发行的不同的美元。我们讲到第五课，战争初期欧洲各国都在买哪一方的国债呢？长按点赞强烈推荐。
 
-[![第 068 课图 02　原课件](images/068-02.jpg)](images/068-02.jpg)
+[![第 068 课图 02　原课件](../../docs/assets/handouts/bonds-068/068-02.webp)](../../docs/assets/handouts/bonds-068/068-02.webp)
 
 *图 02 · [回看 00:28](https://www.toutiao.com/video/7032680877335249422/?t=28)*
 

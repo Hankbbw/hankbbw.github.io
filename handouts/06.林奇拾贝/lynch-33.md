@@ -4,7 +4,7 @@
 
 ## 最终章
 
-[![第 33 课图 01](images/33/01.jpg)](images/33/01.jpg)
+[![第 33 课图 01](../../docs/assets/handouts/lynch-33/33/01.webp)](../../docs/assets/handouts/lynch-33/33/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1uX4y1t78z/?t=0)*
 
@@ -30,7 +30,7 @@
 
 那固有缺陷是什么？你如果不能够跳出字面的一些意义，去理解它，或者说没有足够的实践经验，你就会被知识所困，后面就会踩坑。所以要坚持学习，把“坚持学习”打在屏幕上。
 
-[![第 33 课图 02](images/33/02.jpg)](images/33/02.jpg)
+[![第 33 课图 02](../../docs/assets/handouts/lynch-33/33/02.webp)](../../docs/assets/handouts/lynch-33/33/02.webp)
 
 *图 02 · [回看 04:26](https://www.bilibili.com/video/BV1uX4y1t78z/?t=266)*
 
@@ -46,7 +46,7 @@
 
 那么这个拓展团队，他就研究什么了？第二步，测量现有的质量水平。比如说目前租金收缴率50%，差距50%，每月要多少进度才能够完成？分析嘛，是吧？就套进去模型，就会这样做的了。
 
-[![第 33 课图 03](images/33/03.jpg)](images/33/03.jpg)
+[![第 33 课图 03](../../docs/assets/handouts/lynch-33/33/03.webp)](../../docs/assets/handouts/lynch-33/33/03.webp)
 
 *图 03 · [回看 06:58](https://www.bilibili.com/video/BV1uX4y1t78z/?t=418)*
 
@@ -68,13 +68,13 @@
 
 ## 世上只有魔术，没有魔法
 
-[![第 33 课图 04](images/33/04.jpg)](images/33/04.jpg)
+[![第 33 课图 04](../../docs/assets/handouts/lynch-33/33/04.webp)](../../docs/assets/handouts/lynch-33/33/04.webp)
 
 *图 04 · [回看 09:04](https://www.bilibili.com/video/BV1uX4y1t78z/?t=544)*
 
 那么这段话，当一家公司的管理层似乎总能如钟表一般准确预测季度业绩的时候，你要提醒自己，尤其是当你是老板或者你是股东的时候，你要提醒自己，世上只有魔术，没有魔法。打在屏幕上，手抄给我，世上只有魔术，没有魔法。这句话什么意思呢？
 
-[![第 33 课图 05](images/33/05.jpg)](images/33/05.jpg)
+[![第 33 课图 05](../../docs/assets/handouts/lynch-33/33/05.webp)](../../docs/assets/handouts/lynch-33/33/05.webp)
 
 *图 05 · [回看 09:30](https://www.bilibili.com/video/BV1uX4y1t78z/?t=570)*
 
@@ -100,13 +100,13 @@
 
 关键词是管理、六西格玛、职业经理人、经济人假设、道德风险。课程全部内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。我们在讲管理。
 
-[![第 33 课图 06](images/33/06.jpg)](images/33/06.jpg)
+[![第 33 课图 06](../../docs/assets/handouts/lynch-33/33/06.webp)](../../docs/assets/handouts/lynch-33/33/06.webp)
 
 *图 06 · [回看 12:52](https://www.bilibili.com/video/BV1uX4y1t78z/?t=772)*
 
 这个是大系列，然后大系列分上下两部，上部好不容易讲了21课，讲完了。林奇十三年，这节课的终章。然后讲完之后，等我休息一下，酝酿一下，就开聂夫30年，有生之年系列，好吧？
 
-[![第 33 课图 07](images/33/07.jpg)](images/33/07.jpg)
+[![第 33 课图 07](../../docs/assets/handouts/lynch-33/33/07.webp)](../../docs/assets/handouts/lynch-33/33/07.webp)
 
 *图 07 · [回看 13:18](https://www.bilibili.com/video/BV1uX4y1t78z/?t=798)*
 
@@ -114,15 +114,15 @@
 
 ## 收藏夹
 
-[![第 33 课图 08](images/33/08.jpg)](images/33/08.jpg)
+[![第 33 课图 08](../../docs/assets/handouts/lynch-33/33/08.webp)](../../docs/assets/handouts/lynch-33/33/08.webp)
 
 *图 08 · [回看 13:44](https://www.bilibili.com/video/BV1uX4y1t78z/?t=824)*
 
-[![第 33 课图 09](images/33/09.jpg)](images/33/09.jpg)
+[![第 33 课图 09](../../docs/assets/handouts/lynch-33/33/09.webp)](../../docs/assets/handouts/lynch-33/33/09.webp)
 
 *图 09 · [回看 13:52](https://www.bilibili.com/video/BV1uX4y1t78z/?t=832)*
 
-[![第 33 课图 10](images/33/10.jpg)](images/33/10.jpg)
+[![第 33 课图 10](../../docs/assets/handouts/lynch-33/33/10.webp)](../../docs/assets/handouts/lynch-33/33/10.webp)
 
 *图 10 · [回看 14:10](https://www.bilibili.com/video/BV1uX4y1t78z/?t=850)*
 
@@ -132,7 +132,7 @@
 
 ## 四大基本原则
 
-[![第 33 课图 11](images/33/11.jpg)](images/33/11.jpg)
+[![第 33 课图 11](../../docs/assets/handouts/lynch-33/33/11.webp)](../../docs/assets/handouts/lynch-33/33/11.webp)
 
 *图 11 · [回看 14:50](https://www.bilibili.com/video/BV1uX4y1t78z/?t=890)*
 
@@ -144,7 +144,7 @@
 
 ## 一个叫发明，另外一个基因叫金融
 
-[![第 33 课图 12](images/33/12.jpg)](images/33/12.jpg)
+[![第 33 课图 12](../../docs/assets/handouts/lynch-33/33/12.webp)](../../docs/assets/handouts/lynch-33/33/12.webp)
 
 *图 12 · [回看 15:50](https://www.bilibili.com/video/BV1uX4y1t78z/?t=950)*
 
@@ -172,7 +172,7 @@
 
 ## 为什么他的继任者不能复制？
 
-[![第 33 课图 13](images/33/13.jpg)](images/33/13.jpg)
+[![第 33 课图 13](../../docs/assets/handouts/lynch-33/33/13.webp)](../../docs/assets/handouts/lynch-33/33/13.webp)
 
 *图 13 · [回看 19:58](https://www.bilibili.com/video/BV1uX4y1t78z/?t=1198)*
 
@@ -192,7 +192,7 @@
 
 ## 六西格玛的固有缺陷
 
-[![第 33 课图 14](images/33/14.jpg)](images/33/14.jpg)
+[![第 33 课图 14](../../docs/assets/handouts/lynch-33/33/14.webp)](../../docs/assets/handouts/lynch-33/33/14.webp)
 
 *图 14 · [回看 22:32](https://www.bilibili.com/video/BV1uX4y1t78z/?t=1352)*
 
@@ -222,7 +222,7 @@
 
 二，高度依赖统计数据。统计数据是实施六西格玛管理的重要工具。它找出问题，真实掌握产品不合格情况和顾客抱怨的情况。统计来找问题，通过数据来看一下改善的成果。
 
-[![第 33 课图 15](images/33/15.jpg)](images/33/15.jpg)
+[![第 33 课图 15](../../docs/assets/handouts/lynch-33/33/15.webp)](../../docs/assets/handouts/lynch-33/33/15.webp)
 
 *图 15 · [回看 27:12](https://www.bilibili.com/video/BV1uX4y1t78z/?t=1632)*
 
@@ -236,7 +236,7 @@
 
 ## 我们又回到这个案例
 
-[![第 33 课图 16](images/33/16.jpg)](images/33/16.jpg)
+[![第 33 课图 16](../../docs/assets/handouts/lynch-33/33/16.webp)](../../docs/assets/handouts/lynch-33/33/16.webp)
 
 *图 16 · [回看 29:08](https://www.bilibili.com/video/BV1uX4y1t78z/?t=1748)*
 
@@ -252,7 +252,7 @@
 
 ## 两者是不一样的
 
-[![第 33 课图 17](images/33/17.jpg)](images/33/17.jpg)
+[![第 33 课图 17](../../docs/assets/handouts/lynch-33/33/17.webp)](../../docs/assets/handouts/lynch-33/33/17.webp)
 
 *图 17 · [回看 30:56](https://www.bilibili.com/video/BV1uX4y1t78z/?t=1856)*
 
@@ -272,7 +272,7 @@
 
 你后面二三四五步，你都是在假装努力。你第一步就是错的，那就会出问题了。
 
-[![第 33 课图 18](images/33/18.jpg)](images/33/18.jpg)
+[![第 33 课图 18](../../docs/assets/handouts/lynch-33/33/18.webp)](../../docs/assets/handouts/lynch-33/33/18.webp)
 
 *图 18 · [回看 34:10](https://www.bilibili.com/video/BV1uX4y1t78z/?t=2050)*
 
@@ -284,7 +284,7 @@
 
 ## 公司拥有者有动力以客户为中心
 
-[![第 33 课图 19](images/33/19.jpg)](images/33/19.jpg)
+[![第 33 课图 19](../../docs/assets/handouts/lynch-33/33/19.webp)](../../docs/assets/handouts/lynch-33/33/19.webp)
 
 *图 19 · [回看 35:26](https://www.bilibili.com/video/BV1uX4y1t78z/?t=2126)*
 
@@ -324,7 +324,7 @@
 
 ## 为什么选择金融业务？
 
-[![第 33 课图 20](images/33/20.jpg)](images/33/20.jpg)
+[![第 33 课图 20](../../docs/assets/handouts/lynch-33/33/20.webp)](../../docs/assets/handouts/lynch-33/33/20.webp)
 
 *图 20 · [回看 42:08](https://www.bilibili.com/video/BV1uX4y1t78z/?t=2528)*
 
@@ -340,7 +340,7 @@
 
 ## 套公式就行了
 
-[![第 33 课图 21](images/33/21.jpg)](images/33/21.jpg)
+[![第 33 课图 21](../../docs/assets/handouts/lynch-33/33/21.webp)](../../docs/assets/handouts/lynch-33/33/21.webp)
 
 *图 21 · [回看 43:40](https://www.bilibili.com/video/BV1uX4y1t78z/?t=2620)*
 
@@ -364,7 +364,7 @@
 
 你不理解的话，后面这个图，我告诉你就能理解了。他这样的做法，杰克·韦尔奇做，当时看起来是成功的。他的继任者同样复制他这个做法，他就失败了。为什么？你看，杰克·韦尔奇为什么没有看出来他这种操作的问题？是因为金融业是有风险递延性的。它真正暴雷是在2008年的时候才爆的。杰克·韦尔奇在2000年、2001年的时候退休，当时没有看出来。
 
-[![第 33 课图 22](images/33/22.jpg)](images/33/22.jpg)
+[![第 33 课图 22](../../docs/assets/handouts/lynch-33/33/22.webp)](../../docs/assets/handouts/lynch-33/33/22.webp)
 
 *图 22 · [回看 47:10](https://www.bilibili.com/video/BV1uX4y1t78z/?t=2830)*
 
@@ -380,7 +380,7 @@
 
 ## 世界上只有魔术，障眼法，没有魔法
 
-[![第 33 课图 23](images/33/23.jpg)](images/33/23.jpg)
+[![第 33 课图 23](../../docs/assets/handouts/lynch-33/33/23.webp)](../../docs/assets/handouts/lynch-33/33/23.webp)
 
 *图 23 · [回看 49:06](https://www.bilibili.com/video/BV1uX4y1t78z/?t=2946)*
 
@@ -400,13 +400,13 @@
 
 如果你作为老板，你整天都说，这个租金收缴率要100%，那个业绩要翻十倍，一年翻十倍，给一些不切实际的目标的话，那么你手下的人会怎么样？会有道德风险。因为他们会业绩造假，最终也会影响你的声誉，摧毁你的生意的根基。这个就是我们要学习的这个知识。
 
-[![第 33 课图 24](images/33/24.jpg)](images/33/24.jpg)
+[![第 33 课图 24](../../docs/assets/handouts/lynch-33/33/24.webp)](../../docs/assets/handouts/lynch-33/33/24.webp)
 
 *图 24 · [回看 51:56](https://www.bilibili.com/video/BV1uX4y1t78z/?t=3116)*
 
 至此，这个《林奇十三年》上半部分，林奇与聂夫上半部分完结。那么大家期待这个林奇与聂夫更新，好吧？最后看一看这个系列讲过的一些模型，都是学以致用。学以致用之后，才能够学以致富。
 
-[![第 33 课图 25](images/33/25.jpg)](images/33/25.jpg)
+[![第 33 课图 25](../../docs/assets/handouts/lynch-33/33/25.webp)](../../docs/assets/handouts/lynch-33/33/25.webp)
 
 *图 25 · [回看 52:19](https://www.bilibili.com/video/BV1uX4y1t78z/?t=3139)*
 

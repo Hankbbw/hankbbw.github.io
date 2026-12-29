@@ -4,7 +4,7 @@
 
 ## 内向的人适不适合做销售
 
-[![第 10 课图 01　Selling](images/10/01.jpg)](images/10/01.jpg)
+[![第 10 课图 01　Selling](../../docs/assets/handouts/qiandao-10/10/01.webp)](../../docs/assets/handouts/qiandao-10/10/01.webp)
 
 *图 01　Selling · [回看 00:00](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=0)*
 
@@ -22,7 +22,7 @@
 
 ## 租客想买房
 
-[![第 10 课图 02　租客想买房](images/10/02.jpg)](images/10/02.jpg)
+[![第 10 课图 02　租客想买房](../../docs/assets/handouts/qiandao-10/10/02.webp)](../../docs/assets/handouts/qiandao-10/10/02.webp)
 
 *图 02　租客想买房 · [回看 02:51](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=171)*
 
@@ -42,7 +42,7 @@
 
 ## 促成成交
 
-[![第 10 课图 03　促成成交](images/10/03.jpg)](images/10/03.jpg)
+[![第 10 课图 03　促成成交](../../docs/assets/handouts/qiandao-10/10/03.webp)](../../docs/assets/handouts/qiandao-10/10/03.webp)
 
 *图 03　促成成交 · [回看 06:41](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=401)*
 
@@ -66,13 +66,13 @@
 
 我假设你将来会成为世界500强的创始人。听我这个课的小伙伴当中，我假设里面至少会有一个，将来通过自己的努力奋斗，抓住时代的机遇，然后成为世界500强的创始人，我一直都有这样的希望。那你不要说，你面对你的业务瓶颈，你要去招人去帮你解决的时候，你连招销售你都不会。你看到后面你就知道，你招这个销售你肯定会错。
 
-[![第 10 课图 04　反直觉的常识](images/10/04.jpg)](images/10/04.jpg)
+[![第 10 课图 04　反直觉的常识](../../docs/assets/handouts/qiandao-10/10/04.webp)](../../docs/assets/handouts/qiandao-10/10/04.webp)
 
 *图 04　反直觉的常识 · [回看 12:31](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=751)*
 
 继续看，为什么你会错？因为你大脑里面充斥着反常识的这个直觉，反常识的直觉。因为你不储备反直觉的常识，你肯定会觉得，一个销售肯定是一个外向的人，很积极的人，对吧，你用内向和外向，开不开朗，健不健谈，来判断，你招这个人合不合适，或者判断自己适不适合做销售，适不适合去创业。你判断自己不适合做销售，你先不要去创业，很危险。
 
-[![第 10 课图 05　四大原则](images/10/05.jpg)](images/10/05.jpg)
+[![第 10 课图 05　四大原则](../../docs/assets/handouts/qiandao-10/10/05.webp)](../../docs/assets/handouts/qiandao-10/10/05.webp)
 
 *图 05　四大原则 · [回看 13:10](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=790)*
 
@@ -80,7 +80,7 @@
 
 ## 普通销售与优秀商业销售
 
-[![第 10 课图 06　普通销售与优秀商业销售](images/10/06.jpg)](images/10/06.jpg)
+[![第 10 课图 06　普通销售与优秀商业销售](../../docs/assets/handouts/qiandao-10/10/06.webp)](../../docs/assets/handouts/qiandao-10/10/06.webp)
 
 *图 06　普通销售与优秀商业销售 · [回看 13:48](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=828)*
 
@@ -104,7 +104,7 @@
 
 ## 发现需求
 
-[![第 10 课图 07　发现需求](images/10/07.jpg)](images/10/07.jpg)
+[![第 10 课图 07　发现需求](../../docs/assets/handouts/qiandao-10/10/07.webp)](../../docs/assets/handouts/qiandao-10/10/07.webp)
 
 *图 07　发现需求 · [回看 18:10](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=1090)*
 
@@ -136,7 +136,7 @@
 
 所以销售是做促成成交，转化的这个环节，才叫销售，介绍产品的那个可能是广告，Marketing，对吧？如果它是品牌广告，而不是效果广告的话，那么品牌广告，它不一定有很明确的转化率，它只是方便品牌更好地打进各个渠道，因为渠道看到你投广告，他就愿意收你钱让你上架，这是以前那套玩法，现在又不断地在革新了。
 
-[![第 10 课图 08　销售与协调](images/10/08.jpg)](images/10/08.jpg)
+[![第 10 课图 08　销售与协调](../../docs/assets/handouts/qiandao-10/10/08.webp)](../../docs/assets/handouts/qiandao-10/10/08.webp)
 
 *图 08　销售与协调 · [回看 25:30](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=1530)*
 
@@ -146,7 +146,7 @@
 
 ## 销售的素质
 
-[![第 10 课图 09　销售的素质](images/10/09.jpg)](images/10/09.jpg)
+[![第 10 课图 09　销售的素质](../../docs/assets/handouts/qiandao-10/10/09.webp)](../../docs/assets/handouts/qiandao-10/10/09.webp)
 
 *图 09　销售的素质 · [回看 26:13](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=1573)*
 
@@ -168,7 +168,7 @@
 
 朋友就是你的这样一个社交网络里面的一个节点，朋友可以通过你有可能接触到你的社交网络的另外的节点，那么你通过你的朋友这个节点，有可能接触到朋友的社交网络的其他节点。所以朋友在商业社会里面，就是一个社会网络社交网络的一个节点，这个定义直接决定你的认知。因为思维的基础，就是词汇。你如果没有字、词、逻辑，你根本你的思想、思维你讲不清楚的，想不通的。
 
-[![第 10 课图 10　阅历与表达能力](images/10/10.jpg)](images/10/10.jpg)
+[![第 10 课图 10　阅历与表达能力](../../docs/assets/handouts/qiandao-10/10/10.webp)](../../docs/assets/handouts/qiandao-10/10/10.webp)
 
 *图 10　阅历与表达能力 · [回看 29:58](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=1798)*
 
@@ -200,7 +200,7 @@
 
 ## 销售自测
 
-[![第 10 课图 11　行业、商品与知识](images/10/11.jpg)](images/10/11.jpg)
+[![第 10 课图 11　行业、商品与知识](../../docs/assets/handouts/qiandao-10/10/11.webp)](../../docs/assets/handouts/qiandao-10/10/11.webp)
 
 *图 11　行业、商品与知识 · [回看 35:34](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=2134)*
 
@@ -208,7 +208,7 @@
 
 还有你要去跑一线，你不能躲在背后看数据，你要跑到现场，你还要愿意参加社交聚会，你不愿意参加的话，挺玄的。还有就对自己的观点和意愿，你不能够摇摆不定。
 
-[![第 10 课图 12　销售与培训](images/10/12.jpg)](images/10/12.jpg)
+[![第 10 课图 12　销售与培训](../../docs/assets/handouts/qiandao-10/10/12.webp)](../../docs/assets/handouts/qiandao-10/10/12.webp)
 
 *图 12　销售与培训 · [回看 36:39](https://www.bilibili.com/video/BV1AHR3BgEdT/?t=2199)*
 

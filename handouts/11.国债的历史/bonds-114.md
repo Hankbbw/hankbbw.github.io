@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.04.16 · [今日头条原视频 ↗](https://www.toutiao.com/video/7087228975738520095/)
 
-[![第 114 课图 01　原课件](images/114-01.jpg)](images/114-01.jpg)
+[![第 114 课图 01　原课件](../../docs/assets/handouts/bonds-114/114-01.webp)](../../docs/assets/handouts/bonds-114/114-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7087228975738520095/?t=0)*
 
@@ -10,7 +10,7 @@
 
 继续讲这个奇衡涨知识的国债的历史这本书，魏玛共和国的超级通货膨胀最后一课，道斯计划的续集，杨格计划。究竟这个超级通货膨胀是怎么解决呢？还是说根本没有解决，而是被掩盖了呢？长按点赞，强烈推荐。
 
-[![第 114 课图 02　原课件](images/114-02.jpg)](images/114-02.jpg)
+[![第 114 课图 02　原课件](../../docs/assets/handouts/bonds-114/114-02.webp)](../../docs/assets/handouts/bonds-114/114-02.webp)
 
 *图 02 · [回看 00:26](https://www.toutiao.com/video/7087228975738520095/?t=26)*
 
@@ -22,7 +22,7 @@
 
 所以这个杨格计划是开了个坏头，开了个坏头。
 
-[![第 114 课图 03　原课件](images/114-03.jpg)](images/114-03.jpg)
+[![第 114 课图 03　原课件](../../docs/assets/handouts/bonds-114/114-03.webp)](../../docs/assets/handouts/bonds-114/114-03.webp)
 
 *图 03 · [回看 01:59](https://www.toutiao.com/video/7087228975738520095/?t=119)*
 
@@ -38,7 +38,7 @@
 
 不过呢他们斗来斗去呢也没用。
 
-[![第 114 课图 04　原课件](images/114-04.jpg)](images/114-04.jpg)
+[![第 114 课图 04　原课件](../../docs/assets/handouts/bonds-114/114-04.webp)](../../docs/assets/handouts/bonds-114/114-04.webp)
 
 *图 04 · [回看 04:20](https://www.toutiao.com/video/7087228975738520095/?t=260)*
 

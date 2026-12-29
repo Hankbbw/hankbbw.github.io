@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.25 · [今日头条原视频 ↗](https://www.toutiao.com/video/7045644064200327693/)
 
-[![第 087 课图 01　原课件](images/087-01.jpg)](images/087-01.jpg)
+[![第 087 课图 01　原课件](../../docs/assets/handouts/bonds-087/087-01.webp)](../../docs/assets/handouts/bonds-087/087-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7045644064200327693/?t=0)*
 
@@ -10,7 +10,7 @@
 
 我们讲这个课程涉及到这段历史呢，目的是为了了解我们的对手，从而之后制定一些方法更加有的放矢，是吧？好，长按点赞，强烈推荐。
 
-[![第 087 课图 02　原课件](images/087-02.jpg)](images/087-02.jpg)
+[![第 087 课图 02　原课件](../../docs/assets/handouts/bonds-087/087-02.webp)](../../docs/assets/handouts/bonds-087/087-02.webp)
 
 *图 02 · [回看 00:36](https://www.toutiao.com/video/7045644064200327693/?t=36)*
 
@@ -34,7 +34,7 @@
 
 在研究这个财政的时候呢，你一定要知道这个东西叫做瓦格纳法则。
 
-[![第 087 课图 03　原课件](images/087-03.jpg)](images/087-03.jpg)
+[![第 087 课图 03　原课件](../../docs/assets/handouts/bonds-087/087-03.webp)](../../docs/assets/handouts/bonds-087/087-03.webp)
 
 *图 03 · [回看 04:14](https://www.toutiao.com/video/7045644064200327693/?t=254)*
 

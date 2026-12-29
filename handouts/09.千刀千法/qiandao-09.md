@@ -4,7 +4,7 @@
 
 ## Baby Ruth
 
-[![第 9 课图 01　Baby Ruth](images/09/01.jpg)](images/09/01.jpg)
+[![第 9 课图 01　Baby Ruth](../../docs/assets/handouts/qiandao-09/09/01.webp)](../../docs/assets/handouts/qiandao-09/09/01.webp)
 
 *图 01　Baby Ruth · [回看 00:00](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=0)*
 
@@ -14,13 +14,13 @@
 
 那么封面有“学以致用”，奇衡 DK 干货专用章，意味着你要看到最后，看完，才能够知道整个课程的完整的表达。然后黄色小闪电佩戴攻略在动态置顶帖。课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 9 课图 02　反直觉的常识](images/09/02.jpg)](images/09/02.jpg)
+[![第 9 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-09/09/02.webp)](../../docs/assets/handouts/qiandao-09/09/02.webp)
 
 *图 02　反直觉的常识 · [回看 01:04](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=64)*
 
 依然要强调，如果你不储备反直觉的常识，那么你将困于反常识的直觉。
 
-[![第 9 课图 03　四大原则](images/09/03.jpg)](images/09/03.jpg)
+[![第 9 课图 03　四大原则](../../docs/assets/handouts/qiandao-09/09/03.webp)](../../docs/assets/handouts/qiandao-09/09/03.webp)
 
 *图 03　四大原则 · [回看 01:13](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=73)*
 
@@ -28,7 +28,7 @@
 
 ## 被遗忘的糖果大王
 
-[![第 9 课图 04　奥托·施内林](images/09/04.jpg)](images/09/04.jpg)
+[![第 9 课图 04　奥托·施内林](../../docs/assets/handouts/qiandao-09/09/04.webp)](../../docs/assets/handouts/qiandao-09/09/04.webp)
 
 *图 04　奥托·施内林 · [回看 01:31](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=91)*
 
@@ -56,7 +56,7 @@
 
 ## 军粮与能量棒
 
-[![第 9 课图 05　耐高温巧克力棒](images/09/05.jpg)](images/09/05.jpg)
+[![第 9 课图 05　耐高温巧克力棒](../../docs/assets/handouts/qiandao-09/09/05.webp)](../../docs/assets/handouts/qiandao-09/09/05.webp)
 
 *图 05　耐高温巧克力棒 · [回看 05:20](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=320)*
 
@@ -76,7 +76,7 @@
 
 ## 平替
 
-[![第 9 课图 06　亚美隆与马卡龙](images/09/06.jpg)](images/09/06.jpg)
+[![第 9 课图 06　亚美隆与马卡龙](../../docs/assets/handouts/qiandao-09/09/06.webp)](../../docs/assets/handouts/qiandao-09/09/06.webp)
 
 *图 06　亚美隆与马卡龙 · [回看 07:43](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=463)*
 
@@ -110,7 +110,7 @@
 
 所以这个施内林，他选择的不是去帮助这个糖果商重新打造产品，重新设计它的这个营销方案，而是直接把他的设备打折买进来，自己干。这也是什么？符合力争上游。就说你本来是在这个中游下游的环节在推广，然后你自己掌握货架、货源。
 
-[![第 9 课图 07　好时与柯蒂斯糖果](images/09/07.jpg)](images/09/07.jpg)
+[![第 9 课图 07　好时与柯蒂斯糖果](../../docs/assets/handouts/qiandao-09/09/07.webp)](../../docs/assets/handouts/qiandao-09/09/07.webp)
 
 *图 07　好时与柯蒂斯糖果 · [回看 14:10](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=850)*
 
@@ -124,7 +124,7 @@
 
 ## 轻资产起步，重资产闭环
 
-[![第 9 课图 08　制糖机器与代销](images/09/08.jpg)](images/09/08.jpg)
+[![第 9 课图 08　制糖机器与代销](../../docs/assets/handouts/qiandao-09/09/08.webp)](../../docs/assets/handouts/qiandao-09/09/08.webp)
 
 *图 08　制糖机器与代销 · [回看 16:01](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=961)*
 
@@ -166,7 +166,7 @@
 
 ## 研制配方与命名
 
-[![第 9 课图 09　研制配方与命名](images/09/09.jpg)](images/09/09.jpg)
+[![第 9 课图 09　研制配方与命名](../../docs/assets/handouts/qiandao-09/09/09.webp)](../../docs/assets/handouts/qiandao-09/09/09.webp)
 
 *图 09　研制配方与命名 · [回看 23:12](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=1392)*
 
@@ -200,7 +200,7 @@
 
 ## 商标与代销
 
-[![第 9 课图 10　商标与代销合作](images/09/10.jpg)](images/09/10.jpg)
+[![第 9 课图 10　商标与代销合作](../../docs/assets/handouts/qiandao-09/09/10.webp)](../../docs/assets/handouts/qiandao-09/09/10.webp)
 
 *图 10　商标与代销合作 · [回看 29:29](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=1769)*
 
@@ -234,7 +234,7 @@
 
 ## 广告攻势
 
-[![第 9 课图 11　需求、技术、商业策划与广告攻势](images/09/11.jpg)](images/09/11.jpg)
+[![第 9 课图 11　需求、技术、商业策划与广告攻势](../../docs/assets/handouts/qiandao-09/09/11.webp)](../../docs/assets/handouts/qiandao-09/09/11.webp)
 
 *图 11　需求、技术、商业策划与广告攻势 · [回看 34:27](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=2067)*
 
@@ -268,7 +268,7 @@
 
 那么为什么那些债权人愿意他继续去经营呢？为什么呢？
 
-[![第 9 课图 12　商标名称](images/09/12.jpg)](images/09/12.jpg)
+[![第 9 课图 12　商标名称](../../docs/assets/handouts/qiandao-09/09/12.webp)](../../docs/assets/handouts/qiandao-09/09/12.webp)
 
 *图 12　商标名称 · [回看 39:16](https://www.bilibili.com/video/BV1VnDQBtEC3/?t=2356)*
 

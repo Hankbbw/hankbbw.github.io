@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.25 · [今日头条原视频 ↗](https://www.toutiao.com/video/7045645934092354061/)
 
-[![第 090 课图 01　原课件](images/090-01.jpg)](images/090-01.jpg)
+[![第 090 课图 01　原课件](../../docs/assets/handouts/bonds-090/090-01.webp)](../../docs/assets/handouts/bonds-090/090-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7045645934092354061/?t=0)*
 
@@ -10,7 +10,7 @@
 
 第十六课是打个西南战争又负债累累。我们讲了这个瓦格纳法则决定了，这个财政收支平衡是暂时的。迅速实现收支平衡所带来的是什么呢？带来的就是这个内部利益的分配不均。内部利益分配不均的话呢，一旦发生这个冲突，冲突的成本又会使到这个财政支出大幅增加。我们来看一下这段历史。长按点赞，强烈推荐。
 
-[![第 090 课图 02　原课件](images/090-02.jpg)](images/090-02.jpg)
+[![第 090 课图 02　原课件](../../docs/assets/handouts/bonds-090/090-02.webp)](../../docs/assets/handouts/bonds-090/090-02.webp)
 
 *图 02 · [回看 00:57](https://www.toutiao.com/video/7045645934092354061/?t=57)*
 
@@ -20,7 +20,7 @@
 
 但是呢大家要知道，减征地税，他要维持这个明治政府的开销，怎么办？增发公债，收入靠发债来补回。那相当于什么？相当于印钞票，推高这个通货膨胀，把这个财政的收入通过物价的上涨来转嫁回给普通老百姓。这个就是当时明治政府做的事情。
 
-[![第 090 课图 03　原课件](images/090-03.jpg)](images/090-03.jpg)
+[![第 090 课图 03　原课件](../../docs/assets/handouts/bonds-090/090-03.webp)](../../docs/assets/handouts/bonds-090/090-03.webp)
 
 *图 03 · [回看 02:35](https://www.toutiao.com/video/7045645934092354061/?t=155)*
 
@@ -30,7 +30,7 @@
 
 那么成立第十五国立银行，这个明治政府以5%的利息借钱——他在伦敦是要7%的利息借，还要用全国的这个关税担保——他在国内去成立一个银行去借的话就5%的利息。那么这个第十五国立银行呢，他背后也是一群财阀。这群财阀得到的好处是什么呢？就是成立这个银行的话只需要5%的资本金，而其他的话他需要20%。所以这是一个很特殊的一家国立银行。
 
-[![第 090 课图 04　原课件](images/090-04.jpg)](images/090-04.jpg)
+[![第 090 课图 04　原课件](../../docs/assets/handouts/bonds-090/090-04.webp)](../../docs/assets/handouts/bonds-090/090-04.webp)
 
 *图 04 · [回看 03:53](https://www.toutiao.com/video/7045645934092354061/?t=233)*
 
@@ -42,7 +42,7 @@
 
 那么谁是这个起业公债的主要买方呢？就是刚才说到的150多家国立银行，拼命地在买这些公债。
 
-[![第 090 课图 05　原课件](images/090-05.jpg)](images/090-05.jpg)
+[![第 090 课图 05　原课件](../../docs/assets/handouts/bonds-090/090-05.webp)](../../docs/assets/handouts/bonds-090/090-05.webp)
 
 *图 05 · [回看 04:56](https://www.toutiao.com/video/7045645934092354061/?t=296)*
 

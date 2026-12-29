@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.15 · [今日头条原视频 ↗](https://www.toutiao.com/video/6974050263858414093/)
 
-[![第 005 课图 01　原课件](images/005-01.jpg)](images/005-01.jpg)
+[![第 005 课图 01　原课件](../../docs/assets/handouts/bonds-005/005-01.webp)](../../docs/assets/handouts/bonds-005/005-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6974050263858414093/?t=0)*
 
@@ -10,7 +10,7 @@
 
 今天谈一下为什么要推进房产税。我不会就具体的新闻来谈这个问题，我会就这个国债、税收相关的一个本质，来跟大家讲一下这个事情。
 
-[![第 005 课图 02　原课件](images/005-02.jpg)](images/005-02.jpg)
+[![第 005 课图 02　原课件](../../docs/assets/handouts/bonds-005/005-02.webp)](../../docs/assets/handouts/bonds-005/005-02.webp)
 
 *图 02 · [回看 00:24](https://www.toutiao.com/video/6974050263858414093/?t=24)*
 
@@ -18,7 +18,7 @@
 
 复习一下。
 
-[![第 005 课图 03　原课件](images/005-03.jpg)](images/005-03.jpg)
+[![第 005 课图 03　原课件](../../docs/assets/handouts/bonds-005/005-03.webp)](../../docs/assets/handouts/bonds-005/005-03.webp)
 
 *图 03 · [回看 00:46](https://www.toutiao.com/video/6974050263858414093/?t=46)*
 
@@ -28,7 +28,7 @@
 
 好，那从英国讲起了。
 
-[![第 005 课图 04　原课件](images/005-04.jpg)](images/005-04.jpg)
+[![第 005 课图 04　原课件](../../docs/assets/handouts/bonds-005/005-04.webp)](../../docs/assets/handouts/bonds-005/005-04.webp)
 
 *图 04 · [回看 01:48](https://www.toutiao.com/video/6974050263858414093/?t=108)*
 
@@ -48,7 +48,7 @@
 
 当你理解了这一块之后，你就了解，哦，为什么要推进一个新税了，对吧。
 
-[![第 005 课图 05　原课件](images/005-05.jpg)](images/005-05.jpg)
+[![第 005 课图 05　原课件](../../docs/assets/handouts/bonds-005/005-05.webp)](../../docs/assets/handouts/bonds-005/005-05.webp)
 
 *图 05 · [回看 04:41](https://www.toutiao.com/video/6974050263858414093/?t=281)*
 

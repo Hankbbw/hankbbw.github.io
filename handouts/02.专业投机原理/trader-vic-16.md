@@ -4,7 +4,7 @@
 
 ## 技术分析（上）
 
-[![第 16 课图 01　技术分析（上）](images/16/01.jpg)](images/16/01.jpg)
+[![第 16 课图 01　技术分析（上）](../../docs/assets/handouts/trader-vic-16/16/01.webp)](../../docs/assets/handouts/trader-vic-16/16/01.webp)
 
 *图 01　技术分析（上） · [回看 00:00](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=0)*
 
@@ -20,7 +20,7 @@
 
 我这个基本原则一定是放在最后一页PPT的。你不看到最后一页PPT的话，一辈子用技术分析都赚不到钱的。你赚了亏，亏了赚，赚了亏，亏了赚，到最后白打工，交了很多钱，亏了很多钱，学到了很多东西，但是没什么用。这个就是很多人用技术分析的一个感悟，这些感悟是没有意义的。
 
-[![第 16 课图 02　技术指标与交易](images/16/02.jpg)](images/16/02.jpg)
+[![第 16 课图 02　技术指标与交易](../../docs/assets/handouts/trader-vic-16/16/02.webp)](../../docs/assets/handouts/trader-vic-16/16/02.webp)
 
 *图 02　技术指标与交易 · [回看 02:24](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=144)*
 
@@ -28,13 +28,13 @@
 
 ## 品种年度适宜交易频率
 
-[![第 16 课图 03　品种年度适宜交易频率](images/16/03.jpg)](images/16/03.jpg)
+[![第 16 课图 03　品种年度适宜交易频率](../../docs/assets/handouts/trader-vic-16/16/03.webp)](../../docs/assets/handouts/trader-vic-16/16/03.webp)
 
 *图 03　品种年度适宜交易频率 · [回看 02:58](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=178)*
 
 好，大家猜到了没有啊？打完自己的这个想法没有？打完的话，讲了哈。我关注的首个指标是品种的年度适宜交易频率。
 
-[![第 16 课图 04　交易成本](images/16/04.jpg)](images/16/04.jpg)
+[![第 16 课图 04　交易成本](../../docs/assets/handouts/trader-vic-16/16/04.webp)](../../docs/assets/handouts/trader-vic-16/16/04.webp)
 
 *图 04　交易成本 · [回看 03:07](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=187)*
 
@@ -60,13 +60,13 @@
 
 ## 年度全额周转次数
 
-[![第 16 课图 05　年度全额周转次数](images/16/05.jpg)](images/16/05.jpg)
+[![第 16 课图 05　年度全额周转次数](../../docs/assets/handouts/trader-vic-16/16/05.webp)](../../docs/assets/handouts/trader-vic-16/16/05.webp)
 
 *图 05　年度全额周转次数 · [回看 06:34](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=394)*
 
 那么这是一个基本原则，年度的全额周转次数小于或等于策略有利波动周期出现的次数。是不是每个字都认识，但是连起来就不是很了解什么意思？
 
-[![第 16 课图 06　周转次数、策略与有利波动](images/16/06.jpg)](images/16/06.jpg)
+[![第 16 课图 06　周转次数、策略与有利波动](../../docs/assets/handouts/trader-vic-16/16/06.webp)](../../docs/assets/handouts/trader-vic-16/16/06.webp)
 
 *图 06　周转次数、策略与有利波动 · [回看 06:51](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=411)*
 
@@ -80,7 +80,7 @@
 
 第三个是，什么是有利波动？如果你策略都没有，你当然不知道什么叫有利波动了，对吧？
 
-[![第 16 课图 07　计算交易频率的目的](images/16/07.jpg)](images/16/07.jpg)
+[![第 16 课图 07　计算交易频率的目的](../../docs/assets/handouts/trader-vic-16/16/07.webp)](../../docs/assets/handouts/trader-vic-16/16/07.webp)
 
 *图 07　计算交易频率的目的 · [回看 08:39](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=519)*
 
@@ -96,7 +96,7 @@
 
 ## 六翼天使
 
-[![第 16 课图 08　六翼天使](images/16/08.jpg)](images/16/08.jpg)
+[![第 16 课图 08　六翼天使](../../docs/assets/handouts/trader-vic-16/16/08.webp)](../../docs/assets/handouts/trader-vic-16/16/08.webp)
 
 *图 08　六翼天使 · [回看 10:37](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=637)*
 
@@ -106,7 +106,7 @@
 
 ## 我第二个关心的指标
 
-[![第 16 课图 09　我第二个关心的指标](images/16/09.jpg)](images/16/09.jpg)
+[![第 16 课图 09　我第二个关心的指标](../../docs/assets/handouts/trader-vic-16/16/09.webp)](../../docs/assets/handouts/trader-vic-16/16/09.webp)
 
 *图 09　我第二个关心的指标 · [回看 11:39](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=699)*
 
@@ -118,7 +118,7 @@
 
 ## 技术分析应用的基本原则
 
-[![第 16 课图 10　技术分析应用的基本原则](images/16/10.jpg)](images/16/10.jpg)
+[![第 16 课图 10　技术分析应用的基本原则](../../docs/assets/handouts/trader-vic-16/16/10.webp)](../../docs/assets/handouts/trader-vic-16/16/10.webp)
 
 *图 10　技术分析应用的基本原则 · [回看 12:35](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=755)*
 
@@ -128,7 +128,7 @@
 
 两句话概括了所有技术指标的使用关键，既涵盖趋势指标，也涵盖震荡指标。你不在这两个原则之下行动，我管你怎么操作，到最后一年下来，白劳。
 
-[![第 16 课图 11　技术分析应用的基本原则与下期课程](images/16/11.jpg)](images/16/11.jpg)
+[![第 16 课图 11　技术分析应用的基本原则与下期课程](../../docs/assets/handouts/trader-vic-16/16/11.webp)](../../docs/assets/handouts/trader-vic-16/16/11.webp)
 
 *图 11　技术分析应用的基本原则与下期课程 · [回看 13:35](https://www.bilibili.com/video/BV1C54y1y7Cn/?t=815)*
 

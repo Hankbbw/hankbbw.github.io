@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.28 · [今日头条原视频 ↗](https://www.toutiao.com/video/7035493446764888607/)
 
-[![第 071 课图 01　原课件](images/071-01.jpg)](images/071-01.jpg)
+[![第 071 课图 01　原课件](../../docs/assets/handouts/bonds-071/071-01.webp)](../../docs/assets/handouts/bonds-071/071-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7035493446764888607/?t=0)*
 
@@ -10,7 +10,7 @@
 
 始终强调这一点，你学过这个课程的话你就知道，债券不能单纯看它以这个本币计价的走势，你还要用黄金去换算一下。长按点赞强烈推荐。
 
-[![第 071 课图 02　原课件](images/071-02.jpg)](images/071-02.jpg)
+[![第 071 课图 02　原课件](../../docs/assets/handouts/bonds-071/071-02.webp)](../../docs/assets/handouts/bonds-071/071-02.webp)
 
 *图 02 · [回看 00:31](https://www.toutiao.com/video/7035493446764888607/?t=31)*
 

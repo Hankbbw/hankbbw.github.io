@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.10 · [今日头条原视频 ↗](https://www.toutiao.com/video/7017112935076102664/)
 
-[![第 042 课图 01　原课件](images/042-01.jpg)](images/042-01.jpg)
+[![第 042 课图 01　原课件](../../docs/assets/handouts/bonds-042/042-01.webp)](../../docs/assets/handouts/bonds-042/042-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7017112935076102664/?t=0)*
 
@@ -12,13 +12,13 @@
 
 那么第一课的题目叫做，荷兰，我不做大哥好多年。我是奇衡 DK-Capital，长按点赞强烈推荐。
 
-[![第 042 课图 02　原课件](images/042-02.jpg)](images/042-02.jpg)
+[![第 042 课图 02　原课件](../../docs/assets/handouts/bonds-042/042-02.webp)](../../docs/assets/handouts/bonds-042/042-02.webp)
 
 *图 02 · [回看 00:36](https://www.toutiao.com/video/7017112935076102664/?t=36)*
 
 这个笛福啊，说啊，“荷兰是世界的运输业者，也是欧洲的中间贸易商、金融业者和经纪人。”这个一句话，就概括了荷兰的一个发展史，然后呢，也从它崛起到退隐，整个过程描述了一遍。那么我们要更加细化地去理解它。
 
-[![第 042 课图 03　原课件](images/042-03.jpg)](images/042-03.jpg)
+[![第 042 课图 03　原课件](../../docs/assets/handouts/bonds-042/042-03.webp)](../../docs/assets/handouts/bonds-042/042-03.webp)
 
 *图 03 · [回看 01:05](https://www.toutiao.com/video/7017112935076102664/?t=65)*
 
@@ -32,7 +32,7 @@
 
 那怎么回事呢？你看啊，鲱鱼与荷兰的一个崛起。
 
-[![第 042 课图 04　原课件](images/042-04.jpg)](images/042-04.jpg)
+[![第 042 课图 04　原课件](../../docs/assets/handouts/bonds-042/042-04.webp)](../../docs/assets/handouts/bonds-042/042-04.webp)
 
 *图 04 · [回看 03:00](https://www.toutiao.com/video/7017112935076102664/?t=180)*
 
@@ -48,7 +48,7 @@
 
 那么一把小刀呢，就将一种人人都可以染指的自然资源，转化为荷兰独占的资本。厉害了。有了这个独占的资本，它就可以通过一个长板，形成一个其他资源都被它整合的一个新的木桶。
 
-[![第 042 课图 05　原课件](images/042-05.jpg)](images/042-05.jpg)
+[![第 042 课图 05　原课件](../../docs/assets/handouts/bonds-042/042-05.webp)](../../docs/assets/handouts/bonds-042/042-05.webp)
 
 *图 05 · [回看 04:53](https://www.toutiao.com/video/7017112935076102664/?t=293)*
 
@@ -58,7 +58,7 @@
 
 那受到制裁的荷兰的话呢，于是想到啊，就跑去亚洲去做买卖，啊，不想再看着西班牙的脸色。于是呢，就要开辟一些啊，西班牙控制以外的新的航道。所以呢，这个就是荷兰崛起的一个开始，然后他的一个造船技术，也是越来越精进，开辟属于自己的一个新的商道。
 
-[![第 042 课图 06　原课件](images/042-06.jpg)](images/042-06.jpg)
+[![第 042 课图 06　原课件](../../docs/assets/handouts/bonds-042/042-06.webp)](../../docs/assets/handouts/bonds-042/042-06.webp)
 
 *图 06 · [回看 06:31](https://www.toutiao.com/video/7017112935076102664/?t=391)*
 

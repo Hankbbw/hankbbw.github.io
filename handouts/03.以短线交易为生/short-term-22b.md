@@ -4,7 +4,7 @@
 
 ## 图形是人家出招，故意让你看到
 
-[![第 22 课（下）图 01　图形的交易法则（下）](images/22b/01.jpg)](images/22b/01.jpg)
+[![第 22 课（下）图 01　图形的交易法则（下）](../../docs/assets/handouts/short-term-22b/22b/01.webp)](../../docs/assets/handouts/short-term-22b/22b/01.webp)
 
 *图 01　图形的交易法则（下） · [回看 00:00](https://www.bilibili.com/video/BV1nK4y1P75R/?t=0)*
 
@@ -22,7 +22,7 @@
 
 ## 他一直想做一个矩形出来
 
-[![第 22 课（下）图 02　基本图形与盘面语言之三角形](images/22b/02.jpg)](images/22b/02.jpg)
+[![第 22 课（下）图 02　基本图形与盘面语言之三角形](../../docs/assets/handouts/short-term-22b/22b/02.webp)](../../docs/assets/handouts/short-term-22b/22b/02.webp)
 
 *图 02　基本图形与盘面语言之三角形 · [回看 02:18](https://www.bilibili.com/video/BV1nK4y1P75R/?t=138)*
 
@@ -32,7 +32,7 @@
 
 但是市场它是有很多的参与者的，不是说你想怎么样就怎么样的。当他想做一个矩形，但是炒短线的人都不理他，成交不断地萎缩的时候，它的波动也在不断地收窄，所以就呈现出有点像三角形或者楔形或者旗形，各种各样奇怪的形状。
 
-[![第 22 课（下）图 03　两种可能性](images/22b/03.jpg)](images/22b/03.jpg)
+[![第 22 课（下）图 03　两种可能性](../../docs/assets/handouts/short-term-22b/22b/03.webp)](../../docs/assets/handouts/short-term-22b/22b/03.webp)
 
 *图 03　两种可能性 · [回看 03:37](https://www.bilibili.com/video/BV1nK4y1P75R/?t=217)*
 
@@ -42,7 +42,7 @@
 
 ## 在三角形这一块的话，我大量地不认同
 
-[![第 22 课（下）图 04　三角形交易规则](images/22b/04.jpg)](images/22b/04.jpg)
+[![第 22 课（下）图 04　三角形交易规则](../../docs/assets/handouts/short-term-22b/22b/04.webp)](../../docs/assets/handouts/short-term-22b/22b/04.webp)
 
 *图 04　三角形交易规则 · [回看 04:10](https://www.bilibili.com/video/BV1nK4y1P75R/?t=250)*
 
@@ -64,7 +64,7 @@
 
 ## 最好不要在三角形内操作
 
-[![第 22 课（下）图 05　三角形的突破](images/22b/05.jpg)](images/22b/05.jpg)
+[![第 22 课（下）图 05　三角形的突破](../../docs/assets/handouts/short-term-22b/22b/05.webp)](../../docs/assets/handouts/short-term-22b/22b/05.webp)
 
 *图 05　三角形的突破 · [回看 07:24](https://www.bilibili.com/video/BV1nK4y1P75R/?t=444)*
 
@@ -86,7 +86,7 @@
 
 到最后第五点是，当价格接近三角形下边的后三分之一的时候要撤销买卖单，出现在三角形下边的后三分之一部分的突破很不可靠。我跟你说，这句话才真正不可靠。
 
-[![第 22 课（下）图 06　哪来的以讹传讹？](images/22b/06.jpg)](images/22b/06.jpg)
+[![第 22 课（下）图 06　哪来的以讹传讹？](../../docs/assets/handouts/short-term-22b/22b/06.webp)](../../docs/assets/handouts/short-term-22b/22b/06.webp)
 
 *图 06　哪来的以讹传讹？ · [回看 10:26](https://www.bilibili.com/video/BV1nK4y1P75R/?t=626)*
 
@@ -94,7 +94,7 @@
 
 总之它走出来了，我也不知道它是前三分之一还是后三分之一，万一它继续在这里震的话，其实这里只是前三分之一。所以刚才说了，你三角形没走出来，你就知道那三分之二就是个三角形？对吧？
 
-[![第 22 课（下）图 07　三角形的交点](images/22b/07.jpg)](images/22b/07.jpg)
+[![第 22 课（下）图 07　三角形的交点](../../docs/assets/handouts/short-term-22b/22b/07.webp)](../../docs/assets/handouts/short-term-22b/22b/07.webp)
 
 *图 07　三角形的交点 · [回看 11:20](https://www.bilibili.com/video/BV1nK4y1P75R/?t=680)*
 
@@ -102,7 +102,7 @@
 
 现在希望你可以理解，任何非矩形，它都是一个不完整的矩形而已。所以没有那么多盘整形态，没有那么多这个图形。一切皆是矩形，或者说矩形的变体。三角形只是一个没有完成的矩形而已。
 
-[![第 22 课（下）图 08　三角形和矩形](images/22b/08.jpg)](images/22b/08.jpg)
+[![第 22 课（下）图 08　三角形和矩形](../../docs/assets/handouts/short-term-22b/22b/08.webp)](../../docs/assets/handouts/short-term-22b/22b/08.webp)
 
 *图 08　三角形和矩形 · [回看 11:58](https://www.bilibili.com/video/BV1nK4y1P75R/?t=718)*
 
@@ -110,7 +110,7 @@
 
 ## 所有形态都是某种矩形或者未完成的矩形
 
-[![第 22 课（下）图 09　这些交易的知识，不懂毁一生](images/22b/09.jpg)](images/22b/09.jpg)
+[![第 22 课（下）图 09　这些交易的知识，不懂毁一生](../../docs/assets/handouts/short-term-22b/22b/09.webp)](../../docs/assets/handouts/short-term-22b/22b/09.webp)
 
 *图 09　这些交易的知识，不懂毁一生 · [回看 12:25](https://www.bilibili.com/video/BV1nK4y1P75R/?t=745)*
 
@@ -126,7 +126,7 @@
 
 你在矩形里面操作，不严格止损的话，你最终是会亏钱的，而且会亏大钱。好，如果在矩形里面操作，你严格止损的话呢，最终你是不赚钱的。记住这个逻辑。我主张盘整的时候就应该休息。
 
-[![第 22 课（下）图 10　第二十三集预告](images/22b/10.jpg)](images/22b/10.jpg)
+[![第 22 课（下）图 10　第二十三集预告](../../docs/assets/handouts/short-term-22b/22b/10.webp)](../../docs/assets/handouts/short-term-22b/22b/10.webp)
 
 *图 10　第二十三集预告 · [回看 14:34](https://www.bilibili.com/video/BV1nK4y1P75R/?t=874)*
 

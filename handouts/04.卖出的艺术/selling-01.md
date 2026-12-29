@@ -4,7 +4,7 @@
 
 ## 买入、卖出、什么都不做
 
-[![第 1 课图 01　致不懂止盈止损的常务气氛组](images/01/01.jpg)](images/01/01.jpg)
+[![第 1 课图 01　致不懂止盈止损的常务气氛组](../../docs/assets/handouts/selling-01/01/01.webp)](../../docs/assets/handouts/selling-01/01/01.webp)
 
 *图 01　致不懂止盈止损的常务气氛组 · [回看 00:00](https://www.bilibili.com/video/BV1B44y1B74P/?t=0)*
 
@@ -38,7 +38,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 1 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/01/v350.jpg)](images/01/v350.jpg)
+[![第 1 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-01/01/v350.webp)](../../docs/assets/handouts/selling-01/01/v350.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 05:50](https://www.bilibili.com/video/BV1B44y1B74P/?t=350)*
 
@@ -52,7 +52,7 @@
 
 所以铁粉跟爽身粉，学以致富，跟其他没有学过的人就会有区分了。其他人讲来讲去讲不清什么止盈止损，什么趋势、震荡，讲来讲去那些概念都是不统一的。我这里整套体系是统一的，我们在这套体系范围内去讨论问题，很多东西很清晰。
 
-[![第 1 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/01/v459.jpg)](images/01/v459.jpg)
+[![第 1 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-01/01/v459.webp)](../../docs/assets/handouts/selling-01/01/v459.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 07:39](https://www.bilibili.com/video/BV1B44y1B74P/?t=459)*
 
@@ -66,7 +66,7 @@
 
 ## 名词解释　常务气氛组
 
-[![第 1 课图 04　名词解释　常务气氛组](images/01/02.jpg)](images/01/02.jpg)
+[![第 1 课图 04　名词解释　常务气氛组](../../docs/assets/handouts/selling-01/01/02.webp)](../../docs/assets/handouts/selling-01/01/02.webp)
 
 *图 04　名词解释　常务气氛组 · [回看 08:55](https://www.bilibili.com/video/BV1B44y1B74P/?t=535)*
 
@@ -90,7 +90,7 @@
 
 ## 常务气氛组的心理状态画像
 
-[![第 1 课图 05　常务气氛组的心理状态画像](images/01/03.jpg)](images/01/03.jpg)
+[![第 1 课图 05　常务气氛组的心理状态画像](../../docs/assets/handouts/selling-01/01/03.webp)](../../docs/assets/handouts/selling-01/01/03.webp)
 
 *图 05　常务气氛组的心理状态画像 · [回看 12:05](https://www.bilibili.com/video/BV1B44y1B74P/?t=725)*
 
@@ -122,7 +122,7 @@
 
 ## 不做气氛组
 
-[![第 1 课图 06　不做气氛组](images/01/04.jpg)](images/01/04.jpg)
+[![第 1 课图 06　不做气氛组](../../docs/assets/handouts/selling-01/01/04.webp)](../../docs/assets/handouts/selling-01/01/04.webp)
 
 *图 06　不做气氛组 · [回看 17:33](https://www.bilibili.com/video/BV1B44y1B74P/?t=1053)*
 
@@ -132,7 +132,7 @@
 
 所以高阶课程叫《卖出的艺术》，出货的艺术。你如果识别出人家在出货，你卖不卖？你看到人家实际控制人、大股东在卖，狠狠地卖，你卖不卖？我们是研究这个的。
 
-[![第 1 课图 07　买入是为了卖出](images/01/05.jpg)](images/01/05.jpg)
+[![第 1 课图 07　买入是为了卖出](../../docs/assets/handouts/selling-01/01/05.webp)](../../docs/assets/handouts/selling-01/01/05.webp)
 
 *图 07　买入是为了卖出 · [回看 18:53](https://www.bilibili.com/video/BV1B44y1B74P/?t=1133)*
 
@@ -158,7 +158,7 @@
 
 ## 常务气氛组，从今天开始改变，做计划
 
-[![第 1 课图 08　常务气氛组，从今天开始改变，做计划](images/01/06.jpg)](images/01/06.jpg)
+[![第 1 课图 08　常务气氛组，从今天开始改变，做计划](../../docs/assets/handouts/selling-01/01/06.webp)](../../docs/assets/handouts/selling-01/01/06.webp)
 
 *图 08　常务气氛组，从今天开始改变，做计划 · [回看 22:51](https://www.bilibili.com/video/BV1B44y1B74P/?t=1371)*
 
@@ -222,7 +222,7 @@
 
 ## 常务气氛组在纠结什么？
 
-[![第 1 课图 09　常务气氛组究竟在纠结什么深层次问题？](images/01/07.jpg)](images/01/07.jpg)
+[![第 1 课图 09　常务气氛组究竟在纠结什么深层次问题？](../../docs/assets/handouts/selling-01/01/07.webp)](../../docs/assets/handouts/selling-01/01/07.webp)
 
 *图 09　常务气氛组究竟在纠结什么深层次问题？ · [回看 33:06](https://www.bilibili.com/video/BV1B44y1B74P/?t=1986)*
 
@@ -242,7 +242,7 @@
 
 ## 你看哪个周期，决定你生存的波动区间
 
-[![第 1 课图 10　你看哪个周期，决定你生存的波动区间](images/01/08.jpg)](images/01/08.jpg)
+[![第 1 课图 10　你看哪个周期，决定你生存的波动区间](../../docs/assets/handouts/selling-01/01/08.webp)](../../docs/assets/handouts/selling-01/01/08.webp)
 
 *图 10　你看哪个周期，决定你生存的波动区间 · [回看 35:45](https://www.bilibili.com/video/BV1B44y1B74P/?t=2145)*
 
@@ -262,7 +262,7 @@ A、B、C、D的K线是越来越多的。A是就那么二三十根，B多一点�
 
 我自己就是用D这种最大的周期来看的，但是很多人都是在A跟B这两种周期。具体的这些细节、关键问题，我们在后续的课程会慢慢讲，就是你平时的一些什么习惯影响了你的交易结果，影响了你怎么买、怎么卖。
 
-[![第 1 课图 11　从买入开始规划卖出](images/01/v2305.jpg)](images/01/v2305.jpg)
+[![第 1 课图 11　从买入开始规划卖出](../../docs/assets/handouts/selling-01/01/v2305.webp)](../../docs/assets/handouts/selling-01/01/v2305.webp)
 
 *图 11　从买入开始规划卖出 · [回看 38:25](https://www.bilibili.com/video/BV1B44y1B74P/?t=2305)*
 

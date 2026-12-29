@@ -4,7 +4,7 @@
 
 ## 牛年就一定有牛市吗？
 
-[![2021 年课件 01　奇衡看财经 · 投资日历](images/2021/01.png)](images/2021/01.png)
+[![2021 年课件 01　奇衡看财经 · 投资日历](../../docs/assets/handouts/calendar-2021/2021/01.webp)](../../docs/assets/handouts/calendar-2021/2021/01.webp)
 
 *图 01　奇衡看财经 · 投资日历 · [回看 00:00](https://www.bilibili.com/video/BV12K411g7ia/?t=0)*
 
@@ -12,7 +12,7 @@
 
 大家还在休假、还在玩的时候，专业投资者已经在通过这份日历安排一年的投资布局了。你从这一集开始，坚持到今年 12 月 31 号，就能完整地看到，我们是怎么从元旦开始布局一年行情的。
 
-[![2021 年课件 02　券商对 2021 年的展望](images/2021/02.png)](images/2021/02.png)
+[![2021 年课件 02　券商对 2021 年的展望](../../docs/assets/handouts/calendar-2021/2021/02.webp)](../../docs/assets/handouts/calendar-2021/2021/02.webp)
 
 *图 02　券商对 2021 年的展望 · [回看 00:51](https://www.bilibili.com/video/BV12K411g7ia/?t=51)*
 
@@ -28,7 +28,7 @@
 
 ## 一至三月，为什么要提前看两会？
 
-[![2021 年课件 03　一月，经济数据与总统就职](images/2021/03.png)](images/2021/03.png)
+[![2021 年课件 03　一月，经济数据与总统就职](../../docs/assets/handouts/calendar-2021/2021/03.webp)](../../docs/assets/handouts/calendar-2021/2021/03.webp)
 
 *图 03　一月，经济数据与总统就职 · [回看 03:57](https://www.bilibili.com/video/BV12K411g7ia/?t=237)*
 
@@ -42,7 +42,7 @@
 
 所以我想，除了刚才说的几个点，一月份的消息面应该比较平静，超预期的东西不会太多。不过，一季度通常是信贷比较宽松的一个季度，要有行情的话，一月份就会开始了，到了过年前又会平静一点。
 
-[![2021 年课件 04　二月，春节和移动通信展](images/2021/04.png)](images/2021/04.png)
+[![2021 年课件 04　二月，春节和移动通信展](../../docs/assets/handouts/calendar-2021/2021/04.webp)](../../docs/assets/handouts/calendar-2021/2021/04.webp)
 
 *图 04　二月，春节和移动通信展 · [回看 05:46](https://www.bilibili.com/video/BV12K411g7ia/?t=346)*
 
@@ -50,7 +50,7 @@
 
 春节过后应该是 18 号开盘吧？应该是 18 号，这个我凭感觉了。再看一下，3 号立春，节气里这种日子还是要关注一下的。还有上海的移动通信展览会，我们的 5G 这一块又要开始建设了。
 
-[![2021 年课件 05　三月，两会和季末](images/2021/05.png)](images/2021/05.png)
+[![2021 年课件 05　三月，两会和季末](../../docs/assets/handouts/calendar-2021/2021/05.webp)](../../docs/assets/handouts/calendar-2021/2021/05.webp)
 
 *图 05　三月，两会和季末 · [回看 07:03](https://www.bilibili.com/video/BV12K411g7ia/?t=423)*
 
@@ -62,7 +62,7 @@
 
 ## 四至六月，什么时候我会谨慎一点？
 
-[![2021 年课件 06　四月，年报与一季报](images/2021/06.png)](images/2021/06.png)
+[![2021 年课件 06　四月，年报与一季报](../../docs/assets/handouts/calendar-2021/2021/06.webp)](../../docs/assets/handouts/calendar-2021/2021/06.webp)
 
 *图 06　四月，年报与一季报 · [回看 08:26](https://www.bilibili.com/video/BV12K411g7ia/?t=506)*
 
@@ -72,7 +72,7 @@
 
 四月份我会谨慎一点，但不会完全空仓。毕竟我个人判断现在还是全面牛市。我是怎么判断的？当深成指跟上证指数双双高于 2019 年的高点，我就认为处在全面牛市里。如果上证跌破了 2019 年的高点，那就只算局部牛市了。
 
-[![2021 年课件 07　五月，劳动节和达沃斯论坛](images/2021/07.png)](images/2021/07.png)
+[![2021 年课件 07　五月，劳动节和达沃斯论坛](../../docs/assets/handouts/calendar-2021/2021/07.webp)](../../docs/assets/handouts/calendar-2021/2021/07.webp)
 
 *图 07　五月，劳动节和达沃斯论坛 · [回看 10:15](https://www.bilibili.com/video/BV12K411g7ia/?t=615)*
 
@@ -80,7 +80,7 @@
 
 但你看，五月已经是二季度的第二个月了。如果还没有发生大涨，甚至没有上涨，接下来又临近六月，季末资金面可能会比较紧张。所以如果二季度参与了，四五月炒作之后，到了六月初我可能又要变谨慎了。
 
-[![2021 年课件 08　六月，端午和新能源车展](images/2021/08.png)](images/2021/08.png)
+[![2021 年课件 08　六月，端午和新能源车展](../../docs/assets/handouts/calendar-2021/2021/08.webp)](../../docs/assets/handouts/calendar-2021/2021/08.webp)
 
 *图 08　六月，端午和新能源车展 · [回看 10:56](https://www.bilibili.com/video/BV12K411g7ia/?t=656)*
 
@@ -90,7 +90,7 @@
 
 ## 七至九月，资金宽松也得交成绩单
 
-[![2021 年课件 09　七月，半年盘点与东京奥运会](images/2021/09.png)](images/2021/09.png)
+[![2021 年课件 09　七月，半年盘点与东京奥运会](../../docs/assets/handouts/calendar-2021/2021/09.webp)](../../docs/assets/handouts/calendar-2021/2021/09.webp)
 
 *图 09　七月，半年盘点与东京奥运会 · [回看 12:15](https://www.bilibili.com/video/BV12K411g7ia/?t=735)*
 
@@ -100,7 +100,7 @@
 
 七月是三季度第一个月，资金面相对六月又会宽松一点，我通常会比较乐观。不过有个奥运会开幕，到了 23 号这个节点，我又会紧张一点，要关注一下。
 
-[![2021 年课件 10　八月，中报披露截止日](images/2021/10.png)](images/2021/10.png)
+[![2021 年课件 10　八月，中报披露截止日](../../docs/assets/handouts/calendar-2021/2021/10.webp)](../../docs/assets/handouts/calendar-2021/2021/10.webp)
 
 *图 10　八月，中报披露截止日 · [回看 13:28](https://www.bilibili.com/video/BV12K411g7ia/?t=808)*
 
@@ -110,7 +110,7 @@
 
 业绩好，甚至超预期，在资金比较宽松的日子里，这些股票会表现得很好。可即使资金宽松，业绩低于预期，股价也会遇到修正。所以八月份会比较分化。
 
-[![2021 年课件 11　九月，中秋与季末](images/2021/11.png)](images/2021/11.png)
+[![2021 年课件 11　九月，中秋与季末](../../docs/assets/handouts/calendar-2021/2021/11.webp)](../../docs/assets/handouts/calendar-2021/2021/11.webp)
 
 *图 11　九月，中秋与季末 · [回看 15:07](https://www.bilibili.com/video/BV12K411g7ia/?t=907)*
 
@@ -120,7 +120,7 @@
 
 ## 十月到年末，该跌的时候为什么跌不动？
 
-[![2021 年课件 12　十月，国庆与三季报](images/2021/12.png)](images/2021/12.png)
+[![2021 年课件 12　十月，国庆与三季报](../../docs/assets/handouts/calendar-2021/2021/12.webp)](../../docs/assets/handouts/calendar-2021/2021/12.webp)
 
 *图 12　十月，国庆与三季报 · [回看 15:45](https://www.bilibili.com/video/BV12K411g7ia/?t=945)*
 
@@ -132,7 +132,7 @@
 
 十月底是三季报的截止日，又要密集公布业绩了。这个秋天，业绩不好的，我会尽可能回避。东方财富 Choice 这份投资者日历基本上跳过了十一月。我看了一下，十一月确实也没什么事情。
 
-[![2021 年课件 13　十二月，年末的资金面](images/2021/13.png)](images/2021/13.png)
+[![2021 年课件 13　十二月，年末的资金面](../../docs/assets/handouts/calendar-2021/2021/13.webp)](../../docs/assets/handouts/calendar-2021/2021/13.webp)
 
 *图 13　十二月，年末的资金面 · [回看 17:31](https://www.bilibili.com/video/BV12K411g7ia/?t=1051)*
 

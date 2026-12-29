@@ -4,7 +4,7 @@
 
 ## 餐饮开店是为了把店卖掉
 
-[![第 12 课图 01](images/12/01.jpg)](images/12/01.jpg)
+[![第 12 课图 01](../../docs/assets/handouts/lynch-12/12/01.webp)](../../docs/assets/handouts/lynch-12/12/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1FG411E7Kh/?t=0)*
 
@@ -32,7 +32,7 @@
 
 ## 餐饮业的基础是居民膳食需求
 
-[![第 12 课图 02](images/12/02.jpg)](images/12/02.jpg)
+[![第 12 课图 02](../../docs/assets/handouts/lynch-12/12/02.webp)](../../docs/assets/handouts/lynch-12/12/02.webp)
 
 *图 02 · [回看 04:23](https://www.bilibili.com/video/BV1FG411E7Kh/?t=263)*
 
@@ -58,13 +58,13 @@
 
 ## 餐饮的起点是农业，餐饮的终点是零售
 
-[![第 12 课图 03](images/12/03.jpg)](images/12/03.jpg)
+[![第 12 课图 03](../../docs/assets/handouts/lynch-12/12/03.webp)](../../docs/assets/handouts/lynch-12/12/03.webp)
 
 *图 03 · [回看 09:02](https://www.bilibili.com/video/BV1FG411E7Kh/?t=542)*
 
 餐饮的起点是农业，餐饮的终点是零售，这句话大家记住。这个图，餐饮的每一课里面都会出现一次。但是我们这节课，三点一线闭环会把这个图再精炼，再精炼。
 
-[![第 12 课图 04](images/12/04.jpg)](images/12/04.jpg)
+[![第 12 课图 04](../../docs/assets/handouts/lynch-12/12/04.webp)](../../docs/assets/handouts/lynch-12/12/04.webp)
 
 *图 04 · [回看 09:37](https://www.bilibili.com/video/BV1FG411E7Kh/?t=577)*
 
@@ -86,7 +86,7 @@
 
 ## 竞争限制了售价，通胀提高了成本
 
-[![第 12 课图 05](images/12/05.jpg)](images/12/05.jpg)
+[![第 12 课图 05](../../docs/assets/handouts/lynch-12/12/05.webp)](../../docs/assets/handouts/lynch-12/12/05.webp)
 
 *图 05 · [回看 13:50](https://www.bilibili.com/video/BV1FG411E7Kh/?t=830)*
 
@@ -106,7 +106,7 @@
 
 ## 奇衡DK三点一线闭环猜想
 
-[![第 12 课图 06](images/12/06.jpg)](images/12/06.jpg)
+[![第 12 课图 06](../../docs/assets/handouts/lynch-12/12/06.webp)](../../docs/assets/handouts/lynch-12/12/06.webp)
 
 *图 06 · [回看 17:27](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1047)*
 
@@ -132,7 +132,7 @@
 
 你如果是一个小品牌，或者说一个新兴品牌，你不打通这个三点一线闭环，然后你扩张过程当中，你随时一夜之间就爆出来什么，出了一个什么质量问题。然后被整改或者怎么样子。然后你的声誉积累多年，一夜之间被打回原型。三点一线闭环。
 
-[![第 12 课图 07](images/12/07.jpg)](images/12/07.jpg)
+[![第 12 课图 07](../../docs/assets/handouts/lynch-12/12/07.webp)](../../docs/assets/handouts/lynch-12/12/07.webp)
 
 *图 07 · [回看 22:06](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1326)*
 
@@ -144,29 +144,29 @@
 
 ## 值价校验
 
-[![第 12 课图 08](images/12/08.jpg)](images/12/08.jpg)
+[![第 12 课图 08](../../docs/assets/handouts/lynch-12/12/08.webp)](../../docs/assets/handouts/lynch-12/12/08.webp)
 
 *图 08 · [回看 23:09](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1389)*
 
 在正片开始之前的话呢，提示大家要学习完这个收藏夹里面4加1个系列公开课。4个已完结公开课是学招式的，一个《与弈》是学金融史的。当然你找一下还可以找到国债历史，有两个金融史的系列课程，都是免费的。大家增强一下这个武功和内功。
 
-[![第 12 课图 09](images/12/09.jpg)](images/12/09.jpg)
+[![第 12 课图 09](../../docs/assets/handouts/lynch-12/12/09.webp)](../../docs/assets/handouts/lynch-12/12/09.webp)
 
 *图 09 · [回看 23:38](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1418)*
 
 然后四大基本原则排第一的是家国原则，净持仓方向与国家利益相一致。学习这些知识一定要和国家站在一起，做对国家有利的事情，不要为非作歹，给国家添麻烦。然后息价原则、取舍原则、坐标原则。这个系列的话呢，主要是讲这个坐标原则，值价校验。
 
-[![第 12 课图 10](images/12/10.jpg)](images/12/10.jpg)
+[![第 12 课图 10](../../docs/assets/handouts/lynch-12/12/10.webp)](../../docs/assets/handouts/lynch-12/12/10.webp)
 
 *图 10 · [回看 24:04](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1444)*
 
 那么值价校验的话呢，在彼得·林奇的几本著作里面，都可以看到它的影子。我只是把它提炼了出来，这个概念叫做值价校验。为什么它强调调研？Do your research。调研就是调研这个实体的生意是什么东西，它究竟发展的方向是怎么样，然后再比照它的总市值的变化，这叫值价校验。
 
-[![第 12 课图 11](images/12/11.jpg)](images/12/11.jpg)
+[![第 12 课图 11](../../docs/assets/handouts/lynch-12/12/11.webp)](../../docs/assets/handouts/lynch-12/12/11.webp)
 
 *图 11 · [回看 24:35](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1475)*
 
-[![第 12 课图 12](images/12/12.jpg)](images/12/12.jpg)
+[![第 12 课图 12](../../docs/assets/handouts/lynch-12/12/12.webp)](../../docs/assets/handouts/lynch-12/12/12.webp)
 
 *图 12 · [回看 24:48](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1488)*
 
@@ -174,13 +174,13 @@
 
 ## Taco Bell
 
-[![第 12 课图 13](images/12/13.jpg)](images/12/13.jpg)
+[![第 12 课图 13](../../docs/assets/handouts/lynch-12/12/13.webp)](../../docs/assets/handouts/lynch-12/12/13.webp)
 
 *图 13 · [回看 24:57](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1497)*
 
 好，这个Taco Bell，它是彼得·林奇前五十的重要贡献的公司。那么它的话，重视程度就一个林奇啊，tenbagger，tenbagger。那么在林奇把它炒了一遍之后呢，它就被百事并购了，然后现在在百胜旗下。它其实是一个墨西哥煎饼果子店，最初是做墨西哥这个风格的美食，后面呢是做什么？做快餐。
 
-[![第 12 课图 14](images/12/14.jpg)](images/12/14.jpg)
+[![第 12 课图 14](../../docs/assets/handouts/lynch-12/12/14.webp)](../../docs/assets/handouts/lynch-12/12/14.webp)
 
 *图 14 · [回看 25:36](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1536)*
 
@@ -198,7 +198,7 @@
 
 当然你说，你也可以说零食，我也可以当饭吃吃饱，那我没得说，是吧？有人喜欢一日三餐吃零食，那我也认了。我这里打了一个标记是被并购方，那么并购方呢，就是什么百胜集团嘛，百事嘛。
 
-[![第 12 课图 15](images/12/15.jpg)](images/12/15.jpg)
+[![第 12 课图 15](../../docs/assets/handouts/lynch-12/12/15.webp)](../../docs/assets/handouts/lynch-12/12/15.webp)
 
 *图 15 · [回看 29:03](https://www.bilibili.com/video/BV1FG411E7Kh/?t=1743)*
 
@@ -228,7 +228,7 @@
 
 好了，但是呢彼得·林奇的书里面的话呢，他特别强调了第四点，公司总部的装修非常简陋。这是他很看重的这个上市公司一个管理的一个点。但是我是持有保留意见的，因为我认为啊，关键是看生意本身的，不是看这个公司当前的样子。
 
-[![第 12 课图 16](images/12/16.jpg)](images/12/16.jpg)
+[![第 12 课图 16](../../docs/assets/handouts/lynch-12/12/16.webp)](../../docs/assets/handouts/lynch-12/12/16.webp)
 
 *图 16 · [回看 34:58](https://www.bilibili.com/video/BV1FG411E7Kh/?t=2098)*
 
@@ -244,7 +244,7 @@
 
 所以我还是那句话，关键看生意的本身，不是公司当前的样子，尤其是他办公室怎么样，没关系。我倒是比较注重看这个老板，老板的格局，老板对于他这个行业啊、细分领域啊、他产品啊、他，上中下游的一个理解，看一下他有没有格局。
 
-[![第 12 课图 17](images/12/17.jpg)](images/12/17.jpg)
+[![第 12 课图 17](../../docs/assets/handouts/lynch-12/12/17.webp)](../../docs/assets/handouts/lynch-12/12/17.webp)
 
 *图 17 · [回看 38:16](https://www.bilibili.com/video/BV1FG411E7Kh/?t=2296)*
 
@@ -252,7 +252,7 @@
 
 ## 百胜集团分拆上市的艺术
 
-[![第 12 课图 18](images/12/18.jpg)](images/12/18.jpg)
+[![第 12 课图 18](../../docs/assets/handouts/lynch-12/12/18.webp)](../../docs/assets/handouts/lynch-12/12/18.webp)
 
 *图 18 · [回看 38:44](https://www.bilibili.com/video/BV1FG411E7Kh/?t=2324)*
 
@@ -280,7 +280,7 @@
 
 ## 以内在的确定性来应对外界的不确定性
 
-[![第 12 课图 19](images/12/19.jpg)](images/12/19.jpg)
+[![第 12 课图 19](../../docs/assets/handouts/lynch-12/12/19.webp)](../../docs/assets/handouts/lynch-12/12/19.webp)
 
 *图 19 · [回看 43:34](https://www.bilibili.com/video/BV1FG411E7Kh/?t=2614)*
 
@@ -294,7 +294,7 @@
 
 那么很多企业没有办法挺过危机，根本不是危机的错，而是这个企业没有持续为客户创造价值的创新能力，无法抓住快速变化的市场需求。如果你数字化程度低的话，那么在这种公共卫生事件里面，你的这个外卖的供应能力就差。你好像这个星巴克，它有很大的一个问题就是它外卖发力比较晚，数字化程度比较低。现在才开始追赶。如果星巴克一早就开始数字化，根本就没有这个小鹿咖啡什么事。知道吧？
 
-[![第 12 课图 20](images/12/20.jpg)](images/12/20.jpg)
+[![第 12 课图 20](../../docs/assets/handouts/lynch-12/12/20.webp)](../../docs/assets/handouts/lynch-12/12/20.webp)
 
 *图 20 · [回看 47:00](https://www.bilibili.com/video/BV1FG411E7Kh/?t=2820)*
 
@@ -302,7 +302,7 @@
 
 ## 加盟商的视角跟品牌商的视角是不一样的
 
-[![第 12 课图 21](images/12/21.jpg)](images/12/21.jpg)
+[![第 12 课图 21](../../docs/assets/handouts/lynch-12/12/21.webp)](../../docs/assets/handouts/lynch-12/12/21.webp)
 
 *图 21 · [回看 47:46](https://www.bilibili.com/video/BV1FG411E7Kh/?t=2866)*
 
@@ -318,7 +318,7 @@
 
 这个就像大家的一个关注的重点不一样，所以大家会有焦点。如果大家都盯着风险，或大家都盯着机会，如果品牌商只看的是机会，那他直营就行了。如果加盟商只看了风险，那他就不会参与了。但是大家要记住，持续通胀环境之下，餐饮开店，增收不增利。手抄一遍给我。
 
-[![第 12 课图 22](images/12/22.jpg)](images/12/22.jpg)
+[![第 12 课图 22](../../docs/assets/handouts/lynch-12/12/22.webp)](../../docs/assets/handouts/lynch-12/12/22.webp)
 
 *图 22 · [回看 50:38](https://www.bilibili.com/video/BV1FG411E7Kh/?t=3038)*
 
@@ -338,7 +338,7 @@
 
 ## 餐饮业开店要在最不想卖掉的时候把它卖掉
 
-[![第 12 课图 23](images/12/23.jpg)](images/12/23.jpg)
+[![第 12 课图 23](../../docs/assets/handouts/lynch-12/12/23.webp)](../../docs/assets/handouts/lynch-12/12/23.webp)
 
 *图 23 · [回看 54:10](https://www.bilibili.com/video/BV1FG411E7Kh/?t=3250)*
 
@@ -352,13 +352,13 @@
 
 这个时候呢，最好谈对价，你不要等到你发展陷入瓶颈的时候被人家压价。那我讲那么多，你说我都还没到那步。错。从你一开始你就要设计好，最终是要怎么样，所以你才会从一开始就会部署。你不能够一步一步走，走到最后发现走不下去了，才被迫卖掉。这样子的话呢你会发现，心里面很不爽。
 
-[![第 12 课图 24](images/12/24.jpg)](images/12/24.jpg)
+[![第 12 课图 24](../../docs/assets/handouts/lynch-12/12/24.webp)](../../docs/assets/handouts/lynch-12/12/24.webp)
 
 *图 24 · [回看 56:34](https://www.bilibili.com/video/BV1FG411E7Kh/?t=3394)*
 
 那这个百胜集团的并购呢，它主要是针对餐饮店普遍的问题，体系松散，缺乏标准化管理，进而扩张瓶颈。在这个三点一线闭环的猜想里面，无路可走。那么百胜集团的话，经过两轮，它的主要逻辑都是供应链、现金流和直营连锁。
 
-[![第 12 课图 25](images/12/25.jpg)](images/12/25.jpg)
+[![第 12 课图 25](../../docs/assets/handouts/lynch-12/12/25.webp)](../../docs/assets/handouts/lynch-12/12/25.webp)
 
 *图 25 · [回看 56:56](https://www.bilibili.com/video/BV1FG411E7Kh/?t=3416)*
 

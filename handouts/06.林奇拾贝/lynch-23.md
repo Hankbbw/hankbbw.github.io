@@ -4,7 +4,7 @@
 
 ## 逆袭的克莱斯勒
 
-[![第 23 课图 01](images/23/01.jpg)](images/23/01.jpg)
+[![第 23 课图 01](../../docs/assets/handouts/lynch-23/23/01.webp)](../../docs/assets/handouts/lynch-23/23/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1cg4y1J771/?t=0)*
 
@@ -26,25 +26,25 @@
 
 好，我们在开始之前强调一下，本课的全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。我们在研究历史，研究商业模式，为大家的一个创业打好基础，是吧？
 
-[![第 23 课图 02](images/23/02.jpg)](images/23/02.jpg)
+[![第 23 课图 02](../../docs/assets/handouts/lynch-23/23/02.webp)](../../docs/assets/handouts/lynch-23/23/02.webp)
 
 *图 02 · [回看 04:22](https://www.bilibili.com/video/BV1cg4y1J771/?t=262)*
 
 那么这个是我们在讲的系列，现在讲上部分，2022年讲了零售、金融和餐饮业的商业模式，那么在2023年的话从汽车产业开始切入这个工业。然后你会看到下面消费业其实也是工业的一部分，所以我们先会把工业给讲完了。这些是我们以前讲过的主线课和专场课、案例。
 
-[![第 23 课图 03](images/23/03.jpg)](images/23/03.jpg)
+[![第 23 课图 03](../../docs/assets/handouts/lynch-23/23/03.webp)](../../docs/assets/handouts/lynch-23/23/03.webp)
 
 *图 03 · [回看 04:46](https://www.bilibili.com/video/BV1cg4y1J771/?t=286)*
 
 这些是之前讲的一些模型，我们为什么要总结模型呢？是因为这些模型可以帮助大家去思考，而不要根据只言片语，断章取义地去理解自己所面对的困境或者机遇。用模型思维去思考的话，会帮助你们科学决策，毕竟创业过程当中都是非常凶险的，你有时候手一抖，脑子一闪，做错一个决定，可能就功亏一篑了。你要再来一遍了，少侠，对吧？
 
-[![第 23 课图 04](images/23/04.jpg)](images/23/04.jpg)
+[![第 23 课图 04](../../docs/assets/handouts/lynch-23/23/04.webp)](../../docs/assets/handouts/lynch-23/23/04.webp)
 
 *图 04 · [回看 05:22](https://www.bilibili.com/video/BV1cg4y1J771/?t=322)*
 
 那么在收藏夹里面，我的收藏夹里面有个4加1系列公开课，这是一定要学的，必学的，这是基础。不然的话你提问就算我回答，你也不理解我在讲什么，我也不会说再指引你去看哪一课这样子，是吧？你要请个助理，自己，对吧？所以你要认真地把4加1系列公开课全部学完。
 
-[![第 23 课图 05](images/23/05.jpg)](images/23/05.jpg)
+[![第 23 课图 05](../../docs/assets/handouts/lynch-23/23/05.webp)](../../docs/assets/handouts/lynch-23/23/05.webp)
 
 *图 05 · [回看 05:52](https://www.bilibili.com/video/BV1cg4y1J771/?t=352)*
 
@@ -58,7 +58,7 @@
 
 首先这个克莱斯勒是美国曾经的三大汽车巨头，燃油车时代，那么它基本上可以分为三个阶段，第一个阶段叫做崛起，它怎么来呢？第二个阶段叫逆袭，我们的主人翁就来自于逆袭这个阶段，但是你会发现这个08年它就破产了。
 
-[![第 23 课图 06](images/23/06.jpg)](images/23/06.jpg)
+[![第 23 课图 06](../../docs/assets/handouts/lynch-23/23/06.webp)](../../docs/assets/handouts/lynch-23/23/06.webp)
 
 *图 06 · [回看 07:35](https://www.bilibili.com/video/BV1cg4y1J771/?t=455)*
 
@@ -76,7 +76,7 @@
 
 ## 历史在循环往复
 
-[![第 23 课图 07](images/23/07.jpg)](images/23/07.jpg)
+[![第 23 课图 07](../../docs/assets/handouts/lynch-23/23/07.webp)](../../docs/assets/handouts/lynch-23/23/07.webp)
 
 *图 07 · [回看 11:17](https://www.bilibili.com/video/BV1cg4y1J771/?t=677)*
 
@@ -86,7 +86,7 @@
 
 那里根这些都比较忌讳他，里根还有那个谁呀，卡特，本来他们要竞选了，都很怕这个艾柯卡宣布参选的，这是当时的一个情况。但是到了2008年，这克莱斯勒还是破产了，是吧？还是破产。次贷危机使得所有需要大规模现金流才能运转的公司，在这个资金链断裂的时候就没了，Game over了。
 
-[![第 23 课图 08](images/23/08.jpg)](images/23/08.jpg)
+[![第 23 课图 08](../../docs/assets/handouts/lynch-23/23/08.webp)](../../docs/assets/handouts/lynch-23/23/08.webp)
 
 *图 08 · [回看 13:05](https://www.bilibili.com/video/BV1cg4y1J771/?t=785)*
 
@@ -98,7 +98,7 @@
 
 ## 机遇寻找能够有效地处理它的人
 
-[![第 23 课图 09](images/23/09.jpg)](images/23/09.jpg)
+[![第 23 课图 09](../../docs/assets/handouts/lynch-23/23/09.webp)](../../docs/assets/handouts/lynch-23/23/09.webp)
 
 *图 09 · [回看 14:18](https://www.bilibili.com/video/BV1cg4y1J771/?t=858)*
 
@@ -112,7 +112,7 @@
 
 好，那么这个时候就来到封面的一个关键问题了。想升职加薪的你，你要知道公司更需要维生素员工还是需要救心丸员工呢？来了，他是怎么被领导重视的？有一次按运行时刻表，距正点开火车，在开火车的时候只剩下几个小时，然后这个火车出故障了。
 
-[![第 23 课图 10](images/23/10.jpg)](images/23/10.jpg)
+[![第 23 课图 10](../../docs/assets/handouts/lynch-23/23/10.webp)](../../docs/assets/handouts/lynch-23/23/10.webp)
 
 *图 10 · [回看 16:26](https://www.bilibili.com/video/BV1cg4y1J771/?t=986)*
 
@@ -136,7 +136,7 @@
 
 ## 克莱斯勒的崛起
 
-[![第 23 课图 11](images/23/11.jpg)](images/23/11.jpg)
+[![第 23 课图 11](../../docs/assets/handouts/lynch-23/23/11.webp)](../../docs/assets/handouts/lynch-23/23/11.webp)
 
 *图 11 · [回看 21:19](https://www.bilibili.com/video/BV1cg4y1J771/?t=1279)*
 
@@ -148,7 +148,7 @@
 
 那么到21年的时候，他开发出一个新系列的产品，该系列轿车具有铝活塞、带平衡重的曲轴和经过再次加工的底盘，他改进了这个汽车的一个结构。所以只有工程师才能把这事情干好。然后真正现在我们看到的克莱斯勒汽车公司，就是25年的时候他单独成立了，后来他也收购来收购去，反正他到最后把自己做过的公司塞到这个汽车公司里面去。
 
-[![第 23 课图 12](images/23/12.jpg)](images/23/12.jpg)
+[![第 23 课图 12](../../docs/assets/handouts/lynch-23/23/12.webp)](../../docs/assets/handouts/lynch-23/23/12.webp)
 
 *图 12 · [回看 23:26](https://www.bilibili.com/video/BV1cg4y1J771/?t=1406)*
 
@@ -156,7 +156,7 @@
 
 ## 市场占有率是一种商业护城河吗？
 
-[![第 23 课图 13](images/23/13.jpg)](images/23/13.jpg)
+[![第 23 课图 13](../../docs/assets/handouts/lynch-23/23/13.webp)](../../docs/assets/handouts/lynch-23/23/13.webp)
 
 *图 13 · [回看 24:26](https://www.bilibili.com/video/BV1cg4y1J771/?t=1466)*
 
@@ -172,13 +172,13 @@
 
 ## 盲目追求低质量的市场占有率，是开工厂的最大陷阱
 
-[![第 23 课图 14](images/23/14.jpg)](images/23/14.jpg)
+[![第 23 课图 14](../../docs/assets/handouts/lynch-23/23/14.webp)](../../docs/assets/handouts/lynch-23/23/14.webp)
 
 *图 14 · [回看 27:14](https://www.bilibili.com/video/BV1cg4y1J771/?t=1634)*
 
 1973年到1974年冬，中东石油禁运，油价飙升，打压大型豪华耗油车需求的同时，还为日本车厂的省油车开辟了新市场。那么美国汽车三巨头遭遇前所未有的危机。
 
-[![第 23 课图 15](images/23/15.jpg)](images/23/15.jpg)
+[![第 23 课图 15](../../docs/assets/handouts/lynch-23/23/15.webp)](../../docs/assets/handouts/lynch-23/23/15.webp)
 
 *图 15 · [回看 27:30](https://www.bilibili.com/video/BV1cg4y1J771/?t=1650)*
 
@@ -188,7 +188,7 @@
 
 所以很多人他开厂，他不会想着提升生产率，改进技术，把一个工厂给……而是看到一个工厂开始盈利的时候，去拼命地复制，想连锁。工厂你可别随便连锁。你看特斯拉超级工厂的产能那么强大，你有没有看到它拼命地到处在复制？没有，它也要调研，它追求高质量的市场占有率，是吧？
 
-[![第 23 课图 16](images/23/16.jpg)](images/23/16.jpg)
+[![第 23 课图 16](../../docs/assets/handouts/lynch-23/23/16.webp)](../../docs/assets/handouts/lynch-23/23/16.webp)
 
 *图 16 · [回看 29:04](https://www.bilibili.com/video/BV1cg4y1J771/?t=1744)*
 
@@ -200,7 +200,7 @@
 
 1977年时候被退回的车是当年产量的三倍。每天开机浪费时间，是吧？然后第四个，它不按经销商的订单来安排生产，盲目生产，库存积压。到最后怎么样？还要掏钱补贴经销商去清库存，现金就是这样耗尽的，是吧？
 
-[![第 23 课图 17](images/23/17.jpg)](images/23/17.jpg)
+[![第 23 课图 17](../../docs/assets/handouts/lynch-23/23/17.webp)](../../docs/assets/handouts/lynch-23/23/17.webp)
 
 *图 17 · [回看 31:08](https://www.bilibili.com/video/BV1cg4y1J771/?t=1868)*
 
@@ -210,7 +210,7 @@
 
 然后它没有自己的一个发动机的一个产能保障，就汽配那一块，怎么办？外购，外购结果人家没办法保证供应。相当于午饭时间，其实有100个人在排队等着吃你饭的，你如果准备好100盒的话你今天就赚大发了，结果你只有30盒，另外70个人可能下次就不过来你这里了，除非你的饭盒特别好吃，是吧？
 
-[![第 23 课图 18](images/23/18.jpg)](images/23/18.jpg)
+[![第 23 课图 18](../../docs/assets/handouts/lynch-23/23/18.webp)](../../docs/assets/handouts/lynch-23/23/18.webp)
 
 *图 18 · [回看 32:39](https://www.bilibili.com/video/BV1cg4y1J771/?t=1959)*
 
@@ -222,11 +222,11 @@
 
 ## 要让工程师来做管理
 
-[![第 23 课图 19](images/23/19.jpg)](images/23/19.jpg)
+[![第 23 课图 19](../../docs/assets/handouts/lynch-23/23/19.webp)](../../docs/assets/handouts/lynch-23/23/19.webp)
 
 *图 19 · [回看 34:42](https://www.bilibili.com/video/BV1cg4y1J771/?t=2082)*
 
-[![第 23 课图 20](images/23/20.jpg)](images/23/20.jpg)
+[![第 23 课图 20](../../docs/assets/handouts/lynch-23/23/20.webp)](../../docs/assets/handouts/lynch-23/23/20.webp)
 
 *图 20 · [回看 34:56](https://www.bilibili.com/video/BV1cg4y1J771/?t=2096)*
 
@@ -254,7 +254,7 @@
 
 他为什么去到这个克莱斯勒，会认为这个是难度最大、看似最不可能胜任的任务呢？因为克莱斯勒的英文叫做Chrysler，请把它的正确的翻译方法打在屏幕上，Chrysler，Chrysler。难不难？难度最大，看似最不可能胜任的，但是他偏偏完成了。为什么能完成呢？
 
-[![第 23 课图 21](images/23/21.jpg)](images/23/21.jpg)
+[![第 23 课图 21](../../docs/assets/handouts/lynch-23/23/21.webp)](../../docs/assets/handouts/lynch-23/23/21.webp)
 
 *图 21 · [回看 40:06](https://www.bilibili.com/video/BV1cg4y1J771/?t=2406)*
 
@@ -266,7 +266,7 @@
 
 ## 消费者只是想去拥有一辆车
 
-[![第 23 课图 22](images/23/22.jpg)](images/23/22.jpg)
+[![第 23 课图 22](../../docs/assets/handouts/lynch-23/23/22.webp)](../../docs/assets/handouts/lynch-23/23/22.webp)
 
 *图 22 · [回看 41:48](https://www.bilibili.com/video/BV1cg4y1J771/?t=2508)*
 
@@ -278,7 +278,7 @@
 
 所以他营销方案是花56美元买一辆56型，1956年56型福特，具体方案是两成首付。1956年两成首付，每个月给56块钱，三年付清。马上卖爆了，福特的车卖爆了，卖到飞起来。怎么办？销冠，成销冠。成销冠自然就能够被老板待见了，是吧？升副总裁了，是吧？升副总裁之后他又跟老板对着干。
 
-[![第 23 课图 23](images/23/23.jpg)](images/23/23.jpg)
+[![第 23 课图 23](../../docs/assets/handouts/lynch-23/23/23.webp)](../../docs/assets/handouts/lynch-23/23/23.webp)
 
 *图 23 · [回看 44:10](https://www.bilibili.com/video/BV1cg4y1J771/?t=2650)*
 
@@ -288,7 +288,7 @@
 
 他多有远见，你看按照现在的审美你也觉得这个很帅，多漂亮的一个车，是不是。60年代他做出来的，这个是野马第一代。然后一车多用，平时可以当跑车，还可以出去度假，多用，然后又相当便宜。最重要的是什么？能容纳四口之家，前后各两个座位，四口之家，是吧？所以当时新富阶层都买野马。新富阶层买野马，是不是联想到上节课讲过了，新富阶层在欧洲买保时捷，理解吧？一样的。
 
-[![第 23 课图 24](images/23/24.jpg)](images/23/24.jpg)
+[![第 23 课图 24](../../docs/assets/handouts/lynch-23/23/24.webp)](../../docs/assets/handouts/lynch-23/23/24.webp)
 
 *图 24 · [回看 46:30](https://www.bilibili.com/video/BV1cg4y1J771/?t=2790)*
 
@@ -298,7 +298,7 @@
 
 ## 我觉得这样是好老板
 
-[![第 23 课图 25](images/23/25.jpg)](images/23/25.jpg)
+[![第 23 课图 25](../../docs/assets/handouts/lynch-23/23/25.webp)](../../docs/assets/handouts/lynch-23/23/25.webp)
 
 *图 25 · [回看 47:38](https://www.bilibili.com/video/BV1cg4y1J771/?t=2858)*
 
@@ -328,7 +328,7 @@
 
 但是管理学来说的话，这个图这个模型是有问题的，它是供职业经理人去完成年度考核去思考用的。如果你不是职业经理人，而是真正的老板，真正的企业的、品牌的拥有者，那你的产品取舍不应该看这个，你这个分类不对。因为这个分类最后就是看报表，看PPT。
 
-[![第 23 课图 26](images/23/26.jpg)](images/23/26.jpg)
+[![第 23 课图 26](../../docs/assets/handouts/lynch-23/23/26.webp)](../../docs/assets/handouts/lynch-23/23/26.webp)
 
 *图 26 · [回看 54:00](https://www.bilibili.com/video/BV1cg4y1J771/?t=3240)*
 
@@ -338,7 +338,7 @@
 
 但是如果你自己做老板，做自己的生意的话，你要考虑的是以客户为中心，以优化服务旅程为逻辑起点去分配你的资源。有一些产品、有些服务是不赚钱的，但是如果没有的话，你会损失相当一部分客户，至少是损毁你的品牌，损害你这个品牌带来的复购。这个是我对产品战略管理的这个模型的，提出一点异议，不同的见解。
 
-[![第 23 课图 27](images/23/27.jpg)](images/23/27.jpg)
+[![第 23 课图 27](../../docs/assets/handouts/lynch-23/23/27.webp)](../../docs/assets/handouts/lynch-23/23/27.webp)
 
 *图 27 · [回看 55:16](https://www.bilibili.com/video/BV1cg4y1J771/?t=3316)*
 
@@ -348,7 +348,7 @@
 
 ## Pinto事件
 
-[![第 23 课图 28](images/23/28.jpg)](images/23/28.jpg)
+[![第 23 课图 28](../../docs/assets/handouts/lynch-23/23/28.webp)](../../docs/assets/handouts/lynch-23/23/28.webp)
 
 *图 28 · [回看 56:06](https://www.bilibili.com/video/BV1cg4y1J771/?t=3366)*
 
@@ -356,13 +356,13 @@
 
 结果它这个油箱设计有缺陷，容易碰撞之后会起火，之后真的发生了这个意外。这个油箱爆炸，三个青少年当场死亡。这个事情发生之后，福特家族声誉受损，而且面临巨额的赔偿，才把他踢出去。所以你们不要单纯看商业传记，你们要去了解更多信息，全面地认识一个人，既要肯定他做对的地方，又要看到人都是有缺点的，人无完人。
 
-[![第 23 课图 29](images/23/29.jpg)](images/23/29.jpg)
+[![第 23 课图 29](../../docs/assets/handouts/lynch-23/23/29.webp)](../../docs/assets/handouts/lynch-23/23/29.webp)
 
 *图 29 · [回看 57:12](https://www.bilibili.com/video/BV1cg4y1J771/?t=3432)*
 
 那么克莱斯勒的话，它的一个逆袭主要是告诉我们，你要在细分市场里面找高毛利。如果你开厂，实在不知道突破点在哪里，你竞争很卷怎么办？在细分市场找场景，里面的售价水平会提高。你本来这个厂不赚钱的，但是可能你生产那个场景的东西就赚钱。
 
-[![第 23 课图 30](images/23/30.jpg)](images/23/30.jpg)
+[![第 23 课图 30](../../docs/assets/handouts/lynch-23/23/30.webp)](../../docs/assets/handouts/lynch-23/23/30.webp)
 
 *图 30 · [回看 57:38](https://www.bilibili.com/video/BV1cg4y1J771/?t=3458)*
 

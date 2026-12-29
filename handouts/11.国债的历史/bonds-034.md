@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.09.25 · [今日头条原视频 ↗](https://www.toutiao.com/video/7011786962797330957/)
 
-[![第 034 课图 01　原课件](images/034-01.jpg)](images/034-01.jpg)
+[![第 034 课图 01　原课件](../../docs/assets/handouts/bonds-034/034-01.webp)](../../docs/assets/handouts/bonds-034/034-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7011786962797330957/?t=0)*
 
@@ -10,7 +10,7 @@
 
 讲到第八课，继续讲这个统一公债是怎么来的。那么统一公债统一了什么要素呢？对吧，这个是很值得我们去学习的。统一这些要素之后，它提高了流动性，带来了什么好处呢？其实还是一个核心——降低发行国债的成本。这个之前前面一课讲了嘛，要从这个四厘降到三厘，怎么做？长按点赞强烈推荐。
 
-[![第 034 课图 02　原课件](images/034-02.jpg)](images/034-02.jpg)
+[![第 034 课图 02　原课件](../../docs/assets/handouts/bonds-034/034-02.webp)](../../docs/assets/handouts/bonds-034/034-02.webp)
 
 *图 02 · [回看 00:43](https://www.toutiao.com/video/7011786962797330957/?t=43)*
 
@@ -20,7 +20,7 @@
 
 然后呢，还有就是什么呢？第二个就是统一的付息的来源。
 
-[![第 034 课图 03　原课件](images/034-03.jpg)](images/034-03.jpg)
+[![第 034 课图 03　原课件](../../docs/assets/handouts/bonds-034/034-03.webp)](../../docs/assets/handouts/bonds-034/034-03.webp)
 
 *图 03 · [回看 01:48](https://www.toutiao.com/video/7011786962797330957/?t=108)*
 
@@ -38,7 +38,7 @@
 
 平时你钱不用的时候呢，你就可以拿着国债来收利息。所以统一公债市场就是这样建起来的。
 
-[![第 034 课图 04　原课件](images/034-04.jpg)](images/034-04.jpg)
+[![第 034 课图 04　原课件](../../docs/assets/handouts/bonds-034/034-04.webp)](../../docs/assets/handouts/bonds-034/034-04.webp)
 
 *图 04 · [回看 04:27](https://www.toutiao.com/video/7011786962797330957/?t=267)*
 

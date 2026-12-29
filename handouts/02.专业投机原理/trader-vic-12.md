@@ -4,7 +4,7 @@
 
 ## 奇衡经济学
 
-[![第 12 课图 01　奇衡经济学](images/12/01.jpg)](images/12/01.jpg)
+[![第 12 课图 01　奇衡经济学](../../docs/assets/handouts/trader-vic-12/12/01.webp)](../../docs/assets/handouts/trader-vic-12/12/01.webp)
 
 *图 01　奇衡经济学 · [回看 00:00](https://www.bilibili.com/video/BV1Va4y1E7Bw/?t=0)*
 
@@ -14,7 +14,7 @@
 
 ## 市场经济1.0
 
-[![第 12 课图 02　市场经济1.0](images/12/02.jpg)](images/12/02.jpg)
+[![第 12 课图 02　市场经济1.0](../../docs/assets/handouts/trader-vic-12/12/02.webp)](../../docs/assets/handouts/trader-vic-12/12/02.webp)
 
 *图 02　市场经济1.0 · [回看 01:11](https://www.bilibili.com/video/BV1Va4y1E7Bw/?t=71)*
 
@@ -36,7 +36,7 @@
 
 ## 市场经济2.0
 
-[![第 12 课图 03　市场经济2.0](images/12/03.jpg)](images/12/03.jpg)
+[![第 12 课图 03　市场经济2.0](../../docs/assets/handouts/trader-vic-12/12/03.webp)](../../docs/assets/handouts/trader-vic-12/12/03.webp)
 
 *图 03　市场经济2.0 · [回看 03:58](https://www.bilibili.com/video/BV1Va4y1E7Bw/?t=238)*
 
@@ -62,7 +62,7 @@
 
 ## 市场经济3.0
 
-[![第 12 课图 04　市场经济3.0](images/12/04.jpg)](images/12/04.jpg)
+[![第 12 课图 04　市场经济3.0](../../docs/assets/handouts/trader-vic-12/12/04.webp)](../../docs/assets/handouts/trader-vic-12/12/04.webp)
 
 *图 04　市场经济3.0 · [回看 08:28](https://www.bilibili.com/video/BV1Va4y1E7Bw/?t=508)*
 
@@ -86,7 +86,7 @@
 
 ## 市场经济4.0
 
-[![第 12 课图 05　市场经济4.0](images/12/05.jpg)](images/12/05.jpg)
+[![第 12 课图 05　市场经济4.0](../../docs/assets/handouts/trader-vic-12/12/05.webp)](../../docs/assets/handouts/trader-vic-12/12/05.webp)
 
 *图 05　市场经济4.0 · [回看 12:31](https://www.bilibili.com/video/BV1Va4y1E7Bw/?t=751)*
 
@@ -96,7 +96,7 @@
 
 ## 人的生命周期与货币
 
-[![第 12 课图 06　人的生命周期与货币](images/12/06.jpg)](images/12/06.jpg)
+[![第 12 课图 06　人的生命周期与货币](../../docs/assets/handouts/trader-vic-12/12/06.webp)](../../docs/assets/handouts/trader-vic-12/12/06.webp)
 
 *图 06　人的生命周期与货币 · [回看 13:54](https://www.bilibili.com/video/BV1Va4y1E7Bw/?t=834)*
 
@@ -148,7 +148,7 @@
 
 ## 内在价值与货币现象
 
-[![第 12 课图 07　内在价值与货币现象](images/12/07.jpg)](images/12/07.jpg)
+[![第 12 课图 07　内在价值与货币现象](../../docs/assets/handouts/trader-vic-12/12/07.webp)](../../docs/assets/handouts/trader-vic-12/12/07.webp)
 
 *图 07　内在价值与货币现象 · [回看 22:40](https://www.bilibili.com/video/BV1Va4y1E7Bw/?t=1360)*
 
@@ -160,7 +160,7 @@
 
 那怎么观察货币现象呢？你从货币的定价就可以了。我问你货币年化无风险利率为1.5%的意义是什么呢？如果你还看到现在的话，你可以在屏幕上打一下，打一下弹幕。3、2、1，好。
 
-[![第 12 课图 08　利率1.5%的意义](images/12/08.jpg)](images/12/08.jpg)
+[![第 12 课图 08　利率1.5%的意义](../../docs/assets/handouts/trader-vic-12/12/08.webp)](../../docs/assets/handouts/trader-vic-12/12/08.webp)
 
 *图 08　利率1.5%的意义 · [回看 23:48](https://www.bilibili.com/video/BV1Va4y1E7Bw/?t=1428)*
 

@@ -4,7 +4,7 @@
 
 ## 华尔街下了个蛋？
 
-[![第 15 课图 01](images/15/01.jpg)](images/15/01.jpg)
+[![第 15 课图 01](../../docs/assets/handouts/market-15/15/01.webp)](../../docs/assets/handouts/market-15/15/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=0)*
 
@@ -48,7 +48,7 @@
 
 二次世界大战的爆发最终结果是什么？最终结果就是美国和后来崛起的苏联成为了世界霸主。你要看到结果，你才知道为什么会发生这些事情。那谁没落了？英国。英国从大不列颠变成不列颠，不大了。
 
-[![第 15 课图 02](images/15/02.jpg)](images/15/02.jpg)
+[![第 15 课图 02](../../docs/assets/handouts/market-15/15/02.webp)](../../docs/assets/handouts/market-15/15/02.webp)
 
 *图 02 · [回看 07:43](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=463)*
 
@@ -56,7 +56,7 @@
 
 ## 苏联的五年计划
 
-[![第 15 课图 03](images/15/03.jpg)](images/15/03.jpg)
+[![第 15 课图 03](../../docs/assets/handouts/market-15/15/03.webp)](../../docs/assets/handouts/market-15/15/03.webp)
 
 *图 03 · [回看 08:02](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=482)*
 
@@ -66,7 +66,7 @@
 
 它当时能抵御这个大萧条，除了有这个外循环之外，还有内循环，就是它这个苏联的内需也非常强劲。所以其实我们要知道历史，全面了解历史，不要说一看到大萧条就觉得好可怕，怎么怎么样，然后就悲观了。
 
-[![第 15 课图 04](images/15/04.jpg)](images/15/04.jpg)
+[![第 15 课图 04](../../docs/assets/handouts/market-15/15/04.webp)](../../docs/assets/handouts/market-15/15/04.webp)
 
 *图 04 · [回看 09:20](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=560)*
 
@@ -74,7 +74,7 @@
 
 是不是很熟悉呢？所以我们一定要了解历史，然后知道哪些事是一些必然会发生的事情，然后我们也不要对一些现象太恐慌，我们要坚定信心。
 
-[![第 15 课图 05](images/15/05.jpg)](images/15/05.jpg)
+[![第 15 课图 05](../../docs/assets/handouts/market-15/15/05.webp)](../../docs/assets/handouts/market-15/15/05.webp)
 
 *图 05 · [回看 10:01](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=601)*
 
@@ -86,7 +86,7 @@
 
 好，继续，大萧条看一些数据。你看一下发生之前它的情况，一方面是美国富得漏油，在第一次世界大战里面大发战争财，欧洲各国偿债的金钱不断地流入美国，美国的黄金储量已经到了全球的一半。全球一半。英国和法国这些国家想干什么？就想通过出口东西给美国，把黄金给赚回来，知道吧？赚回来。
 
-[![第 15 课图 06](images/15/06.jpg)](images/15/06.jpg)
+[![第 15 课图 06](../../docs/assets/handouts/market-15/15/06.webp)](../../docs/assets/handouts/market-15/15/06.webp)
 
 *图 06 · [回看 11:38](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=698)*
 
@@ -96,7 +96,7 @@
 
 这些都是大萧条发生前的情况，也导致了大萧条主动地发生了。大萧条是现象，背后的本质是什么呢？为什么胡佛在担任总统后的智商会掉线呢？
 
-[![第 15 课图 07](images/15/07.jpg)](images/15/07.jpg)
+[![第 15 课图 07](../../docs/assets/handouts/market-15/15/07.webp)](../../docs/assets/handouts/market-15/15/07.webp)
 
 *图 07 · [回看 13:05](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=785)*
 
@@ -104,7 +104,7 @@
 
 ## 胡佛村
 
-[![第 15 课图 08](images/15/08.jpg)](images/15/08.jpg)
+[![第 15 课图 08](../../docs/assets/handouts/market-15/15/08.webp)](../../docs/assets/handouts/market-15/15/08.webp)
 
 *图 08 · [回看 13:47](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=827)*
 
@@ -118,7 +118,7 @@
 
 ## 胡佛当选总统之前
 
-[![第 15 课图 09](images/15/09.jpg)](images/15/09.jpg)
+[![第 15 课图 09](../../docs/assets/handouts/market-15/15/09.webp)](../../docs/assets/handouts/market-15/15/09.webp)
 
 *图 09 · [回看 15:20](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=920)*
 
@@ -142,7 +142,7 @@
 
 ## 援助欧洲的粮食
 
-[![第 15 课图 10](images/15/10.jpg)](images/15/10.jpg)
+[![第 15 课图 10](../../docs/assets/handouts/market-15/15/10.webp)](../../docs/assets/handouts/market-15/15/10.webp)
 
 *图 10 · [回看 19:32](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1172)*
 
@@ -158,7 +158,7 @@
 
 ## 关税与逆全球化
 
-[![第 15 课图 11](images/15/11.jpg)](images/15/11.jpg)
+[![第 15 课图 11](../../docs/assets/handouts/market-15/15/11.webp)](../../docs/assets/handouts/market-15/15/11.webp)
 
 *图 11 · [回看 21:50](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1310)*
 
@@ -170,7 +170,7 @@
 
 其他国家没办法通过美国这里来赚黄金，来还美国的黄金，所以怎么办？只能够把家里压箱底的黄金掏出来，拿来还美国的债。这样子全球的黄金就会进一步地集中到美国去。你有没有想过这个问题？你可能没想过。这就是你为什么要学习，为什么要坚持学习，不能只是看书、看现象。
 
-[![第 15 课图 12](images/15/12.jpg)](images/15/12.jpg)
+[![第 15 课图 12](../../docs/assets/handouts/market-15/15/12.webp)](../../docs/assets/handouts/market-15/15/12.webp)
 
 *图 12 · [回看 23:53](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1433)*
 
@@ -178,7 +178,7 @@
 
 ## 1929年9月5号
 
-[![第 15 课图 13](images/15/13.jpg)](images/15/13.jpg)
+[![第 15 课图 13](../../docs/assets/handouts/market-15/15/13.webp)](../../docs/assets/handouts/market-15/15/13.webp)
 
 *图 13 · [回看 24:15](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1455)*
 
@@ -186,7 +186,7 @@
 
 这个就是我们封面那一页了。十月，这是炒股最危险的月份。马克·吐温的灵感来自于他把一生的稿费亏光了。究竟为什么会有这样的事情呢？很多人印象最深刻的就是黑色星期几，但是你要知道这个是10月份，其实距离这个暴跌已经快结束了，大家才感受到。真正的作手在9月份已经动手了。
 
-[![第 15 课图 14](images/15/14.jpg)](images/15/14.jpg)
+[![第 15 课图 14](../../docs/assets/handouts/market-15/15/14.webp)](../../docs/assets/handouts/market-15/15/14.webp)
 
 *图 14 · [回看 24:57](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1497)*
 
@@ -196,7 +196,7 @@
 
 讲完了之后股市开始暴跌了，是谁在做空呢？你要知道这个人已经唱空了两年多了。如果是他的言论能够影响市场的话，市场早就应该跌两年了。他只是在坚持唱空而已。
 
-[![第 15 课图 15](images/15/15.jpg)](images/15/15.jpg)
+[![第 15 课图 15](../../docs/assets/handouts/market-15/15/15.webp)](../../docs/assets/handouts/market-15/15/15.webp)
 
 *图 15 · [回看 26:18](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1578)*
 
@@ -208,7 +208,7 @@
 
 但是你要知道一点，我们前面讲的两课联动都已经知道了，杰西·利维摩尔的悲剧在于他的名气太大了，被人家用他的名声来掩盖那些真正在做空的人。是谁？这些人，做空的人还有谁？
 
-[![第 15 课图 16](images/15/16.jpg)](images/15/16.jpg)
+[![第 15 课图 16](../../docs/assets/handouts/market-15/15/16.webp)](../../docs/assets/handouts/market-15/15/16.webp)
 
 *图 16 · [回看 27:30](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1650)*
 
@@ -226,7 +226,7 @@
 
 ## 欧文·费雪
 
-[![第 15 课图 17](images/15/17.jpg)](images/15/17.jpg)
+[![第 15 课图 17](../../docs/assets/handouts/market-15/15/17.webp)](../../docs/assets/handouts/market-15/15/17.webp)
 
 *图 17 · [回看 30:00](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1800)*
 
@@ -236,7 +236,7 @@
 
 你也知道杰西·利维摩尔他不是说一直拿着空单就赚钱了，他是有操作的，他空一下平一下，空一下平一下的，大家也不要有什么误解。
 
-[![第 15 课图 18](images/15/18.jpg)](images/15/18.jpg)
+[![第 15 课图 18](../../docs/assets/handouts/market-15/15/18.webp)](../../docs/assets/handouts/market-15/15/18.webp)
 
 *图 18 · [回看 31:02](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1862)*
 
@@ -250,7 +250,7 @@
 
 但是你知道他一生当中销量最高的一本书是什么书吗？请把答案打在屏幕上。你们知道吗？他一生当中销量最高的书是哪一本，你知道吗？有没有小伙伴知道？欧文·费雪一生当中销量最高的一本书。我们揭晓了，他一生当中销量最高的一本书，不是他的经济学的著作，而是一本养生的书，叫做《如何生活》，How to Live。
 
-[![第 15 课图 19](images/15/19.jpg)](images/15/19.jpg)
+[![第 15 课图 19](../../docs/assets/handouts/market-15/15/19.webp)](../../docs/assets/handouts/market-15/15/19.webp)
 
 *图 19 · [回看 33:14](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=1994)*
 
@@ -268,7 +268,7 @@
 
 ## 杰西·利维摩尔的高光时刻
 
-[![第 15 课图 20](images/15/20.jpg)](images/15/20.jpg)
+[![第 15 课图 20](../../docs/assets/handouts/market-15/15/20.webp)](../../docs/assets/handouts/market-15/15/20.webp)
 
 *图 20 · [回看 35:40](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=2140)*
 
@@ -278,7 +278,7 @@
 
 然后他也知道了一个哈特里集团，哈特里集团就相当于什么？次贷危机时候的雷曼兄弟。它一倒塌，又来新一轮的下跌。他是一波一波这样做的。
 
-[![第 15 课图 21](images/15/21.jpg)](images/15/21.jpg)
+[![第 15 课图 21](../../docs/assets/handouts/market-15/15/21.webp)](../../docs/assets/handouts/market-15/15/21.webp)
 
 *图 21 · [回看 36:54](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=2214)*
 
@@ -288,7 +288,7 @@
 
 ## 黄金的争夺
 
-[![第 15 课图 22](images/15/22.jpg)](images/15/22.jpg)
+[![第 15 课图 22](../../docs/assets/handouts/market-15/15/22.webp)](../../docs/assets/handouts/market-15/15/22.webp)
 
 *图 22 · [回看 37:37](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=2257)*
 
@@ -310,7 +310,7 @@
 
 ## 汇兑金本位
 
-[![第 15 课图 23](images/15/23.jpg)](images/15/23.jpg)
+[![第 15 课图 23](../../docs/assets/handouts/market-15/15/23.webp)](../../docs/assets/handouts/market-15/15/23.webp)
 
 *图 23 · [回看 41:00](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=2460)*
 
@@ -328,7 +328,7 @@
 
 ## 胡佛的七伤拳
 
-[![第 15 课图 24](images/15/24.jpg)](images/15/24.jpg)
+[![第 15 课图 24](../../docs/assets/handouts/market-15/15/24.webp)](../../docs/assets/handouts/market-15/15/24.webp)
 
 *图 24 · [回看 43:36](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=2616)*
 
@@ -340,7 +340,7 @@
 
 ## 华尔街定价权的争夺
 
-[![第 15 课图 25](images/15/25.jpg)](images/15/25.jpg)
+[![第 15 课图 25](../../docs/assets/handouts/market-15/15/25.webp)](../../docs/assets/handouts/market-15/15/25.webp)
 
 *图 25 · [回看 45:25](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=2725)*
 
@@ -370,7 +370,7 @@
 
 ## 美国证监会
 
-[![第 15 课图 26](images/15/26.jpg)](images/15/26.jpg)
+[![第 15 课图 26](../../docs/assets/handouts/market-15/15/26.webp)](../../docs/assets/handouts/market-15/15/26.webp)
 
 *图 26 · [回看 50:12](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=3012)*
 
@@ -384,7 +384,7 @@
 
 华尔街它正式是干嘛了？用更科学的方法给证券去定价，去干嘛？去服务公众，使得大众的钱能够在这个权益类市场里面去保值增值了。这个是他的改革产生的一个新的效果。如果没有他这个改革，像沃伦·巴菲特这种做价值投资的人，他很难赚钱。
 
-[![第 15 课图 27](images/15/27.jpg)](images/15/27.jpg)
+[![第 15 课图 27](../../docs/assets/handouts/market-15/15/27.webp)](../../docs/assets/handouts/market-15/15/27.webp)
 
 *图 27 · [回看 52:10](https://www.bilibili.com/video/BV1pt4y1x7nw/?t=3130)*
 

@@ -4,7 +4,7 @@
 
 ## 假如你想做笔长线投资
 
-[![第 11 课图 01　假如你想做笔长线投资](images/11/01.jpg)](images/11/01.jpg)
+[![第 11 课图 01　假如你想做笔长线投资](../../docs/assets/handouts/selling-11/11/01.webp)](../../docs/assets/handouts/selling-11/11/01.webp)
 
 *图 01　假如你想做笔长线投资 · [回看 00:00](https://www.bilibili.com/video/BV1rw411f7QE/?t=0)*
 
@@ -22,7 +22,7 @@
 
 ## 大多数以交易为生的人的交易生活
 
-[![第 11 课图 02　大多数以交易为生的人的交易生活](images/11/02.jpg)](images/11/02.jpg)
+[![第 11 课图 02　大多数以交易为生的人的交易生活](../../docs/assets/handouts/selling-11/11/02.webp)](../../docs/assets/handouts/selling-11/11/02.webp)
 
 *图 02　大多数以交易为生的人的交易生活 · [回看 02:16](https://www.bilibili.com/video/BV1rw411f7QE/?t=136)*
 
@@ -34,7 +34,7 @@
 
 我也是这样，每天送娃去幼儿园，然后觅食，填饱肚子，然后就等开盘。等开盘的时候就看一看材料，临收盘的时候看一看盘，然后这一天就过去了。
 
-[![第 11 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](images/11/03.jpg)](images/11/03.jpg)
+[![第 11 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-11/11/03.webp)](../../docs/assets/handouts/selling-11/11/03.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（1） · [回看 03:51](https://www.bilibili.com/video/BV1rw411f7QE/?t=231)*
 
@@ -50,7 +50,7 @@
 
 这个是帮助大家去处理交易的具体细节的。因为我们入场之后市场不是马上就给结果的，它不是彩票。它出最终结果之前会经历无数个剧情的反转、反转再反转，《以短线交易秘诀为生》就是用来处理里面具体的反转、反转再反转的复杂状况的。
 
-[![第 11 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](images/11/04.jpg)](images/11/04.jpg)
+[![第 11 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-11/11/04.webp)](../../docs/assets/handouts/selling-11/11/04.webp)
 
 *图 04　奇衡DK铁粉和爽身粉应知应会（2） · [回看 05:58](https://www.bilibili.com/video/BV1rw411f7QE/?t=358)*
 
@@ -68,7 +68,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 ## 我喜欢看那些喜欢看背离的人
 
-[![第 11 课图 05　亚历山大·埃尔德喜欢看背离，我喜欢看那些喜欢看背离的人](images/11/05.jpg)](images/11/05.jpg)
+[![第 11 课图 05　亚历山大·埃尔德喜欢看背离，我喜欢看那些喜欢看背离的人](../../docs/assets/handouts/selling-11/11/05.webp)](../../docs/assets/handouts/selling-11/11/05.webp)
 
 *图 05　亚历山大·埃尔德喜欢看背离，我喜欢看那些喜欢看背离的人 · [回看 08:39](https://www.bilibili.com/video/BV1rw411f7QE/?t=519)*
 
@@ -114,7 +114,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 ## 如果你想做中长线
 
-[![第 11 课图 06　如果你想做中长线，务必要有足够的钱](images/11/06.jpg)](images/11/06.jpg)
+[![第 11 课图 06　如果你想做中长线，务必要有足够的钱](../../docs/assets/handouts/selling-11/11/06.webp)](../../docs/assets/handouts/selling-11/11/06.webp)
 
 *图 06　如果你想做中长线，务必要有足够的钱 · [回看 17:05](https://www.bilibili.com/video/BV1rw411f7QE/?t=1025)*
 
@@ -130,7 +130,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 ## 房企国内债到期偿还情况
 
-[![第 11 课图 07　房企国内债到期偿还情况](images/11/07.jpg)](images/11/07.jpg)
+[![第 11 课图 07　房企国内债到期偿还情况](../../docs/assets/handouts/selling-11/11/07.webp)](../../docs/assets/handouts/selling-11/11/07.webp)
 
 *图 07　房企国内债到期偿还情况 · [回看 18:58](https://www.bilibili.com/video/BV1rw411f7QE/?t=1138)*
 
@@ -150,7 +150,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 所以房地产就相当于作为一个坐标，是作为一个坐标。作为一个坐标主要用来，这个尺子，这个坐标用来衡量什么呢？用来衡量我们的金融业。金融业是我们的国计民生，是我们的支柱。要支持实体产业，离不开这个金融业。直接融资、间接融资都是为这个实体提供源源不断的信用。
 
-[![第 11 课图 08　券商信托、保险、银行与房地产](images/11/08.jpg)](images/11/08.jpg)
+[![第 11 课图 08　券商信托、保险、银行与房地产](../../docs/assets/handouts/selling-11/11/08.webp)](../../docs/assets/handouts/selling-11/11/08.webp)
 
 *图 08　券商信托、保险、银行与房地产 · [回看 22:29](https://www.bilibili.com/video/BV1rw411f7QE/?t=1349)*
 
@@ -164,7 +164,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 ## 2600到3400之间的横盘
 
-[![第 11 课图 09　2600到3400之间的横盘](images/11/09.jpg)](images/11/09.jpg)
+[![第 11 课图 09　2600到3400之间的横盘](../../docs/assets/handouts/selling-11/11/09.webp)](../../docs/assets/handouts/selling-11/11/09.webp)
 
 *图 09　2600到3400之间的横盘 · [回看 24:35](https://www.bilibili.com/video/BV1rw411f7QE/?t=1475)*
 
@@ -172,13 +172,13 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 它一直在2600到3400之间在横盘，我也不知道这是哪一个，横盘。然后MACD也没有很明显的一个指向性。所以你说在里面做长线投资，你得到的结果要么它往上爆，要么它往下爆，这个你跟抛硬币是差不多的。所以这不是长线投资的一个很好的方向。
 
-[![第 11 课图 10　12000到16000之间的横盘](images/11/10.jpg)](images/11/10.jpg)
+[![第 11 课图 10　12000到16000之间的横盘](../../docs/assets/handouts/selling-11/11/10.webp)](../../docs/assets/handouts/selling-11/11/10.webp)
 
 *图 10　12000到16000之间的横盘 · [回看 25:22](https://www.bilibili.com/video/BV1rw411f7QE/?t=1522)*
 
 这个也是。你看这个波动区间，我也不知道这是哪一个，波动区间它是在一万二到一万六之间的，它也是一个抛硬币的情况，它有可能往下爆，有可能往上爆，你也不知道它会往哪里爆。如果你长线的话，你会面临50、50的状况，没什么概率的优势。
 
-[![第 11 课图 11　创了新低，蓝柱没有扩大](images/11/11.jpg)](images/11/11.jpg)
+[![第 11 课图 11　创了新低，蓝柱没有扩大](../../docs/assets/handouts/selling-11/11/11.webp)](../../docs/assets/handouts/selling-11/11/11.webp)
 
 *图 11　创了新低，蓝柱没有扩大 · [回看 25:48](https://www.bilibili.com/video/BV1rw411f7QE/?t=1548)*
 
@@ -190,13 +190,13 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 所以相比前面两个正在横盘、没有明显方向的，也没有明显反转、资金流进这样的一个趋势的来说，这个是做长线的相对好一点的一个标的指数。
 
-[![第 11 课图 12　低点不断抬高](images/11/12.jpg)](images/11/12.jpg)
+[![第 11 课图 12　低点不断抬高](../../docs/assets/handouts/selling-11/11/12.webp)](../../docs/assets/handouts/selling-11/11/12.webp)
 
 *图 12　低点不断抬高 · [回看 27:20](https://www.bilibili.com/video/BV1rw411f7QE/?t=1640)*
 
 另外这个，这个你就看了，这个你就看了。实际上它是低点不断抬高的，它是一个平台一个平台这样震荡往上走的一个趋势。所以这个用来做中长线，你知道它一旦这个上涨趋势破了，你就知道你可能要止损或者怎么样子了，或者说减仓，降低风险。所以后面两个指数相比前面两个指数，更适合做中长线。这个我们纯粹是讨论结构。
 
-[![第 11 课图 13　不同细分板块的波动](images/11/13.jpg)](images/11/13.jpg)
+[![第 11 课图 13　不同细分板块的波动](../../docs/assets/handouts/selling-11/11/13.webp)](../../docs/assets/handouts/selling-11/11/13.webp)
 
 *图 13　不同细分板块的波动 · [回看 27:59](https://www.bilibili.com/video/BV1rw411f7QE/?t=1679)*
 
@@ -208,7 +208,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 ## 假如你想做笔长线投资，注意三点
 
-[![第 11 课图 14　假如你想做笔长线投资，注意三点](images/11/14.jpg)](images/11/14.jpg)
+[![第 11 课图 14　假如你想做笔长线投资，注意三点](../../docs/assets/handouts/selling-11/11/14.webp)](../../docs/assets/handouts/selling-11/11/14.webp)
 
 *图 14　假如你想做笔长线投资，注意三点 · [回看 29:21](https://www.bilibili.com/video/BV1rw411f7QE/?t=1761)*
 
@@ -232,7 +232,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 ## 《电价演义》与电网三宝
 
-[![第 11 课图 15　《电价演义》与电网三宝](images/11/15.jpg)](images/11/15.jpg)
+[![第 11 课图 15　《电价演义》与电网三宝](../../docs/assets/handouts/selling-11/11/15.webp)](../../docs/assets/handouts/selling-11/11/15.webp)
 
 *图 15　《电价演义》与电网三宝 · [回看 32:45](https://www.bilibili.com/video/BV1rw411f7QE/?t=1965)*
 
@@ -258,7 +258,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 在无方向区间里面尽可能地不要过多地涉入。这是风险控制的很重要的一个点。尤其是做长线，在无方向区间里面做长线，你会损失很多机会成本。
 
-[![第 11 课图 16　电网三宝与坐标](images/11/16.jpg)](images/11/16.jpg)
+[![第 11 课图 16　电网三宝与坐标](../../docs/assets/handouts/selling-11/11/16.webp)](../../docs/assets/handouts/selling-11/11/16.webp)
 
 *图 16　电网三宝与坐标 · [回看 37:42](https://www.bilibili.com/video/BV1rw411f7QE/?t=2262)*
 
@@ -288,7 +288,7 @@ DK铁粉和爽身粉的应知应会二。一群只求暴富、不讲原则的人
 
 你的投资要投确定性，然后你的离场，你的获利了结是为了摆脱不确定性。你从这个维度去执行你的交易计划，你不要整天在研究、预测未来会发生什么。
 
-[![第 11 课图 17　下节课期中考](images/11/v2559.jpg)](images/11/v2559.jpg)
+[![第 11 课图 17　下节课期中考](../../docs/assets/handouts/selling-11/11/v2559.webp)](../../docs/assets/handouts/selling-11/11/v2559.webp)
 
 *图 17　下节课期中考 · [回看 42:39](https://www.bilibili.com/video/BV1rw411f7QE/?t=2559)*
 

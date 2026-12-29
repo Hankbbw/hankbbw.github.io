@@ -4,7 +4,7 @@
 
 ## 买断你的路，让你无路可走
 
-[![第 7 课图 01](images/07/01.jpg)](images/07/01.jpg)
+[![第 7 课图 01](../../docs/assets/handouts/market-07/07/01.webp)](../../docs/assets/handouts/market-07/07/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=0)*
 
@@ -20,19 +20,19 @@
 
 面对范德比尔特的金钱攻势，在哈莱姆铁路争夺战上面失利的丹尼尔·德鲁，直接使出了绝招，利用了当时的一个交易规则的漏洞，气定神闲地对着范德比尔特说，我赌你枪里没子弹。燕大侠乱入了华尔街伊利铁路股权争夺战。
 
-[![第 7 课图 02](images/07/02.jpg)](images/07/02.jpg)
+[![第 7 课图 02](../../docs/assets/handouts/market-07/07/02.webp)](../../docs/assets/handouts/market-07/07/02.webp)
 
 *图 02 · [回看 02:32](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=152)*
 
 我的课从任何一课看起，你都会好奇前一课，并且对下一课充满期待的，希望大家是坚持学习的。《伟大的博弈》已经讲到了第七集，预计再讲两课就会安排一次期中考，看一下大家的学习效果。我认为这里每一课其实都很精华，都值得反复看。
 
-[![第 7 课图 03](images/07/03.jpg)](images/07/03.jpg)
+[![第 7 课图 03](../../docs/assets/handouts/market-07/07/03.webp)](../../docs/assets/handouts/market-07/07/03.webp)
 
 *图 03 · [回看 03:01](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=181)*
 
 如果你要学招式，你就反复去学习收藏夹里面的四个系列公开课，分别是《作手术录》，怎么进场。《砖头》，怎么样抗干扰，你懂得越多，就越能够抗干扰。然后《以短线交易秘诀为生》，你要懂得怎么样去调整自己的站位，就理解这个如果你不UBW又不“矩”，那么你就“厚礼谢”了。这节课会把矩形再讲透一点。然后《卖艺》，《卖艺》学怎么出场的。每一个招式都很重要。
 
-[![第 7 课图 04](images/07/04.jpg)](images/07/04.jpg)
+[![第 7 课图 04](../../docs/assets/handouts/market-07/07/04.webp)](../../docs/assets/handouts/market-07/07/04.webp)
 
 *图 04 · [回看 03:38](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=218)*
 
@@ -42,7 +42,7 @@
 
 第四个原则是坐标原则，你不要对这个方向做预测，做判断，你要建立一个坐标参照系，对价差下注，而不是对价格未来走向下注。四大基本原则，你没有坚持这些原则的话，你学再多都是没有用的。
 
-[![第 7 课图 05](images/07/05.jpg)](images/07/05.jpg)
+[![第 7 课图 05](../../docs/assets/handouts/market-07/07/05.webp)](../../docs/assets/handouts/market-07/07/05.webp)
 
 *图 05 · [回看 04:44](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=284)*
 
@@ -50,7 +50,7 @@
 
 ## 伊利铁路和垃圾股的四大基本特征
 
-[![第 7 课图 06](images/07/06.jpg)](images/07/06.jpg)
+[![第 7 课图 06](../../docs/assets/handouts/market-07/07/06.webp)](../../docs/assets/handouts/market-07/07/06.webp)
 
 *图 06 · [回看 05:06](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=306)*
 
@@ -66,7 +66,7 @@
 
 ## 股票自动报价机
 
-[![第 7 课图 07](images/07/07.jpg)](images/07/07.jpg)
+[![第 7 课图 07](../../docs/assets/handouts/market-07/07/07.webp)](../../docs/assets/handouts/market-07/07/07.webp)
 
 *图 07 · [回看 07:05](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=425)*
 
@@ -74,7 +74,7 @@
 
 这个纸带叫作Ticker Tape，所以在金融英语里面，Tape它也是行情的意思。然后这个Tick，Ticker，自动报价机，那现在在股市里面一个最小单位的变动叫作一个Tick，一个跳，一个Tick，这基础知识了解一下。
 
-[![第 7 课图 08](images/07/08.jpg)](images/07/08.jpg)
+[![第 7 课图 08](../../docs/assets/handouts/market-07/07/08.webp)](../../docs/assets/handouts/market-07/07/08.webp)
 
 *图 08 · [回看 08:15](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=495)*
 
@@ -82,7 +82,7 @@
 
 ## 我的琴上只有两个音
 
-[![第 7 课图 09](images/07/09.jpg)](images/07/09.jpg)
+[![第 7 课图 09](../../docs/assets/handouts/market-07/07/09.webp)](../../docs/assets/handouts/market-07/07/09.webp)
 
 *图 09 · [回看 08:39](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=519)*
 
@@ -98,7 +98,7 @@
 
 ## 欧氏几何和非欧几何
 
-[![第 7 课图 10](images/07/10.jpg)](images/07/10.jpg)
+[![第 7 课图 10](../../docs/assets/handouts/market-07/07/10.webp)](../../docs/assets/handouts/market-07/07/10.webp)
 
 *图 10 · [回看 10:24](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=624)*
 
@@ -128,7 +128,7 @@
 
 因为这个《与弈》它是绝对的高阶课程，所以我会把真正切合现实的一些情况告诉一下大家，给大家一个指引去思考。你要先去学习非欧几何，如果你非得要破解关键点模型的话。
 
-[![第 7 课图 11](images/07/11.jpg)](images/07/11.jpg)
+[![第 7 课图 11](../../docs/assets/handouts/market-07/07/11.webp)](../../docs/assets/handouts/market-07/07/11.webp)
 
 *图 11 · [回看 15:53](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=953)*
 
@@ -146,7 +146,7 @@
 
 所以这里知识点，你看到什么利好利空的时候，你要记住我这句话，“汝所见，皆汝所想见。汝所能见，皆故意为汝所见。”请把它打在屏幕上，抄在你们床头，抄在你们的桌面。记住，看到一个新闻，看到一个消息的时候，记住我这句话，想一想，辩证思考一下，不要一个信息，然后情绪大幅波动。
 
-[![第 7 课图 12](images/07/12.jpg)](images/07/12.jpg)
+[![第 7 课图 12](../../docs/assets/handouts/market-07/07/12.webp)](../../docs/assets/handouts/market-07/07/12.webp)
 
 *图 12 · [回看 18:35](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=1115)*
 
@@ -170,7 +170,7 @@
 
 ## 卡特尔，价格同盟
 
-[![第 7 课图 13](images/07/13.jpg)](images/07/13.jpg)
+[![第 7 课图 13](../../docs/assets/handouts/market-07/07/13.webp)](../../docs/assets/handouts/market-07/07/13.webp)
 
 *图 13 · [回看 22:08](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=1328)*
 
@@ -188,7 +188,7 @@
 
 ## 伊利铁路股权争夺战的导火线
 
-[![第 7 课图 14](images/07/14.jpg)](images/07/14.jpg)
+[![第 7 课图 14](../../docs/assets/handouts/market-07/07/14.webp)](../../docs/assets/handouts/market-07/07/14.webp)
 
 *图 14 · [回看 24:50](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=1490)*
 
@@ -208,7 +208,7 @@
 
 ## 从80到83，再到71
 
-[![第 7 课图 15](images/07/15.jpg)](images/07/15.jpg)
+[![第 7 课图 15](../../docs/assets/handouts/market-07/07/15.webp)](../../docs/assets/handouts/market-07/07/15.webp)
 
 *图 15 · [回看 27:39](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=1659)*
 
@@ -230,7 +230,7 @@
 
 背着大包的钞票狂奔，据说路上遇到警察，警察还以为丹尼尔·德鲁是刚抢完银行，要查他。然后一查，原来发现这是伊利铁路的董事，财务总监丹尼尔·德鲁，才放他走。但是范德比尔特暂时控制了伊利铁路。
 
-[![第 7 课图 16](images/07/16.jpg)](images/07/16.jpg)
+[![第 7 课图 16](../../docs/assets/handouts/market-07/07/16.webp)](../../docs/assets/handouts/market-07/07/16.webp)
 
 *图 16 · [回看 31:01](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=1861)*
 
@@ -242,7 +242,7 @@
 
 丹尼尔·德鲁也制造舆论，反对范德比尔特控制伊利铁路和纽约中央铁路。公众开始对范德比尔特的反对声音越来越大。由于范德比尔特他不想陷入这种乱斗，丹尼尔·德鲁跟范德比尔特当时都是70多岁的老爷爷了，范德比尔特就提出了跟丹尼尔·德鲁讲和，协议平仓。
 
-[![第 7 课图 17](images/07/17.jpg)](images/07/17.jpg)
+[![第 7 课图 17](../../docs/assets/handouts/market-07/07/17.webp)](../../docs/assets/handouts/market-07/07/17.webp)
 
 *图 17 · [回看 32:34](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=1954)*
 
@@ -252,7 +252,7 @@
 
 ## 谁知道这些股票的真正价值呢？
 
-[![第 7 课图 18](images/07/18.jpg)](images/07/18.jpg)
+[![第 7 课图 18](../../docs/assets/handouts/market-07/07/18.webp)](../../docs/assets/handouts/market-07/07/18.webp)
 
 *图 18 · [回看 33:50](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=2030)*
 
@@ -264,7 +264,7 @@
 
 由于拒绝遵守上述原则，所以伊利铁路后来被交易所摘牌了。掌声响起来，对于这种恶劣的公司就要受到这种应有的惩罚。不遵守交易规则就把它踢出去，这样子是对投资者最大的保护。这是整个伊利铁路控股权争夺，对后世产生的一个影响。
 
-[![第 7 课图 19](images/07/19.jpg)](images/07/19.jpg)
+[![第 7 课图 19](../../docs/assets/handouts/market-07/07/19.webp)](../../docs/assets/handouts/market-07/07/19.webp)
 
 *图 19 · [回看 35:18](https://www.bilibili.com/video/BV12P4y1u7qQ/?t=2118)*
 

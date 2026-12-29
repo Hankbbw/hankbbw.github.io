@@ -4,7 +4,7 @@
 
 ## 你不能用A预测A
 
-[![第 20 课图 01　你不能用 A 预测 A](images/20/01.jpg)](images/20/01.jpg)
+[![第 20 课图 01　你不能用 A 预测 A](../../docs/assets/handouts/short-term-20/20/01.webp)](../../docs/assets/handouts/short-term-20/20/01.webp)
 
 *图 01　你不能用 A 预测 A · [回看 00:00](https://www.bilibili.com/video/BV1bA411L7or/?t=0)*
 
@@ -40,7 +40,7 @@
 
 ## 二级市场赢家长什么样呢？
 
-[![第 20 课图 02　二级市场的赢家长什么样？](images/20/02.jpg)](images/20/02.jpg)
+[![第 20 课图 02　二级市场的赢家长什么样？](../../docs/assets/handouts/short-term-20/20/02.webp)](../../docs/assets/handouts/short-term-20/20/02.webp)
 
 *图 02　二级市场的赢家长什么样？ · [回看 05:32](https://www.bilibili.com/video/BV1bA411L7or/?t=332)*
 
@@ -78,7 +78,7 @@
 
 ## 它高了还是低了？
 
-[![第 20 课图 03　你能看出它现在是高了还是低了？](images/20/03.jpg)](images/20/03.jpg)
+[![第 20 课图 03　你能看出它现在是高了还是低了？](../../docs/assets/handouts/short-term-20/20/03.webp)](../../docs/assets/handouts/short-term-20/20/03.webp)
 
 *图 03　你能看出它现在是高了还是低了？ · [回看 10:58](https://www.bilibili.com/video/BV1bA411L7or/?t=658)*
 
@@ -92,7 +92,7 @@
 
 ## 那你如果叠加一个东西呢？
 
-[![第 20 课图 04　现在能看出来了吗？](images/20/04.jpg)](images/20/04.jpg)
+[![第 20 课图 04　现在能看出来了吗？](../../docs/assets/handouts/short-term-20/20/04.webp)](../../docs/assets/handouts/short-term-20/20/04.webp)
 
 *图 04　现在能看出来了吗？ · [回看 12:45](https://www.bilibili.com/video/BV1bA411L7or/?t=765)*
 

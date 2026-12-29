@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.18 · [今日头条原视频 ↗](https://www.toutiao.com/video/7043056832688063007/)
 
-[![第 083 课图 01　原课件](images/083-01.jpg)](images/083-01.jpg)
+[![第 083 课图 01　原课件](../../docs/assets/handouts/bonds-083/083-01.webp)](../../docs/assets/handouts/bonds-083/083-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7043056832688063007/?t=0)*
 
@@ -12,7 +12,7 @@
 
 这个“酸柠檬”是什么意思呢？
 
-[![第 083 课图 02　原课件](images/083-02.jpg)](images/083-02.jpg)
+[![第 083 课图 02　原课件](../../docs/assets/handouts/bonds-083/083-02.webp)](../../docs/assets/handouts/bonds-083/083-02.webp)
 
 *图 02 · [回看 00:46](https://www.toutiao.com/video/7043056832688063007/?t=46)*
 
@@ -22,7 +22,7 @@
 
 所以的话呢，在一个次品泛滥的市场里面，那么买方呢就会倾向于把价格压下来，反正不会给一个溢价，这种叫做“酸柠檬”的一个效应。
 
-[![第 083 课图 03　原课件](images/083-03.jpg)](images/083-03.jpg)
+[![第 083 课图 03　原课件](../../docs/assets/handouts/bonds-083/083-03.webp)](../../docs/assets/handouts/bonds-083/083-03.webp)
 
 *图 03 · [回看 02:07](https://www.toutiao.com/video/7043056832688063007/?t=127)*
 

@@ -4,7 +4,7 @@
 
 ## 我只关心那一个人是怎么赢的
 
-[![第 4 课图 01　如何判断高低点？](images/04/01.jpg)](images/04/01.jpg)
+[![第 4 课图 01　如何判断高低点？](../../docs/assets/handouts/short-term-04/04/01.webp)](../../docs/assets/handouts/short-term-04/04/01.webp)
 
 *图 01　如何判断高低点？ · [回看 00:00](https://www.bilibili.com/video/BV1qp4y167pV/?t=0)*
 
@@ -24,7 +24,7 @@
 
 ## 观察特斯拉去交易比亚迪
 
-[![第 4 课图 02　比亚迪的成交记录](images/04/02.jpg)](images/04/02.jpg)
+[![第 4 课图 02　比亚迪的成交记录](../../docs/assets/handouts/short-term-04/04/02.webp)](../../docs/assets/handouts/short-term-04/04/02.webp)
 
 *图 02　比亚迪的成交记录 · [回看 03:36](https://www.bilibili.com/video/BV1qp4y167pV/?t=216)*
 
@@ -36,7 +36,7 @@
 
 然后17号的课，然后那个情况是这样的，我要卖掉还是不容易的。然后13号、14号、15，然后20都一直在卖。然后21、22，就10月份一直在卖卖卖卖卖卖卖卖卖。
 
-[![第 4 课图 03　后续成交记录](images/04/03.jpg)](images/04/03.jpg)
+[![第 4 课图 03　后续成交记录](../../docs/assets/handouts/short-term-04/04/03.webp)](../../docs/assets/handouts/short-term-04/04/03.webp)
 
 *图 03　后续成交记录 · [回看 05:44](https://www.bilibili.com/video/BV1qp4y167pV/?t=344)*
 
@@ -46,7 +46,7 @@
 
 而且是一种倒金字塔的卖法。通常建仓呢，就是用正金字塔的方法去建。卖出就通常是用这个倒金字塔。这是大规模头寸交易的一个秘诀。但是很多小伙伴们都用不上，因为你们就只有100股，没得再拆了，知道吧？
 
-[![第 4 课图 04　比亚迪的价格走势](images/04/04.jpg)](images/04/04.jpg)
+[![第 4 课图 04　比亚迪的价格走势](../../docs/assets/handouts/short-term-04/04/04.webp)](../../docs/assets/handouts/short-term-04/04/04.webp)
 
 *图 04　比亚迪的价格走势 · [回看 06:28](https://www.bilibili.com/video/BV1qp4y167pV/?t=388)*
 
@@ -58,7 +58,7 @@
 
 ## 你把它想象成五分钟K线图
 
-[![第 4 课图 05　复习与预习](images/04/05.jpg)](images/04/05.jpg)
+[![第 4 课图 05　复习与预习](../../docs/assets/handouts/short-term-04/04/05.webp)](../../docs/assets/handouts/short-term-04/04/05.webp)
 
 *图 05　复习与预习 · [回看 07:43](https://www.bilibili.com/video/BV1qp4y167pV/?t=463)*
 
@@ -70,7 +70,7 @@
 
 ## 交易获利基本上有两种方法
 
-[![第 4 课图 06　交易获利的两种模式](images/04/06.jpg)](images/04/06.jpg)
+[![第 4 课图 06　交易获利的两种模式](../../docs/assets/handouts/short-term-04/04/06.webp)](../../docs/assets/handouts/short-term-04/04/06.webp)
 
 *图 06　交易获利的两种模式 · [回看 09:16](https://www.bilibili.com/video/BV1qp4y167pV/?t=556)*
 
@@ -80,7 +80,7 @@
 
 我最近看到一个报道，就说现在很多超过35岁的人，通过这个炒股第二职业来找到人生的新目标。在这种情景，应用场景之下，用大的头寸去捕捉一次小的价格波动，它更有实际应用价值。
 
-[![第 4 课图 07　如何用大头寸捕捉小波动？](images/04/07.jpg)](images/04/07.jpg)
+[![第 4 课图 07　如何用大头寸捕捉小波动？](../../docs/assets/handouts/short-term-04/04/07.webp)](../../docs/assets/handouts/short-term-04/04/07.webp)
 
 *图 07　如何用大头寸捕捉小波动？ · [回看 10:24](https://www.bilibili.com/video/BV1qp4y167pV/?t=624)*
 
@@ -98,7 +98,7 @@
 
 ## 看图说话
 
-[![第 4 课图 08　看图说话](images/04/08.jpg)](images/04/08.jpg)
+[![第 4 课图 08　看图说话](../../docs/assets/handouts/short-term-04/04/08.webp)](../../docs/assets/handouts/short-term-04/04/08.webp)
 
 *图 08　看图说话 · [回看 12:41](https://www.bilibili.com/video/BV1qp4y167pV/?t=761)*
 
@@ -120,7 +120,7 @@
 
 ## 威廉水手
 
-[![第 4 课图 09　威廉水手](images/04/09.jpg)](images/04/09.jpg)
+[![第 4 课图 09　威廉水手](../../docs/assets/handouts/short-term-04/04/09.webp)](../../docs/assets/handouts/short-term-04/04/09.webp)
 
 *图 09　威廉水手 · [回看 15:56](https://www.bilibili.com/video/BV1qp4y167pV/?t=956)*
 
@@ -136,13 +136,13 @@
 
 ## 顶底分形
 
-[![第 4 课图 10　顶底分形](images/04/10.jpg)](images/04/10.jpg)
+[![第 4 课图 10　顶底分形](../../docs/assets/handouts/short-term-04/04/10.webp)](../../docs/assets/handouts/short-term-04/04/10.webp)
 
 *图 10　顶底分形 · [回看 18:43](https://www.bilibili.com/video/BV1qp4y167pV/?t=1123)*
 
 好，重点来了，顶底分形。底分形是三根连续的K线或者美国线，中间一根的低点比左右两根的低点要低。能想象出来的，扣一下1。就说这里有三根K线，中间那根K线的低点比左右两根K线的低点要低。这个时候你发现短期的低点就出来了。你要找位置去做多。
 
-[![第 4 课图 11　A 到 E 的摆动](images/04/11.jpg)](images/04/11.jpg)
+[![第 4 课图 11　A 到 E 的摆动](../../docs/assets/handouts/short-term-04/04/11.webp)](../../docs/assets/handouts/short-term-04/04/11.webp)
 
 *图 11　A 到 E 的摆动 · [回看 19:28](https://www.bilibili.com/video/BV1qp4y167pV/?t=1168)*
 
@@ -158,7 +158,7 @@
 
 ## 相邻的高低点再组合
 
-[![第 4 课图 12　威廉分形与包含关系](images/04/12.jpg)](images/04/12.jpg)
+[![第 4 课图 12　威廉分形与包含关系](../../docs/assets/handouts/short-term-04/04/12.webp)](../../docs/assets/handouts/short-term-04/04/12.webp)
 
 *图 12　威廉分形与包含关系 · [回看 21:09](https://www.bilibili.com/video/BV1qp4y167pV/?t=1269)*
 
@@ -172,7 +172,7 @@
 
 ## 这个分形的先进性在哪里呢？
 
-[![第 4 课图 13　头肩底](images/04/13.jpg)](images/04/13.jpg)
+[![第 4 课图 13　头肩底](../../docs/assets/handouts/short-term-04/04/13.webp)](../../docs/assets/handouts/short-term-04/04/13.webp)
 
 *图 13　头肩底 · [回看 22:56](https://www.bilibili.com/video/BV1qp4y167pV/?t=1376)*
 
@@ -180,7 +180,7 @@
 
 但是在实务里面，你如果是在这个右肩突破颈线的时候买进去的话，有可能会遇到啪，一下杀下来，杀到你怀疑人生了。我学技术分析都已经学到炉火纯青了，居然还亏钱！炉火纯青还亏钱了，这个有多伤心呢？
 
-[![第 4 课图 14　两张图的比较](images/04/14.jpg)](images/04/14.jpg)
+[![第 4 课图 14　两张图的比较](../../docs/assets/handouts/short-term-04/04/14.webp)](../../docs/assets/handouts/short-term-04/04/14.webp)
 
 *图 14　两张图的比较 · [回看 23:59](https://www.bilibili.com/video/BV1qp4y167pV/?t=1439)*
 
@@ -190,7 +190,7 @@
 
 它可以很快地锁定一个很小很小的一个头肩底的结构。然后到真正这个头肩底突破这个大颈线的时候，你已经有浮盈了。你在A点进去,你有浮盈了。然后你这里可以考虑加仓,或者说不加仓,设一个保护,是OK的。所以它先进性就在这里。
 
-[![第 4 课图 15　第一只救生艇](images/04/15.jpg)](images/04/15.jpg)
+[![第 4 课图 15　第一只救生艇](../../docs/assets/handouts/short-term-04/04/15.webp)](../../docs/assets/handouts/short-term-04/04/15.webp)
 
 *图 15　第一只救生艇 · [回看 25:00](https://www.bilibili.com/video/BV1qp4y167pV/?t=1500)*
 
@@ -204,7 +204,7 @@
 
 这个就是防止踏空的第一只救生艇。假如杀下来的时候你没有头寸，你怎么识别出它有反转的迹象呢？或者说你是做空的，然后你什么时候要知道要马上要平空单呢？这个就是空头第一只救生艇。那么就是多头的第一只通往春天的地铁，第一趟通往春天的地铁。
 
-[![第 4 课图 16　市场反转向上的时候](images/04/16.jpg)](images/04/16.jpg)
+[![第 4 课图 16　市场反转向上的时候](../../docs/assets/handouts/short-term-04/04/16.webp)](../../docs/assets/handouts/short-term-04/04/16.webp)
 
 *图 16　市场反转向上的时候 · [回看 26:33](https://www.bilibili.com/video/BV1qp4y167pV/?t=1593)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.09.12 · [今日头条原视频 ↗](https://www.toutiao.com/video/7007075299913531918/)
 
-[![第 029 课图 01　原课件](images/029-01.jpg)](images/029-01.jpg)
+[![第 029 课图 01　原课件](../../docs/assets/handouts/bonds-029/029-01.webp)](../../docs/assets/handouts/bonds-029/029-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7007075299913531918/?t=0)*
 
@@ -10,7 +10,7 @@
 
 统一公债第三集——减税和这个国债利率有关吗？长按点赞强烈推荐。
 
-[![第 029 课图 02　原课件](images/029-02.jpg)](images/029-02.jpg)
+[![第 029 课图 02　原课件](../../docs/assets/handouts/bonds-029/029-02.webp)](../../docs/assets/handouts/bonds-029/029-02.webp)
 
 *图 02 · [回看 00:23](https://www.toutiao.com/video/7007075299913531918/?t=23)*
 
@@ -22,7 +22,7 @@
 
 这个盈余呢主要有三个作用。第一个作用是用于后续还本付息，这个是大家都理解的，减债基金嘛，当然是用来还本付息了。那么第二个呢是用于支持减税，哎这个就要展开来讲了，因为这个与我们分析现在的这个金融市场、实体经济都有关系，大家理解一下。好，第三个呢用于充当军费，那个是当时英国历史上的事情。
 
-[![第 029 课图 03　原课件](images/029-03.jpg)](images/029-03.jpg)
+[![第 029 课图 03　原课件](../../docs/assets/handouts/bonds-029/029-03.webp)](../../docs/assets/handouts/bonds-029/029-03.webp)
 
 *图 03 · [回看 01:59](https://www.toutiao.com/video/7007075299913531918/?t=119)*
 

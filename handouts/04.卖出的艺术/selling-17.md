@@ -4,7 +4,7 @@
 
 ## 出手之前务必知己知彼
 
-[![第 17 课图 01　出手之前务必知己知彼](images/17/01.jpg)](images/17/01.jpg)
+[![第 17 课图 01　出手之前务必知己知彼](../../docs/assets/handouts/selling-17/17/01.webp)](../../docs/assets/handouts/selling-17/17/01.webp)
 
 *图 01　出手之前务必知己知彼 · [回看 00:00](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=0)*
 
@@ -30,7 +30,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 17 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](images/17/v190.jpg)](images/17/v190.jpg)
+[![第 17 课图 02　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-17/17/v190.webp)](../../docs/assets/handouts/selling-17/17/v190.webp)
 
 *图 02　奇衡DK铁粉和爽身粉应知应会（1） · [回看 03:10](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=190)*
 
@@ -42,7 +42,7 @@
 
 然后《以短线交易秘诀为生》在我的收藏夹有27课加一个考试。学什么呢？理解一句话，如果你不UBW又不矩，那你就厚礼谢了。如果你看不懂这句话的话，你需要去爬楼。这个是落实到具体细节的问题。
 
-[![第 17 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](images/17/v265.jpg)](images/17/v265.jpg)
+[![第 17 课图 03　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-17/17/v265.webp)](../../docs/assets/handouts/selling-17/17/v265.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（2） · [回看 04:25](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=265)*
 
@@ -58,7 +58,7 @@
 
 这四大基本原则老粉都很清晰了。如果不清晰的话，可以去专栏《基本面是基本不变的那一面》，里面有超过60万字来诠释。然后最近我在读这个国债历史，然后也在连载这个国债历史。
 
-[![第 17 课图 04　卖艺结局篇（上）、（中）](images/17/v336.jpg)](images/17/v336.jpg)
+[![第 17 课图 04　卖艺结局篇（上）、（中）](../../docs/assets/handouts/selling-17/17/v336.webp)](../../docs/assets/handouts/selling-17/17/v336.webp)
 
 *图 04　卖艺结局篇（上）、（中） · [回看 05:36](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=336)*
 
@@ -66,7 +66,7 @@
 
 ## 首先，建议学编程，做历史回测
 
-[![第 17 课图 05　首先，建议学编程，做历史回测](images/17/02.jpg)](images/17/02.jpg)
+[![第 17 课图 05　首先，建议学编程，做历史回测](../../docs/assets/handouts/selling-17/17/02.webp)](../../docs/assets/handouts/selling-17/17/02.webp)
 
 *图 05　首先，建议学编程，做历史回测 · [回看 05:49](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=349)*
 
@@ -78,7 +78,7 @@
 
 ## 仓位分析　总交易时间与持仓时间
 
-[![第 17 课图 06　仓位分析　总交易时间与持仓时间](images/17/03.jpg)](images/17/03.jpg)
+[![第 17 课图 06　仓位分析　总交易时间与持仓时间](../../docs/assets/handouts/selling-17/17/03.webp)](../../docs/assets/handouts/selling-17/17/03.webp)
 
 *图 06　仓位分析　总交易时间与持仓时间 · [回看 06:42](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=402)*
 
@@ -112,7 +112,7 @@
 
 然后总交易月数，总交易月数待会儿一个图你就懂了，它是为了跟这个盈利月数来做一个判断的。总交易月数就是说过去那么多年里面，这个12个月，一年12个月都有交易。然后通常来说，平均来看，12个月里面10个月是盈利，这个是数据的含义。
 
-[![第 17 课图 07　总交易月数和盈利交易月数](images/17/04.jpg)](images/17/04.jpg)
+[![第 17 课图 07　总交易月数和盈利交易月数](../../docs/assets/handouts/selling-17/17/04.webp)](../../docs/assets/handouts/selling-17/17/04.webp)
 
 *图 07　总交易月数和盈利交易月数 · [回看 11:29](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=689)*
 
@@ -124,7 +124,7 @@
 
 ## 获利日占比
 
-[![第 17 课图 08　仓位分析　平仓资产增减值天数与获利日占比](images/17/05.jpg)](images/17/05.jpg)
+[![第 17 课图 08　仓位分析　平仓资产增减值天数与获利日占比](../../docs/assets/handouts/selling-17/17/05.webp)](../../docs/assets/handouts/selling-17/17/05.webp)
 
 *图 08　仓位分析　平仓资产增减值天数与获利日占比 · [回看 12:31](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=751)*
 
@@ -138,7 +138,7 @@
 
 ## 仓位分析　持仓周期
 
-[![第 17 课图 09　仓位分析　持仓周期](images/17/06.jpg)](images/17/06.jpg)
+[![第 17 课图 09　仓位分析　持仓周期](../../docs/assets/handouts/selling-17/17/06.webp)](../../docs/assets/handouts/selling-17/17/06.webp)
 
 *图 09　仓位分析　持仓周期 · [回看 13:49](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=829)*
 
@@ -152,7 +152,7 @@
 
 ## 最大持仓数量与平均仓位
 
-[![第 17 课图 10　仓位分析　最大持仓数量与平均仓位](images/17/07.jpg)](images/17/07.jpg)
+[![第 17 课图 10　仓位分析　最大持仓数量与平均仓位](../../docs/assets/handouts/selling-17/17/07.webp)](../../docs/assets/handouts/selling-17/17/07.webp)
 
 *图 10　仓位分析　最大持仓数量与平均仓位 · [回看 15:15](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=915)*
 
@@ -176,7 +176,7 @@
 
 ## 关注数据是怎么来的、正常范围是什么
 
-[![第 17 课图 11　关注数据是怎么来的、正常范围是什么](images/17/08.jpg)](images/17/08.jpg)
+[![第 17 课图 11　关注数据是怎么来的、正常范围是什么](../../docs/assets/handouts/selling-17/17/08.webp)](../../docs/assets/handouts/selling-17/17/08.webp)
 
 *图 11　关注数据是怎么来的、正常范围是什么 · [回看 17:57](https://www.bilibili.com/video/BV1zT4y1o7Dx/?t=1077)*
 

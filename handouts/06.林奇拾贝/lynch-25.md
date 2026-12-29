@@ -4,7 +4,7 @@
 
 ## 进击的菲亚特
 
-[![第 25 课图 01](images/25/01.jpg)](images/25/01.jpg)
+[![第 25 课图 01](../../docs/assets/handouts/lynch-25/25/01.webp)](../../docs/assets/handouts/lynch-25/25/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 车类补完计划
 
-[![第 25 课图 02](images/25/02.jpg)](images/25/02.jpg)
+[![第 25 课图 02](../../docs/assets/handouts/lynch-25/25/02.webp)](../../docs/assets/handouts/lynch-25/25/02.webp)
 
 *图 02 · [回看 04:44](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=284)*
 
@@ -36,7 +36,7 @@
 
 如果这么来说，菲亚特作为04、05年的时候欧洲最弱，你是很难有想到十年之后变成当时是全球前十。那么所谓的车类补完计划，我们都知道人类补完计划，动漫粉丝都知道，车类补完计划就是他以及跟他思想一致的人，都在推动全球各大汽车品牌的整合。所以我们之前留了一个悬念，怎么样的一个汽车品牌、怎么样一个汽车集团有可能会打败特斯拉？我们从三大史诗就开始探讨这个问题了。
 
-[![第 25 课图 03](images/25/03.jpg)](images/25/03.jpg)
+[![第 25 课图 03](../../docs/assets/handouts/lynch-25/25/03.webp)](../../docs/assets/handouts/lynch-25/25/03.webp)
 
 *图 03 · [回看 06:16](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=376)*
 
@@ -52,7 +52,7 @@
 
 他像这个08年、09年的时候向这个克莱斯勒提出了无法拒绝的条件。在上节课已经讲过，当时这个总统奥巴马，前任漂亮国总统奥巴马，一上任就想赶快解决这个克莱斯勒的问题，然后就推动他几十天就搞定了这个并购的事情。
 
-[![第 25 课图 04](images/25/04.jpg)](images/25/04.jpg)
+[![第 25 课图 04](../../docs/assets/handouts/lynch-25/25/04.webp)](../../docs/assets/handouts/lynch-25/25/04.webp)
 
 *图 04 · [回看 09:06](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=546)*
 
@@ -74,7 +74,7 @@
 
 ## 《林奇与聂夫》的上部，林奇13年
 
-[![第 25 课图 05](images/25/05.jpg)](images/25/05.jpg)
+[![第 25 课图 05](../../docs/assets/handouts/lynch-25/25/05.webp)](../../docs/assets/handouts/lynch-25/25/05.webp)
 
 *图 05 · [回看 12:28](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=748)*
 
@@ -84,7 +84,7 @@
 
 你想想，很多人创业搞了几年之后还不如去打工，很痛苦的，就是因为创业之前不知道一些事情。那么你学这个系列就OK了。那么当你知道这些商业、这些生意是怎么运作的，怎么运行的，你自己是有一定的本钱，做大了之后有一定的本钱去做投资的时候，你也很懂，你看懂别人生意，多容易。
 
-[![第 25 课图 06](images/25/06.jpg)](images/25/06.jpg)
+[![第 25 课图 06](../../docs/assets/handouts/lynch-25/25/06.webp)](../../docs/assets/handouts/lynch-25/25/06.webp)
 
 *图 06 · [回看 13:56](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=836)*
 
@@ -94,13 +94,13 @@
 
 那你一眼就能够看出来人家生意怎么做，那你自己要选择做不做的时候，你就很理性，很清醒，是吧？不会看热闹，也不会轻易被别人忽悠。那么本课的话会解锁一个模型叫做奇衡DK企业家闭环，就告诉你，你做了老板，你应该要去做什么？会在整个课程，本课的末尾会给大家总结。
 
-[![第 25 课图 07](images/25/07.jpg)](images/25/07.jpg)
+[![第 25 课图 07](../../docs/assets/handouts/lynch-25/25/07.webp)](../../docs/assets/handouts/lynch-25/25/07.webp)
 
 *图 07 · [回看 15:18](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=918)*
 
 然后有些小伙伴注重实战，注重执行，那么你需要在收藏夹里面学习4加1系列。你说是我的粉丝，然后我问你，你学完了4加1没有？没学完的话就去学，全部都是免费公开课，你不要轻易地去提问，你没学完不要轻易提问，理解吗？请把理解打在屏幕上。4加1一定要学完，好吧？
 
-[![第 25 课图 08](images/25/08.jpg)](images/25/08.jpg)
+[![第 25 课图 08](../../docs/assets/handouts/lynch-25/25/08.webp)](../../docs/assets/handouts/lynch-25/25/08.webp)
 
 *图 08 · [回看 15:50](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=950)*
 
@@ -108,7 +108,7 @@
 
 那么后面三个原则的话，我们在长文和长视频里面都已经经常在强调。那么本系列主要是讲坐标原则，值价校验，价值和价格的校验，就是分享我去调研的话，通常是调研什么。不要整天来问我怎么去调研，调研什么，我会问，你准备给我多少年时间去解释这个问题？
 
-[![第 25 课图 09](images/25/09.jpg)](images/25/09.jpg)
+[![第 25 课图 09](../../docs/assets/handouts/lynch-25/25/09.webp)](../../docs/assets/handouts/lynch-25/25/09.webp)
 
 *图 09 · [回看 16:48](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=1008)*
 
@@ -126,7 +126,7 @@
 
 你自己偏安一隅，最后要么灭亡，要么是被收购，加入别人。我可以剧透给你了。所以很多事情，生产汽车却像投行一样经营，就像星爷经典的场面，就是它是个剃须刀，但是实际上是个吹风机。掏个皮鞋出来，掏个这个大哥大出来，其实是个剃须刀。
 
-[![第 25 课图 10](images/25/10.jpg)](images/25/10.jpg)
+[![第 25 课图 10](../../docs/assets/handouts/lynch-25/25/10.webp)](../../docs/assets/handouts/lynch-25/25/10.webp)
 
 *图 10 · [回看 19:40](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=1180)*
 
@@ -140,7 +140,7 @@
 
 ## 最重要的是事实是什么，以及你相信什么
 
-[![第 25 课图 11](images/25/11.jpg)](images/25/11.jpg)
+[![第 25 课图 11](../../docs/assets/handouts/lynch-25/25/11.webp)](../../docs/assets/handouts/lynch-25/25/11.webp)
 
 *图 11 · [回看 21:28](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=1288)*
 
@@ -176,7 +176,7 @@
 
 ## 你卷你的，我学我的
 
-[![第 25 课图 12](images/25/12.jpg)](images/25/12.jpg)
+[![第 25 课图 12](../../docs/assets/handouts/lynch-25/25/12.webp)](../../docs/assets/handouts/lynch-25/25/12.webp)
 
 *图 12 · [回看 27:06](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=1626)*
 
@@ -192,7 +192,7 @@
 
 当逆袭的机会出现的时候，你要配得上。请把配得上打在屏幕上。我觉得这节课，因为我思考一整天来修改这个PPT的，所以里面是很多干货的，你们可以反复学习。如果你们在人生起步初期，尤其是比较困惑的时候，这两年都很困惑的，很多人，对吧？反复看，好吧？把这些彩蛋全部手抄给我，让我看到你的学习的热情。
 
-[![第 25 课图 13](images/25/13.jpg)](images/25/13.jpg)
+[![第 25 课图 13](../../docs/assets/handouts/lynch-25/25/13.webp)](../../docs/assets/handouts/lynch-25/25/13.webp)
 
 *图 13 · [回看 30:04](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=1804)*
 
@@ -206,7 +206,7 @@
 
 ## 大老板生产的是资产，而资产能带来融资
 
-[![第 25 课图 14](images/25/14.jpg)](images/25/14.jpg)
+[![第 25 课图 14](../../docs/assets/handouts/lynch-25/25/14.webp)](../../docs/assets/handouts/lynch-25/25/14.webp)
 
 *图 14 · [回看 31:36](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=1896)*
 
@@ -228,7 +228,7 @@
 
 感受一下这个人的风格吧。创业前你必须知道的事情，第六是什么？要做大，你要知道什么不该做。不是说你要知道什么要做，你要知道什么不该做。为什么我讲课之前先给你讲四大基本原则？就是告诉你不该做什么，该做什么，然后才开始讲具体的细节。你思维要有条理。
 
-[![第 25 课图 15](images/25/15.jpg)](images/25/15.jpg)
+[![第 25 课图 15](../../docs/assets/handouts/lynch-25/25/15.webp)](../../docs/assets/handouts/lynch-25/25/15.webp)
 
 *图 15 · [回看 35:05](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2105)*
 
@@ -238,7 +238,7 @@
 
 好，场景二，在一次美国汽车三巨头的记者访谈中，通用的CEO大概花了20秒的时间回答问题，福特的CEO大概花了一分钟的时间回答记者问题。马尔乔内在回答记者问题的时候，只说了一个单词便离开了演讲台，No。不跟你扯那么多，是吧？当然这个记者，者是个通假字。
 
-[![第 25 课图 16](images/25/16.jpg)](images/25/16.jpg)
+[![第 25 课图 16](../../docs/assets/handouts/lynch-25/25/16.webp)](../../docs/assets/handouts/lynch-25/25/16.webp)
 
 *图 16 · [回看 36:38](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2198)*
 
@@ -248,7 +248,7 @@
 
 ## 一有现金流，你就要去逐渐降低自己的负债率
 
-[![第 25 课图 17](images/25/17.jpg)](images/25/17.jpg)
+[![第 25 课图 17](../../docs/assets/handouts/lynch-25/25/17.webp)](../../docs/assets/handouts/lynch-25/25/17.webp)
 
 *图 17 · [回看 37:36](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2256)*
 
@@ -262,7 +262,7 @@
 
 ## 你要先清楚谈判底线再开始
 
-[![第 25 课图 18](images/25/18.jpg)](images/25/18.jpg)
+[![第 25 课图 18](../../docs/assets/handouts/lynch-25/25/18.webp)](../../docs/assets/handouts/lynch-25/25/18.webp)
 
 *图 18 · [回看 39:18](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2358)*
 
@@ -274,7 +274,7 @@
 
 那沙发厂老板说，没有没有没有，我没有。这个事情最终是澄清了，没有发生这个事情。但是媒体，就是尤其是意大利的媒体就报道过，所以我也提一下。
 
-[![第 25 课图 19](images/25/19.jpg)](images/25/19.jpg)
+[![第 25 课图 19](../../docs/assets/handouts/lynch-25/25/19.webp)](../../docs/assets/handouts/lynch-25/25/19.webp)
 
 *图 19 · [回看 40:52](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2452)*
 
@@ -286,7 +286,7 @@
 
 然后创业前你必须知道的第九件事情，就是为什么我第一件就告诉你Go big or go home，是因为每个行业打到最后只需要一两个品牌，理解吗？不需要有几百个品牌在那里。每一个行业你几百个品牌在那里，就几百个品牌一起不赚钱。每个行业最后只需要一两个品牌，消费者就认数一数二的，其他都是长尾的，小而美，所以你要知道的。
 
-[![第 25 课图 20](images/25/20.jpg)](images/25/20.jpg)
+[![第 25 课图 20](../../docs/assets/handouts/lynch-25/25/20.webp)](../../docs/assets/handouts/lynch-25/25/20.webp)
 
 *图 20 · [回看 42:12](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2532)*
 
@@ -308,7 +308,7 @@
 
 做好心理准备，等你做大之后，以后我们听课的小伙伴里面以后一定有大老板的，我深信这一点。但是你在并购其他的企业的时候，你先要想清楚，玩不玩得起，要不要得起，好吧？
 
-[![第 25 课图 21](images/25/21.jpg)](images/25/21.jpg)
+[![第 25 课图 21](../../docs/assets/handouts/lynch-25/25/21.webp)](../../docs/assets/handouts/lynch-25/25/21.webp)
 
 *图 21 · [回看 45:40](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2740)*
 
@@ -316,7 +316,7 @@
 
 ## 资本的选择越少，你的资产就越值钱
 
-[![第 25 课图 22](images/25/22.jpg)](images/25/22.jpg)
+[![第 25 课图 22](../../docs/assets/handouts/lynch-25/25/22.webp)](../../docs/assets/handouts/lynch-25/25/22.webp)
 
 *图 22 · [回看 46:06](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2766)*
 
@@ -330,7 +330,7 @@
 
 ## 奇衡DK企业家闭环
 
-[![第 25 课图 23](images/25/23.jpg)](images/25/23.jpg)
+[![第 25 课图 23](../../docs/assets/handouts/lynch-25/25/23.webp)](../../docs/assets/handouts/lynch-25/25/23.webp)
 
 *图 23 · [回看 47:50](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=2870)*
 
@@ -366,7 +366,7 @@
 
 但是这个过程当中核心资产是自己持有的，你不要把你这个cash cow，就现金奶牛给拿去融资了。核心资产自己持有，不断地让自己手上的现金流占比增厚。你不要把你的负债增厚。我所有看到谁把自己负债增厚的，我都认为他是骗子。
 
-[![第 25 课图 24](images/25/24.jpg)](images/25/24.jpg)
+[![第 25 课图 24](../../docs/assets/handouts/lynch-25/25/24.webp)](../../docs/assets/handouts/lynch-25/25/24.webp)
 
 *图 24 · [回看 53:56](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=3236)*
 
@@ -374,7 +374,7 @@
 
 哇，你看这个卡洛斯·戈恩，还有这个那么魔性的配图，分明就是一个吉他盒里面藏了个人，是吧？这发生了什么事情呢？你要解锁的话，达到这个条件就跟你讲，好吧？因为我知道你感兴趣了。我叫做什么？以销定产，这是一种生意模式，你要学会，好吧？
 
-[![第 25 课图 25](images/25/25.jpg)](images/25/25.jpg)
+[![第 25 课图 25](../../docs/assets/handouts/lynch-25/25/25.webp)](../../docs/assets/handouts/lynch-25/25/25.webp)
 
 *图 25 · [回看 54:38](https://www.bilibili.com/video/BV1Ks4y1p7we/?t=3278)*
 

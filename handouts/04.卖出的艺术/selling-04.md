@@ -4,7 +4,7 @@
 
 ## 2B法则与2B法则的逆转
 
-[![第 4 课图 01　2B与逆转](images/04/01.jpg)](images/04/01.jpg)
+[![第 4 课图 01　2B与逆转](../../docs/assets/handouts/selling-04/04/01.webp)](../../docs/assets/handouts/selling-04/04/01.webp)
 
 *图 01　2B与逆转 · [回看 00:00](https://www.bilibili.com/video/BV1T64y1X7vv/?t=0)*
 
@@ -36,7 +36,7 @@
 
 ## PPI当月同比
 
-[![第 4 课图 02　PPI当月同比](images/04/02.jpg)](images/04/02.jpg)
+[![第 4 课图 02　PPI当月同比](../../docs/assets/handouts/selling-04/04/02.webp)](../../docs/assets/handouts/selling-04/04/02.webp)
 
 *图 02　PPI当月同比 · [回看 04:00](https://www.bilibili.com/video/BV1T64y1X7vv/?t=240)*
 
@@ -52,7 +52,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 4 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](images/04/v326.jpg)](images/04/v326.jpg)
+[![第 4 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-04/04/v326.webp)](../../docs/assets/handouts/selling-04/04/v326.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（1） · [回看 05:26](https://www.bilibili.com/video/BV1T64y1X7vv/?t=326)*
 
@@ -62,7 +62,7 @@
 
 然后《以短线交易秘诀为生》，也在我收藏夹，它有27课加一个考试，都是单选题，只不过你没办法做满分而已。学什么呢？一句话，如果你不UBW又不矩，那你就厚礼谢了。你不理解这句话，那么我很怀疑你在交易当中最终能不能赚到钱。你不懂没关系，你可以去看这个课程，去学习。
 
-[![第 4 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](images/04/v387.jpg)](images/04/v387.jpg)
+[![第 4 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-04/04/v387.webp)](../../docs/assets/handouts/selling-04/04/v387.webp)
 
 *图 04　奇衡DK铁粉和爽身粉应知应会（2） · [回看 06:27](https://www.bilibili.com/video/BV1T64y1X7vv/?t=387)*
 
@@ -88,7 +88,7 @@
 
 ## LIBOR退出与DR、LPR的锚
 
-[![第 4 课图 05　背景知识　LIBOR退出与DR、LPR的锚](images/04/03.jpg)](images/04/03.jpg)
+[![第 4 课图 05　背景知识　LIBOR退出与DR、LPR的锚](../../docs/assets/handouts/selling-04/04/03.webp)](../../docs/assets/handouts/selling-04/04/03.webp)
 
 *图 05　背景知识　LIBOR退出与DR、LPR的锚 · [回看 10:25](https://www.bilibili.com/video/BV1T64y1X7vv/?t=625)*
 
@@ -126,13 +126,13 @@ LIBOR时代即将结束了，美元、欧元、日元等国际货币的定价基
 
 如果小伙伴们觉得这个东西有点深的话，那么你们可能比较适合去定投指数基金，而不要说重仓去博弈。要了解自己的能力的边界。
 
-[![第 4 课图 06　2%和6%](images/04/v1073.jpg)](images/04/v1073.jpg)
+[![第 4 课图 06　2%和6%](../../docs/assets/handouts/selling-04/04/v1073.webp)](../../docs/assets/handouts/selling-04/04/v1073.webp)
 
 *图 06　2%和6% · [回看 17:53](https://www.bilibili.com/video/BV1T64y1X7vv/?t=1073)*
 
 ## 2%规则和6%规则
 
-[![第 4 课图 07　2%规则和6%规则](images/04/04.jpg)](images/04/04.jpg)
+[![第 4 课图 07　2%规则和6%规则](../../docs/assets/handouts/selling-04/04/04.webp)](../../docs/assets/handouts/selling-04/04/04.webp)
 
 *图 07　2%规则和6%规则 · [回看 18:02](https://www.bilibili.com/video/BV1T64y1X7vv/?t=1082)*
 
@@ -160,7 +160,7 @@ LIBOR时代即将结束了，美元、欧元、日元等国际货币的定价基
 
 ## 规则的计算　结合奇衡DK关键点模型
 
-[![第 4 课图 08　规则的计算　结合奇衡DK关键点模型](images/04/05.jpg)](images/04/05.jpg)
+[![第 4 课图 08　规则的计算　结合奇衡DK关键点模型](../../docs/assets/handouts/selling-04/04/05.webp)](../../docs/assets/handouts/selling-04/04/05.webp)
 
 *图 08　规则的计算　结合奇衡DK关键点模型 · [回看 21:27](https://www.bilibili.com/video/BV1T64y1X7vv/?t=1287)*
 
@@ -172,7 +172,7 @@ LIBOR时代即将结束了，美元、欧元、日元等国际货币的定价基
 
 ## 每股最大亏损
 
-[![第 4 课图 09　每股最大亏损](images/04/06.jpg)](images/04/06.jpg)
+[![第 4 课图 09　每股最大亏损](../../docs/assets/handouts/selling-04/04/06.webp)](../../docs/assets/handouts/selling-04/04/06.webp)
 
 *图 09　每股最大亏损 · [回看 22:35](https://www.bilibili.com/video/BV1T64y1X7vv/?t=1355)*
 
@@ -190,7 +190,7 @@ LIBOR时代即将结束了，美元、欧元、日元等国际货币的定价基
 
 ## 假如你有100万，如何安排仓位？
 
-[![第 4 课图 10　假设你有100万元，选其中一个样本，如何安排仓位？](images/04/07.jpg)](images/04/07.jpg)
+[![第 4 课图 10　假设你有100万元，选其中一个样本，如何安排仓位？](../../docs/assets/handouts/selling-04/04/07.webp)](../../docs/assets/handouts/selling-04/04/07.webp)
 
 *图 10　假设你有100万元，选其中一个样本，如何安排仓位？ · [回看 24:36](https://www.bilibili.com/video/BV1T64y1X7vv/?t=1476)*
 

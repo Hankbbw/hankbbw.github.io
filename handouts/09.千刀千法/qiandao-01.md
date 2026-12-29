@@ -4,7 +4,7 @@
 
 ## 巴菲特与便士秤
 
-[![第 1 课图 01　巴菲特与便士秤](images/01/01.jpg)](images/01/01.jpg)
+[![第 1 课图 01　巴菲特与便士秤](../../docs/assets/handouts/qiandao-01/01/01.webp)](../../docs/assets/handouts/qiandao-01/01/01.webp)
 
 *图 01　巴菲特与便士秤 · [回看 00:00](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=0)*
 
@@ -20,7 +20,7 @@
 
 那么这篇文章究竟是怎么样子呢？我们今天来看一看它的一个原文，我来翻译。我用的是英文版。你看中文版，你找不到这一篇，因为已经删除了。那么我讲这个系列用的是英文版，然后我来做翻译。
 
-[![第 1 课图 02　怎样卖出体重秤](images/01/02.jpg)](images/01/02.jpg)
+[![第 1 课图 02　怎样卖出体重秤](../../docs/assets/handouts/qiandao-01/01/02.webp)](../../docs/assets/handouts/qiandao-01/01/02.webp)
 
 *图 02　怎样卖出体重秤 · [回看 02:31](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=151)*
 
@@ -34,7 +34,7 @@
 
 ## 吸金的便士秤
 
-[![第 1 课图 03　吸金的便士秤](images/01/03.jpg)](images/01/03.jpg)
+[![第 1 课图 03　吸金的便士秤](../../docs/assets/handouts/qiandao-01/01/03.webp)](../../docs/assets/handouts/qiandao-01/01/03.webp)
 
 *图 03　吸金的便士秤 · [回看 04:21](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=261)*
 
@@ -42,7 +42,7 @@
 
 我的中文翻译的话呢，这个叫“吸金的便士秤”。便士，就是 penny，就是一分钱的意思。就是你称一下，投币一分钱。然后“学以致用”专用章。然后还没有戴上奇衡DK黄色小闪电徽章的，佩戴攻略在动态置顶帖。
 
-[![第 1 课图 04　反直觉的常识](images/01/04.jpg)](images/01/04.jpg)
+[![第 1 课图 04　反直觉的常识](../../docs/assets/handouts/qiandao-01/01/04.webp)](../../docs/assets/handouts/qiandao-01/01/04.webp)
 
 *图 04　反直觉的常识 · [回看 05:19](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=319)*
 
@@ -52,7 +52,7 @@
 
 所以我们平时要积累足够多的反直觉的常识，永远都在常识的指导之下。这样子你才能够在这种人与人的博弈之间呢，那种尔虞我诈当中，要生存下来。商业社会有大量的信息不对称。所以你要积累足够多的常识，但是很多常识是反直觉的，不是你一看到一个现象能够想出来的。手抄给我。
 
-[![第 1 课图 05　四大原则](images/01/05.jpg)](images/01/05.jpg)
+[![第 1 课图 05　四大原则](../../docs/assets/handouts/qiandao-01/01/05.webp)](../../docs/assets/handouts/qiandao-01/01/05.webp)
 
 *图 05　四大原则 · [回看 07:04](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=424)*
 
@@ -60,7 +60,7 @@
 
 那么我们学习这些西方大师看过的书，他们的理论，目的是师夷长技以自强，师夷长技以制夷。讲得很清楚了。
 
-[![第 1 课图 06　Penny-Weight](images/01/06.jpg)](images/01/06.jpg)
+[![第 1 课图 06　Penny-Weight](../../docs/assets/handouts/qiandao-01/01/06.webp)](../../docs/assets/handouts/qiandao-01/01/06.webp)
 
 *图 06　Penny-Weight · [回看 07:54](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=474)*
 
@@ -68,7 +68,7 @@
 
 ## 阅读理解
 
-[![第 1 课图 07　便士秤与收入分成](images/01/07.jpg)](images/01/07.jpg)
+[![第 1 课图 07　便士秤与收入分成](../../docs/assets/handouts/qiandao-01/01/07.webp)](../../docs/assets/handouts/qiandao-01/01/07.webp)
 
 *图 07　便士秤与收入分成 · [回看 08:28](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=508)*
 
@@ -88,7 +88,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 这个“我”就是哈里·拉尔森了。这个“他”是谁？是那个药剂师。那哈里·拉尔森在跟谁说话呢？这个你们要思考。他的行为为什么会是这样子的？
 
-[![第 1 课图 08　积蓄与现金流](images/01/08.jpg)](images/01/08.jpg)
+[![第 1 课图 08　积蓄与现金流](../../docs/assets/handouts/qiandao-01/01/08.webp)](../../docs/assets/handouts/qiandao-01/01/08.webp)
 
 *图 08　积蓄与现金流 · [回看 12:10](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=730)*
 
@@ -104,7 +104,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 ## 激发需求
 
-[![第 1 课图 09　激发需求](images/01/09.jpg)](images/01/09.jpg)
+[![第 1 课图 09　激发需求](../../docs/assets/handouts/qiandao-01/01/09.webp)](../../docs/assets/handouts/qiandao-01/01/09.webp)
 
 *图 09　激发需求 · [回看 14:33](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=873)*
 
@@ -134,7 +134,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 不信你真的试一下，很舒服的，称得很准的。不会这样说。他直接就是，你体重多少？你体重多少，直接决定了你对自己健康的一个评判。因为你进来药店了，你已经有担忧了。对不对？
 
-[![第 1 课图 10　Sell me this pen](images/01/10.jpg)](images/01/10.jpg)
+[![第 1 课图 10　Sell me this pen](../../docs/assets/handouts/qiandao-01/01/10.webp)](../../docs/assets/handouts/qiandao-01/01/10.webp)
 
 *图 10　Sell me this pen · [回看 20:21](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=1221)*
 
@@ -154,7 +154,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 ## 产品、需求与渠道
 
-[![第 1 课图 11　产品、需求与渠道](images/01/11.jpg)](images/01/11.jpg)
+[![第 1 课图 11　产品、需求与渠道](../../docs/assets/handouts/qiandao-01/01/11.webp)](../../docs/assets/handouts/qiandao-01/01/11.webp)
 
 *图 11　产品、需求与渠道 · [回看 23:22](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=1402)*
 
@@ -174,7 +174,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 那为什么别人的店不愿意放这家产品，而放另外一家产品呢？因为另外一家产品，它有明确的分成的规则。渠道商他能算出自己的风险和回报。这才叫渠道。你跟渠道商没有利益绑定的话，这不叫渠道。
 
-[![第 1 课图 12　低价高频、投币自助与边际成本](images/01/12.jpg)](images/01/12.jpg)
+[![第 1 课图 12　低价高频、投币自助与边际成本](../../docs/assets/handouts/qiandao-01/01/12.webp)](../../docs/assets/handouts/qiandao-01/01/12.webp)
 
 *图 12　低价高频、投币自助与边际成本 · [回看 27:06](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=1626)*
 
@@ -192,7 +192,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 ## 轻资产扩张
 
-[![第 1 课图 13　零成本运营与轻资产扩张](images/01/13.jpg)](images/01/13.jpg)
+[![第 1 课图 13　零成本运营与轻资产扩张](../../docs/assets/handouts/qiandao-01/01/13.webp)](../../docs/assets/handouts/qiandao-01/01/13.webp)
 
 *图 13　零成本运营与轻资产扩张 · [回看 30:43](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=1843)*
 
@@ -216,7 +216,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 ## 积蓄与现金流
 
-[![第 1 课图 14　积蓄、现金流与分期付款](images/01/14.jpg)](images/01/14.jpg)
+[![第 1 课图 14　积蓄、现金流与分期付款](../../docs/assets/handouts/qiandao-01/01/14.webp)](../../docs/assets/handouts/qiandao-01/01/14.webp)
 
 *图 14　积蓄、现金流与分期付款 · [回看 34:21](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=2061)*
 
@@ -232,7 +232,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 然后做生意是找到一个东西，把它卖出去。然后你要找的是什么？找现金流闭环的商品。所以你不要去随便地去想。你必须要去计算，计算这种 Penny-Weight 这种内生性的增长。然后并且用商业信用建起现金流的闭环。
 
-[![第 1 课图 15　好奇与担心](images/01/15.jpg)](images/01/15.jpg)
+[![第 1 课图 15　好奇与担心](../../docs/assets/handouts/qiandao-01/01/15.webp)](../../docs/assets/handouts/qiandao-01/01/15.webp)
 
 *图 15　好奇与担心 · [回看 37:14](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=2234)*
 
@@ -242,7 +242,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 ## 奇衡DK商流链
 
-[![第 1 课图 16　奇衡DK商流链](images/01/16.jpg)](images/01/16.jpg)
+[![第 1 课图 16　奇衡DK商流链](../../docs/assets/handouts/qiandao-01/01/16.webp)](../../docs/assets/handouts/qiandao-01/01/16.webp)
 
 *图 16　奇衡DK商流链 · [回看 38:33](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=2313)*
 
@@ -256,7 +256,7 @@ Operator，项目操盘手，把它放在药店里，然后给他25%的月收入
 
 但是厂家只要不断地找到这些运营商，那么他的货就能够不断地卖出去。
 
-[![第 1 课图 17　体重秤制造商](images/01/17.jpg)](images/01/17.jpg)
+[![第 1 课图 17　体重秤制造商](../../docs/assets/handouts/qiandao-01/01/17.webp)](../../docs/assets/handouts/qiandao-01/01/17.webp)
 
 *图 17　体重秤制造商 · [回看 41:13](https://www.bilibili.com/video/BV1dNzXBTEVm/?t=2473)*
 

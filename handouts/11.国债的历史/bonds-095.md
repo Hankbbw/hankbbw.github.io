@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.02.20 · [今日头条原视频 ↗](https://www.toutiao.com/video/7066451351030465060/)
 
-[![第 095 课图 01　原课件](images/095-01.jpg)](images/095-01.jpg)
+[![第 095 课图 01　原课件](../../docs/assets/handouts/bonds-095/095-01.webp)](../../docs/assets/handouts/bonds-095/095-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7066451351030465060/?t=0)*
 
@@ -10,7 +10,7 @@
 
 我们一起来回顾一下那段历史。
 
-[![第 095 课图 02　原课件](images/095-02.jpg)](images/095-02.jpg)
+[![第 095 课图 02　原课件](../../docs/assets/handouts/bonds-095/095-02.webp)](../../docs/assets/handouts/bonds-095/095-02.webp)
 
 *图 02 · [回看 00:35](https://www.toutiao.com/video/7066451351030465060/?t=35)*
 
@@ -26,7 +26,7 @@
 
 这个顺序才符合历史以来各种这个经济体的发展规律，一定要记住了。
 
-[![第 095 课图 03　原课件](images/095-03.jpg)](images/095-03.jpg)
+[![第 095 课图 03　原课件](../../docs/assets/handouts/bonds-095/095-03.webp)](../../docs/assets/handouts/bonds-095/095-03.webp)
 
 *图 03 · [回看 04:04](https://www.toutiao.com/video/7066451351030465060/?t=244)*
 
@@ -56,7 +56,7 @@
 
 那么这种东西反反复复发生，体现在什么呢？体现在各种各样的投资热潮和热潮破灭、泡沫破灭。
 
-[![第 095 课图 04　原课件](images/095-04.jpg)](images/095-04.jpg)
+[![第 095 课图 04　原课件](../../docs/assets/handouts/bonds-095/095-04.webp)](../../docs/assets/handouts/bonds-095/095-04.webp)
 
 *图 04 · [回看 10:27](https://www.toutiao.com/video/7066451351030465060/?t=627)*
 

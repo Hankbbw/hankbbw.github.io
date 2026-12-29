@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.23 · [今日头条原视频 ↗](https://www.toutiao.com/video/7022255613317284365/)
 
-[![第 053 课图 01　原课件](images/053-01.jpg)](images/053-01.jpg)
+[![第 053 课图 01　原课件](../../docs/assets/handouts/bonds-053/053-01.webp)](../../docs/assets/handouts/bonds-053/053-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7022255613317284365/?t=0)*
 
@@ -12,7 +12,7 @@
 
 那什么意思呢？格拉德斯通是当时的这个英国的财政大臣，然后呢，他面对的难题就是怎么开征这个所得税。不是临时，我怎么把这个所得税征成永久所得税，当时面对的问题。长按点赞，强烈推荐。
 
-[![第 053 课图 02　原课件](images/053-02.jpg)](images/053-02.jpg)
+[![第 053 课图 02　原课件](../../docs/assets/handouts/bonds-053/053-02.webp)](../../docs/assets/handouts/bonds-053/053-02.webp)
 
 *图 02 · [回看 00:40](https://www.toutiao.com/video/7022255613317284365/?t=40)*
 
@@ -24,7 +24,7 @@
 
 那么后续的话呢，这个所谓的三年期临时所得税，三年之后又三年，三年之后又三年，让我们想起《无间道》。这所得税，一旦开始征，就停不下来。这是当时英国的一个现象、现状。
 
-[![第 053 课图 03　原课件](images/053-03.jpg)](images/053-03.jpg)
+[![第 053 课图 03　原课件](../../docs/assets/handouts/bonds-053/053-03.webp)](../../docs/assets/handouts/bonds-053/053-03.webp)
 
 *图 03 · [回看 01:52](https://www.toutiao.com/video/7022255613317284365/?t=112)*
 

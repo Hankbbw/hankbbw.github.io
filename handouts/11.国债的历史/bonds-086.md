@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.18 · [今日头条原视频 ↗](https://www.toutiao.com/video/7043058222143373838/)
 
-[![第 086 课图 01　原课件](images/086-01.jpg)](images/086-01.jpg)
+[![第 086 课图 01　原课件](../../docs/assets/handouts/bonds-086/086-01.webp)](../../docs/assets/handouts/bonds-086/086-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7043058222143373838/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那么我们讲这段历史的话呢，除了学习一些基本知识之外，还要对这个对手有充分的了解，知道他的来龙去脉，这样子的话呢，在对付他的时候，才能够有更有的放矢的一个方法，好吧？长按点赞，强烈推荐。
 
-[![第 086 课图 02　原课件](images/086-02.jpg)](images/086-02.jpg)
+[![第 086 课图 02　原课件](../../docs/assets/handouts/bonds-086/086-02.webp)](../../docs/assets/handouts/bonds-086/086-02.webp)
 
 *图 02 · [回看 00:38](https://www.toutiao.com/video/7043058222143373838/?t=38)*
 
@@ -26,7 +26,7 @@
 
 所以的话呢，就引发了这个什么？
 
-[![第 086 课图 03　原课件](images/086-03.jpg)](images/086-03.jpg)
+[![第 086 课图 03　原课件](../../docs/assets/handouts/bonds-086/086-03.webp)](../../docs/assets/handouts/bonds-086/086-03.webp)
 
 *图 03 · [回看 02:33](https://www.toutiao.com/video/7043058222143373838/?t=153)*
 

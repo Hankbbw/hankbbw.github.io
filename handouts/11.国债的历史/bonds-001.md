@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.09 · [今日头条原视频 ↗](https://www.toutiao.com/video/6971808911636726286/)
 
-[![第 001 课图 01　原课件](images/001-01.jpg)](images/001-01.jpg)
+[![第 001 课图 01　原课件](../../docs/assets/handouts/bonds-001/001-01.webp)](../../docs/assets/handouts/bonds-001/001-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6971808911636726286/?t=0)*
 
@@ -24,7 +24,7 @@
 
 好，那就引发了市场的各大经济学家就去猜测这个PPI的情况。
 
-[![第 001 课图 02　原课件](images/001-02.jpg)](images/001-02.jpg)
+[![第 001 课图 02　原课件](../../docs/assets/handouts/bonds-001/001-02.webp)](../../docs/assets/handouts/bonds-001/001-02.webp)
 
 *图 02 · [回看 03:32](https://www.toutiao.com/video/6971808911636726286/?t=212)*
 
@@ -32,7 +32,7 @@
 
 那么大家就猜了，因为呢，它什么时候见顶就意味着央行的宽松货币的一个空间又重新开始打开了，对吧。所以市场上面呢，有以下的一些猜测：
 
-[![第 001 课图 03　原课件](images/001-03.jpg)](images/001-03.jpg)
+[![第 001 课图 03　原课件](../../docs/assets/handouts/bonds-001/001-03.webp)](../../docs/assets/handouts/bonds-001/001-03.webp)
 
 *图 03 · [回看 04:21](https://www.toutiao.com/video/6971808911636726286/?t=261)*
 
@@ -52,7 +52,7 @@
 
 比如说，如果你现在还持有一堆资源股，下注这个通胀还持续，那么你就是比较认可什么？九月十月四季度才见顶回落的。那如果你现在已经是减仓或者不持有这个通胀了的一个品种了，那么表明你实际上你是认为五月六月甚至是二季度这个见顶、PPI的见顶是对的。反正你的动作就跟某一种预测是相吻合，但是最终产生的结果是怎么样，谁也不知道。
 
-[![第 001 课图 04　原课件](images/001-04.jpg)](images/001-04.jpg)
+[![第 001 课图 04　原课件](../../docs/assets/handouts/bonds-001/001-04.webp)](../../docs/assets/handouts/bonds-001/001-04.webp)
 
 *图 04 · [回看 07:00](https://www.toutiao.com/video/6971808911636726286/?t=420)*
 
@@ -64,7 +64,7 @@
 
 所以大家不要迷信预测。
 
-[![第 001 课图 05　原课件](images/001-05.jpg)](images/001-05.jpg)
+[![第 001 课图 05　原课件](../../docs/assets/handouts/bonds-001/001-05.webp)](../../docs/assets/handouts/bonds-001/001-05.webp)
 
 *图 05 · [回看 08:27](https://www.toutiao.com/video/6971808911636726286/?t=507)*
 
@@ -76,7 +76,7 @@
 
 那大家说怎么做投资啊？
 
-[![第 001 课图 06　原课件](images/001-06.jpg)](images/001-06.jpg)
+[![第 001 课图 06　原课件](../../docs/assets/handouts/bonds-001/001-06.webp)](../../docs/assets/handouts/bonds-001/001-06.webp)
 
 *图 06 · [回看 09:22](https://www.toutiao.com/video/6971808911636726286/?t=562)*
 

@@ -4,7 +4,7 @@
 
 ## 威廉时钟及布林通道的真正用法
 
-[![第 7 课图 01　威廉时钟及布林通道的真正用法](images/07/01.jpg)](images/07/01.jpg)
+[![第 7 课图 01　威廉时钟及布林通道的真正用法](../../docs/assets/handouts/short-term-07/07/01.webp)](../../docs/assets/handouts/short-term-07/07/01.webp)
 
 *图 01　威廉时钟及布林通道的真正用法 · [回看 00:00](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=0)*
 
@@ -28,7 +28,7 @@
 
 ## 他是短线交易高手，不过人家是用武士刀
 
-[![第 7 课图 02　《浪客剑心》](images/07/02.jpg)](images/07/02.jpg)
+[![第 7 课图 02　《浪客剑心》](../../docs/assets/handouts/short-term-07/07/02.webp)](../../docs/assets/handouts/short-term-07/07/02.webp)
 
 *图 02　《浪客剑心》 · [回看 03:47](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=227)*
 
@@ -62,7 +62,7 @@
 
 ## 你所期望的利润来自何方？
 
-[![第 7 课图 03　交易对手](images/07/03.jpg)](images/07/03.jpg)
+[![第 7 课图 03　交易对手](../../docs/assets/handouts/short-term-07/07/03.webp)](../../docs/assets/handouts/short-term-07/07/03.webp)
 
 *图 03　交易对手 · [回看 09:01](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=541)*
 
@@ -102,7 +102,7 @@
 
 ## 先复习一下
 
-[![第 7 课图 04　六个模型](images/07/04.jpg)](images/07/04.jpg)
+[![第 7 课图 04　六个模型](../../docs/assets/handouts/short-term-07/07/04.webp)](../../docs/assets/handouts/short-term-07/07/04.webp)
 
 *图 04　六个模型 · [回看 14:20](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=860)*
 
@@ -128,7 +128,7 @@
 
 因为横有多长竖有多高，很多人理解横有多长后面就会涨多少，其实真正的理解是横有多长，然后后续单边运动的时候，它可能涨可能跌，但是它的规模会很大，是这个意思。
 
-[![第 7 课图 05　交易者的错觉](images/07/05.jpg)](images/07/05.jpg)
+[![第 7 课图 05　交易者的错觉](../../docs/assets/handouts/short-term-07/07/05.webp)](../../docs/assets/handouts/short-term-07/07/05.webp)
 
 *图 05　交易者的错觉 · [回看 17:51](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1071)*
 
@@ -136,13 +136,13 @@
 
 ## 差点让我在屏幕打出GG的交易
 
-[![第 7 课图 06　一笔差点让我在屏幕打出“gg”的交易](images/07/06.jpg)](images/07/06.jpg)
+[![第 7 课图 06　一笔差点让我在屏幕打出“gg”的交易](../../docs/assets/handouts/short-term-07/07/06.webp)](../../docs/assets/handouts/short-term-07/07/06.webp)
 
 *图 06　一笔差点让我在屏幕打出“gg”的交易 · [回看 18:29](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1109)*
 
 我好想在这里扣2啊，因为马上就要分享一笔差点让我在屏幕打出GG的交易。我不知道是不是所有的小伙伴都知道GG什么意思，就是你去参加这个比如说War3，打《魔兽争霸3》，去打比赛的时候，你如果发现大势不利，要认输了，你就在屏幕上打出GG，知道吧？这个意思。
 
-[![第 7 课图 07　当时的走势图](images/07/07.jpg)](images/07/07.jpg)
+[![第 7 课图 07　当时的走势图](../../docs/assets/handouts/short-term-07/07/07.webp)](../../docs/assets/handouts/short-term-07/07/07.webp)
 
 *图 07　当时的走势图 · [回看 18:59](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1139)*
 
@@ -152,7 +152,7 @@
 
 当年我2012年的时候，这是12年的5月份。5月份的时候我是做空的，股指期货做空。然后在6月份这样一个奇葩的，5月底，这是5月底、6月初一个奇葩的反弹里面，我还加空单的，当时我是很牛的。还一直空下来，空空空空空。
 
-[![第 7 课图 08　行情继续下跌](images/07/08.jpg)](images/07/08.jpg)
+[![第 7 课图 08　行情继续下跌](../../docs/assets/handouts/short-term-07/07/08.webp)](../../docs/assets/handouts/short-term-07/07/08.webp)
 
 *图 08　行情继续下跌 · [回看 20:00](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1200)*
 
@@ -164,7 +164,7 @@
 
 当时我就看，哎，它其实是一个类似ETF的东西，其实跟ETF完全不一样，只不过我当时以为是它的杠杆会大一点。我当时选了一个1.5倍杠杆的，还有一个是2.5倍杠杆的，两个，然后在那里抄底，你知道吧？
 
-[![第 7 课图 09　下跌后的走势](images/07/09.jpg)](images/07/09.jpg)
+[![第 7 课图 09　下跌后的走势](../../docs/assets/handouts/short-term-07/07/09.webp)](../../docs/assets/handouts/short-term-07/07/09.webp)
 
 *图 09　下跌后的走势 · [回看 21:47](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1307)*
 
@@ -172,7 +172,7 @@
 
 是不是每次提起来都值得沉默两秒钟啊？就是五穷六绝七翻身，翻身之后又翻身，就创了新低。这是个鬼故事，知道吧？这个鬼故事就导致我亏了很多钱，具体就不说了。亏到什么程度呢？亏到“远离股市，重新做人”这四个字要向我招手了，人生重大挫折，你知道吧？
 
-[![第 7 课图 10　远离股市，重新做人](images/07/10.jpg)](images/07/10.jpg)
+[![第 7 课图 10　远离股市，重新做人](../../docs/assets/handouts/short-term-07/07/10.webp)](../../docs/assets/handouts/short-term-07/07/10.webp)
 
 *图 10　远离股市，重新做人 · [回看 22:20](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1340)*
 
@@ -182,7 +182,7 @@
 
 ## 奋力开发交易算法的奇衡DK-Capital
 
-[![第 7 课图 11　2012 年到 2015 年](images/07/11.jpg)](images/07/11.jpg)
+[![第 7 课图 11　2012 年到 2015 年](../../docs/assets/handouts/short-term-07/07/11.webp)](../../docs/assets/handouts/short-term-07/07/11.webp)
 
 *图 11　2012 年到 2015 年 · [回看 23:15](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1395)*
 
@@ -194,7 +194,7 @@
 
 然后我就开发了50个策略出来，然后真正到最后有用的不超过10个，但是不超过这10个的策略超有用，有用到15年6月之后就是朴实无华而枯燥的奇衡DK-Capital。
 
-[![第 7 课图 12　测试曲线](images/07/12.jpg)](images/07/12.jpg)
+[![第 7 课图 12　测试曲线](../../docs/assets/handouts/short-term-07/07/12.webp)](../../docs/assets/handouts/short-term-07/07/12.webp)
 
 *图 12　测试曲线 · [回看 24:31](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1471)*
 
@@ -208,7 +208,7 @@
 
 ## 破除迷信，放弃时间周期
 
-[![第 7 课图 13　破除迷信，放弃时间周期](images/07/13.jpg)](images/07/13.jpg)
+[![第 7 课图 13　破除迷信，放弃时间周期](../../docs/assets/handouts/short-term-07/07/13.webp)](../../docs/assets/handouts/short-term-07/07/13.webp)
 
 *图 13　破除迷信，放弃时间周期 · [回看 26:00](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1560)*
 
@@ -220,7 +220,7 @@
 
 然后拉瑞·威廉姆斯也是建议放弃时间周期，时间周期只不过是华尔街的幻想，所以你以后可以少看很多分析的报告、分析的评论了。你一看他说什么时间点涨到哪里，在哪一个时间点到哪个时间点之间，这个指数或者哪个品种股价不会超过多少，你直接就不用看了这些，知道吧？
 
-[![第 7 课图 14　价格周期](images/07/14.jpg)](images/07/14.jpg)
+[![第 7 课图 14　价格周期](../../docs/assets/handouts/short-term-07/07/14.webp)](../../docs/assets/handouts/short-term-07/07/14.webp)
 
 *图 14　价格周期 · [回看 27:25](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1645)*
 
@@ -230,7 +230,7 @@
 
 反正你知道价格的周期不是按照什么季度什么年去算的，也不存在牛年一定会有怎么样的市场，知道吧？它只是一种空间的收缩和扩张，它只与波幅有关。你研究价格的周期，你看波幅就行了，不用看时间。任何人告诉你哪一个时间点会涨到哪里的，你离他远一点，知道吧？
 
-[![第 7 课图 15　威廉时钟的三种计时器](images/07/15.jpg)](images/07/15.jpg)
+[![第 7 课图 15　威廉时钟的三种计时器](../../docs/assets/handouts/short-term-07/07/15.webp)](../../docs/assets/handouts/short-term-07/07/15.webp)
 
 *图 15　威廉时钟的三种计时器 · [回看 28:42](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1722)*
 
@@ -242,7 +242,7 @@
 
 随机波幅门槛大幅提升，不打算在这里讲，规则波幅更不打算讲，因为有些波幅是由于这个市场的交易规则而产生的，这个讲得太复杂了，很多人也没有兴趣去听的。所以我只讲最简单的，大家掌握自己的财富不要被轻易掠夺的方法就可以了，知道吧？你掌握计时器一就可以了，公开课只讲肉眼可见的张弛波幅。
 
-[![第 7 课图 16　张弛波幅](images/07/16.jpg)](images/07/16.jpg)
+[![第 7 课图 16　张弛波幅](../../docs/assets/handouts/short-term-07/07/16.webp)](../../docs/assets/handouts/short-term-07/07/16.webp)
 
 *图 16　张弛波幅 · [回看 29:39](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1779)*
 
@@ -254,7 +254,7 @@
 
 ## 叠加一个布林通道呢，你看到了什么？
 
-[![第 7 课图 17　叠加个布林通道呢？](images/07/17.jpg)](images/07/17.jpg)
+[![第 7 课图 17　叠加个布林通道呢？](../../docs/assets/handouts/short-term-07/07/17.webp)](../../docs/assets/handouts/short-term-07/07/17.webp)
 
 *图 17　叠加个布林通道呢？ · [回看 30:58](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1858)*
 
@@ -264,7 +264,7 @@
 
 看清楚了，肉眼是可以看到的。你千万不要说，奇衡老师我看不清楚，我不懂，不知道你在说什么。肉眼可以看到的，这个是我女儿现在在这个早教班里面学的，大跟小，什么是大呀？什么是小啊？这个就小，这个是大。
 
-[![第 7 课图 18　布林通道](images/07/18.jpg)](images/07/18.jpg)
+[![第 7 课图 18　布林通道](../../docs/assets/handouts/short-term-07/07/18.webp)](../../docs/assets/handouts/short-term-07/07/18.webp)
 
 *图 18　布林通道 · [回看 32:12](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=1932)*
 
@@ -288,13 +288,13 @@
 
 我现在进化到了这个9.0的版本的话，就远远跟这个没有任何关系，知道吧？所以我的粉丝可能会想到这个，我必须要先把这个讲清楚了，不要误会。然后你拿这个布林通道就说这个是关键点，然后你就要打出GG了，知道吧？
 
-[![第 7 课图 19　副图上的五个红框](images/07/19.jpg)](images/07/19.jpg)
+[![第 7 课图 19　副图上的五个红框](../../docs/assets/handouts/short-term-07/07/19.webp)](../../docs/assets/handouts/short-term-07/07/19.webp)
 
 *图 19　副图上的五个红框 · [回看 35:55](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=2155)*
 
 好，我们不要讲太远了，我们讲今年。今年的行情，这个是今年以来的一个行情。你看到有多少次坍缩？数一下，自己数，坍缩。好，我个人认为是有五次的，五次坍缩。然后你自己观察一下，是不是每一次坍缩之后都意味着后续上涨呢？
 
-[![第 7 课图 20　主图上的五个红框](images/07/20.jpg)](images/07/20.jpg)
+[![第 7 课图 20　主图上的五个红框](../../docs/assets/handouts/short-term-07/07/20.webp)](../../docs/assets/handouts/short-term-07/07/20.webp)
 
 *图 20　主图上的五个红框 · [回看 36:16](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=2176)*
 
@@ -302,7 +302,7 @@
 
 ## 奇衡波幅不对称定理
 
-[![第 7 课图 21　奇衡波幅不对称定理](images/07/21.jpg)](images/07/21.jpg)
+[![第 7 课图 21　奇衡波幅不对称定理](../../docs/assets/handouts/short-term-07/07/21.webp)](../../docs/assets/handouts/short-term-07/07/21.webp)
 
 *图 21　奇衡波幅不对称定理 · [回看 36:46](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=2206)*
 
@@ -322,7 +322,7 @@
 
 ## 自行分析一下COMEX白银
 
-[![第 7 课图 22　COMEX 白银](images/07/22.jpg)](images/07/22.jpg)
+[![第 7 课图 22　COMEX 白银](../../docs/assets/handouts/short-term-07/07/22.webp)](../../docs/assets/handouts/short-term-07/07/22.webp)
 
 *图 22　COMEX 白银 · [回看 39:43](https://www.bilibili.com/video/BV1EZ4y1g7ke/?t=2383)*
 

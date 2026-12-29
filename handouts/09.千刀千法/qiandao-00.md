@@ -4,7 +4,7 @@
 
 ## 咖啡生意
 
-[![第 0 课图 01　咖啡生意与二手设备](images/00/01.jpg)](images/00/01.jpg)
+[![第 0 课图 01　咖啡生意与二手设备](../../docs/assets/handouts/qiandao-00/00/01.webp)](../../docs/assets/handouts/qiandao-00/00/01.webp)
 
 *图 01　咖啡生意与二手设备 · [回看 00:00](https://www.bilibili.com/video/BV19zkHBWErC/?t=0)*
 
@@ -36,7 +36,7 @@
 
 ## 工资与利润
 
-[![第 0 课图 02　工资与利润](images/00/02.jpg)](images/00/02.jpg)
+[![第 0 课图 02　工资与利润](../../docs/assets/handouts/qiandao-00/00/02.webp)](../../docs/assets/handouts/qiandao-00/00/02.webp)
 
 *图 02　工资与利润 · [回看 06:14](https://www.bilibili.com/video/BV19zkHBWErC/?t=374)*
 
@@ -54,7 +54,7 @@
 
 所以这种就包括你的副业和项目收益。很多小伙伴都是从副业开始，然后慢慢做成自己的生意的。所以我相信听这个课的小伙伴，将来也有这个机会。所以，致未来的你。就是说，将来某天，你不想再靠打工挣钱，或者说你无法再靠打工挣钱的时候——希望你们能够区别这两种，一种是主动，一种是被动的——希望你今天从本系列免费公开课学到的东西，能够帮到你。这是一个。
 
-[![第 0 课图 03　1936年的1000美元](images/00/03.jpg)](images/00/03.jpg)
+[![第 0 课图 03　1936年的1000美元](../../docs/assets/handouts/qiandao-00/00/03.webp)](../../docs/assets/handouts/qiandao-00/00/03.webp)
 
 *图 03　1936年的1000美元 · [回看 09:08](https://www.bilibili.com/video/BV19zkHBWErC/?t=548)*
 
@@ -68,7 +68,7 @@
 
 ## 《千刀千法》
 
-[![第 0 课图 04　英文原著与中文版本](images/00/04.jpg)](images/00/04.jpg)
+[![第 0 课图 04　英文原著与中文版本](../../docs/assets/handouts/qiandao-00/00/04.webp)](../../docs/assets/handouts/qiandao-00/00/04.webp)
 
 *图 04　英文原著与中文版本 · [回看 10:35](https://www.bilibili.com/video/BV19zkHBWErC/?t=635)*
 
@@ -82,7 +82,7 @@
 
 所以我们就来到这个封面了。
 
-[![第 0 课图 05　《千刀千法》](images/00/05.jpg)](images/00/05.jpg)
+[![第 0 课图 05　《千刀千法》](../../docs/assets/handouts/qiandao-00/00/05.webp)](../../docs/assets/handouts/qiandao-00/00/05.webp)
 
 *图 05　《千刀千法》 · [回看 12:09](https://www.bilibili.com/video/BV19zkHBWErC/?t=729)*
 
@@ -96,7 +96,7 @@
 
 然后还是要强调一下，课程的全部内容仅用于教学。不含任何的投资建议。请自主决策，自负盈亏。我这个是教大家怎么看这本书。最关键的还是你们看了这本书之后，根据你们的实际情况、根据你们的特长，避开你们的劣势，自己去学以致用，去实践。
 
-[![第 0 课图 06　四大原则](images/00/06.jpg)](images/00/06.jpg)
+[![第 0 课图 06　四大原则](../../docs/assets/handouts/qiandao-00/00/06.webp)](../../docs/assets/handouts/qiandao-00/00/06.webp)
 
 *图 06　四大原则 · [回看 14:39](https://www.bilibili.com/video/BV19zkHBWErC/?t=879)*
 
@@ -106,7 +106,7 @@
 
 ## 商人的价值
 
-[![第 0 课图 07　商人的价值、商业周期与让利](images/00/07.jpg)](images/00/07.jpg)
+[![第 0 课图 07　商人的价值、商业周期与让利](../../docs/assets/handouts/qiandao-00/00/07.webp)](../../docs/assets/handouts/qiandao-00/00/07.webp)
 
 *图 07　商人的价值、商业周期与让利 · [回看 15:40](https://www.bilibili.com/video/BV19zkHBWErC/?t=940)*
 
@@ -142,7 +142,7 @@ Know-how，是吧，How 是关键。
 
 ## 做生意
 
-[![第 0 课图 08　做生意](images/00/08.jpg)](images/00/08.jpg)
+[![第 0 课图 08　做生意](../../docs/assets/handouts/qiandao-00/00/08.webp)](../../docs/assets/handouts/qiandao-00/00/08.webp)
 
 *图 08　做生意 · [回看 21:30](https://www.bilibili.com/video/BV19zkHBWErC/?t=1290)*
 
@@ -150,7 +150,7 @@ Know-how，是吧，How 是关键。
 
 你要去理解这句话，你就要学习本系列课程。
 
-[![第 0 课图 09　出租技能与信息差](images/00/09.jpg)](images/00/09.jpg)
+[![第 0 课图 09　出租技能与信息差](../../docs/assets/handouts/qiandao-00/00/09.webp)](../../docs/assets/handouts/qiandao-00/00/09.webp)
 
 *图 09　出租技能与信息差 · [回看 22:19](https://www.bilibili.com/video/BV19zkHBWErC/?t=1339)*
 

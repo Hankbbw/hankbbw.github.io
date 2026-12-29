@@ -4,7 +4,7 @@
 
 ## 第五课学什么？
 
-[![第 5 课图 01　盈利还是盈利能力？](images/05/01.jpg)](images/05/01.jpg)
+[![第 5 课图 01　盈利还是盈利能力？](../../docs/assets/handouts/neff-05/05/01.webp)](../../docs/assets/handouts/neff-05/05/01.webp)
 
 *图 01　盈利还是盈利能力？ · [回看 00:00](https://www.bilibili.com/video/BV1hc41197BE/?t=0)*
 
@@ -16,13 +16,13 @@
 
 第二个就是你学完本课之后，你就能够理解电视剧《大时代》最后方展博找三大富豪借运气是什么意思。你要理解白衣骑士这个概念，才能够理解这些，然后才能够让你在创业和做生意的过程当中，头脑更加清晰，目光更加长远。
 
-[![第 5 课图 02　花旗传奇](images/05/02.jpg)](images/05/02.jpg)
+[![第 5 课图 02　花旗传奇](../../docs/assets/handouts/neff-05/05/02.webp)](../../docs/assets/handouts/neff-05/05/02.webp)
 
 *图 02　花旗传奇 · [回看 01:56](https://www.bilibili.com/video/BV1hc41197BE/?t=116)*
 
 那么在《约翰·聂夫的成功投资》这本书里面，它的序幕叫做“花旗传奇”。这个也是很多人对约翰·聂夫津津乐道的一件事情，因为他成功地反败为胜了。这也是一个长期主义者胜利的一个很经典的例子。但是如果真的如他描述的这样子来成功的话，那我何必开这一课呢？同意的请扣 1。带着批判的思维去学习的话，才能够学到弦外之音。
 
-[![第 5 课图 03　约翰·聂夫在花旗一役反败为胜的真相](images/05/03.jpg)](images/05/03.jpg)
+[![第 5 课图 03　约翰·聂夫在花旗一役反败为胜的真相](../../docs/assets/handouts/neff-05/05/03.webp)](../../docs/assets/handouts/neff-05/05/03.webp)
 
 *图 03　约翰·聂夫在花旗一役反败为胜的真相 · [回看 02:41](https://www.bilibili.com/video/BV1hc41197BE/?t=161)*
 
@@ -30,13 +30,13 @@
 
 那么收藏夹里面有 4+1，4+1 可以在收藏夹里面找到，也可以在合集里面找到。学做生意，学坐标原则，走在图形前面。建议创业者、生意人和企业管理者。坚持学习，把“坚持学习”打在屏幕上。衡量式参与，这个是一种非常重要的思维，非常重要的素质，帮助你应对人生各种不确定性。当然了，课程全部内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。
 
-[![第 5 课图 04　约翰·聂夫的秘密](images/05/04.jpg)](images/05/04.jpg)
+[![第 5 课图 04　约翰·聂夫的秘密](../../docs/assets/handouts/neff-05/05/04.webp)](../../docs/assets/handouts/neff-05/05/04.webp)
 
 *图 04　约翰·聂夫的秘密 · [回看 03:53](https://www.bilibili.com/video/BV1hc41197BE/?t=233)*
 
 那么在正式课程之前，我们还是有一些互动的。约翰·聂夫每周六下午一点钟就会不见了踪影，去进行不为人知的阅读。那么他是学什么呢？A，奇衡 DK 收藏夹的 4+1+1，还是《华尔街日报》呢？当然一直坚持听课的小伙伴都知道，那肯定是《华尔街日报》了，对吧？但是我对每一个小伙伴的要求就是，每个星期拿一点时间出来，如果我更新了，你就看更新，没有更新，爬楼复习，好不好？有四百多个视频课，免费给大家去充电、学习、提升。
 
-[![第 5 课图 05　家国原则、息价原则、取舍原则和坐标原则](images/05/05.jpg)](images/05/05.jpg)
+[![第 5 课图 05　家国原则、息价原则、取舍原则和坐标原则](../../docs/assets/handouts/neff-05/05/05.webp)](../../docs/assets/handouts/neff-05/05/05.webp)
 
 *图 05　家国原则、息价原则、取舍原则和坐标原则 · [回看 04:40](https://www.bilibili.com/video/BV1hc41197BE/?t=280)*
 
@@ -44,29 +44,29 @@
 
 ## 奇衡 DK 三步取舍
 
-[![第 5 课图 06　温故知新](images/05/06.jpg)](images/05/06.jpg)
+[![第 5 课图 06　温故知新](../../docs/assets/handouts/neff-05/05/06.webp)](../../docs/assets/handouts/neff-05/05/06.webp)
 
 *图 06　温故知新 · [回看 05:25](https://www.bilibili.com/video/BV1hc41197BE/?t=325)*
 
-[![第 5 课图 07　先找买家，否则你就是买家](images/05/07.jpg)](images/05/07.jpg)
+[![第 5 课图 07　先找买家，否则你就是买家](../../docs/assets/handouts/neff-05/05/07.webp)](../../docs/assets/handouts/neff-05/05/07.webp)
 
 *图 07　先找买家，否则你就是买家 · [回看 05:29](https://www.bilibili.com/video/BV1hc41197BE/?t=329)*
 
 好，温故知新，我们快速过一过，赶紧进入重点内容。我们第一课主要是三步取舍里面的第一步，就是你先找到买家，再去运作你的生意。你没有找到买家，你希望先去展开一个生意，拿货或者说开店，那么你很有可能就会失败了。
 
-[![第 5 课图 08　价格 A](images/05/08.jpg)](images/05/08.jpg)
+[![第 5 课图 08　价格 A](../../docs/assets/handouts/neff-05/05/08.webp)](../../docs/assets/handouts/neff-05/05/08.webp)
 
 *图 08　价格 A · [回看 05:50](https://www.bilibili.com/video/BV1hc41197BE/?t=350)*
 
 那么第二步的原则就是你发现了买家之后怎么办？你要找到有成本优势的货源，如果你找不到，那你就只能放弃了。
 
-[![第 5 课图 09　价格 B](images/05/09.jpg)](images/05/09.jpg)
+[![第 5 课图 09　价格 B](../../docs/assets/handouts/neff-05/05/09.webp)](../../docs/assets/handouts/neff-05/05/09.webp)
 
 *图 09　价格 B · [回看 06:02](https://www.bilibili.com/video/BV1hc41197BE/?t=362)*
 
 那么当你找到了足够多的买家，找到了有成本优势的货源之后，你要怎么办？你要怎么办？你要看一看这门生意究竟是一个长期生意还是一个短期生意。长期生意的话，它一定是有租这种概念在里面，租金的租，租这种概念在里面。短期生意的话，它就是依赖于市场竞争、市场博弈，这个运气成分比较大，不确定性比较大。
 
-[![第 5 课图 10　奇衡 DK 三步取舍](images/05/10.jpg)](images/05/10.jpg)
+[![第 5 课图 10　奇衡 DK 三步取舍](../../docs/assets/handouts/neff-05/05/10.webp)](../../docs/assets/handouts/neff-05/05/10.webp)
 
 *图 10　奇衡 DK 三步取舍 · [回看 06:32](https://www.bilibili.com/video/BV1hc41197BE/?t=392)*
 
@@ -74,13 +74,13 @@
 
 那第三步就是有租者取，无租者舍，或者说无租者就做短一点。这个你可以在前面的课程里面复习，可以看到。
 
-[![第 5 课图 11　用租来回本](images/05/11.jpg)](images/05/11.jpg)
+[![第 5 课图 11　用租来回本](../../docs/assets/handouts/neff-05/05/11.webp)](../../docs/assets/handouts/neff-05/05/11.webp)
 
 *图 11　用租来回本 · [回看 07:28](https://www.bilibili.com/video/BV1hc41197BE/?t=448)*
 
 那么你去做一门生意，如果要把它打造成自己的事业的话，你要判断这门生意里面有没有租这种性质。有的话，你就要确认你有没有足够的流动性，有没有足够的钱，去熬到用租来回本。如果这个都 OK 了，那么你可以放心去在这个赛道上长跑，坚持你的长期主义。这个也是约翰·聂夫 TRR 公式的核心思想。
 
-[![第 5 课图 12　弱周期产业特征](images/05/12.jpg)](images/05/12.jpg)
+[![第 5 课图 12　弱周期产业特征](../../docs/assets/handouts/neff-05/05/12.webp)](../../docs/assets/handouts/neff-05/05/12.webp)
 
 *图 12　弱周期产业特征 · [回看 07:59](https://www.bilibili.com/video/BV1hc41197BE/?t=479)*
 
@@ -94,7 +94,7 @@
 
 ## 图息差还是图家底？
 
-[![第 5 课图 13　银行家，那个晴天送伞的人](images/05/13.jpg)](images/05/13.jpg)
+[![第 5 课图 13　银行家，那个晴天送伞的人](../../docs/assets/handouts/neff-05/05/13.webp)](../../docs/assets/handouts/neff-05/05/13.webp)
 
 *图 13　银行家，那个晴天送伞的人 · [回看 09:56](https://www.bilibili.com/video/BV1hc41197BE/?t=596)*
 
@@ -104,7 +104,7 @@
 
 ## 产业景气度周而复始
 
-[![第 5 课图 14　景气周期的跨度是什么决定的？](images/05/14.jpg)](images/05/14.jpg)
+[![第 5 课图 14　景气周期的跨度是什么决定的？](../../docs/assets/handouts/neff-05/05/14.webp)](../../docs/assets/handouts/neff-05/05/14.webp)
 
 *图 14　景气周期的跨度是什么决定的？ · [回看 10:49](https://www.bilibili.com/video/BV1hc41197BE/?t=649)*
 
@@ -140,7 +140,7 @@
 
 ## 入不敷出和资不抵债
 
-[![第 5 课图 15　生意入不敷出临界](images/05/15.jpg)](images/05/15.jpg)
+[![第 5 课图 15　生意入不敷出临界](../../docs/assets/handouts/neff-05/05/15.webp)](../../docs/assets/handouts/neff-05/05/15.webp)
 
 *图 15　生意入不敷出临界 · [回看 17:56](https://www.bilibili.com/video/BV1hc41197BE/?t=1076)*
 
@@ -150,7 +150,7 @@
 
 那么这个过程当中最可怕的一点就是很多人没有这个心理准备，因为他们的思想还停留在晴天送伞的时候，来评估自己手上的这些资产。他会觉得自己手上资产很值钱，他没想到这个行业景气度往下走的过程当中，非常低迷的时候，或者说持续几年的低迷的时候，他当年的那些优质资产，在别人眼中都变成了有毒资产，它的赚钱能力大幅下降。这个会加剧了这种资不抵债的一个风险。
 
-[![第 5 课图 16　及时融资，熨平周期收入波动](images/05/16.jpg)](images/05/16.jpg)
+[![第 5 课图 16　及时融资，熨平周期收入波动](../../docs/assets/handouts/neff-05/05/16.webp)](../../docs/assets/handouts/neff-05/05/16.webp)
 
 *图 16　及时融资，熨平周期收入波动 · [回看 19:39](https://www.bilibili.com/video/BV1hc41197BE/?t=1179)*
 
@@ -164,7 +164,7 @@
 
 ## 拉美危机和地产危机
 
-[![第 5 课图 17　拉丁美洲失去的十年](images/05/17.jpg)](images/05/17.jpg)
+[![第 5 课图 17　拉丁美洲失去的十年](../../docs/assets/handouts/neff-05/05/17.webp)](../../docs/assets/handouts/neff-05/05/17.webp)
 
 *图 17　拉丁美洲失去的十年 · [回看 21:43](https://www.bilibili.com/video/BV1hc41197BE/?t=1303)*
 
@@ -184,7 +184,7 @@
 
 所以说这个银行家晴天送伞、雨天收伞，这个最典型的就是美联储。你要知道他们是怎么做事情的，你就心里面有准备。
 
-[![第 5 课图 18　美国房价节节攀升](images/05/18.jpg)](images/05/18.jpg)
+[![第 5 课图 18　美国房价节节攀升](../../docs/assets/handouts/neff-05/05/18.webp)](../../docs/assets/handouts/neff-05/05/18.webp)
 
 *图 18　美国房价节节攀升 · [回看 25:45](https://www.bilibili.com/video/BV1hc41197BE/?t=1545)*
 
@@ -200,7 +200,7 @@
 
 很多人就是没有办法判断，就是可预见的一个未来，或者说临近的未来，它的经济周期是怎么样的，所以导致很多人这个家庭财富的积累遇到很多挫折。
 
-[![第 5 课图 19　银行不良贷款风险临界](images/05/19.jpg)](images/05/19.jpg)
+[![第 5 课图 19　银行不良贷款风险临界](../../docs/assets/handouts/neff-05/05/19.webp)](../../docs/assets/handouts/neff-05/05/19.webp)
 
 *图 19　银行不良贷款风险临界 · [回看 27:45](https://www.bilibili.com/video/BV1hc41197BE/?t=1665)*
 
@@ -214,7 +214,7 @@
 
 ## 花旗银行是怎么样逆转这个劣势的？
 
-[![第 5 课图 20　带着批判的思维去读书](images/05/20.jpg)](images/05/20.jpg)
+[![第 5 课图 20　带着批判的思维去读书](../../docs/assets/handouts/neff-05/05/20.webp)](../../docs/assets/handouts/neff-05/05/20.webp)
 
 *图 20　带着批判的思维去读书 · [回看 29:46](https://www.bilibili.com/video/BV1hc41197BE/?t=1786)*
 
@@ -230,7 +230,7 @@
 
 ## 白衣骑士
 
-[![第 5 课图 21　白衣骑士](images/05/21.jpg)](images/05/21.jpg)
+[![第 5 课图 21　白衣骑士](../../docs/assets/handouts/neff-05/05/21.webp)](../../docs/assets/handouts/neff-05/05/21.webp)
 
 *图 21　白衣骑士 · [回看 31:44](https://www.bilibili.com/video/BV1hc41197BE/?t=1904)*
 
@@ -246,7 +246,7 @@
 
 但是花旗银行找到了它的白衣骑士。这个在约翰·聂夫的书里面是没有提到半个字的。这里作为这本书的一个学习的辅助，辅助的一个材料，给你们补充完整。
 
-[![第 5 课图 22　定期沟通的机制](images/05/22.jpg)](images/05/22.jpg)
+[![第 5 课图 22　定期沟通的机制](../../docs/assets/handouts/neff-05/05/22.webp)](../../docs/assets/handouts/neff-05/05/22.webp)
 
 *图 22　定期沟通的机制 · [回看 34:20](https://www.bilibili.com/video/BV1hc41197BE/?t=2060)*
 
@@ -260,7 +260,7 @@
 
 ## 方展博找三大富豪借运气
 
-[![第 5 课图 23　方展博找三大富豪借运气](images/05/23.jpg)](images/05/23.jpg)
+[![第 5 课图 23　方展博找三大富豪借运气](../../docs/assets/handouts/neff-05/05/23.webp)](../../docs/assets/handouts/neff-05/05/23.webp)
 
 *图 23　方展博找三大富豪借运气 · [回看 35:58](https://www.bilibili.com/video/BV1hc41197BE/?t=2158)*
 
@@ -284,7 +284,7 @@
 
 ## 瓦利德的第一桶金
 
-[![第 5 课图 24　阿拉伯的沃伦·巴菲特](images/05/24.jpg)](images/05/24.jpg)
+[![第 5 课图 24　阿拉伯的沃伦·巴菲特](../../docs/assets/handouts/neff-05/05/24.webp)](../../docs/assets/handouts/neff-05/05/24.webp)
 
 *图 24　阿拉伯的沃伦·巴菲特 · [回看 39:24](https://www.bilibili.com/video/BV1hc41197BE/?t=2364)*
 
@@ -298,7 +298,7 @@
 
 ## 花旗银行一战成名
 
-[![第 5 课图 25　花旗银行的危机是怎么解除的？](images/05/25.jpg)](images/05/25.jpg)
+[![第 5 课图 25　花旗银行的危机是怎么解除的？](../../docs/assets/handouts/neff-05/05/25.webp)](../../docs/assets/handouts/neff-05/05/25.webp)
 
 *图 25　花旗银行的危机是怎么解除的？ · [回看 41:27](https://www.bilibili.com/video/BV1hc41197BE/?t=2487)*
 
@@ -318,7 +318,7 @@
 
 然后瓦利德的话，当时是拿出了自己一半的身家来纾困花旗，当时他 35 岁。35 岁，年轻有为啊！
 
-[![第 5 课图 26　Invest the Best](images/05/26.jpg)](images/05/26.jpg)
+[![第 5 课图 26　Invest the Best](../../docs/assets/handouts/neff-05/05/26.webp)](../../docs/assets/handouts/neff-05/05/26.webp)
 
 *图 26　Invest the Best · [回看 44:31](https://www.bilibili.com/video/BV1hc41197BE/?t=2671)*
 
@@ -326,7 +326,7 @@
 
 ## 萝卜青菜，各有所爱
 
-[![第 5 课图 27　骑骆驼的白衣骑士](images/05/27.jpg)](images/05/27.jpg)
+[![第 5 课图 27　骑骆驼的白衣骑士](../../docs/assets/handouts/neff-05/05/27.webp)](../../docs/assets/handouts/neff-05/05/27.webp)
 
 *图 27　骑骆驼的白衣骑士 · [回看 45:01](https://www.bilibili.com/video/BV1hc41197BE/?t=2701)*
 
@@ -334,7 +334,7 @@
 
 最后点题了，One man’s meat is another man’s poison. 翻译，萝卜青菜，各有所爱。所以我一直提倡什么？精卫填海的精神。你认为正确的事情，你愿意为这件事情坚持多久呢？打在屏幕上，坚持多久啊？能坚持到这一刻了，我相信你会坚持，坚持听完的应该都是铁粉，对吧？
 
-[![第 5 课图 28　期待第六课](images/05/28.jpg)](images/05/28.jpg)
+[![第 5 课图 28　期待第六课](../../docs/assets/handouts/neff-05/05/28.webp)](../../docs/assets/handouts/neff-05/05/28.webp)
 
 *图 28　期待第六课 · [回看 45:52](https://www.bilibili.com/video/BV1hc41197BE/?t=2752)*
 

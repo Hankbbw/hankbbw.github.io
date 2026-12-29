@@ -4,7 +4,7 @@
 
 ## 成本！成本！成本！
 
-[![第 19 课图 01　成本！成本！成本！](images/19/01.jpg)](images/19/01.jpg)
+[![第 19 课图 01　成本！成本！成本！](../../docs/assets/handouts/qiandao-19/19/01.webp)](../../docs/assets/handouts/qiandao-19/19/01.webp)
 
 *图 01　成本！成本！成本！ · [回看 00:00](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=0)*
 
@@ -24,7 +24,7 @@
 
 ## 鸡肉冻
 
-[![第 19 课图 02　三种凝冻肉糕](images/19/02.jpg)](images/19/02.jpg)
+[![第 19 课图 02　三种凝冻肉糕](../../docs/assets/handouts/qiandao-19/19/02.webp)](../../docs/assets/handouts/qiandao-19/19/02.webp)
 
 *图 02　三种凝冻肉糕 · [回看 02:18](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=138)*
 
@@ -32,7 +32,7 @@
 
 中间这个刚才介绍过了，这个 chicken terrine。然后右手边的这个是我自己命名为“韭菜肉冻”，知道的打在屏幕上。
 
-[![第 19 课图 03　鸡肉冻创业单选题](images/19/03.jpg)](images/19/03.jpg)
+[![第 19 课图 03　鸡肉冻创业单选题](../../docs/assets/handouts/qiandao-19/19/03.webp)](../../docs/assets/handouts/qiandao-19/19/03.webp)
 
 *图 03　鸡肉冻创业单选题 · [回看 03:09](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=189)*
 
@@ -46,19 +46,19 @@ A，去菜市场买鸡肉，加工后在菜市场卖。打在屏幕上。B，去
 
 那究竟在《千刀千法》里面，这个成功的做法是怎么样子的呢？然后它有什么推广价值呢？还是要有仪式感，请把“坚持学习”打在屏幕上，要看到满屏幕都是“坚持学习”。所有在二、三季度没有及时学习这个《千刀千法》Selling系列的小伙伴，这个我要专门录一个视频，还要为他们吟诗一首，《九月九日忆山东兄弟》，对不对？
 
-[![第 19 课图 04　反直觉的常识](images/19/04.jpg)](images/19/04.jpg)
+[![第 19 课图 04　反直觉的常识](../../docs/assets/handouts/qiandao-19/19/04.webp)](../../docs/assets/handouts/qiandao-19/19/04.webp)
 
 *图 04　反直觉的常识 · [回看 05:15](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=315)*
 
 如果你不储备反直觉的常识，那么你将困于反常识的直觉。我看到一个三个课先听哪一个的投票，我们下一课就讲这个机器人，机器人在餐馆和酒店的应用场景，没大家想象那么简单。
 
-[![第 19 课图 05　《千刀千法》课程目录](images/19/05.jpg)](images/19/05.jpg)
+[![第 19 课图 05　《千刀千法》课程目录](../../docs/assets/handouts/qiandao-19/19/05.webp)](../../docs/assets/handouts/qiandao-19/19/05.webp)
 
 *图 05　《千刀千法》课程目录 · [回看 05:41](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=341)*
 
 《千刀千法》前面第一章、第二章各选了八个课出来，比较有代表性的，你们可以去爬楼学习，学做生意，研究公司基本面。然后“4+1+3”我列在这里了，“4+1+3”它解决什么问题，列在这里了。还有就是还没有关注这个“吃好吃好的玉米”，要关注一下。那边是我要建设的一个健康社交大本营，所有相关的一些笔记，我到时候会投放在那边。
 
-[![第 19 课图 06　四大原则](images/19/06.jpg)](images/19/06.jpg)
+[![第 19 课图 06　四大原则](../../docs/assets/handouts/qiandao-19/19/06.webp)](../../docs/assets/handouts/qiandao-19/19/06.webp)
 
 *图 06　四大原则 · [回看 06:19](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=379)*
 
@@ -66,7 +66,7 @@ A，去菜市场买鸡肉，加工后在菜市场卖。打在屏幕上。B，去
 
 ## Knapp 一家
 
-[![第 19 课图 07　Knapp 一家](images/19/07.jpg)](images/19/07.jpg)
+[![第 19 课图 07　Knapp 一家](../../docs/assets/handouts/qiandao-19/19/07.webp)](../../docs/assets/handouts/qiandao-19/19/07.webp)
 
 *图 07　Knapp 一家 · [回看 06:39](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=399)*
 
@@ -140,7 +140,7 @@ A，去菜市场买鸡肉，加工后在菜市场卖。打在屏幕上。B，去
 
 ## 鸡骨泥与压力锅
 
-[![第 19 课图 08　鸡骨泥](images/19/08.jpg)](images/19/08.jpg)
+[![第 19 课图 08　鸡骨泥](../../docs/assets/handouts/qiandao-19/19/08.webp)](../../docs/assets/handouts/qiandao-19/19/08.webp)
 
 *图 08　鸡骨泥 · [回看 22:48](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=1368)*
 
@@ -150,7 +150,7 @@ A，去菜市场买鸡肉，加工后在菜市场卖。打在屏幕上。B，去
 
 好，来了，到了这个烹饪环节了。
 
-[![第 19 课图 09　压力锅与分层肉糕](images/19/09.jpg)](images/19/09.jpg)
+[![第 19 课图 09　压力锅与分层肉糕](../../docs/assets/handouts/qiandao-19/19/09.webp)](../../docs/assets/handouts/qiandao-19/19/09.webp)
 
 *图 09　压力锅与分层肉糕 · [回看 23:28](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=1408)*
 
@@ -170,7 +170,7 @@ A，去菜市场买鸡肉，加工后在菜市场卖。打在屏幕上。B，去
 
 ## 加水与定价
 
-[![第 19 课图 10　加水与定价](images/19/10.jpg)](images/19/10.jpg)
+[![第 19 课图 10　加水与定价](../../docs/assets/handouts/qiandao-19/19/10.webp)](../../docs/assets/handouts/qiandao-19/19/10.webp)
 
 *图 10　加水与定价 · [回看 27:43](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=1663)*
 
@@ -194,7 +194,7 @@ A，去菜市场买鸡肉，加工后在菜市场卖。打在屏幕上。B，去
 
 ## 极致成本
 
-[![第 19 课图 11　极致成本与消费者剩余](images/19/11.jpg)](images/19/11.jpg)
+[![第 19 课图 11　极致成本与消费者剩余](../../docs/assets/handouts/qiandao-19/19/11.webp)](../../docs/assets/handouts/qiandao-19/19/11.webp)
 
 *图 11　极致成本与消费者剩余 · [回看 31:39](https://www.bilibili.com/video/BV1uKxW6mEZm/?t=1899)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.28 · [今日头条原视频 ↗](https://www.toutiao.com/video/7035495555279258119/)
 
-[![第 074 课图 01　原课件](images/074-01.jpg)](images/074-01.jpg)
+[![第 074 课图 01　原课件](../../docs/assets/handouts/bonds-074/074-01.webp)](../../docs/assets/handouts/bonds-074/074-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7035495555279258119/?t=0)*
 
@@ -10,7 +10,7 @@
 
 这本书为什么我专门拿出来讲呢？因为它会以真正的史实来见证各种各样的这个试验，货币试验、国债试验。所以的话是很有学习的价值的。记得长按点赞，强烈推荐的啊。
 
-[![第 074 课图 02　原课件](images/074-02.jpg)](images/074-02.jpg)
+[![第 074 课图 02　原课件](../../docs/assets/handouts/bonds-074/074-02.webp)](../../docs/assets/handouts/bonds-074/074-02.webp)
 
 *图 02 · [回看 00:40](https://www.toutiao.com/video/7035495555279258119/?t=40)*
 
@@ -22,7 +22,7 @@
 
 那为什么无息的纸币没有被付息的国债驱逐呢？你持有纸币没有利息，你为什么会持有纸币呢？这个在南北战争的时候，给到了这个学者很重要的一个试验的数据。
 
-[![第 074 课图 03　原课件](images/074-03.jpg)](images/074-03.jpg)
+[![第 074 课图 03　原课件](../../docs/assets/handouts/bonds-074/074-03.webp)](../../docs/assets/handouts/bonds-074/074-03.webp)
 
 *图 03 · [回看 02:04](https://www.toutiao.com/video/7035495555279258119/?t=124)*
 

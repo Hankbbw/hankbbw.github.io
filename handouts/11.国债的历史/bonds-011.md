@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.26 · [今日头条原视频 ↗](https://www.toutiao.com/video/6977774139239039495/)
 
-[![第 011 课图 01　原课件](images/011-01.jpg)](images/011-01.jpg)
+[![第 011 课图 01　原课件](../../docs/assets/handouts/bonds-011/011-01.webp)](../../docs/assets/handouts/bonds-011/011-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6977774139239039495/?t=0)*
 
@@ -10,13 +10,13 @@
 
 这节课讲一下日本最早的国债，阿姨修铁路。这句是一个字面是中文的日文，当这句话有女生跟你说或者男生跟你说的时候，气氛就会暧昧起来。但实际上呢，这只是让我联想到，他当时真的是为了修铁路，所以通过融资发债来信用扩张，信用扩张呢来搞基建。这个是每一个国家崛起的必经之路。
 
-[![第 011 课图 02　原课件](images/011-02.jpg)](images/011-02.jpg)
+[![第 011 课图 02　原课件](../../docs/assets/handouts/bonds-011/011-02.webp)](../../docs/assets/handouts/bonds-011/011-02.webp)
 
 *图 02 · [回看 00:34](https://www.toutiao.com/video/6977774139239039495/?t=34)*
 
 所以在DK读书会，每课学点金融史的这节课里面，讲讲《国债的历史》，是吧，一定要讲讲日本最早的国债，也是为了修铁路的。
 
-[![第 011 课图 03　原课件](images/011-03.jpg)](images/011-03.jpg)
+[![第 011 课图 03　原课件](../../docs/assets/handouts/bonds-011/011-03.webp)](../../docs/assets/handouts/bonds-011/011-03.webp)
 
 *图 03 · [回看 01:04](https://www.toutiao.com/video/6977774139239039495/?t=64)*
 

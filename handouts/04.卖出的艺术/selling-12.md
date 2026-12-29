@@ -4,7 +4,7 @@
 
 ## 奇衡DK粉丝期中考
 
-[![第 12 课图 01　奇衡DK粉丝期中考](images/12/01.jpg)](images/12/01.jpg)
+[![第 12 课图 01　奇衡DK粉丝期中考](../../docs/assets/handouts/selling-12/12/01.webp)](../../docs/assets/handouts/selling-12/12/01.webp)
 
 *图 01　奇衡DK粉丝期中考 · [回看 00:00](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=0)*
 
@@ -18,7 +18,7 @@
 
 强调一下，这个课程里面所有的内容仅用于教学案例，不含任何的投资建议，请自主决策，自负盈亏，也不谈合作。
 
-[![第 12 课图 02　练习1](images/12/v91.jpg)](images/12/v91.jpg)
+[![第 12 课图 02　练习1](../../docs/assets/handouts/selling-10/10/13.webp)](../../docs/assets/handouts/selling-10/10/13.webp)
 
 *图 02　练习1 · [回看 01:31](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=91)*
 
@@ -26,7 +26,7 @@
 
 ## 继续领悟《关于止损的六个要点》
 
-[![第 12 课图 03　继续领悟《关于止损的六个要点》](images/12/02.jpg)](images/12/02.jpg)
+[![第 12 课图 03　继续领悟《关于止损的六个要点》](../../docs/assets/handouts/selling-12/12/02.webp)](../../docs/assets/handouts/selling-12/12/02.webp)
 
 *图 03　继续领悟《关于止损的六个要点》 · [回看 01:50](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=110)*
 
@@ -36,7 +36,7 @@
 
 那么市场的波动通常就是为了把绝大多数人扫出去，就完成一个回调。那么D点年线，是中长线投资者的一个止损位。这些都是参考来的，每个人根据自己的情况不一样，自己设定，好吧？
 
-[![第 12 课图 04　期中考](images/12/v172.jpg)](images/12/v172.jpg)
+[![第 12 课图 04　期中考](../../docs/assets/handouts/selling-12/12/v172.webp)](../../docs/assets/handouts/selling-12/12/v172.webp)
 
 *图 04　期中考 · [回看 02:52](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=172)*
 
@@ -44,7 +44,7 @@
 
 然后仅单选，没有什么多选、不定项，没有什么简答题、论述题，没有这些东西，满分100分。那么我们现在就马上开始了，准备好了没有？准备好了请在屏幕上扣一下1。我当你们都准备好了，我当你们都准备好了。
 
-[![第 12 课图 05　PART 1、股德建设＋心法](images/12/v213.jpg)](images/12/v213.jpg)
+[![第 12 课图 05　PART 1、股德建设＋心法](../../docs/assets/handouts/selling-12/12/v213.webp)](../../docs/assets/handouts/selling-12/12/v213.webp)
 
 *图 05　PART 1、股德建设＋心法 · [回看 03:33](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=213)*
 
@@ -52,7 +52,7 @@
 
 ## 股德建设与心法
 
-[![第 12 课图 06　第1题　我的昵称](images/12/03.jpg)](images/12/03.jpg)
+[![第 12 课图 06　第1题　我的昵称](../../docs/assets/handouts/selling-12/12/03.webp)](../../docs/assets/handouts/selling-12/12/03.webp)
 
 *图 06　第1题　我的昵称 · [回看 03:44](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=224)*
 
@@ -62,7 +62,7 @@ A，齐衡，DK是the Dead Knight，来自魔兽世界。B，齐衡DK，DK是多
 
 大家可以作答了，大家可以作答了。那么后面有些题目会比较难一点的，你们就要看完题目之后，把它摁一下暂停，摁一下暂停，然后拿出你们纸和笔去计算一下。剧透一下，有计算题的。三、二、一，下一题了。
 
-[![第 12 课图 07　第2题　奇衡DK四大原则](images/12/04.jpg)](images/12/04.jpg)
+[![第 12 课图 07　第2题　奇衡DK四大原则](../../docs/assets/handouts/selling-12/12/04.webp)](../../docs/assets/handouts/selling-12/12/04.webp)
 
 *图 07　第2题　奇衡DK四大原则 · [回看 04:40](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=280)*
 
@@ -82,7 +82,7 @@ C，取舍原则，愿意通过主动放弃潜在利润来回避潜在风险。D
 
 当然这只是我的倡议，对我的粉丝的倡议，其他的人应该保持独立思考跟独立自主决策。
 
-[![第 12 课图 08　第3题　小明的看盘界面](images/12/05.jpg)](images/12/05.jpg)
+[![第 12 课图 08　第3题　小明的看盘界面](../../docs/assets/handouts/selling-12/12/05.webp)](../../docs/assets/handouts/selling-12/12/05.webp)
 
 *图 08　第3题　小明的看盘界面 · [回看 06:48](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=408)*
 
@@ -96,7 +96,7 @@ A，小明不知道如何调出这个日K线图。B，小明喜欢重仓。C，�
 
 那么日K线的话，它是默认的。分时图跟日K线是默认的，所以不存在说不知道如何调出日K线，是不是？然后什么重仓、均线系统没有提到。这题选D，看月线的，有可能他是一个中长线的投资者。
 
-[![第 12 课图 09　第4题　常用配图的含义](images/12/06.jpg)](images/12/06.jpg)
+[![第 12 课图 09　第4题　常用配图的含义](../../docs/assets/handouts/selling-12/12/06.webp)](../../docs/assets/handouts/selling-12/12/06.webp)
 
 *图 09　第4题　常用配图的含义 · [回看 08:08](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=488)*
 
@@ -112,7 +112,7 @@ A，交易者身处黑暗，心向光明。B，卖艺的精髓在于跑得快。
 
 ## 第五题　下半年的吉祥物
 
-[![第 12 课图 10　第5题　2021年下半年的吉祥物](images/12/07.jpg)](images/12/07.jpg)
+[![第 12 课图 10　第5题　2021年下半年的吉祥物](../../docs/assets/handouts/selling-12/12/07.webp)](../../docs/assets/handouts/selling-12/12/07.webp)
 
 *图 10　第5题　2021年下半年的吉祥物 · [回看 09:21](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=561)*
 
@@ -122,7 +122,7 @@ A，交易者身处黑暗，心向光明。B，卖艺的精髓在于跑得快。
 
 这位同学的这个语文水平有待提高啊。根据我的摸底、沟通，绝大多数的粉丝，坚持看视频的，其实都知道我在说什么了。我就是要有一个筛选，让有准备的人、有功底的人得到提升，好吧？
 
-[![第 12 课图 11　第6题　跌破年线、跌妈不认之后](images/12/08.jpg)](images/12/08.jpg)
+[![第 12 课图 11　第6题　跌破年线、跌妈不认之后](../../docs/assets/handouts/selling-12/12/08.webp)](../../docs/assets/handouts/selling-12/12/08.webp)
 
 *图 11　第6题　跌破年线、跌妈不认之后 · [回看 10:37](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=637)*
 
@@ -130,7 +130,7 @@ A，交易者身处黑暗，心向光明。B，卖艺的精髓在于跑得快。
 
 答案是B，止血贴，来自于我们这个止损那课。你流血不止，快用胶布贴上啊。你这个跌破年线了，在狂跌之后再问我怎么办的话，只能给你一个止血贴了，贴住它吧。
 
-[![第 12 课图 12　第7题　止盈的心法](images/12/09.jpg)](images/12/09.jpg)
+[![第 12 课图 12　第7题　止盈的心法](../../docs/assets/handouts/selling-12/12/09.webp)](../../docs/assets/handouts/selling-12/12/09.webp)
 
 *图 12　第7题　止盈的心法 · [回看 11:21](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=681)*
 
@@ -140,7 +140,7 @@ A，交易者身处黑暗，心向光明。B，卖艺的精髓在于跑得快。
 
 ## 第八题　如何练习绝对盘感？
 
-[![第 12 课图 13　第8题　如何练习绝对盘感？](images/12/10.jpg)](images/12/10.jpg)
+[![第 12 课图 13　第8题　如何练习绝对盘感？](../../docs/assets/handouts/selling-12/12/10.webp)](../../docs/assets/handouts/selling-12/12/10.webp)
 
 *图 13　第8题　如何练习绝对盘感？ · [回看 12:15](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=735)*
 
@@ -152,7 +152,7 @@ A，交易者身处黑暗，心向光明。B，卖艺的精髓在于跑得快。
 
 当然有很多人会选择亏到懂为止，因为他觉得这个临摹的话太辛苦了。这个我包容生物的多样性，人总会有各种各样选择。但是这题答案是B，临摹历史走势。
 
-[![第 12 课图 14　第9题　赢家的自我修养](images/12/11.jpg)](images/12/11.jpg)
+[![第 12 课图 14　第9题　赢家的自我修养](../../docs/assets/handouts/selling-12/12/11.webp)](../../docs/assets/handouts/selling-12/12/11.webp)
 
 *图 14　第9题　赢家的自我修养 · [回看 13:24](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=804)*
 
@@ -162,7 +162,7 @@ A，交易者身处黑暗，心向光明。B，卖艺的精髓在于跑得快。
 
 判断这个方向没办法通过一群人抽样去判断，所以A是错的。不要到处去说自己的头寸，尤其是你的头寸很大的时候，不要到处说。
 
-[![第 12 课图 15　第10题　哪句话对帮助老师提高血压没有用？](images/12/12.jpg)](images/12/12.jpg)
+[![第 12 课图 15　第10题　哪句话对帮助老师提高血压没有用？](../../docs/assets/handouts/selling-12/12/12.webp)](../../docs/assets/handouts/selling-12/12/12.webp)
 
 *图 15　第10题　哪句话对帮助老师提高血压没有用？ · [回看 14:29](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=869)*
 
@@ -186,7 +186,7 @@ A，老师，推个票，要明天涨的那种，还要20CM哦。A选项。B，�
 
 ## 交易实务
 
-[![第 12 课图 16　PART 2、交易实务](images/12/13.jpg)](images/12/13.jpg)
+[![第 12 课图 16　PART 2、交易实务](../../docs/assets/handouts/selling-12/12/13.webp)](../../docs/assets/handouts/selling-12/12/13.webp)
 
 *图 16　PART 2、交易实务 · [回看 17:32](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=1052)*
 
@@ -200,7 +200,7 @@ A，老师，推个票，要明天涨的那种，还要20CM哦。A选项。B，�
 
 ## 第十一题　第一笔交易
 
-[![第 12 课图 17　第11题　第一笔交易应该买不超过多少股？](images/12/14.jpg)](images/12/14.jpg)
+[![第 12 课图 17　第11题　第一笔交易应该买不超过多少股？](../../docs/assets/handouts/selling-12/12/14.webp)](../../docs/assets/handouts/selling-12/12/14.webp)
 
 *图 17　第11题　第一笔交易应该买不超过多少股？ · [回看 18:45](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=1125)*
 
@@ -230,7 +230,7 @@ A，老师，推个票，要明天涨的那种，还要20CM哦。A选项。B，�
 
 然后如果啥都不知道的同学们，应该去爬楼，把卖艺的前11课全部看一遍，再来这边应用。
 
-[![第 12 课图 18　第11题参考](images/12/v1337.jpg)](images/12/v1337.jpg)
+[![第 12 课图 18　第11题参考](../../docs/assets/handouts/selling-12/12/v1337.webp)](../../docs/assets/handouts/selling-12/12/v1337.webp)
 
 *图 18　第11题参考 · [回看 22:17](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=1337)*
 
@@ -264,7 +264,7 @@ A，老师，推个票，要明天涨的那种，还要20CM哦。A选项。B，�
 
 ## 第十二题　加仓止损位
 
-[![第 12 课图 19　第12题　加仓止损位](images/12/15.jpg)](images/12/15.jpg)
+[![第 12 课图 19　第12题　加仓止损位](../../docs/assets/handouts/selling-12/12/15.webp)](../../docs/assets/handouts/selling-12/12/15.webp)
 
 *图 19　第12题　加仓止损位 · [回看 26:55](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=1615)*
 
@@ -290,7 +290,7 @@ A，老师，推个票，要明天涨的那种，还要20CM哦。A选项。B，�
 
 ## 第十三题　小明可加仓不超过多少股？
 
-[![第 12 课图 20　第13题　小明可加仓不超过多少股？](images/12/16.jpg)](images/12/16.jpg)
+[![第 12 课图 20　第13题　小明可加仓不超过多少股？](../../docs/assets/handouts/selling-12/12/16.webp)](../../docs/assets/handouts/selling-12/12/16.webp)
 
 *图 20　第13题　小明可加仓不超过多少股？ · [回看 30:13](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=1813)*
 
@@ -340,7 +340,7 @@ A，9200股。B，1800股。C，100股。D，已经不可以加仓了。你们�
 
 ## 第十四题　小明浮亏多少？
 
-[![第 12 课图 21　第14题　急跌到7.4，此时小明浮亏多少？](images/12/17.jpg)](images/12/17.jpg)
+[![第 12 课图 21　第14题　急跌到7.4，此时小明浮亏多少？](../../docs/assets/handouts/selling-12/12/17.webp)](../../docs/assets/handouts/selling-12/12/17.webp)
 
 *图 21　第14题　急跌到7.4，此时小明浮亏多少？ · [回看 37:36](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=2256)*
 
@@ -348,7 +348,7 @@ A，9200股。B，1800股。C，100股。D，已经不可以加仓了。你们�
 
 应该不用看选项吧？还有人需要看选项吗？选项有意义吗？选项我都是乱写的，其他三个错误选项我都是乱写的。然后你也很难通过选项来代入某一个公式来算，你要自己会算。其实这个是算术题、计算题。
 
-[![第 12 课图 22　第14题参考](images/12/v2328.jpg)](images/12/v2328.jpg)
+[![第 12 课图 22　第14题参考](../../docs/assets/handouts/selling-12/12/v2328.webp)](../../docs/assets/handouts/selling-12/12/v2328.webp)
 
 *图 22　第14题参考 · [回看 38:48](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=2328)*
 
@@ -364,7 +364,7 @@ A，9200股。B，1800股。C，100股。D，已经不可以加仓了。你们�
 
 ## 第十五题　在7.4加仓
 
-[![第 12 课图 23　第15题　如果小明计划在7.4加仓](images/12/18.jpg)](images/12/18.jpg)
+[![第 12 课图 23　第15题　如果小明计划在7.4加仓](../../docs/assets/handouts/selling-12/12/18.webp)](../../docs/assets/handouts/selling-12/12/18.webp)
 
 *图 23　第15题　如果小明计划在7.4加仓 · [回看 40:10](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=2410)*
 
@@ -396,7 +396,7 @@ A，9200股。B，1800股。C，100股。D，已经不可以加仓了。你们�
 
 ## 应对，而不预测
 
-[![第 12 课图 24　应对，而不预测](images/12/19.jpg)](images/12/19.jpg)
+[![第 12 课图 24　应对，而不预测](../../docs/assets/handouts/selling-12/12/19.webp)](../../docs/assets/handouts/selling-12/12/19.webp)
 
 *图 24　应对，而不预测 · [回看 44:30](https://www.bilibili.com/video/BV1JQ4y1y7ve/?t=2670)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.30 · [今日头条原视频 ↗](https://www.toutiao.com/video/6979274343314358792/)
 
-[![第 014 课图 01　原课件](images/014-01.jpg)](images/014-01.jpg)
+[![第 014 课图 01　原课件](../../docs/assets/handouts/bonds-014/014-01.webp)](../../docs/assets/handouts/bonds-014/014-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6979274343314358792/?t=0)*
 
@@ -10,7 +10,7 @@
 
 之前我们已经讲了这个日本明治维新之后，他通过在伦敦发行这个英镑计价的国债，然后建立了自己的一个辅助地建立了自己的财政体系。那么到后面发生了一些很奇怪的现象，就是他在伦敦市场已经沦为垃圾债了，利率已经接近十个点了，到后面甚至这个战争时期还到达了二十个点。那么为什么这个日本当时仍然在国内，他的国内能够低利率地去发行国债呢？
 
-[![第 014 课图 02　原课件](images/014-02.jpg)](images/014-02.jpg)
+[![第 014 课图 02　原课件](../../docs/assets/handouts/bonds-014/014-02.webp)](../../docs/assets/handouts/bonds-014/014-02.webp)
 
 *图 02 · [回看 01:08](https://www.toutiao.com/video/6979274343314358792/?t=68)*
 
@@ -18,7 +18,7 @@
 
 好，这里有两个重要的概念。
 
-[![第 014 课图 03　原课件](images/014-03.jpg)](images/014-03.jpg)
+[![第 014 课图 03　原课件](../../docs/assets/handouts/bonds-014/014-03.webp)](../../docs/assets/handouts/bonds-014/014-03.webp)
 
 *图 03 · [回看 01:19](https://www.toutiao.com/video/6979274343314358792/?t=79)*
 

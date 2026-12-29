@@ -4,7 +4,7 @@
 
 ## 包茅不入
 
-[![第 21 课图 01　《左传》与包茅不入](images/21/01.jpg)](images/21/01.jpg)
+[![第 21 课图 01　《左传》与包茅不入](../../docs/assets/handouts/qiandao-21/21/01.webp)](../../docs/assets/handouts/qiandao-21/21/01.webp)
 
 *图 01　《左传》与包茅不入 · [回看 00:00](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=0)*
 
@@ -14,7 +14,7 @@
 
 ## 中心留白
 
-[![第 21 课图 02　中心留白](images/21/02.jpg)](images/21/02.jpg)
+[![第 21 课图 02　中心留白](../../docs/assets/handouts/qiandao-21/21/02.webp)](../../docs/assets/handouts/qiandao-21/21/02.webp)
 
 *图 02　中心留白 · [回看 01:09](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=69)*
 
@@ -30,13 +30,13 @@
 
 开讲之前要声明一下，全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 21 课图 03　反直觉的常识](images/21/03.jpg)](images/21/03.jpg)
+[![第 21 课图 03　反直觉的常识](../../docs/assets/handouts/qiandao-21/21/03.webp)](../../docs/assets/handouts/qiandao-21/21/03.webp)
 
 *图 03　反直觉的常识 · [回看 03:43](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=223)*
 
 每课开始之前有些常规的东西要跟大家讲一讲的。比如说你不储备反直觉的常识，那么你将困于反常识的直觉。所以你学习《千刀千法》是为了什么？储备反直觉的常识。
 
-[![第 21 课图 04　《千刀千法》课程目录](images/21/04.jpg)](images/21/04.jpg)
+[![第 21 课图 04　《千刀千法》课程目录](../../docs/assets/handouts/qiandao-21/21/04.webp)](../../docs/assets/handouts/qiandao-21/21/04.webp)
 
 *图 04　《千刀千法》课程目录 · [回看 04:00](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=240)*
 
@@ -46,7 +46,7 @@
 
 右下角是我跟吃好睡好的玉米老师在B站建的一个奇衡DK健康社交大本营，主要是讲这个健康领域的。我到时候也会有一些调研的一些笔记会分享给大家，但是在玉米老师的号，希望大家加关注。
 
-[![第 21 课图 05　四大原则](images/21/05.jpg)](images/21/05.jpg)
+[![第 21 课图 05　四大原则](../../docs/assets/handouts/qiandao-21/21/05.webp)](../../docs/assets/handouts/qiandao-21/21/05.webp)
 
 *图 05　四大原则 · [回看 05:25](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=325)*
 
@@ -54,7 +54,7 @@
 
 ## 每月一百美元的毛毡活儿
 
-[![第 21 课图 06　每月一百美元的毛毡活儿](images/21/06.jpg)](images/21/06.jpg)
+[![第 21 课图 06　每月一百美元的毛毡活儿](../../docs/assets/handouts/qiandao-21/21/06.webp)](../../docs/assets/handouts/qiandao-21/21/06.webp)
 
 *图 06　每月一百美元的毛毡活儿 · [回看 05:58](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=358)*
 
@@ -72,7 +72,7 @@
 
 ## 增值服务
 
-[![第 21 课图 07　增值服务与销售渠道](images/21/07.jpg)](images/21/07.jpg)
+[![第 21 课图 07　增值服务与销售渠道](../../docs/assets/handouts/qiandao-21/21/07.webp)](../../docs/assets/handouts/qiandao-21/21/07.webp)
 
 *图 07　增值服务与销售渠道 · [回看 09:14](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=554)*
 
@@ -106,7 +106,7 @@
 
 ## Varsity Letter
 
-[![第 21 课图 08　Varsity Letter 与 Letterman Jacket](images/21/08.jpg)](images/21/08.jpg)
+[![第 21 课图 08　Varsity Letter 与 Letterman Jacket](../../docs/assets/handouts/qiandao-21/21/08.webp)](../../docs/assets/handouts/qiandao-21/21/08.webp)
 
 *图 08　Varsity Letter 与 Letterman Jacket · [回看 16:41](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=1001)*
 
@@ -120,7 +120,7 @@
 
 然后你出来表演或者怎么样子，你就穿着这样子，人家一眼就看出来，你跟其他那些艺术家的这个模式就是有很大的区分度的，就是这样。
 
-[![第 21 课图 09　Letterman](images/21/09.jpg)](images/21/09.jpg)
+[![第 21 课图 09　Letterman](../../docs/assets/handouts/qiandao-21/21/09.webp)](../../docs/assets/handouts/qiandao-21/21/09.webp)
 
 *图 09　Letterman · [回看 18:55](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=1135)*
 
@@ -134,7 +134,7 @@
 
 ## 经销商与订单
 
-[![第 21 课图 10　经销商与全年订单](images/21/10.jpg)](images/21/10.jpg)
+[![第 21 课图 10　经销商与全年订单](../../docs/assets/handouts/qiandao-21/21/10.webp)](../../docs/assets/handouts/qiandao-21/21/10.webp)
 
 *图 10　经销商与全年订单 · [回看 21:06](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=1266)*
 
@@ -150,7 +150,7 @@
 
 那么如果少数一两家是跟她合作的，那是To B，大家一起来合作，来开发这种服务。这种服务如果只是棒球，它是有季节性的，但如果你把不同的体育项目整合到一起，就发现它可以提供全年比较稳定的订单了，这也成为一个生意。
 
-[![第 21 课图 11　成就型与消费型身份](images/21/11.jpg)](images/21/11.jpg)
+[![第 21 课图 11　成就型与消费型身份](../../docs/assets/handouts/qiandao-21/21/11.webp)](../../docs/assets/handouts/qiandao-21/21/11.webp)
 
 *图 11　成就型与消费型身份 · [回看 23:56](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=1436)*
 
@@ -162,7 +162,7 @@
 
 ## 苞茅之贡
 
-[![第 21 课图 12　《管子》与菁茅](images/21/12.jpg)](images/21/12.jpg)
+[![第 21 课图 12　《管子》与菁茅](../../docs/assets/handouts/qiandao-21/21/12.webp)](../../docs/assets/handouts/qiandao-21/21/12.webp)
 
 *图 12　《管子》与菁茅 · [回看 25:45](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=1545)*
 
@@ -186,7 +186,7 @@
 
 好了，那就有人头铁。有人头铁就是，我就是很牛，我就是不从，我就是不贡，这个苞茅之贡我不贡。
 
-[![第 21 课图 13　苞茅之贡与准入券](images/21/13.jpg)](images/21/13.jpg)
+[![第 21 课图 13　苞茅之贡与准入券](../../docs/assets/handouts/qiandao-21/21/13.webp)](../../docs/assets/handouts/qiandao-21/21/13.webp)
 
 *图 13　苞茅之贡与准入券 · [回看 31:44](https://www.bilibili.com/video/BV1Ua1TzYEhT/?t=1904)*
 

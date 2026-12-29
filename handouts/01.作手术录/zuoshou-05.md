@@ -4,7 +4,7 @@
 
 ## 怎样炒股票才可以赚大钱
 
-[![第 5 课图 01　怎样炒股票才可以赚大钱？](images/05/01.jpg)](images/05/01.jpg)
+[![第 5 课图 01　怎样炒股票才可以赚大钱？](../../docs/assets/handouts/zuoshou-05/05/01.webp)](../../docs/assets/handouts/zuoshou-05/05/01.webp)
 
 *图 01　怎样炒股票才可以赚大钱？ · [回看 00:13](https://www.bilibili.com/video/BV1KA411t7p3/?t=13)*
 
@@ -22,7 +22,7 @@
 
 ## 不求甚解
 
-[![第 5 课图 02　重大价格运动背后的力量](images/05/02.jpg)](images/05/02.jpg)
+[![第 5 课图 02　重大价格运动背后的力量](../../docs/assets/handouts/zuoshou-05/05/02.webp)](../../docs/assets/handouts/zuoshou-05/05/02.webp)
 
 *图 02　重大价格运动背后的力量 · [回看 02:27](https://www.bilibili.com/video/BV1KA411t7p3/?t=147)*
 
@@ -36,7 +36,7 @@
 
 因为交易过程就是你去试错的过程，不是你想清楚逻辑之后再动手的过程。交易的最高境界就是活在当下，不求甚解。不求甚解。
 
-[![第 5 课图 03　追问“凭什么”](images/05/03.jpg)](images/05/03.jpg)
+[![第 5 课图 03　追问“凭什么”](../../docs/assets/handouts/zuoshou-05/05/03.webp)](../../docs/assets/handouts/zuoshou-05/05/03.webp)
 
 *图 03　追问“凭什么” · [回看 04:15](https://www.bilibili.com/video/BV1KA411t7p3/?t=255)*
 
@@ -46,7 +46,7 @@
 
 ## 观察黑麦来交易小麦
 
-[![第 5 课图 04　1925年的黑麦和小麦](images/05/04.jpg)](images/05/04.jpg)
+[![第 5 课图 04　1925年的黑麦和小麦](../../docs/assets/handouts/zuoshou-05/05/04.webp)](../../docs/assets/handouts/zuoshou-05/05/04.webp)
 
 *图 04　1925年的黑麦和小麦 · [回看 04:44](https://www.bilibili.com/video/BV1KA411t7p3/?t=284)*
 
@@ -84,7 +84,7 @@
 
 ## 领头羊跟龙头股
 
-[![第 5 课图 05　领头羊与龙头股](images/05/05.jpg)](images/05/05.jpg)
+[![第 5 课图 05　领头羊与龙头股](../../docs/assets/handouts/zuoshou-05/05/05.webp)](../../docs/assets/handouts/zuoshou-05/05/05.webp)
 
 *图 05　领头羊与龙头股 · [回看 10:24](https://www.bilibili.com/video/BV1KA411t7p3/?t=624)*
 
@@ -102,7 +102,7 @@
 
 ## 2019年和2020年的领头羊
 
-[![第 5 课图 06　5G和电子软件的领头羊](images/05/06.jpg)](images/05/06.jpg)
+[![第 5 课图 06　5G和电子软件的领头羊](../../docs/assets/handouts/zuoshou-05/05/06.webp)](../../docs/assets/handouts/zuoshou-05/05/06.webp)
 
 *图 06　5G和电子软件的领头羊 · [回看 12:35](https://www.bilibili.com/video/BV1KA411t7p3/?t=755)*
 
@@ -110,7 +110,7 @@
 
 还有第二幅图是2019年一季度开始的电子软件板块的领头羊。“国产替代”四个字，把一个没业绩的、亏损的股票，从11块后面拉升到100块。整个电子软件的板块都被它激活了，甚至整个科技股都被它激活了。
 
-[![第 5 课图 07　互联网券商与MCN板块的领头羊](images/05/07.jpg)](images/05/07.jpg)
+[![第 5 课图 07　互联网券商与MCN板块的领头羊](../../docs/assets/handouts/zuoshou-05/05/07.webp)](../../docs/assets/handouts/zuoshou-05/05/07.webp)
 
 *图 07　互联网券商与MCN板块的领头羊 · [回看 13:33](https://www.bilibili.com/video/BV1KA411t7p3/?t=813)*
 
@@ -120,13 +120,13 @@
 
 还有这个2020年的MCN的领头羊，也是三个字的，卖鞋的。后面涉及到一些MCN机构，就是网红、直播网红的一些机构。然后市场不管三七二十一，炒了再说。很多人不理解。当然，我也不会参与这样的交易，绝对不参与。但是它会激活整个板块，它相当于促销的一个吸引人气的工具。
 
-[![第 5 课图 08　领头羊的共同特征](images/05/08.jpg)](images/05/08.jpg)
+[![第 5 课图 08　领头羊的共同特征](../../docs/assets/handouts/zuoshou-05/05/08.webp)](../../docs/assets/handouts/zuoshou-05/05/08.webp)
 
 *图 08　领头羊的共同特征 · [回看 14:47](https://www.bilibili.com/video/BV1KA411t7p3/?t=887)*
 
 这些领头羊的共同特征就是业绩烂、业绩平平，但是它就是狂涨。所以它会给整个板块带来很多的人气。因为后面来的人他的炒作逻辑就是：“这么烂的票都有戏，表明这个板块真的有戏了。”这个就是股民的心理。
 
-[![第 5 课图 09　半导体板块领头羊的股价走势](images/05/09.jpg)](images/05/09.jpg)
+[![第 5 课图 09　半导体板块领头羊的股价走势](../../docs/assets/handouts/zuoshou-05/05/09.webp)](../../docs/assets/handouts/zuoshou-05/05/09.webp)
 
 *图 09　半导体板块领头羊的股价走势 · [回看 15:15](https://www.bilibili.com/video/BV1KA411t7p3/?t=915)*
 
@@ -138,7 +138,7 @@
 
 ## 对于领头羊有两种做法
 
-[![第 5 课图 10　激进做法与保守做法](images/05/10.jpg)](images/05/10.jpg)
+[![第 5 课图 10　激进做法与保守做法](../../docs/assets/handouts/zuoshou-05/05/10.webp)](../../docs/assets/handouts/zuoshou-05/05/10.webp)
 
 *图 10　激进做法与保守做法 · [回看 16:27](https://www.bilibili.com/video/BV1KA411t7p3/?t=987)*
 
@@ -154,7 +154,7 @@
 
 ## 用领头羊来择时，用龙头股来配置
 
-[![第 5 课图 11　用领头羊来择时，用龙头股来配置](images/05/11.jpg)](images/05/11.jpg)
+[![第 5 课图 11　用领头羊来择时，用龙头股来配置](../../docs/assets/handouts/zuoshou-05/05/11.webp)](../../docs/assets/handouts/zuoshou-05/05/11.webp)
 
 *图 11　用领头羊来择时，用龙头股来配置 · [回看 17:59](https://www.bilibili.com/video/BV1KA411t7p3/?t=1079)*
 

@@ -14,7 +14,7 @@
 
 ## 从一开始就一直盈利的头寸
 
-[![第 4 课图 01　从一开始就一直盈利的头寸](images/04/01.jpg)](images/04/01.jpg)
+[![第 4 课图 01　从一开始就一直盈利的头寸](../../docs/assets/handouts/zuoshou-04/04/01.webp)](../../docs/assets/handouts/zuoshou-04/04/01.webp)
 
 *图 01　从一开始就一直盈利的头寸 · [回看 02:24](https://www.bilibili.com/video/BV12A41147mW/?t=144)*
 
@@ -24,7 +24,7 @@
 
 你再过久一点时间你会发现，其实生活跟交易很相似。生活有时候非常顺，你觉得，不可能那么好吧？好事连连发生。但有时候，生活就是不断地打击你，打击得你无力感泛滥。那你能怎么解释呢？你只能够平时日子好的时候，把雨天的柴火都打好，去收起来，以备不时之需。这是生活。
 
-[![第 4 课图 02　第二章与第三章“追随领头羊”](images/04/02.jpg)](images/04/02.jpg)
+[![第 4 课图 02　第二章与第三章“追随领头羊”](../../docs/assets/handouts/zuoshou-04/04/02.webp)](../../docs/assets/handouts/zuoshou-04/04/02.webp)
 
 *图 02　第二章与第三章“追随领头羊” · [回看 04:07](https://www.bilibili.com/video/BV12A41147mW/?t=247)*
 
@@ -34,7 +34,7 @@
 
 ## 我愿意成为你的原始粉
 
-[![第 4 课图 03　一位“原始粉”的留言和我的回复](images/04/03.jpg)](images/04/03.jpg)
+[![第 4 课图 03　一位“原始粉”的留言和我的回复](../../docs/assets/handouts/zuoshou-04/04/03.webp)](../../docs/assets/handouts/zuoshou-04/04/03.webp)
 
 *图 03　一位“原始粉”的留言和我的回复 · [回看 04:49](https://www.bilibili.com/video/BV12A41147mW/?t=289)*
 
@@ -68,7 +68,7 @@
 
 ## 作手是一个中立的名词
 
-[![第 4 课图 04　“敢亏不敢赚”的心理与年线上的买卖](images/04/04.jpg)](images/04/04.jpg)
+[![第 4 课图 04　“敢亏不敢赚”的心理与年线上的买卖](../../docs/assets/handouts/zuoshou-04/04/04.webp)](../../docs/assets/handouts/zuoshou-04/04/04.webp)
 
 *图 04　“敢亏不敢赚”的心理与年线上的买卖 · [回看 10:40](https://www.bilibili.com/video/BV12A41147mW/?t=640)*
 
@@ -102,7 +102,7 @@
 
 ## 首次入市建立头寸的时机
 
-[![第 4 课图 05　首次入市的理由和时机](images/04/05.jpg)](images/04/05.jpg)
+[![第 4 课图 05　首次入市的理由和时机](../../docs/assets/handouts/zuoshou-04/04/05.webp)](../../docs/assets/handouts/zuoshou-04/04/05.webp)
 
 *图 05　首次入市的理由和时机 · [回看 17:39](https://www.bilibili.com/video/BV12A41147mW/?t=1059)*
 
@@ -116,7 +116,7 @@
 
 ## 正常的回撤
 
-[![第 4 课图 06　放量上涨后的缩量回撤](images/04/06.jpg)](images/04/06.jpg)
+[![第 4 课图 06　放量上涨后的缩量回撤](../../docs/assets/handouts/zuoshou-04/04/06.webp)](../../docs/assets/handouts/zuoshou-04/04/06.webp)
 
 *图 06　放量上涨后的缩量回撤 · [回看 19:42](https://www.bilibili.com/video/BV12A41147mW/?t=1182)*
 
@@ -126,7 +126,7 @@
 
 但是很多人以为，它是升穿年线之后做出了一个小双顶，然后在横盘回调的过程当中那个缩量，他以为杰西·利弗莫尔说的是扛那个，扛那一段。但是很多人，你在其他的股票里面，你扛那一段等来的往往是破年线。因为杰西·利弗莫尔根本不是在说这一段。
 
-[![第 4 课图 07　两次回踩年线的缩量回调](images/04/07.jpg)](images/04/07.jpg)
+[![第 4 课图 07　两次回踩年线的缩量回调](../../docs/assets/handouts/zuoshou-04/04/07.webp)](../../docs/assets/handouts/zuoshou-04/04/07.webp)
 
 *图 07　两次回踩年线的缩量回调 · [回看 21:15](https://www.bilibili.com/video/BV12A41147mW/?t=1275)*
 
@@ -136,7 +136,7 @@
 
 如果你看到这个图的话，你会发现，前面那一波的回调是回踩年线，后面那一波回调也是回踩年线。前面那一波回调从38砸到30，这是另外一个票了，后面一波回调从55打到40，都是回踩年线。但是杰西·利弗莫尔说的扛这个正常的回撤，根本不是这两种回撤。
 
-[![第 4 课图 08　主升浪中的回撤](images/04/08.jpg)](images/04/08.jpg)
+[![第 4 课图 08　主升浪中的回撤](../../docs/assets/handouts/zuoshou-04/04/08.webp)](../../docs/assets/handouts/zuoshou-04/04/08.webp)
 
 *图 08　主升浪中的回撤 · [回看 22:43](https://www.bilibili.com/video/BV12A41147mW/?t=1363)*
 
@@ -146,7 +146,7 @@
 
 ## 放量涨，缩量跌，一两天内创新高
 
-[![第 4 课图 09　放量涨，缩量跌，一两天内创新高](images/04/09.jpg)](images/04/09.jpg)
+[![第 4 课图 09　放量涨，缩量跌，一两天内创新高](../../docs/assets/handouts/zuoshou-04/04/09.webp)](../../docs/assets/handouts/zuoshou-04/04/09.webp)
 
 *图 09　放量涨，缩量跌，一两天内创新高 · [回看 23:48](https://www.bilibili.com/video/BV12A41147mW/?t=1428)*
 
@@ -156,13 +156,13 @@
 
 ## 猜个谜语吧
 
-[![第 4 课图 10　炒股不炒主升浪，打一个家居用品](images/04/10.jpg)](images/04/10.jpg)
+[![第 4 课图 10　炒股不炒主升浪，打一个家居用品](../../docs/assets/handouts/zuoshou-04/04/10.webp)](../../docs/assets/handouts/zuoshou-04/04/10.webp)
 
 *图 10　炒股不炒主升浪，打一个家居用品 · [回看 24:49](https://www.bilibili.com/video/BV12A41147mW/?t=1489)*
 
 好了，猜个谜语吧。炒股不炒主升浪，打一个家居用品，那是什么呢？炒股不炒主升浪，打一个家居用品。三、二、一，答案是被套。炒股不炒主升浪，结局就是被套。
 
-[![第 4 课图 11　谜底与下一讲预告](images/04/11.jpg)](images/04/11.jpg)
+[![第 4 课图 11　谜底与下一讲预告](../../docs/assets/handouts/zuoshou-04/04/11.webp)](../../docs/assets/handouts/zuoshou-04/04/11.webp)
 
 *图 11　谜底与下一讲预告 · [回看 25:14](https://www.bilibili.com/video/BV12A41147mW/?t=1514)*
 

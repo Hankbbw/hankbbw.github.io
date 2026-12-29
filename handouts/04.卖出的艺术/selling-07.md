@@ -4,7 +4,7 @@
 
 ## 移动平均线卖出
 
-[![第 7 课图 01　移动平均线卖出](images/07/01.jpg)](images/07/01.jpg)
+[![第 7 课图 01　移动平均线卖出](../../docs/assets/handouts/selling-07/07/01.webp)](../../docs/assets/handouts/selling-07/07/01.webp)
 
 *图 01　移动平均线卖出 · [回看 00:00](https://www.bilibili.com/video/BV1i64y1B73F/?t=0)*
 
@@ -28,7 +28,7 @@
 
 ## 奇衡DK每分钟价值历史走势图
 
-[![第 7 课图 02　奇衡DK每分钟价值历史走势图](images/07/v198.jpg)](images/07/v198.jpg)
+[![第 7 课图 02　奇衡DK每分钟价值历史走势图](../../docs/assets/handouts/selling-07/07/v198.webp)](../../docs/assets/handouts/selling-07/07/v198.webp)
 
 *图 02　奇衡DK每分钟价值历史走势图 · [回看 03:18](https://www.bilibili.com/video/BV1i64y1B73F/?t=198)*
 
@@ -92,7 +92,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 7 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](images/07/v883.jpg)](images/07/v883.jpg)
+[![第 7 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-07/07/v883.webp)](../../docs/assets/handouts/selling-07/07/v883.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（1） · [回看 14:43](https://www.bilibili.com/video/BV1i64y1B73F/?t=883)*
 
@@ -104,7 +104,7 @@
 
 这句话对所有新股民，或者说仍然经过多年探索还没有赚到钱的这些股民，它是一种，可能会开阔你的思路。因为这来自于我自己的经验，你们去学习，然后启发你们找到适合自己的方法。
 
-[![第 7 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](images/07/v970.jpg)](images/07/v970.jpg)
+[![第 7 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-07/07/v970.webp)](../../docs/assets/handouts/selling-07/07/v970.webp)
 
 *图 04　奇衡DK铁粉和爽身粉应知应会（2） · [回看 16:10](https://www.bilibili.com/video/BV1i64y1B73F/?t=970)*
 
@@ -124,7 +124,7 @@
 
 ## 很多小伙伴看均线是这么看的，辣眼睛
 
-[![第 7 课图 05　很多小伙伴看均线是这么看的，辣眼睛](images/07/02.jpg)](images/07/02.jpg)
+[![第 7 课图 05　很多小伙伴看均线是这么看的，辣眼睛](../../docs/assets/handouts/selling-07/07/02.webp)](../../docs/assets/handouts/selling-07/07/02.webp)
 
 *图 05　很多小伙伴看均线是这么看的，辣眼睛 · [回看 19:21](https://www.bilibili.com/video/BV1i64y1B73F/?t=1161)*
 
@@ -138,7 +138,7 @@
 
 喜欢住在热闹的地方，喜欢住高层住宅，这个也不用太大，舒服，免得我自己搞卫生、擦地板累死。极简主义，交易也是这样。
 
-[![第 7 课图 06　奇衡DK平A流 · 认真一拳](images/07/03.jpg)](images/07/03.jpg)
+[![第 7 课图 06　奇衡DK平A流 · 认真一拳](../../docs/assets/handouts/selling-07/07/03.webp)](../../docs/assets/handouts/selling-07/07/03.webp)
 
 *图 06　奇衡DK平A流 · 认真一拳 · [回看 21:45](https://www.bilibili.com/video/BV1i64y1B73F/?t=1305)*
 
@@ -146,7 +146,7 @@
 
 ## 中证800＝沪深300＋中证500
 
-[![第 7 课图 07　中证800＝沪深300＋中证500](images/07/04.jpg)](images/07/04.jpg)
+[![第 7 课图 07　中证800＝沪深300＋中证500](../../docs/assets/handouts/selling-07/07/04.webp)](../../docs/assets/handouts/selling-07/07/04.webp)
 
 *图 07　中证800＝沪深300＋中证500 · [回看 22:36](https://www.bilibili.com/video/BV1i64y1B73F/?t=1356)*
 
@@ -162,7 +162,7 @@
 
 ## 听我课：为了培养良好习惯，不是为了投机取巧
 
-[![第 7 课图 08　听我课：为了培养良好习惯，不是为了投机取巧](images/07/05.jpg)](images/07/05.jpg)
+[![第 7 课图 08　听我课：为了培养良好习惯，不是为了投机取巧](../../docs/assets/handouts/selling-07/07/05.webp)](../../docs/assets/handouts/selling-07/07/05.webp)
 
 *图 08　听我课：为了培养良好习惯，不是为了投机取巧 · [回看 24:39](https://www.bilibili.com/video/BV1i64y1B73F/?t=1479)*
 
@@ -194,7 +194,7 @@
 
 你只要坚持控制自己的仓位，你不容易死。只要你本金不死，你总能熬到牛市。同意的请扣1。
 
-[![第 7 课图 09　腾讯控股与恒生指数](images/07/06.jpg)](images/07/06.jpg)
+[![第 7 课图 09　腾讯控股与恒生指数](../../docs/assets/handouts/selling-07/07/06.webp)](../../docs/assets/handouts/selling-07/07/06.webp)
 
 *图 09　腾讯控股与恒生指数 · [回看 29:48](https://www.bilibili.com/video/BV1i64y1B73F/?t=1788)*
 
@@ -206,7 +206,7 @@
 
 ## 白酒为例：酒干倘卖无？
 
-[![第 7 课图 10　白酒为例：酒干倘卖无？](images/07/07.jpg)](images/07/07.jpg)
+[![第 7 课图 10　白酒为例：酒干倘卖无？](../../docs/assets/handouts/selling-07/07/07.webp)](../../docs/assets/handouts/selling-07/07/07.webp)
 
 *图 10　白酒为例：酒干倘卖无？ · [回看 31:14](https://www.bilibili.com/video/BV1i64y1B73F/?t=1874)*
 
@@ -230,7 +230,7 @@
 
 ## 年线上做空，哭晕在路上；年线下做空，进退有据
 
-[![第 7 课图 11　年线上做空，哭晕在路上；年线下做空，进退有据](images/07/08.jpg)](images/07/08.jpg)
+[![第 7 课图 11　年线上做空，哭晕在路上；年线下做空，进退有据](../../docs/assets/handouts/selling-07/07/08.webp)](../../docs/assets/handouts/selling-07/07/08.webp)
 
 *图 11　年线上做空，哭晕在路上；年线下做空，进退有据 · [回看 34:38](https://www.bilibili.com/video/BV1i64y1B73F/?t=2078)*
 
@@ -240,7 +240,7 @@
 
 然后又有人来恭喜奇衡老师，这个做对了哦，然后说好厉害啊什么什么。我是很冷静的，很理性。你不要看我整天大大咧咧的，我是很冷静、很理性的。因为我会多维度地去校验一个价格运作方向、一个过程的成熟程度，以及它有没有变数，它的不确定性有没有提升。
 
-[![第 7 课图 12　白酒指数与年线](images/07/09.jpg)](images/07/09.jpg)
+[![第 7 课图 12　白酒指数与年线](../../docs/assets/handouts/selling-07/07/09.webp)](../../docs/assets/handouts/selling-07/07/09.webp)
 
 *图 12　白酒指数与年线 · [回看 36:13](https://www.bilibili.com/video/BV1i64y1B73F/?t=2173)*
 

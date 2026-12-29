@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.05.22 · [今日头条原视频 ↗](https://www.toutiao.com/video/7100482966568043044/)
 
-[![第 118 课图 01　原课件](images/118-01.jpg)](images/118-01.jpg)
+[![第 118 课图 01　原课件](../../docs/assets/handouts/bonds-118/118-01.webp)](../../docs/assets/handouts/bonds-118/118-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7100482966568043044/?t=0)*
 
@@ -12,7 +12,7 @@
 
 这个大家可能听得比较少，然后呢这个也是一个比较典型的货币整理的一个案例，来帮助大家加深对通货膨胀的理解。那么长按点赞，强烈推荐。
 
-[![第 118 课图 02　原课件](images/118-02.jpg)](images/118-02.jpg)
+[![第 118 课图 02　原课件](../../docs/assets/handouts/bonds-118/118-02.webp)](../../docs/assets/handouts/bonds-118/118-02.webp)
 
 *图 02 · [回看 00:54](https://www.toutiao.com/video/7100482966568043044/?t=54)*
 
@@ -22,7 +22,7 @@
 
 那1921年的话呢，重工业产量只有一战前这个1913年的20%。那么人口更是大幅地减少。这个是刚刚立国的苏联它面对的一个困难。
 
-[![第 118 课图 03　原课件](images/118-03.jpg)](images/118-03.jpg)
+[![第 118 课图 03　原课件](../../docs/assets/handouts/bonds-118/118-03.webp)](../../docs/assets/handouts/bonds-118/118-03.webp)
 
 *图 03 · [回看 01:55](https://www.toutiao.com/video/7100482966568043044/?t=115)*
 
@@ -36,7 +36,7 @@
 
 那么1921年的话呢，夏秋之际呢，邮政、电信、电话、电力和交通就开始收费了。这个是增厚国有企业的一个收入。
 
-[![第 118 课图 04　原课件](images/118-04.jpg)](images/118-04.jpg)
+[![第 118 课图 04　原课件](../../docs/assets/handouts/bonds-118/118-04.webp)](../../docs/assets/handouts/bonds-118/118-04.webp)
 
 *图 04 · [回看 03:46](https://www.toutiao.com/video/7100482966568043044/?t=226)*
 
@@ -46,7 +46,7 @@
 
 那么他这个模式成功了之后的话呢，列宁呢就鼓励他投资办厂，成为了这个苏联第一个取得矿山开采权的外国人。然后哈默呢走通了这条路之后呢，就组织了美国联合公司，集中了三十多家美国公司，成了苏联对美贸易的代理人。他在苏联十年就发家致富了，赚了第一桶金。然后呢对美国也好，对苏联也好。
 
-[![第 118 课图 05　原课件](images/118-05.jpg)](images/118-05.jpg)
+[![第 118 课图 05　原课件](../../docs/assets/handouts/bonds-118/118-05.webp)](../../docs/assets/handouts/bonds-118/118-05.webp)
 
 *图 05 · [回看 05:38](https://www.toutiao.com/video/7100482966568043044/?t=338)*
 
@@ -58,7 +58,7 @@
 
 如果是这样子，那么在11月的时候呢就发行了一个这个银行券，叫做切尔文银行券。你看到切尔文银行券，就是左边，左边这个图，会看到发行的时点。之后呢，你会看到实际纸币流通量在慢慢地在恢复。那么右边的话呢就是切尔文银行券长什么样子，就展示一下。
 
-[![第 118 课图 06　原课件](images/118-06.jpg)](images/118-06.jpg)
+[![第 118 课图 06　原课件](../../docs/assets/handouts/bonds-118/118-06.webp)](../../docs/assets/handouts/bonds-118/118-06.webp)
 
 *图 06 · [回看 07:13](https://www.toutiao.com/video/7100482966568043044/?t=433)*
 

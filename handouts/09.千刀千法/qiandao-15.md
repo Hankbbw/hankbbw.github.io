@@ -4,7 +4,7 @@
 
 ## Agent
 
-[![第 15 课图 01　Agent](images/15/01.jpg)](images/15/01.jpg)
+[![第 15 课图 01　Agent](../../docs/assets/handouts/qiandao-15/15/01.webp)](../../docs/assets/handouts/qiandao-15/15/01.webp)
 
 *图 01　Agent · [回看 00:00](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=0)*
 
@@ -28,19 +28,19 @@
 
 那么整个课程的话，有这个“学以致用”，奇衡 DK 干货专用章，那么就意味着你要看到最后。这个黄色小闪电，这个粉丝勋章，佩戴攻略在动态置顶帖。内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。我们在讲这个商业的事情。
 
-[![第 15 课图 02　反直觉的常识](images/15/02.jpg)](images/15/02.jpg)
+[![第 15 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-15/15/02.webp)](../../docs/assets/handouts/qiandao-15/15/02.webp)
 
 *图 02　反直觉的常识 · [回看 04:38](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=278)*
 
 还是要提醒，如果你不储备反直觉的常识，那么你将困于反常识的直觉。那很多小伙伴说，那我困于反常识的直觉会怎么样？你会内耗。请把“内耗”打在屏幕上。一些反常识的直觉，不断地在你的头脑里面萦绕，你就会内耗。
 
-[![第 15 课图 03　四大原则](images/15/03.jpg)](images/15/03.jpg)
+[![第 15 课图 03　四大原则](../../docs/assets/handouts/qiandao-15/15/03.webp)](../../docs/assets/handouts/qiandao-15/15/03.webp)
 
 *图 03　四大原则 · [回看 05:06](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=306)*
 
 然后在开讲之前，四大原则，家国原则，为人处事，个人与国家利益要相一致，这是第一位的。然后息价、取舍和坐标原则，都在收藏夹的4＋1＋3里面，你爬楼学完就 OK 了。
 
-[![第 15 课图 04　Selling](images/15/04.jpg)](images/15/04.jpg)
+[![第 15 课图 04　Selling](../../docs/assets/handouts/qiandao-15/15/04.webp)](../../docs/assets/handouts/qiandao-15/15/04.webp)
 
 *图 04　Selling · [回看 05:27](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=327)*
 
@@ -50,7 +50,7 @@
 
 ## 货架与筛选
 
-[![第 15 课图 05　货架与筛选](images/15/05.jpg)](images/15/05.jpg)
+[![第 15 课图 05　货架与筛选](../../docs/assets/handouts/qiandao-15/15/05.webp)](../../docs/assets/handouts/qiandao-15/15/05.webp)
 
 *图 05　货架与筛选 · [回看 06:14](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=374)*
 
@@ -86,7 +86,7 @@
 
 ## 合脚的鞋子
 
-[![第 15 课图 06　霍金斯的鞋子](images/15/06.jpg)](images/15/06.jpg)
+[![第 15 课图 06　霍金斯的鞋子](../../docs/assets/handouts/qiandao-15/15/06.webp)](../../docs/assets/handouts/qiandao-15/15/06.webp)
 
 *图 06　霍金斯的鞋子 · [回看 12:15](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=735)*
 
@@ -176,7 +176,7 @@
 
 ## 佣金
 
-[![第 15 课图 07　鞋业销售的佣金](images/15/07.jpg)](images/15/07.jpg)
+[![第 15 课图 07　鞋业销售的佣金](../../docs/assets/handouts/qiandao-15/15/07.webp)](../../docs/assets/handouts/qiandao-15/15/07.webp)
 
 *图 07　鞋业销售的佣金 · [回看 31:16](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=1876)*
 
@@ -214,7 +214,7 @@
 
 ## 《华尔街之狼》
 
-[![第 15 课图 08　《华尔街之狼》](images/15/08.jpg)](images/15/08.jpg)
+[![第 15 课图 08　《华尔街之狼》](../../docs/assets/handouts/qiandao-15/15/08.webp)](../../docs/assets/handouts/qiandao-15/15/08.webp)
 
 *图 08　《华尔街之狼》 · [回看 39:26](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=2366)*
 
@@ -232,7 +232,7 @@
 
 ## 回访
 
-[![第 15 课图 09　回访与佣金](images/15/09.jpg)](images/15/09.jpg)
+[![第 15 课图 09　回访与佣金](../../docs/assets/handouts/qiandao-15/15/09.webp)](../../docs/assets/handouts/qiandao-15/15/09.webp)
 
 *图 09　回访与佣金 · [回看 42:57](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=2577)*
 
@@ -256,7 +256,7 @@
 
 然后专门做男鞋，只跑工厂车间、办公室的男工。这个我倒是没想通的，你们小伙伴里面有没有谁想通的，为什么他专做男鞋？有的话欢迎在留言区或者说这个弹幕，分享一下你们的看法，为什么他不做女鞋呢？难道女士不是应该更在意这个鞋合不合脚吗？难道只有男士更在意他这个鞋合不合脚吗？这里我是打很大的一个问号的。
 
-[![第 15 课图 10　《千刀千法》课程目录](images/15/10.jpg)](images/15/10.jpg)
+[![第 15 课图 10　《千刀千法》课程目录](../../docs/assets/handouts/qiandao-15/15/10.webp)](../../docs/assets/handouts/qiandao-15/15/10.webp)
 
 *图 10　《千刀千法》课程目录 · [回看 47:55](https://www.bilibili.com/video/BV1JHNA6WEAJ/?t=2875)*
 

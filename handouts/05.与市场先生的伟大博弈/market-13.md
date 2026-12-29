@@ -4,7 +4,7 @@
 
 ## 伯利恒钢铁侠
 
-[![第 13 课图 01](images/13/01.jpg)](images/13/01.jpg)
+[![第 13 课图 01](../../docs/assets/handouts/market-13/13/01.webp)](../../docs/assets/handouts/market-13/13/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1734y1a7t4/?t=0)*
 
@@ -38,7 +38,7 @@
 
 后面三个是具体指导你去运用各种工具的原则。我会在我的专栏长文，还有我这些免费公开课里面，还有涨知识里面去渗透。慢慢理解，慢慢理解。我们现在是处于低利率周期。
 
-[![第 13 课图 02](images/13/02.jpg)](images/13/02.jpg)
+[![第 13 课图 02](../../docs/assets/handouts/market-13/13/02.webp)](../../docs/assets/handouts/market-13/13/02.webp)
 
 *图 02 · [回看 06:22](https://www.bilibili.com/video/BV1734y1a7t4/?t=382)*
 
@@ -46,7 +46,7 @@
 
 比如说巴菲特，他读的研究生的那个环境是怎么样的？人家是有一个传统，就是你无论学任何专业，你都要通读世界历史。这个是基本要求，所以人家的知识面才会那么广。所以高阶课程就是你要全面理解一件事情的来龙去脉，你不要单纯地脱离背景去就事论事。
 
-[![第 13 课图 03](images/13/03.jpg)](images/13/03.jpg)
+[![第 13 课图 03](../../docs/assets/handouts/market-13/13/03.webp)](../../docs/assets/handouts/market-13/13/03.webp)
 
 *图 03 · [回看 07:34](https://www.bilibili.com/video/BV1734y1a7t4/?t=454)*
 
@@ -56,7 +56,7 @@
 
 施瓦布撮合成交之后，本来是想着能够成为美国钢铁的实际操盘手，而JP摩根也是这样承诺施瓦布的。但是这个事情一完成之后，JP摩根就把施瓦布踢出局了，所以两个人有仇的，两个人有仇。
 
-[![第 13 课图 04](images/13/04.jpg)](images/13/04.jpg)
+[![第 13 课图 04](../../docs/assets/handouts/market-13/13/04.webp)](../../docs/assets/handouts/market-13/13/04.webp)
 
 *图 04 · [回看 08:54](https://www.bilibili.com/video/BV1734y1a7t4/?t=534)*
 
@@ -72,7 +72,7 @@
 
 ## 从工人到总经理
 
-[![第 13 课图 05](images/13/05.jpg)](images/13/05.jpg)
+[![第 13 课图 05](../../docs/assets/handouts/market-13/13/05.webp)](../../docs/assets/handouts/market-13/13/05.webp)
 
 *图 05 · [回看 11:35](https://www.bilibili.com/video/BV1734y1a7t4/?t=695)*
 
@@ -108,7 +108,7 @@
 
 这个是很多历史书上面的一个描述，但是它忽略了一点，后面会说的。他大量的资产，伯利恒钢铁的资产，装到了信托里面去了，跟他产生了隔离。就算他破产也不会受影响，也不会影响他的后代。这个在历史书上会产生误解，说他濒于破产，这个没有算他家族信托那部分。这一页PPT其实信息量蛮大的。
 
-[![第 13 课图 06](images/13/06.jpg)](images/13/06.jpg)
+[![第 13 课图 06](../../docs/assets/handouts/market-13/13/06.webp)](../../docs/assets/handouts/market-13/13/06.webp)
 
 *图 06 · [回看 18:26](https://www.bilibili.com/video/BV1734y1a7t4/?t=1106)*
 
@@ -124,7 +124,7 @@
 
 其中伯利恒钢铁就是美国的战舰的主要生产商。它建造的数量在二战的时候是美国两洋舰队的五分之一，光这个船厂就雇用了18万位员工。你要知道这个公司的地位，所以它应该叫伯利恒军工，伯利恒军火。
 
-[![第 13 课图 07](images/13/07.jpg)](images/13/07.jpg)
+[![第 13 课图 07](../../docs/assets/handouts/market-13/13/07.webp)](../../docs/assets/handouts/market-13/13/07.webp)
 
 *图 07 · [回看 21:36](https://www.bilibili.com/video/BV1734y1a7t4/?t=1296)*
 
@@ -132,7 +132,7 @@
 
 所以你们可能之前看《股票作手回忆录》和《操盘术》，你只是看到这个股票的名字，然后看到书里面写他怎么操作，但是你不知道这个股票的名字背后它的主营业务其实是什么。为什么战争爆发，其他钢铁股都没有它涨得那么厉害？为什么？那是因为它名字叫钢铁，但实际上它是伯利恒军工。
 
-[![第 13 课图 08](images/13/08.jpg)](images/13/08.jpg)
+[![第 13 课图 08](../../docs/assets/handouts/market-13/13/08.webp)](../../docs/assets/handouts/market-13/13/08.webp)
 
 *图 08 · [回看 22:28](https://www.bilibili.com/video/BV1734y1a7t4/?t=1348)*
 
@@ -140,7 +140,7 @@
 
 ## 《股票作手回忆录》第十四章
 
-[![第 13 课图 09](images/13/09.jpg)](images/13/09.jpg)
+[![第 13 课图 09](../../docs/assets/handouts/market-13/13/09.webp)](../../docs/assets/handouts/market-13/13/09.webp)
 
 *图 09 · [回看 23:20](https://www.bilibili.com/video/BV1734y1a7t4/?t=1400)*
 
@@ -156,7 +156,7 @@
 
 ## 五年贫穷的时光
 
-[![第 13 课图 10](images/13/10.jpg)](images/13/10.jpg)
+[![第 13 课图 10](../../docs/assets/handouts/market-13/13/10.webp)](../../docs/assets/handouts/market-13/13/10.webp)
 
 *图 10 · [回看 25:50](https://www.bilibili.com/video/BV1734y1a7t4/?t=1550)*
 
@@ -186,7 +186,7 @@
 
 但是他翻身了，就代表这个市场又因为第一次世界大战重新有资金在持续流入了。那钱从哪里来？按照你们的大脑里面的常识，应该是打仗了，应该钱都流出市场才对。如果你们是这样想的，那代表你们对历史不太了解。
 
-[![第 13 课图 11](images/13/11.jpg)](images/13/11.jpg)
+[![第 13 课图 11](../../docs/assets/handouts/market-13/13/11.webp)](../../docs/assets/handouts/market-13/13/11.webp)
 
 *图 11 · [回看 31:57](https://www.bilibili.com/video/BV1734y1a7t4/?t=1917)*
 
@@ -210,7 +210,7 @@
 
 伯利恒钢铁拿到了史无前例的大订单。一战前最大一笔合同是1000万美元的阿根廷海军舰船和装甲板。到了1914年11月，施瓦布被请到伦敦，他签下了1.3亿美元的订单，包括机枪、炮弹和潜水艇等武器。所以刚才我说了，伯利恒军火，这个名字没有起错。所以施瓦布被称为第一代钢铁侠，我也不是吹的，他真的就是搞军火的，伯利恒钢铁侠。是不是又了解一下历史真相？
 
-[![第 13 课图 12](images/13/12.jpg)](images/13/12.jpg)
+[![第 13 课图 12](../../docs/assets/handouts/market-13/13/12.webp)](../../docs/assets/handouts/market-13/13/12.webp)
 
 *图 12 · [回看 36:48](https://www.bilibili.com/video/BV1734y1a7t4/?t=2208)*
 
@@ -230,7 +230,7 @@
 
 所以一战的时候，伯利恒钢铁的产能，伯利恒钢铁成为了德国、英国的兵家必争之地。这个才是它二级市场里面有那么夸张的市值变动的一个主要原因，就是里面有人不计成本地收筹码。请把“不计成本”打在屏幕上。他是为了拿到控制权，他不是单纯在里面做投资。把“不计成本”打在屏幕上。
 
-[![第 13 课图 13](images/13/13.jpg)](images/13/13.jpg)
+[![第 13 课图 13](../../docs/assets/handouts/market-13/13/13.webp)](../../docs/assets/handouts/market-13/13/13.webp)
 
 *图 13 · [回看 40:38](https://www.bilibili.com/video/BV1734y1a7t4/?t=2438)*
 
@@ -244,7 +244,7 @@
 
 ## 伯利恒钢铁的控制权
 
-[![第 13 课图 14](images/13/14.jpg)](images/13/14.jpg)
+[![第 13 课图 14](../../docs/assets/handouts/market-13/13/14.webp)](../../docs/assets/handouts/market-13/13/14.webp)
 
 *图 14 · [回看 42:37](https://www.bilibili.com/video/BV1734y1a7t4/?t=2557)*
 
@@ -272,7 +272,7 @@
 
 所以《股票作手回忆录》，你通过实践，你能够不断地看到里面哪一句话是对的，哪一句话是错的。这个时候你发现你的认知是有飞跃的。但是你看第一遍的时候绝对是云里雾里的，觉得好牛，这个人好厉害，但是为什么他最后那么惨呢？不理解。你看多了你就知道了。
 
-[![第 13 课图 15](images/13/15.jpg)](images/13/15.jpg)
+[![第 13 课图 15](../../docs/assets/handouts/market-13/13/15.webp)](../../docs/assets/handouts/market-13/13/15.webp)
 
 *图 15 · [回看 47:59](https://www.bilibili.com/video/BV1734y1a7t4/?t=2879)*
 
@@ -286,7 +286,7 @@
 
 这是一个人专业不专业的分水岭，就在于你能不能克制自己的冲动，能不能够想尽一切可能力求操作稳妥，追求确定性，而不是追求更快、更高的回报。这个是你的分水岭，这个也就是取舍原则，知道吧？我渗透了四大基本原则里面取舍的原则。
 
-[![第 13 课图 16](images/13/16.jpg)](images/13/16.jpg)
+[![第 13 课图 16](../../docs/assets/handouts/market-13/13/16.webp)](../../docs/assets/handouts/market-13/13/16.webp)
 
 *图 16 · [回看 50:01](https://www.bilibili.com/video/BV1734y1a7t4/?t=3001)*
 
@@ -302,7 +302,7 @@
 
 ## 突破100的整数关
 
-[![第 13 课图 17](images/13/17.jpg)](images/13/17.jpg)
+[![第 13 课图 17](../../docs/assets/handouts/market-13/13/17.webp)](../../docs/assets/handouts/market-13/13/17.webp)
 
 *图 17 · [回看 52:34](https://www.bilibili.com/video/BV1734y1a7t4/?t=3154)*
 
@@ -312,7 +312,7 @@
 
 所以他两个交易日，充电六周，聊天两个交易日，结束战斗。然后他也变了，不再烦躁不安，不再漏洞百出，而变得轻松自在，正确无误了。其实他后面还是有继续烦躁不安、漏洞百出，但是后面的交易确实他比之前要拿得更长一点，目光更长远一些。
 
-[![第 13 课图 18](images/13/18.jpg)](images/13/18.jpg)
+[![第 13 课图 18](../../docs/assets/handouts/market-13/13/18.webp)](../../docs/assets/handouts/market-13/13/18.webp)
 
 *图 18 · [回看 54:03](https://www.bilibili.com/video/BV1734y1a7t4/?t=3243)*
 

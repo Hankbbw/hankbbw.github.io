@@ -4,7 +4,7 @@
 
 ## 人弃我取，变废为宝
 
-[![第 20 课图 01　人弃我取，变废为宝](images/20/01.jpg)](images/20/01.jpg)
+[![第 20 课图 01　人弃我取，变废为宝](../../docs/assets/handouts/qiandao-20/20/01.webp)](../../docs/assets/handouts/qiandao-20/20/01.webp)
 
 *图 01　人弃我取，变废为宝 · [回看 00:00](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=0)*
 
@@ -26,13 +26,13 @@
 
 请把“坚持学习”打在屏幕上，要有仪式感。
 
-[![第 20 课图 02　反直觉的常识](images/20/02.jpg)](images/20/02.jpg)
+[![第 20 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-20/20/02.webp)](../../docs/assets/handouts/qiandao-20/20/02.webp)
 
 *图 02　反直觉的常识 · [回看 03:57](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=237)*
 
 坚持学习，这是一种态度。如果你不储备反直觉的常识，那么你将困于反常识的直觉。这个是整个系列要解决的问题，因为商业上很多东西是反常识的。
 
-[![第 20 课图 03　《千刀千法》课程目录](images/20/03.jpg)](images/20/03.jpg)
+[![第 20 课图 03　《千刀千法》课程目录](../../docs/assets/handouts/qiandao-20/20/03.webp)](../../docs/assets/handouts/qiandao-20/20/03.webp)
 
 *图 03　《千刀千法》课程目录 · [回看 04:15](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=255)*
 
@@ -46,7 +46,7 @@
 
 右下角是我和吃好睡好玉米老师，玉米老师，一起在B站建的健康社交大本营。关注大健康领域，想看我的笔记，相关笔记，以及想跟玉米老师去学习怎么样培养良好生活习惯，吃好睡好，这些更多的知识的，务必要关注，务必关注。
 
-[![第 20 课图 04　四大原则](images/20/04.jpg)](images/20/04.jpg)
+[![第 20 课图 04　四大原则](../../docs/assets/handouts/qiandao-20/20/04.webp)](../../docs/assets/handouts/qiandao-20/20/04.webp)
 
 *图 04　四大原则 · [回看 06:34](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=394)*
 
@@ -56,7 +56,7 @@
 
 ## 废旧轮胎
 
-[![第 20 课图 05　废旧轮胎与制垫机](images/20/05.jpg)](images/20/05.jpg)
+[![第 20 课图 05　废旧轮胎与制垫机](../../docs/assets/handouts/qiandao-20/20/05.webp)](../../docs/assets/handouts/qiandao-20/20/05.webp)
 
 *图 05　废旧轮胎与制垫机 · [回看 07:23](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=443)*
 
@@ -124,7 +124,7 @@
 
 ## 广告与成交
 
-[![第 20 课图 06　报纸广告与成交](images/20/06.jpg)](images/20/06.jpg)
+[![第 20 课图 06　报纸广告与成交](../../docs/assets/handouts/qiandao-20/20/06.webp)](../../docs/assets/handouts/qiandao-20/20/06.webp)
 
 *图 06　报纸广告与成交 · [回看 25:05](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=1505)*
 
@@ -164,7 +164,7 @@ To B是值得更好去探索的市场，因为To B的话，这些是生产者。
 
 ## 使用场景
 
-[![第 20 课图 07　办公楼与样品试用](images/20/07.jpg)](images/20/07.jpg)
+[![第 20 课图 07　办公楼与样品试用](../../docs/assets/handouts/qiandao-20/20/07.webp)](../../docs/assets/handouts/qiandao-20/20/07.webp)
 
 *图 07　办公楼与样品试用 · [回看 34:14](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=2054)*
 
@@ -190,7 +190,7 @@ To B是值得更好去探索的市场，因为To B的话，这些是生产者。
 
 ## 麻花钻厂
 
-[![第 20 课图 08　麻花钻厂](images/20/08.jpg)](images/20/08.jpg)
+[![第 20 课图 08　麻花钻厂](../../docs/assets/handouts/qiandao-20/20/08.webp)](../../docs/assets/handouts/qiandao-20/20/08.webp)
 
 *图 08　麻花钻厂 · [回看 39:28](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=2368)*
 
@@ -218,7 +218,7 @@ To B是值得更好去探索的市场，因为To B的话，这些是生产者。
 
 ## 制垫机
 
-[![第 20 课图 09　旧轮胎与制垫机的买主](images/20/09.jpg)](images/20/09.jpg)
+[![第 20 课图 09　旧轮胎与制垫机的买主](../../docs/assets/handouts/qiandao-20/20/09.webp)](../../docs/assets/handouts/qiandao-20/20/09.webp)
 
 *图 09　旧轮胎与制垫机的买主 · [回看 45:46](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=2746)*
 
@@ -232,7 +232,7 @@ To B是值得更好去探索的市场，因为To B的话，这些是生产者。
 
 ## 电力与词元
 
-[![第 20 课图 10　电力与词元 Token](images/20/10.jpg)](images/20/10.jpg)
+[![第 20 课图 10　电力与词元 Token](../../docs/assets/handouts/qiandao-20/20/10.webp)](../../docs/assets/handouts/qiandao-20/20/10.webp)
 
 *图 10　电力与词元 Token · [回看 47:31](https://www.bilibili.com/video/BV1zDyYzpEFY/?t=2851)*
 

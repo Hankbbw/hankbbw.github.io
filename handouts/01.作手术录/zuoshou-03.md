@@ -4,7 +4,7 @@
 
 ## 《股票作手操盘术》的第二课
 
-[![第 3 课图 01　每一棵韭菜的灵魂拷问](images/03/01.jpg)](images/03/01.jpg)
+[![第 3 课图 01　每一棵韭菜的灵魂拷问](../../docs/assets/handouts/zuoshou-03/03/01.webp)](../../docs/assets/handouts/zuoshou-03/03/01.webp)
 
 *图 01　每一棵韭菜的灵魂拷问 · [回看 00:07](https://www.bilibili.com/video/BV17Q4y1N7v2/?t=7)*
 
@@ -16,7 +16,7 @@
 
 《怎样炒股票》。我列出来的这个题目是什么呢？横批，没看过这本书的，还好意思说自己会炒股？为什么呢？这本书的重要性在哪里呢？
 
-[![第 3 课图 02　八章目录与八个交易问题](images/03/02.jpg)](images/03/02.jpg)
+[![第 3 课图 02　八章目录与八个交易问题](../../docs/assets/handouts/zuoshou-03/03/02.webp)](../../docs/assets/handouts/zuoshou-03/03/02.webp)
 
 *图 02　八章目录与八个交易问题 · [回看 02:08](https://www.bilibili.com/video/BV17Q4y1N7v2/?t=128)*
 
@@ -28,7 +28,7 @@
 
 ## 一棵韭菜的日常
 
-[![第 3 课图 03　一棵韭菜的日常](images/03/03.jpg)](images/03/03.jpg)
+[![第 3 课图 03　一棵韭菜的日常](../../docs/assets/handouts/zuoshou-03/03/03.webp)](../../docs/assets/handouts/zuoshou-03/03/03.webp)
 
 *图 03　一棵韭菜的日常 · [回看 03:28](https://www.bilibili.com/video/BV17Q4y1N7v2/?t=208)*
 
@@ -76,7 +76,7 @@
 
 ## 原油的四大赔钱集团军
 
-[![第 3 课图 04　原油的四大赔钱集团军](images/03/04.jpg)](images/03/04.jpg)
+[![第 3 课图 04　原油的四大赔钱集团军](../../docs/assets/handouts/zuoshou-03/03/04.webp)](../../docs/assets/handouts/zuoshou-03/03/04.webp)
 
 *图 04　原油的四大赔钱集团军 · [回看 13:04](https://www.bilibili.com/video/BV17Q4y1N7v2/?t=784)*
 
@@ -124,7 +124,7 @@
 
 ## 你会怎么交易它呢？
 
-[![第 3 课图 05　从66元反弹到74元，年线在83元附近](images/03/05.jpg)](images/03/05.jpg)
+[![第 3 课图 05　从66元反弹到74元，年线在83元附近](../../docs/assets/handouts/zuoshou-03/03/05.webp)](../../docs/assets/handouts/zuoshou-03/03/05.webp)
 
 *图 05　从66元反弹到74元，年线在83元附近 · [回看 23:13](https://www.bilibili.com/video/BV17Q4y1N7v2/?t=1393)*
 
@@ -152,7 +152,7 @@
 
 杰西·利弗莫尔的思想的精髓就在这里了。你认为这个票能够去一百二，那么我就在你突破了一些重要的阻力位的时候，距离一百二还有空间的时候，我再做进去，而且我一做进去我就要赚钱。杰西·利弗莫尔是这么做的。
 
-[![第 3 课图 06　从25美元到30美元](images/03/06.jpg)](images/03/06.jpg)
+[![第 3 课图 06　从25美元到30美元](../../docs/assets/handouts/zuoshou-03/03/06.webp)](../../docs/assets/handouts/zuoshou-03/03/06.webp)
 
 *图 06　从25美元到30美元 · [回看 27:47](https://www.bilibili.com/video/BV17Q4y1N7v2/?t=1667)*
 
@@ -190,7 +190,7 @@
 
 ## 怎么样不被套呢？
 
-[![第 3 课图 07　对低价的执着与对暴利的向往](images/03/07.jpg)](images/03/07.jpg)
+[![第 3 课图 07　对低价的执着与对暴利的向往](../../docs/assets/handouts/zuoshou-03/03/07.webp)](../../docs/assets/handouts/zuoshou-03/03/07.webp)
 
 *图 07　对低价的执着与对暴利的向往 · [回看 33:00](https://www.bilibili.com/video/BV17Q4y1N7v2/?t=1980)*
 
@@ -212,7 +212,7 @@
 
 你必须要卖一些市场愿意去买、很积极去买，他来到便利店他就为了买这个，有需求的、供不应求的东西，你才不断地进货、卖出去啊。你不要卖一些滞销的东西。一个票如果从二十多，从来没有升穿过三十的，就表明它滞销，它不是一个畅销的品种。你还指望它去到五十？
 
-[![第 3 课图 08　从一开始就一直盈利的头寸](images/03/08.jpg)](images/03/08.jpg)
+[![第 3 课图 08　从一开始就一直盈利的头寸](../../docs/assets/handouts/zuoshou-03/03/08.webp)](../../docs/assets/handouts/zuoshou-03/03/08.webp)
 
 *图 08　从一开始就一直盈利的头寸 · [回看 37:18](https://www.bilibili.com/video/BV17Q4y1N7v2/?t=2238)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.11.07 · [今日头条原视频 ↗](https://www.toutiao.com/video/7027501067638145573/)
 
-[![第 060 课图 01　原课件](images/060-01.jpg)](images/060-01.jpg)
+[![第 060 课图 01　原课件](../../docs/assets/handouts/bonds-060/060-01.webp)](../../docs/assets/handouts/bonds-060/060-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7027501067638145573/?t=0)*
 
@@ -12,7 +12,7 @@
 
 迟早都要倒掉的巴林银行。
 
-[![第 060 课图 02　原课件](images/060-02.jpg)](images/060-02.jpg)
+[![第 060 课图 02　原课件](../../docs/assets/handouts/bonds-060/060-02.webp)](../../docs/assets/handouts/bonds-060/060-02.webp)
 
 *图 02 · [回看 00:24](https://www.toutiao.com/video/7027501067638145573/?t=24)*
 
@@ -40,7 +40,7 @@
 
 大家可能不理解，为什么承销，承销证券还会被套牢呢？他采取包销的模式，为了把利润最大化，他先把所有的货源——这些新发行的债券或者股票——自己先全部买下来先，垄断了货源相当于，然后再想办法零售分发出去，再卖一个好价钱，提高毛利率。这种就包销的一个做法。但是现在的包销呢已经是很规范。
 
-[![第 060 课图 03　原课件](images/060-03.jpg)](images/060-03.jpg)
+[![第 060 课图 03　原课件](../../docs/assets/handouts/bonds-060/060-03.webp)](../../docs/assets/handouts/bonds-060/060-03.webp)
 
 *图 03 · [回看 05:54](https://www.toutiao.com/video/7027501067638145573/?t=354)*
 
@@ -52,7 +52,7 @@
 
 所以的话呢，再加上这种情况之下，国内银行的财团本来是在观望，但是呢发现应该可以度过危机。所以这个时候就开始卖个人情给英格兰银行，同意提供大部分的资金应对这个巴林银行的债权人。就说如果巴林银行发生挤兑，那么英国当时国内的银行财团就去应对这个挤兑。
 
-[![第 060 课图 04　原课件](images/060-04.jpg)](images/060-04.jpg)
+[![第 060 课图 04　原课件](../../docs/assets/handouts/bonds-060/060-04.webp)](../../docs/assets/handouts/bonds-060/060-04.webp)
 
 *图 04 · [回看 07:36](https://www.toutiao.com/video/7027501067638145573/?t=456)*
 

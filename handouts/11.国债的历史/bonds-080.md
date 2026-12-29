@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.11 · [今日头条原视频 ↗](https://www.toutiao.com/video/7040386691844178445/)
 
-[![第 080 课图 01　原课件](images/080-01.jpg)](images/080-01.jpg)
+[![第 080 课图 01　原课件](../../docs/assets/handouts/bonds-080/080-01.webp)](../../docs/assets/handouts/bonds-080/080-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7040386691844178445/?t=0)*
 
@@ -10,7 +10,7 @@
 
 好，这个第六节讲的是三井财阀与这个明治维新。长按点赞，强烈推荐。
 
-[![第 080 课图 02　原课件](images/080-02.jpg)](images/080-02.jpg)
+[![第 080 课图 02　原课件](../../docs/assets/handouts/bonds-080/080-02.webp)](../../docs/assets/handouts/bonds-080/080-02.webp)
 
 *图 02 · [回看 00:28](https://www.toutiao.com/video/7040386691844178445/?t=28)*
 
@@ -22,7 +22,7 @@
 
 三井财阀与明治维新。
 
-[![第 080 课图 03　原课件](images/080-03.jpg)](images/080-03.jpg)
+[![第 080 课图 03　原课件](../../docs/assets/handouts/bonds-080/080-03.webp)](../../docs/assets/handouts/bonds-080/080-03.webp)
 
 *图 03 · [回看 01:35](https://www.toutiao.com/video/7040386691844178445/?t=95)*
 

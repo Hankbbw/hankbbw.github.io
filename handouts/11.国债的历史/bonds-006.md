@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.06.17 · [今日头条原视频 ↗](https://www.toutiao.com/video/6974432425141240333/)
 
-[![第 006 课图 01　原课件](images/006-01.jpg)](images/006-01.jpg)
+[![第 006 课图 01　原课件](../../docs/assets/handouts/bonds-006/006-01.webp)](../../docs/assets/handouts/bonds-006/006-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/6974432425141240333/?t=0)*
 
@@ -10,13 +10,13 @@
 
 今天给大家讲这个瓦格纳法则与美国发债成瘾之间有什么关系。
 
-[![第 006 课图 02　原课件](images/006-02.jpg)](images/006-02.jpg)
+[![第 006 课图 02　原课件](../../docs/assets/handouts/bonds-006/006-02.webp)](../../docs/assets/handouts/bonds-006/006-02.webp)
 
 *图 02 · [回看 00:16](https://www.toutiao.com/video/6974432425141240333/?t=16)*
 
 其实这个奇衡 DK 读书会，每课学点金融史，讲讲《国债的历史》。上节课我们讲了这个为什么会推进这个房产税，那么这节课的话呢给大家讲一个知识点叫做瓦格纳法则。有这个法则，这个是对人类社会发展客观规律的一个认识，然后这个决定了美国，哎呀，就一定要发债了，是吧。那发债怎么处理呢？这个我们后面又会继续探讨。
 
-[![第 006 课图 03　原课件](images/006-03.jpg)](images/006-03.jpg)
+[![第 006 课图 03　原课件](../../docs/assets/handouts/bonds-006/006-03.webp)](../../docs/assets/handouts/bonds-006/006-03.webp)
 
 *图 03 · [回看 00:50](https://www.toutiao.com/video/6974432425141240333/?t=50)*
 
@@ -30,7 +30,7 @@
 
 结果呢，他们其实是没有发现这个瓦格纳法则。瓦格纳法则。
 
-[![第 006 课图 04　原课件](images/006-04.jpg)](images/006-04.jpg)
+[![第 006 课图 04　原课件](../../docs/assets/handouts/bonds-006/006-04.webp)](../../docs/assets/handouts/bonds-006/006-04.webp)
 
 *图 04 · [回看 02:32](https://www.toutiao.com/video/6974432425141240333/?t=152)*
 

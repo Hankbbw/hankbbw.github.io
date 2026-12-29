@@ -4,7 +4,7 @@
 
 ## 保时捷不是你的，是大众的
 
-[![第 22 课图 01](images/22/01.jpg)](images/22/01.jpg)
+[![第 22 课图 01](../../docs/assets/handouts/lynch-22/22/01.webp)](../../docs/assets/handouts/lynch-22/22/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=0)*
 
@@ -28,7 +28,7 @@
 
 这个课程的内容跟上节课讲的特斯拉的那种模式，那种工厂模式、工业模式完全不一样，所以每节课都是精华，请认真学习。上节课讲《水则资车》那节课的时候，留下了最后一个问题，就是特斯拉，或者说当年福特Model T做出来之后，特斯拉有超级工厂嘛，福特有Model T流水线，做出来之后，其他品牌怎么生存壮大，怎么活下来呢？人家已经达到极致成本了，对吧？你们觉得应该怎么样活下来？
 
-[![第 22 课图 02](images/22/02.jpg)](images/22/02.jpg)
+[![第 22 课图 02](../../docs/assets/handouts/lynch-22/22/02.webp)](../../docs/assets/handouts/lynch-22/22/02.webp)
 
 *图 02 · [回看 04:12](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=252)*
 
@@ -36,7 +36,7 @@
 
 ## 新富阶层买得起的超豪华品牌生活用车
 
-[![第 22 课图 03](images/22/03.jpg)](images/22/03.jpg)
+[![第 22 课图 03](../../docs/assets/handouts/lynch-22/22/03.webp)](../../docs/assets/handouts/lynch-22/22/03.webp)
 
 *图 03 · [回看 04:56](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=296)*
 
@@ -48,7 +48,7 @@
 
 在保时捷做跑车的时候，它其实只是在专业的圈子里面很出名，但是没有飞入寻常百姓家。当然它现在也没有飞入寻常百姓家，而是它自从想通了去做SUV，去做生活用车之后，它的发展轨迹就完全不一样了，对其他的生活用车品牌进行了跨次元的打击。
 
-[![第 22 课图 04](images/22/04.jpg)](images/22/04.jpg)
+[![第 22 课图 04](../../docs/assets/handouts/lynch-22/22/04.webp)](../../docs/assets/handouts/lynch-22/22/04.webp)
 
 *图 04 · [回看 07:06](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=426)*
 
@@ -56,7 +56,7 @@
 
 当然你学完这个《林奇拾贝》这个系列之后，你内功会更加强，可能不需要招式也OK。有内功不需要招式，有招式没有内功，被人家两三下就打倒在地。
 
-[![第 22 课图 05](images/22/05.jpg)](images/22/05.jpg)
+[![第 22 课图 05](../../docs/assets/handouts/lynch-22/22/05.webp)](../../docs/assets/handouts/lynch-22/22/05.webp)
 
 *图 05 · [回看 07:50](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=470)*
 
@@ -66,7 +66,7 @@
 
 ## 定位就是定价
 
-[![第 22 课图 06](images/22/06.jpg)](images/22/06.jpg)
+[![第 22 课图 06](../../docs/assets/handouts/lynch-22/22/06.webp)](../../docs/assets/handouts/lynch-22/22/06.webp)
 
 *图 06 · [回看 08:37](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=517)*
 
@@ -76,13 +76,13 @@
 
 怎么样去竞争？你看保时捷，这匹马，活泼的马，这匹马本身就叫做Taycan，是它现在这个电动车的，第一辆电动车的这个名称，活泼的小马，是吧？它去聚焦超豪华品牌市场，用这个定位来提升这个售价。我成本打不过你怎么办？我往上推高自己的售价水平，卖不同的层次的收入的人就行了。
 
-[![第 22 课图 07](images/22/07.jpg)](images/22/07.jpg)
+[![第 22 课图 07](../../docs/assets/handouts/lynch-22/22/07.webp)](../../docs/assets/handouts/lynch-22/22/07.webp)
 
 *图 07 · [回看 10:24](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=624)*
 
 那么在成本方面，它也会用到这个流水线。当然它没有特斯拉超级工厂那么牛，但是大众的流水线，模块化生产，是击败了美国的第一代传统流水线，击败了日本的精益化管理的流水线。它模块化流水线，共用零件更牛，成本极致。所以它是这样玩的，具体怎么弄我们还要看。
 
-[![第 22 课图 08](images/22/08.jpg)](images/22/08.jpg)
+[![第 22 课图 08](../../docs/assets/handouts/lynch-22/22/08.webp)](../../docs/assets/handouts/lynch-22/22/08.webp)
 
 *图 08 · [回看 10:54](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=654)*
 
@@ -122,7 +122,7 @@
 
 ## 定位是你要把你的产品适销对路地卖给哪一个细分群体
 
-[![第 22 课图 09](images/22/09.jpg)](images/22/09.jpg)
+[![第 22 课图 09](../../docs/assets/handouts/lynch-22/22/09.webp)](../../docs/assets/handouts/lynch-22/22/09.webp)
 
 *图 09 · [回看 20:36](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=1236)*
 
@@ -140,7 +140,7 @@
 
 ## 视觉锤是形象人无我有
 
-[![第 22 课图 10](images/22/10.jpg)](images/22/10.jpg)
+[![第 22 课图 10](../../docs/assets/handouts/lynch-22/22/10.webp)](../../docs/assets/handouts/lynch-22/22/10.webp)
 
 *图 10 · [回看 23:34](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=1414)*
 
@@ -148,13 +148,13 @@
 
 定位是品类人无我有，做第一个吃螃蟹的人。视觉锤是形象人无我有，用与众不同的视觉非语言信息传播你的品牌。不理解，是吧？不理解，来吧，我们做一个考考你。考考你以下哪个是保时捷的品牌商标，是不是有点难度？是有点难度吧？你平时在街上见得多了，我真正考你的时候你知道是哪一个吗？
 
-[![第 22 课图 11](images/22/11.jpg)](images/22/11.jpg)
+[![第 22 课图 11](../../docs/assets/handouts/lynch-22/22/11.webp)](../../docs/assets/handouts/lynch-22/22/11.webp)
 
 *图 11 · [回看 24:27](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=1467)*
 
 也就是说它的商标其实并没有给你产生真正的一个视觉锤。你只是看到一个盾牌，里面有一坨东西，各种各样的颜色，各种各样的分布，然后有一行字P-O-R-S-C-H-E，保时捷这样子，是吧？但是你不知道它含义。它这种更加像欧洲的家族的家徽，但是你不是这个家族，不了解它的文化，你没有办法理解里面的东西。所以它的视觉锤不是这个保时捷的商标，这个商标它是它自己的，但是它的视觉锤并没有做在商标上。否则的话为什么会有这个？待会儿讲。
 
-[![第 22 课图 12](images/22/12.jpg)](images/22/12.jpg)
+[![第 22 课图 12](../../docs/assets/handouts/lynch-22/22/12.webp)](../../docs/assets/handouts/lynch-22/22/12.webp)
 
 *图 12 · [回看 25:38](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=1538)*
 
@@ -168,7 +168,7 @@
 
 ## 跑车超豪华品牌跨次元去生产代步车
 
-[![第 22 课图 13](images/22/13.jpg)](images/22/13.jpg)
+[![第 22 课图 13](../../docs/assets/handouts/lynch-22/22/13.webp)](../../docs/assets/handouts/lynch-22/22/13.webp)
 
 *图 13 · [回看 27:38](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=1658)*
 
@@ -180,7 +180,7 @@
 
 人家代步车的话，人家是同质化的，卖不起价钱，它只能往极致成本方面去走。但是如果超豪华品牌，它去切入代步车次元的话，它一旦走量，它一旦走量，它的业绩就会爆发了，它的生意就能做下去了。这第二增长曲线，之前讲过了，第一增长曲线跑车，人家一直也是在做跑车，人家一直还在打比赛，但是它赚钱赚什么？赚代步车。所以你看，第二增长曲线用以前的课程的内容讲过了。
 
-[![第 22 课图 14](images/22/14.jpg)](images/22/14.jpg)
+[![第 22 课图 14](../../docs/assets/handouts/lynch-22/22/14.webp)](../../docs/assets/handouts/lynch-22/22/14.webp)
 
 *图 14 · [回看 29:40](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=1780)*
 
@@ -190,7 +190,7 @@
 
 ## 保时捷收购大众，反被大众收购
 
-[![第 22 课图 15](images/22/15.jpg)](images/22/15.jpg)
+[![第 22 课图 15](../../docs/assets/handouts/lynch-22/22/15.webp)](../../docs/assets/handouts/lynch-22/22/15.webp)
 
 *图 15 · [回看 30:34](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=1834)*
 
@@ -202,7 +202,7 @@
 
 在燃油车大爆发普及之前，人家都是用电动车。电动车里面还有个东西是什么？混合动力。混合动力是谁发明的？费迪南德·保时捷，发明了世界上第一辆混合动力的车。由内燃机，就加油进去，来驱动两台发电机，由发电机来驱动前后轮轮毂电机。然后他使用的部件到现在还在用，原理没变。
 
-[![第 22 课图 16](images/22/16.jpg)](images/22/16.jpg)
+[![第 22 课图 16](../../docs/assets/handouts/lynch-22/22/16.webp)](../../docs/assets/handouts/lynch-22/22/16.webp)
 
 *图 16 · [回看 33:40](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=2020)*
 
@@ -220,7 +220,7 @@
 
 二战的时候这个不展开，是吧？然后他设计出了大众首款汽车甲壳虫，到现在为止大众每生产一辆车的话，一辆这个甲壳虫，都会给这个保时捷控股这个公司一个版权费。到1937年5月份的时候，大众汽车就成立了，生产出第一批大众的轿车。然后二战我们不展开了，这是保时捷的历史，就不细讲。因为二战就没有了正常的生产。
 
-[![第 22 课图 17](images/22/17.jpg)](images/22/17.jpg)
+[![第 22 课图 17](../../docs/assets/handouts/lynch-22/22/17.webp)](../../docs/assets/handouts/lynch-22/22/17.webp)
 
 *图 17 · [回看 36:46](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=2206)*
 
@@ -234,7 +234,7 @@
 
 ## 还原到这个模型，极致成本的模型
 
-[![第 22 课图 18](images/22/18.jpg)](images/22/18.jpg)
+[![第 22 课图 18](../../docs/assets/handouts/lynch-22/22/18.webp)](../../docs/assets/handouts/lynch-22/22/18.webp)
 
 *图 18 · [回看 39:06](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=2346)*
 
@@ -244,7 +244,7 @@
 
 然后生产成本又通过走量的产品交给大众去生产，走高端的继续自己生产跑车。然后定位是超豪华品牌的生活用车，针对新富阶层。所以它在这个极致成本的模型里面，它是通过这个方法来获得利润的，而不是说像特斯拉那种接受市场售价平均水平，然后往下压这个成本来获得工业利润的。
 
-[![第 22 课图 19](images/22/19.jpg)](images/22/19.jpg)
+[![第 22 课图 19](../../docs/assets/handouts/lynch-22/22/19.webp)](../../docs/assets/handouts/lynch-22/22/19.webp)
 
 *图 19 · [回看 40:40](https://www.bilibili.com/video/BV1GR4y1B7J7/?t=2440)*
 

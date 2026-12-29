@@ -4,12 +4,12 @@ from email.utils import format_datetime
 from hashlib import sha256
 from html import escape
 from pathlib import Path
-from shutil import copyfile
 from subprocess import run
 import json
 import re
 
 import qiheng
+import slides
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'docs'
@@ -58,20 +58,27 @@ def read_post(path):
 
 
 def handout_body(path, text):
-    # Keep course folders portable. Only publish images used by a lecture.
     body, headings = render_text(text)
-    images = re.findall(r'<img src="(images/[^"]+)"', body)
-    for i, src in enumerate(dict.fromkeys(images)):
-        relative = Path(src).relative_to('images')
-        if '..' in relative.parts:
-            raise ValueError(f'Invalid course image: {src}')
-        dest = OUT/'assets/handouts'/path.stem/relative
-        dest.parent.mkdir(exist_ok=True, parents=True)
-        copyfile(path.parent/src, dest)
-        url = '/' + dest.relative_to(OUT).as_posix()
-        loading = 'lazy' if i else 'eager'
-        body = body.replace(f'src="{src}"', f'src="{url}" loading="{loading}"')
-        body = body.replace(f'href="{src}"', f'href="{url}"')
+    body = body.replace(f'="{slides.PREFIX}', '="/assets/handouts/')
+    for target, src in re.findall(r'<a href="([^"]+)"[^>]*>\s*<img [^>]*?src="([^"]+)"', body):
+        if target != src:
+            raise ValueError(f'Slide link mismatch in {path}: {target} != {src}')
+    first = True
+
+    def check_image(match):
+        nonlocal first
+        tag, url = match[0], match[1]
+        image = OUT / url.lstrip('/')
+        if (not url.startswith('/assets/handouts/') or image.suffix != '.webp'
+                or '..' in image.parts or not image.is_file()):
+            raise ValueError(f'Invalid or missing slide in {path}: {url}')
+        loading = 'eager' if first else 'lazy'
+        first = False
+        if ' loading=' in tag:
+            return tag
+        return tag.replace(f'src="{url}"', f'src="{url}" loading="{loading}"')
+
+    body = re.sub(r'<img\b[^>]*?\bsrc="([^"]+)"[^>]*>', check_image, body)
 
     # Linked slide and its replay caption form a single figure.
     body = re.sub(r'<p>(<a href="/assets/handouts/[^"]+"><img [^>]+></a>)</p>\s*'
@@ -105,10 +112,10 @@ def handout_order(course, title):
     return int(prefix)
 
 
-def read_handout(path):
+def read_handout(path, markdown):
     assert re.fullmatch('[a-z0-9-]+', path.stem), path
     number, course = path.parent.name.split('.', 1)
-    title, source, text = path.read_text().strip().split('\n\n', 2)
+    title, source, text = markdown.strip().split('\n\n', 2)
     assert title.startswith('# ')
     parts = title[2:].split('<wbr>')
     title = ''.join(parts)
@@ -302,8 +309,10 @@ def feed():
 
 
 posts = [read_post(f) for f in sorted((ROOT/'posts').glob('*.md'), reverse=True)]
-handouts = [read_handout(f) for f in sorted((ROOT/'handouts').glob('[0-9][0-9].*/*.md'))
-            if f.name != 'README.md']
+texts = {f: f.read_text() for f in sorted((ROOT/'handouts').glob('[0-9][0-9].*/*.md'))
+         if f.name != 'README.md'}
+edits, sources = slides.prepare(ROOT, texts)
+handouts = [read_handout(path, text) for path, text in texts.items()]
 assert len({p['slug'] for p in posts}) == len(posts), 'Duplicate post slug'
 assert len({p['url'] for p in handouts}) == len(handouts), 'Duplicate handout slug'
 search_assets = asset_pair('search')
@@ -313,3 +322,4 @@ archive()
 for post in posts + handouts:
     article(post)
 feed()
+slides.finish(edits, sources)

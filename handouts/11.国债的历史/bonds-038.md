@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.06 · [今日头条原视频 ↗](https://www.toutiao.com/video/7015954438133121573/)
 
-[![第 038 课图 01　原课件](images/038-01.jpg)](images/038-01.jpg)
+[![第 038 课图 01　原课件](../../docs/assets/handouts/bonds-038/038-01.webp)](../../docs/assets/handouts/bonds-038/038-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7015954438133121573/?t=0)*
 
 老打胜仗的拿破仑，为什么最后会一败涂地呢？好，这一节课，《国债的历史》给大家解锁一个新的篇章。然后的话呢，看完这个视频大家可以了解一个问题，就是为什么富得流油的国家会被债台高筑的国家打得一败涂地。我是奇衡 DK-Capital，长按点赞，强烈推荐。
 
-[![第 038 课图 02　原课件](images/038-02.jpg)](images/038-02.jpg)
+[![第 038 课图 02　原课件](../../docs/assets/handouts/bonds-038/038-02.webp)](../../docs/assets/handouts/bonds-038/038-02.webp)
 
 *图 02 · [回看 00:27](https://www.toutiao.com/video/7015954438133121573/?t=27)*
 
@@ -20,19 +20,19 @@
 
 那么他会发现呢，自己很懂打仗，但最后打不过车轮战。
 
-[![第 038 课图 03　原课件](images/038-03.jpg)](images/038-03.jpg)
+[![第 038 课图 03　原课件](../../docs/assets/handouts/bonds-038/038-03.webp)](../../docs/assets/handouts/bonds-038/038-03.webp)
 
 *图 03 · [回看 01:55](https://www.toutiao.com/video/7015954438133121573/?t=115)*
 
 他就，你看到这幅图啊，这幅图的话其实你了解这个历史呢你才明白啊，他不是这种很傲娇的一个状态，他是好像那种老板在想着明天工资怎么发出来的那种惆怅的感觉。就是为什么这个反法联盟会有无限子弹？感觉这个打仗不用花钱的吗？是吧，他筹集这个军费非常困难。
 
-[![第 038 课图 04　原课件](images/038-04.jpg)](images/038-04.jpg)
+[![第 038 课图 04　原课件](../../docs/assets/handouts/bonds-038/038-04.webp)](../../docs/assets/handouts/bonds-038/038-04.webp)
 
 *图 04 · [回看 02:24](https://www.toutiao.com/video/7015954438133121573/?t=144)*
 
 你会看到为什么反法联盟啊可以组七次局？那是因为英国，他有这个之前讲过的统一公债。那么即使在1791年打后的这些年份里面，法国大革命的这些时间里面，英国在这个市场上面发债融资筹集军费，它的成本最高才升到六个点。你要知道这个法国他发国债就没有低过六个点了。所以这里就有一个成本差异了。
 
-[![第 038 课图 05　原课件](images/038-05.jpg)](images/038-05.jpg)
+[![第 038 课图 05　原课件](../../docs/assets/handouts/bonds-038/038-05.webp)](../../docs/assets/handouts/bonds-038/038-05.webp)
 
 *图 05 · [回看 03:06](https://www.toutiao.com/video/7015954438133121573/?t=186)*
 

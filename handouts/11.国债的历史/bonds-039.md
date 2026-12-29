@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.06 · [今日头条原视频 ↗](https://www.toutiao.com/video/7015955100288057886/)
 
-[![第 039 课图 01　原课件](images/039-01.jpg)](images/039-01.jpg)
+[![第 039 课图 01　原课件](../../docs/assets/handouts/bonds-039/039-01.webp)](../../docs/assets/handouts/bonds-039/039-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7015955100288057886/?t=0)*
 
 好，为什么英国会被称为搅屎棍呢？而且呢，我有些英国的朋友，他聊起这个事情的时候，他会认为自己是被称为这个，自己国家被称为这个世界的搅屎棍，他还很乐意。为什么会有这样的一个事情呢？我们从《国债的历史》，当年经历拿破仑战争考验的英法国债市场，我们来看一看它的起源。我是奇衡 DK-Capital，长按点赞，强烈推荐。
 
-[![第 039 课图 02　原课件](images/039-02.jpg)](images/039-02.jpg)
+[![第 039 课图 02　原课件](../../docs/assets/handouts/bonds-039/039-02.webp)](../../docs/assets/handouts/bonds-039/039-02.webp)
 
 *图 02 · [回看 00:36](https://www.toutiao.com/video/7015955100288057886/?t=36)*
 
@@ -18,7 +18,7 @@
 
 但你看到第四项你就觉得不对路了。第四项的话，你看对比第三项，法国国债余额是英国的66%，但是法国的国债费用是英国的1.3倍。简单来说就是，你无论外表看来这个法国有多大的经济优势，投资者不认同。投资者认为英国优于法国，这个是从国债费用这个指标可以看出来的一个点。
 
-[![第 039 课图 03　原课件](images/039-03.jpg)](images/039-03.jpg)
+[![第 039 课图 03　原课件](../../docs/assets/handouts/bonds-039/039-03.webp)](../../docs/assets/handouts/bonds-039/039-03.webp)
 
 *图 03 · [回看 02:09](https://www.toutiao.com/video/7015955100288057886/?t=129)*
 

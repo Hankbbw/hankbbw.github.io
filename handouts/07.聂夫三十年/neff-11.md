@@ -4,7 +4,7 @@
 
 ## 要么第一，要么唯一
 
-[![第 11 课图 01　做生意不难，是赚钱难](images/11/01.jpg)](images/11/01.jpg)
+[![第 11 课图 01　做生意不难，是赚钱难](../../docs/assets/handouts/neff-11/11/01.webp)](../../docs/assets/handouts/neff-11/11/01.webp)
 
 *图 01　做生意不难，是赚钱难 · [回看 00:00](https://www.bilibili.com/video/BV1nS421o7y4/?t=0)*
 
@@ -26,7 +26,7 @@
 
 好，我们开始讲了。课程全部内容仅用于教学，不含任何的投资建议，请自主决策，自负盈亏。补充一句，其实我封面上已经写了 4+1 是什么。很多人被我问，你 4+1 学完了没有？还问我 4+1 是什么的，那些都不是铁粉，都只是爽身粉和漂白粉。
 
-[![第 11 课图 02　家国、息价、取舍、坐标](images/11/02.jpg)](images/11/02.jpg)
+[![第 11 课图 02　家国、息价、取舍、坐标](../../docs/assets/handouts/neff-11/11/02.webp)](../../docs/assets/handouts/neff-11/11/02.webp)
 
 *图 02　家国、息价、取舍、坐标 · [回看 04:14](https://www.bilibili.com/video/BV1nS421o7y4/?t=254)*
 
@@ -40,7 +40,7 @@
 
 那么这些原则具体有很多很多的方法。在右手边这群 King of Investors，是吧，这样的一个排列组合里面，我都会慢慢渗透他们的一些知识。但是里面有很多也是糟粕，所以我们去粗取精，师夷长技以自强，师夷长技以制夷。
 
-[![第 11 课图 03　周而复始的刚刚发生](images/11/03.jpg)](images/11/03.jpg)
+[![第 11 课图 03　周而复始的刚刚发生](../../docs/assets/handouts/neff-11/11/03.webp)](../../docs/assets/handouts/neff-11/11/03.webp)
 
 *图 03　周而复始的刚刚发生 · [回看 06:05](https://www.bilibili.com/video/BV1nS421o7y4/?t=365)*
 
@@ -54,7 +54,7 @@
 
 ## 五大基本环节
 
-[![第 11 课图 04　奇衡 DK 商流链](images/11/04.jpg)](images/11/04.jpg)
+[![第 11 课图 04　奇衡 DK 商流链](../../docs/assets/handouts/neff-11/11/04.webp)](../../docs/assets/handouts/neff-11/11/04.webp)
 
 *图 04　奇衡 DK 商流链 · [回看 07:56](https://www.bilibili.com/video/BV1nS421o7y4/?t=476)*
 
@@ -112,7 +112,7 @@
 
 ## 用奇衡 DK 商流链定义商业模式
 
-[![第 11 课图 05　货源有多少种路径触达客源？](images/11/05.jpg)](images/11/05.jpg)
+[![第 11 课图 05　货源有多少种路径触达客源？](../../docs/assets/handouts/neff-11/11/05.webp)](../../docs/assets/handouts/neff-11/11/05.webp)
 
 *图 05　货源有多少种路径触达客源？ · [回看 19:51](https://www.bilibili.com/video/BV1nS421o7y4/?t=1191)*
 
@@ -136,7 +136,7 @@
 
 ## 传统商业
 
-[![第 11 课图 06　传统商业，加价驱动，终端买单](images/11/06.jpg)](images/11/06.jpg)
+[![第 11 课图 06　传统商业，加价驱动，终端买单](../../docs/assets/handouts/neff-11/11/06.webp)](../../docs/assets/handouts/neff-11/11/06.webp)
 
 *图 06　传统商业，加价驱动，终端买单 · [回看 23:24](https://www.bilibili.com/video/BV1nS421o7y4/?t=1404)*
 
@@ -156,13 +156,13 @@
 
 ## 初阶融合
 
-[![第 11 课图 07　初阶融合，四类“1+1”](images/11/07.jpg)](images/11/07.jpg)
+[![第 11 课图 07　初阶融合，四类“1+1”](../../docs/assets/handouts/neff-11/11/07.webp)](../../docs/assets/handouts/neff-11/11/07.webp)
 
 *图 07　初阶融合，四类“1+1” · [回看 26:30](https://www.bilibili.com/video/BV1nS421o7y4/?t=1590)*
 
 那么生意难做，那为什么还有人在赚钱呢？因为他们在这个商流链里面进行融合。首先来了，货源有多少种路径触达客源？初阶融合，四类 1+1。我遇到初阶融合的时候，就会很认真地去把它记录下来，然后去跟踪它，看它有没有进行二阶融合。
 
-[![第 11 课图 08　平台商业，货架与渠道合一](images/11/08.jpg)](images/11/08.jpg)
+[![第 11 课图 08　平台商业，货架与渠道合一](../../docs/assets/handouts/neff-11/11/08.webp)](../../docs/assets/handouts/neff-11/11/08.webp)
 
 *图 08　平台商业，货架与渠道合一 · [回看 26:57](https://www.bilibili.com/video/BV1nS421o7y4/?t=1617)*
 
@@ -182,7 +182,7 @@
 
 ## 品牌商业
 
-[![第 11 课图 09　品牌商业，渠道与媒体合一](images/11/09.jpg)](images/11/09.jpg)
+[![第 11 课图 09　品牌商业，渠道与媒体合一](../../docs/assets/handouts/neff-11/11/09.webp)](../../docs/assets/handouts/neff-11/11/09.webp)
 
 *图 09　品牌商业，渠道与媒体合一 · [回看 29:55](https://www.bilibili.com/video/BV1nS421o7y4/?t=1795)*
 
@@ -198,7 +198,7 @@
 
 ## IP 商业
 
-[![第 11 课图 10　IP 商业，媒体与社群合一](images/11/10.jpg)](images/11/10.jpg)
+[![第 11 课图 10　IP 商业，媒体与社群合一](../../docs/assets/handouts/neff-11/11/10.webp)](../../docs/assets/handouts/neff-11/11/10.webp)
 
 *图 10　IP 商业，媒体与社群合一 · [回看 32:36](https://www.bilibili.com/video/BV1nS421o7y4/?t=1956)*
 
@@ -214,7 +214,7 @@
 
 那么对我来说的话，我做这些课都是免费公开课。我认为知识通过分享会不断地增值，也可以帮到更多的人，所以我做这些课都是免费的。同意我说法请扣一下 1。
 
-[![第 11 课图 11　前店后厂](images/11/11.jpg)](images/11/11.jpg)
+[![第 11 课图 11　前店后厂](../../docs/assets/handouts/neff-11/11/11.webp)](../../docs/assets/handouts/neff-11/11/11.webp)
 
 *图 11　前店后厂 · [回看 34:43](https://www.bilibili.com/video/BV1nS421o7y4/?t=2083)*
 
@@ -224,7 +224,7 @@
 
 ## 初阶融合的四种模式
 
-[![第 11 课图 12　商流链初阶融合总结](images/11/12.jpg)](images/11/12.jpg)
+[![第 11 课图 12　商流链初阶融合总结](../../docs/assets/handouts/neff-11/11/12.webp)](../../docs/assets/handouts/neff-11/11/12.webp)
 
 *图 12　商流链初阶融合总结 · [回看 35:18](https://www.bilibili.com/video/BV1nS421o7y4/?t=2118)*
 
@@ -252,13 +252,13 @@
 
 ## 二阶融合
 
-[![第 11 课图 13　二阶融合，三类“1+1+1”](images/11/13.jpg)](images/11/13.jpg)
+[![第 11 课图 13　二阶融合，三类“1+1+1”](../../docs/assets/handouts/neff-11/11/13.webp)](../../docs/assets/handouts/neff-11/11/13.webp)
 
 *图 13　二阶融合，三类“1+1+1” · [回看 39:31](https://www.bilibili.com/video/BV1nS421o7y4/?t=2371)*
 
 好，下面就是二阶融合了。二阶融合有三类，三类 1+1+1。那么这里会产生价值，也是我关注的重点。
 
-[![第 11 课图 14　公域商业，货架、渠道与媒体合一](images/11/14.jpg)](images/11/14.jpg)
+[![第 11 课图 14　公域商业，货架、渠道与媒体合一](../../docs/assets/handouts/neff-11/11/14.webp)](../../docs/assets/handouts/neff-11/11/14.webp)
 
 *图 14　公域商业，货架、渠道与媒体合一 · [回看 39:48](https://www.bilibili.com/video/BV1nS421o7y4/?t=2388)*
 
@@ -288,7 +288,7 @@
 
 ## 贴牌商业
 
-[![第 11 课图 15　贴牌商业，平台与货源合一](images/11/15.jpg)](images/11/15.jpg)
+[![第 11 课图 15　贴牌商业，平台与货源合一](../../docs/assets/handouts/neff-11/11/15.webp)](../../docs/assets/handouts/neff-11/11/15.webp)
 
 *图 15　贴牌商业，平台与货源合一 · [回看 45:29](https://www.bilibili.com/video/BV1nS421o7y4/?t=2729)*
 
@@ -306,7 +306,7 @@
 
 ## 私域商业
 
-[![第 11 课图 16　私域商业，渠道、媒体与社群合一](images/11/16.jpg)](images/11/16.jpg)
+[![第 11 课图 16　私域商业，渠道、媒体与社群合一](../../docs/assets/handouts/neff-11/11/16.webp)](../../docs/assets/handouts/neff-11/11/16.webp)
 
 *图 16　私域商业，渠道、媒体与社群合一 · [回看 48:57](https://www.bilibili.com/video/BV1nS421o7y4/?t=2937)*
 
@@ -320,7 +320,7 @@
 
 品牌定制内容来做社群运营，然后赚会员的全生命周期的价值。制造费还是有的，定制费还是有的，因为它没有融合到前两个环节。但是它这样融合已经有它的价值了，已经有价值了。
 
-[![第 11 课图 17　商流链二阶融合总结](images/11/17.jpg)](images/11/17.jpg)
+[![第 11 课图 17　商流链二阶融合总结](../../docs/assets/handouts/neff-11/11/17.webp)](../../docs/assets/handouts/neff-11/11/17.webp)
 
 *图 17　商流链二阶融合总结 · [回看 51:10](https://www.bilibili.com/video/BV1nS421o7y4/?t=3070)*
 
@@ -332,7 +332,7 @@
 
 ## 三阶融合
 
-[![第 11 课图 18　三阶融合，两类“1+1+1+1”](images/11/18.jpg)](images/11/18.jpg)
+[![第 11 课图 18　三阶融合，两类“1+1+1+1”](../../docs/assets/handouts/neff-11/11/18.webp)](../../docs/assets/handouts/neff-11/11/18.webp)
 
 *图 18　三阶融合，两类“1+1+1+1” · [回看 51:58](https://www.bilibili.com/video/BV1nS421o7y4/?t=3118)*
 
@@ -348,7 +348,7 @@
 
 ## 以客户为中心的商业链
 
-[![第 11 课图 19　从客户“想要什么”出发](images/11/19.jpg)](images/11/19.jpg)
+[![第 11 课图 19　从客户“想要什么”出发](../../docs/assets/handouts/neff-11/11/19.webp)](../../docs/assets/handouts/neff-11/11/19.webp)
 
 *图 19　从客户“想要什么”出发 · [回看 54:24](https://www.bilibili.com/video/BV1nS421o7y4/?t=3264)*
 
@@ -370,7 +370,7 @@
 
 ## 以产品为中心的商业链
 
-[![第 11 课图 20　从客户行为习惯出发](images/11/20.jpg)](images/11/20.jpg)
+[![第 11 课图 20　从客户行为习惯出发](../../docs/assets/handouts/neff-11/11/20.webp)](../../docs/assets/handouts/neff-11/11/20.webp)
 
 *图 20　从客户行为习惯出发 · [回看 58:14](https://www.bilibili.com/video/BV1nS421o7y4/?t=3494)*
 
@@ -386,7 +386,7 @@
 
 ## 商流链覆盖率达到 80%
 
-[![第 11 课图 21　商流链三阶融合总结](images/11/21.jpg)](images/11/21.jpg)
+[![第 11 课图 21　商流链三阶融合总结](../../docs/assets/handouts/neff-11/11/21.webp)](../../docs/assets/handouts/neff-11/11/21.webp)
 
 *图 21　商流链三阶融合总结 · [回看 60:24](https://www.bilibili.com/video/BV1nS421o7y4/?t=3624)*
 
@@ -406,7 +406,7 @@
 
 ## 《聂夫三十年》完结
 
-[![第 11 课图 22　完结，预告塔勒布五部曲](images/11/22.jpg)](images/11/22.jpg)
+[![第 11 课图 22　完结，预告塔勒布五部曲](../../docs/assets/handouts/neff-11/11/22.webp)](../../docs/assets/handouts/neff-11/11/22.webp)
 
 *图 22　完结，预告塔勒布五部曲 · [回看 63:40](https://www.bilibili.com/video/BV1nS421o7y4/?t=3820)*
 

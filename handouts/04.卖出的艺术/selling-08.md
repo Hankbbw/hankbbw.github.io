@@ -4,7 +4,7 @@
 
 ## 卖出后继续涨怎么办？
 
-[![第 8 课图 01　卖出后继续涨怎么办？](images/08/01.jpg)](images/08/01.jpg)
+[![第 8 课图 01　卖出后继续涨怎么办？](../../docs/assets/handouts/selling-08/08/01.webp)](../../docs/assets/handouts/selling-08/08/01.webp)
 
 *图 01　卖出后继续涨怎么办？ · [回看 00:00](https://www.bilibili.com/video/BV1YA411P7BC/?t=0)*
 
@@ -24,7 +24,7 @@
 
 ## 奇衡DK每分钟价值历史走势图
 
-[![第 8 课图 02　奇衡DK每分钟价值历史走势图](images/08/02.jpg)](images/08/02.jpg)
+[![第 8 课图 02　奇衡DK每分钟价值历史走势图](../../docs/assets/handouts/selling-08/08/02.webp)](../../docs/assets/handouts/selling-08/08/02.webp)
 
 *图 02　奇衡DK每分钟价值历史走势图 · [回看 02:32](https://www.bilibili.com/video/BV1YA411P7BC/?t=152)*
 
@@ -50,7 +50,7 @@
 
 ## 铁粉和爽身粉的应知应会
 
-[![第 8 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](images/08/v417.jpg)](images/08/v417.jpg)
+[![第 8 课图 03　奇衡DK铁粉和爽身粉应知应会（1）](../../docs/assets/handouts/selling-08/08/v417.webp)](../../docs/assets/handouts/selling-08/08/v417.webp)
 
 *图 03　奇衡DK铁粉和爽身粉应知应会（1） · [回看 06:57](https://www.bilibili.com/video/BV1YA411P7BC/?t=417)*
 
@@ -60,7 +60,7 @@
 
 最后就是《以短线交易秘诀为生》，也在我收藏夹，有二十七课加一个考试。为什么那么多呢？因为我要用二十七课来诠释这样一句话，如果你不UBW又不矩，那你就厚礼谢了。这里我已经把技术分析以及仓位管理都融合在一起，就一句话。但是你要搞懂这句话，你要听二十七课加一个考试，去考验自己。这个你不学就只能打到厚礼蟹，你如果学就有机会打到帝王蟹，就这样。
 
-[![第 8 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](images/08/v515.jpg)](images/08/v515.jpg)
+[![第 8 课图 04　奇衡DK铁粉和爽身粉应知应会（2）](../../docs/assets/handouts/selling-08/08/v515.webp)](../../docs/assets/handouts/selling-08/08/v515.webp)
 
 *图 04　奇衡DK铁粉和爽身粉应知应会（2） · [回看 08:35](https://www.bilibili.com/video/BV1YA411P7BC/?t=515)*
 
@@ -80,13 +80,13 @@
 
 最后就是坐标原则。这节课会结合相应的标的，但是我不会点这个名字，相应的标的，来解释这个坐标原则。所以“卖艺”这个系列其实是我真正交易层面的精讲，但是里面有很多东西必须要有一定的基础，所以你们要先去打基础，刚才说的三个系列要去看。
 
-[![第 8 课图 05　奇衡DK平A流　认真一拳](images/08/v747.jpg)](images/08/v747.jpg)
+[![第 8 课图 05　奇衡DK平A流　认真一拳](../../docs/assets/handouts/selling-08/08/v747.webp)](../../docs/assets/handouts/selling-08/08/v747.webp)
 
 *图 05　奇衡DK平A流　认真一拳 · [回看 12:27](https://www.bilibili.com/video/BV1YA411P7BC/?t=747)*
 
 我主张是平A流，就是认真一拳。不要搞那么多花哨的东西，不需要。其实多空牛熊你一眼就能够看出来，一眼看不出来的，要么你功夫没到家，要么行情复杂，不适合你。
 
-[![第 8 课图 06　亚历山大·埃尔德《卖出的艺术》](images/08/03.jpg)](images/08/03.jpg)
+[![第 8 课图 06　亚历山大·埃尔德《卖出的艺术》](../../docs/assets/handouts/selling-08/08/03.webp)](../../docs/assets/handouts/selling-08/08/03.webp)
 
 *图 06　亚历山大·埃尔德《卖出的艺术》 · [回看 12:49](https://www.bilibili.com/video/BV1YA411P7BC/?t=769)*
 
@@ -98,7 +98,7 @@
 
 ## 进场与离场
 
-[![第 8 课图 07　进场与离场](images/08/04.jpg)](images/08/04.jpg)
+[![第 8 课图 07　进场与离场](../../docs/assets/handouts/selling-08/08/04.webp)](../../docs/assets/handouts/selling-08/08/04.webp)
 
 *图 07　进场与离场 · [回看 14:07](https://www.bilibili.com/video/BV1YA411P7BC/?t=847)*
 
@@ -124,7 +124,7 @@
 
 ## 价值发现、洗盘、右侧突破与政策兑现
 
-[![第 8 课图 08　价值发现、洗盘、右侧突破与政策兑现](images/08/05.jpg)](images/08/05.jpg)
+[![第 8 课图 08　价值发现、洗盘、右侧突破与政策兑现](../../docs/assets/handouts/selling-08/08/05.webp)](../../docs/assets/handouts/selling-08/08/05.webp)
 
 *图 08　价值发现、洗盘、右侧突破与政策兑现 · [回看 19:16](https://www.bilibili.com/video/BV1YA411P7BC/?t=1156)*
 
@@ -172,13 +172,13 @@
 
 ## 单纯使用BOLL作为卖出条件？
 
-[![第 8 课图 09　单纯使用BOLL作为卖出条件？](images/08/06.jpg)](images/08/06.jpg)
+[![第 8 课图 09　单纯使用BOLL作为卖出条件？](../../docs/assets/handouts/selling-08/08/06.webp)](../../docs/assets/handouts/selling-08/08/06.webp)
 
 *图 09　单纯使用BOLL作为卖出条件？ · [回看 27:42](https://www.bilibili.com/video/BV1YA411P7BC/?t=1662)*
 
 你会看到这个框里面，发现破布林通道，实际上你这个过山车也会坐，没有多大的改进，没有多大的改进。最多就是多赚了可能十块二十块一股。那你说十块二十块也是爱啊，对吧？你拾金不昧啊，奇衡老师。
 
-[![第 8 课图 10　二级市场的供需时空交错](images/08/07.jpg)](images/08/07.jpg)
+[![第 8 课图 10　二级市场的供需时空交错](../../docs/assets/handouts/selling-08/08/07.webp)](../../docs/assets/handouts/selling-08/08/07.webp)
 
 *图 10　二级市场的供需时空交错 · [回看 28:22](https://www.bilibili.com/video/BV1YA411P7BC/?t=1702)*
 
@@ -192,7 +192,7 @@
 
 ## 万一压根没有压力位？
 
-[![第 8 课图 11　压力位卖出？万一压根没有压力位？](images/08/08.jpg)](images/08/08.jpg)
+[![第 8 课图 11　压力位卖出？万一压根没有压力位？](../../docs/assets/handouts/selling-08/08/08.webp)](../../docs/assets/handouts/selling-08/08/08.webp)
 
 *图 11　压力位卖出？万一压根没有压力位？ · [回看 30:32](https://www.bilibili.com/video/BV1YA411P7BC/?t=1832)*
 
@@ -204,7 +204,7 @@
 
 ## 坐标原则？只适合买入，不适合卖出
 
-[![第 8 课图 12　坐标原则？只适合买入，不适合卖出](images/08/09.jpg)](images/08/09.jpg)
+[![第 8 课图 12　坐标原则？只适合买入，不适合卖出](../../docs/assets/handouts/selling-08/08/09.webp)](../../docs/assets/handouts/selling-08/08/09.webp)
 
 *图 12　坐标原则？只适合买入，不适合卖出 · [回看 31:48](https://www.bilibili.com/video/BV1YA411P7BC/?t=1908)*
 
@@ -224,7 +224,7 @@
 
 ## 特斯拉出现2B，但后来2B逆转
 
-[![第 8 课图 13　我离场是因为特斯拉出现2B，但后来2B逆转](images/08/10.jpg)](images/08/10.jpg)
+[![第 8 课图 13　我离场是因为特斯拉出现2B，但后来2B逆转](../../docs/assets/handouts/selling-08/08/10.webp)](../../docs/assets/handouts/selling-08/08/10.webp)
 
 *图 13　我离场是因为特斯拉出现2B，但后来2B逆转 · [回看 35:35](https://www.bilibili.com/video/BV1YA411P7BC/?t=2135)*
 
@@ -236,7 +236,7 @@
 
 重点来了，你看到黄线这个特斯拉会下杀，然后国内这家公司也跟着下杀，对不对？再运行下去，出现了有违和感的点，我点明就知道了。
 
-[![第 8 课图 14　现在是它带动特斯拉走？是背离？](images/08/11.jpg)](images/08/11.jpg)
+[![第 8 课图 14　现在是它带动特斯拉走？是背离？](../../docs/assets/handouts/selling-08/08/11.webp)](../../docs/assets/handouts/selling-08/08/11.webp)
 
 *图 14　现在是它带动特斯拉走？是背离？ · [回看 37:15](https://www.bilibili.com/video/BV1YA411P7BC/?t=2235)*
 

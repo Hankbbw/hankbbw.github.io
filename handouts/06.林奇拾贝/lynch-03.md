@@ -4,7 +4,7 @@
 
 ## 它变强了，也变秃了
 
-[![第 3 课图 01](images/03/01.jpg)](images/03/01.jpg)
+[![第 3 课图 01](../../docs/assets/handouts/lynch-03/03/01.webp)](../../docs/assets/handouts/lynch-03/03/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=0)*
 
@@ -20,7 +20,7 @@
 
 那么我们这节课的话呢，还集中在这个商业零售、消费跟亚马逊的案例。那么有没有小伙伴知道这个右下角的这个图是什么？这个图不是林俊杰的《江南》，什么圈圈点点、点点圈圈。这个是一个很有名的一个模型，就是那个亚马逊的老板，贝索斯，贝索斯说出来的。
 
-[![第 3 课图 02](images/03/02.jpg)](images/03/02.jpg)
+[![第 3 课图 02](../../docs/assets/handouts/lynch-03/03/02.webp)](../../docs/assets/handouts/lynch-03/03/02.webp)
 
 *图 02 · [回看 02:42](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=162)*
 
@@ -28,7 +28,7 @@
 
 ## 走别人的路，让别人无路可走
 
-[![第 3 课图 03](images/03/03.jpg)](images/03/03.jpg)
+[![第 3 课图 03](../../docs/assets/handouts/lynch-03/03/03.webp)](../../docs/assets/handouts/lynch-03/03/03.webp)
 
 *图 03 · [回看 02:50](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=170)*
 
@@ -52,7 +52,7 @@
 
 所以这个贝索斯，就说这亚马逊三大基石是什么？Prime会员、Marketplace，这个合作基石，还有这个云，亚马逊云，这三个东西。那为什么不含零售呢？它明明是卖东西的哦，后面我们继续来讲。
 
-[![第 3 课图 04](images/03/04.jpg)](images/03/04.jpg)
+[![第 3 课图 04](../../docs/assets/handouts/lynch-03/03/04.webp)](../../docs/assets/handouts/lynch-03/03/04.webp)
 
 *图 04 · [回看 06:50](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=410)*
 
@@ -76,7 +76,7 @@
 
 ## Prime会员的收费基石
 
-[![第 3 课图 05](images/03/05.jpg)](images/03/05.jpg)
+[![第 3 课图 05](../../docs/assets/handouts/lynch-03/03/05.webp)](../../docs/assets/handouts/lynch-03/03/05.webp)
 
 *图 05 · [回看 10:19](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=619)*
 
@@ -130,13 +130,13 @@ Associates，Associates，它主要是效果广告替代品牌广告。销售佣
 
 好，所以的话呢，你们在第一页见到的那个东西呢，在贝索斯口中叫做飞轮效应。但是呢，我认为啊，我认真了解了飞轮效应之后，我就认为这个其实不叫飞轮效应。这在经济学里面叫做规模效应。
 
-[![第 3 课图 06](images/03/06.jpg)](images/03/06.jpg)
+[![第 3 课图 06](../../docs/assets/handouts/lynch-03/03/06.webp)](../../docs/assets/handouts/lynch-03/03/06.webp)
 
 *图 06 · [回看 18:52](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=1132)*
 
 这个规模效应，它是什么呢？通过一定的经济规模形成的产业链的完整性、资源配置与再生效率的提高，带来了企业边际效益的增加。所以的话，不要被万词王忽悠了。它其实就是做了很大很大的规模之后，然后它得到了成本优势之后呢，再按自己的定价切割卖出来。所以我把它总结成一条公式。
 
-[![第 3 课图 07](images/03/07.jpg)](images/03/07.jpg)
+[![第 3 课图 07](../../docs/assets/handouts/lynch-03/03/07.webp)](../../docs/assets/handouts/lynch-03/03/07.webp)
 
 *图 07 · [回看 19:18](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=1158)*
 
@@ -178,7 +178,7 @@ Associates，Associates，它主要是效果广告替代品牌广告。销售佣
 
 它说的不是具体的商品的批零差价，而是它做的应用、搜索、广告、支付、物流、互联，这六个方面的电商的因子，全部在赚它的基础设施的批量投入跟服务的零售之间的批零差价。
 
-[![第 3 课图 08](images/03/08.jpg)](images/03/08.jpg)
+[![第 3 课图 08](../../docs/assets/handouts/lynch-03/03/08.webp)](../../docs/assets/handouts/lynch-03/03/08.webp)
 
 *图 08 · [回看 26:40](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=1600)*
 
@@ -198,7 +198,7 @@ Associates，Associates，它主要是效果广告替代品牌广告。销售佣
 
 ## 山姆·沃尔顿
 
-[![第 3 课图 09](images/03/09.jpg)](images/03/09.jpg)
+[![第 3 课图 09](../../docs/assets/handouts/lynch-03/03/09.webp)](../../docs/assets/handouts/lynch-03/03/09.webp)
 
 *图 09 · [回看 29:09](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=1749)*
 
@@ -212,7 +212,7 @@ Associates，Associates，它主要是效果广告替代品牌广告。销售佣
 
 每一个细分领域的需求曲线都不一样的，不是像教科书那么标准的。但是山姆·沃尔顿他是搞懂了连锁超市的需求曲线，或者商品零售的需求曲线，究竟具体的形态是怎么样子的。那么我们会在《大店更大？》里面去分享，沃尔玛。敬请期待吧。
 
-[![第 3 课图 10](images/03/10.jpg)](images/03/10.jpg)
+[![第 3 课图 10](../../docs/assets/handouts/lynch-03/03/10.webp)](../../docs/assets/handouts/lynch-03/03/10.webp)
 
 *图 10 · [回看 31:22](https://www.bilibili.com/video/BV1jS4y1t7Zw/?t=1882)*
 

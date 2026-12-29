@@ -4,7 +4,7 @@
 
 ## 第四课学什么？
 
-[![第 4 课图 01　迎接市场莫名其妙的毒打](images/04/01.jpg)](images/04/01.jpg)
+[![第 4 课图 01　迎接市场莫名其妙的毒打](../../docs/assets/handouts/neff-04/04/01.webp)](../../docs/assets/handouts/neff-04/04/01.webp)
 
 *图 01　迎接市场莫名其妙的毒打 · [回看 00:00](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=0)*
 
@@ -14,7 +14,7 @@
 
 好，来了。然后你就要做好怎么样的心理准备呢？A，迎接市场莫名其妙的毒打的心理准备，还是 B，赚到第一桶金、走向人生巅峰的心理准备呢？给你们三秒钟打在屏幕上。3、2、1。好，如果还没想好的，你们可以继续想。相信想好的第一时间就已经想到了。
 
-[![第 4 课图 02　哪些行业可能在特定年代属于弱周期行业？](images/04/02.jpg)](images/04/02.jpg)
+[![第 4 课图 02　哪些行业可能在特定年代属于弱周期行业？](../../docs/assets/handouts/neff-04/04/02.webp)](../../docs/assets/handouts/neff-04/04/02.webp)
 
 *图 02　哪些行业可能在特定年代属于弱周期行业？ · [回看 01:10](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=70)*
 
@@ -28,7 +28,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 逆境翻盘的斗士
 
-[![第 4 课图 03　好斗的聂夫](images/04/03.jpg)](images/04/03.jpg)
+[![第 4 课图 03　好斗的聂夫](../../docs/assets/handouts/neff-04/04/03.webp)](../../docs/assets/handouts/neff-04/04/03.webp)
 
 *图 03　好斗的聂夫 · [回看 03:12](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=192)*
 
@@ -38,7 +38,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 但约翰·聂夫的话，他会有自己的观点，他甚至有底气和整个市场去争辩。
 
-[![第 4 课图 04　失去斗心，何以面对商海的无情？](images/04/04.jpg)](images/04/04.jpg)
+[![第 4 课图 04　失去斗心，何以面对商海的无情？](../../docs/assets/handouts/neff-04/04/04.webp)](../../docs/assets/handouts/neff-04/04/04.webp)
 
 *图 04　失去斗心，何以面对商海的无情？ · [回看 04:43](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=283)*
 
@@ -58,7 +58,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 滞胀、石油危机和弱周期
 
-[![第 4 课图 05　生意难做！连约翰·聂夫也感叹的那几年](images/04/05.jpg)](images/04/05.jpg)
+[![第 4 课图 05　生意难做！连约翰·聂夫也感叹的那几年](../../docs/assets/handouts/neff-04/04/05.webp)](../../docs/assets/handouts/neff-04/04/05.webp)
 
 *图 05　生意难做！连约翰·聂夫也感叹的那几年 · [回看 08:16](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=496)*
 
@@ -66,13 +66,13 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 那么放在封面，我前三课都有一句英文，一句名言嘛，这一课也有。No man ever steps in the same river twice. 但是这句话是值得你们思辨的。好，课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。
 
-[![第 4 课图 06　约翰·聂夫的秘密](images/04/06.jpg)](images/04/06.jpg)
+[![第 4 课图 06　约翰·聂夫的秘密](../../docs/assets/handouts/neff-04/04/06.webp)](../../docs/assets/handouts/neff-04/04/06.webp)
 
 *图 06　约翰·聂夫的秘密 · [回看 09:22](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=562)*
 
 在正式内容之前，我们还是来互动一下。每周周末，要不要花点时间去学习啊？要还是不要，打在屏幕上。
 
-[![第 4 课图 07　家国原则、息价原则、取舍原则和坐标原则](images/04/07.jpg)](images/04/07.jpg)
+[![第 4 课图 07　家国原则、息价原则、取舍原则和坐标原则](../../docs/assets/handouts/neff-04/04/07.webp)](../../docs/assets/handouts/neff-04/04/07.webp)
 
 *图 07　家国原则、息价原则、取舍原则和坐标原则 · [回看 09:38](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=578)*
 
@@ -80,41 +80,41 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 奇衡 DK 三步取舍
 
-[![第 4 课图 08　温故知新](images/04/08.jpg)](images/04/08.jpg)
+[![第 4 课图 08　温故知新](../../docs/assets/handouts/neff-04/04/08.webp)](../../docs/assets/handouts/neff-04/04/08.webp)
 
 *图 08　温故知新 · [回看 10:20](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=620)*
 
-[![第 4 课图 09　先找买家，否则你就是买家](images/04/09.jpg)](images/04/09.jpg)
+[![第 4 课图 09　先找买家，否则你就是买家](../../docs/assets/handouts/neff-04/04/09.webp)](../../docs/assets/handouts/neff-04/04/09.webp)
 
 *图 09　先找买家，否则你就是买家 · [回看 10:22](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=622)*
 
 好，温故知新。在第一课里面我们讲过，在二手市场里面你要做生意，第一步的取舍，三步取舍嘛，第一步取舍是你要先找到买家。你不要在那里研究产品，不要沉迷于产品，不要沉迷于搞一些花哨的东西，什么引流、打品牌、搞 IP 这些。你先找到你的用户和你的客户，先找买家，否则你就是买家了。
 
-[![第 4 课图 10　价格 A](images/04/10.jpg)](images/04/10.jpg)
+[![第 4 课图 10　价格 A](../../docs/assets/handouts/neff-04/04/10.webp)](../../docs/assets/handouts/neff-04/04/10.webp)
 
 *图 10　价格 A · [回看 10:48](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=648)*
 
 好，第二步的取舍就是你要有成本优势。你发现买家之后，你要有货源。你货源有没有成本优势？
 
-[![第 4 课图 11　价格 B](images/04/11.jpg)](images/04/11.jpg)
+[![第 4 课图 11　价格 B](../../docs/assets/handouts/neff-04/04/11.webp)](../../docs/assets/handouts/neff-04/04/11.webp)
 
 *图 11　价格 B · [回看 11:00](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=660)*
 
 好，那第三课讲的是什么？你发现了买家，然后你又有成本优势之后，你要怎么样？你能不能够变现？能不能转嫁出去？这个就取决于市场竞争的激烈程度了。那么如果你想避开市场的竞争，践行长期主义，你要怎么做呢？
 
-[![第 4 课图 12　市场会报出价格 B1，这取决于竞争](images/04/12.jpg)](images/04/12.jpg)
+[![第 4 课图 12　市场会报出价格 B1，这取决于竞争](../../docs/assets/handouts/neff-04/04/12.webp)](../../docs/assets/handouts/neff-04/04/12.webp)
 
 *图 12　市场会报出价格 B1，这取决于竞争 · [回看 11:28](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=688)*
 
 市场报出的价格 B1，这取决于竞争，你这个是没有优势的。那么你就要去寻求 B2，价格 B2。价格 B2 是什么呢？就是租。具体租这个概念，你们可以去复习第三课。
 
-[![第 4 课图 13　奇衡 DK 三步取舍](images/04/13.jpg)](images/04/13.jpg)
+[![第 4 课图 13　奇衡 DK 三步取舍](../../docs/assets/handouts/neff-04/04/13.webp)](../../docs/assets/handouts/neff-04/04/13.webp)
 
 *图 13　奇衡 DK 三步取舍 · [回看 11:45](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=705)*
 
 所以三步取舍第一步，有市无价者取。有市无价者取，就有人接货，取啊。边际安全者取，竞争者都认输了，竞争不激烈你就取啊，竞争激烈你怎么行啊？有租者取，总供给固定的。三步取舍可以减少你们的试错的死循环。
 
-[![第 4 课图 14　各种生意用租来回本需要熬多久](images/04/14.jpg)](images/04/14.jpg)
+[![第 4 课图 14　各种生意用租来回本需要熬多久](../../docs/assets/handouts/neff-04/04/14.webp)](../../docs/assets/handouts/neff-04/04/14.webp)
 
 *图 14　各种生意用租来回本需要熬多久 · [回看 12:16](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=736)*
 
@@ -122,13 +122,13 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 二手市场就像一座围城
 
-[![第 4 课图 15　一出新手村就遇到满屏幕的 99 级精英怪](images/04/15.jpg)](images/04/15.jpg)
+[![第 4 课图 15　一出新手村就遇到满屏幕的 99 级精英怪](../../docs/assets/handouts/neff-04/04/15.webp)](../../docs/assets/handouts/neff-04/04/15.webp)
 
 *图 15　一出新手村就遇到满屏幕的 99 级精英怪 · [回看 12:29](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=749)*
 
 好了，我们来到第四课了。第四课的场景就是比较现实的，贴合实际了。假如你创业和做生意，一出新手村就遇到满屏幕的 99 级精英怪，怎么办呢？有没有感同身受了？扣个 1 啊，在屏幕上扣个 1 啊。现在这个做生意的环境，创业环境，是不是一出场就遇到很多 99 级的精英怪啊？难不难？难，是吧？
 
-[![第 4 课图 16　二手市场就像一座围城](images/04/16.jpg)](images/04/16.jpg)
+[![第 4 课图 16　二手市场就像一座围城](../../docs/assets/handouts/neff-04/04/16.webp)](../../docs/assets/handouts/neff-04/04/16.webp)
 
 *图 16　二手市场就像一座围城 · [回看 13:04](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=784)*
 
@@ -142,7 +142,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 为什么会生意难做？
 
-[![第 4 课图 17　创业者、生意人直面困难模式](images/04/17.jpg)](images/04/17.jpg)
+[![第 4 课图 17　创业者、生意人直面困难模式](../../docs/assets/handouts/neff-04/04/17.webp)](../../docs/assets/handouts/neff-04/04/17.webp)
 
 *图 17　创业者、生意人直面困难模式 · [回看 14:41](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=881)*
 
@@ -152,7 +152,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 因为没遇到过嘛，当时的一些凯恩斯主义的经济学理论失效了。菲利普斯曲线，就是失业率跟这个增长的一个互相换算的模式，失效了。然后还有各种各样的罢工在当时美国发生。所以当时约翰·聂夫是面对这样的一个场景。
 
-[![第 4 课图 18　尼克松的新经济政策](images/04/18.jpg)](images/04/18.jpg)
+[![第 4 课图 18　尼克松的新经济政策](../../docs/assets/handouts/neff-04/04/18.webp)](../../docs/assets/handouts/neff-04/04/18.webp)
 
 *图 18　尼克松的新经济政策 · [回看 16:13](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=973)*
 
@@ -160,13 +160,13 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 那这个价格管制还是当时的美联储主席伯恩斯提出来的一个解决方案。我待会儿会讲一下这个人。然后这两个人就把美国带入了这个 70 年代的大滞胀。
 
-[![第 4 课图 19　关闭黄金兑换窗口](images/04/19.jpg)](images/04/19.jpg)
+[![第 4 课图 19　关闭黄金兑换窗口](../../docs/assets/handouts/neff-04/04/19.webp)](../../docs/assets/handouts/neff-04/04/19.webp)
 
 *图 19　关闭黄金兑换窗口 · [回看 17:00](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1020)*
 
 这个尼克松，当时的美国总统，他做了一件惊天地、泣鬼神的事情，就是关闭了黄金兑换窗口。就是说美元增发，直到这个怎么办啊？扛不住了，没有那么多黄金去兑付，所以就关闭了黄金的兑换窗口，史称第一次尼克松冲击。然后固定汇率和刚性兑付都被打破了。请把“刚性兑付打破”打在屏幕上。这个是 70 年代为什么会产生这样的一个背景，这个要简单介绍一下。
 
-[![第 4 课图 20　先是通过通货膨胀，然后是通货紧缩](images/04/20.jpg)](images/04/20.jpg)
+[![第 4 课图 20　先是通过通货膨胀，然后是通货紧缩](../../docs/assets/handouts/neff-04/04/20.webp)](../../docs/assets/handouts/neff-04/04/20.webp)
 
 *图 20　先是通过通货膨胀，然后是通货紧缩 · [回看 17:43](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1063)*
 
@@ -176,7 +176,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 美联储史无前例的大错误
 
-[![第 4 课图 21　阿瑟·伯恩斯](images/04/21.jpg)](images/04/21.jpg)
+[![第 4 课图 21　阿瑟·伯恩斯](../../docs/assets/handouts/neff-04/04/21.webp)](../../docs/assets/handouts/neff-04/04/21.webp)
 
 *图 21　阿瑟·伯恩斯 · [回看 18:26](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1106)*
 
@@ -184,7 +184,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 所以你千万不要假设他不懂，他非常懂。他研究经济周期，研究商业周期，他的研究方向是。他非常懂，你千万不要觉得他不懂。
 
-[![第 4 课图 22　核心通货膨胀率](images/04/22.jpg)](images/04/22.jpg)
+[![第 4 课图 22　核心通货膨胀率](../../docs/assets/handouts/neff-04/04/22.webp)](../../docs/assets/handouts/neff-04/04/22.webp)
 
 *图 22　核心通货膨胀率 · [回看 19:24](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1164)*
 
@@ -206,7 +206,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 他把通货膨胀的现象解读为暂时性因素，然后使得这个，拖延了抗通胀的一个时机。
 
-[![第 4 课图 23　暂时性因素](images/04/23.jpg)](images/04/23.jpg)
+[![第 4 课图 23　暂时性因素](../../docs/assets/handouts/neff-04/04/23.webp)](../../docs/assets/handouts/neff-04/04/23.webp)
 
 *图 23　暂时性因素 · [回看 23:05](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1385)*
 
@@ -214,7 +214,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 一鼓作气，再而衰，三而竭
 
-[![第 4 课图 24　石油危机](images/04/24.jpg)](images/04/24.jpg)
+[![第 4 课图 24　石油危机](../../docs/assets/handouts/neff-04/04/24.webp)](../../docs/assets/handouts/neff-04/04/24.webp)
 
 *图 24　石油危机 · [回看 23:46](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1426)*
 
@@ -230,13 +230,13 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 约翰·聂夫是怎么熬过来的？
 
-[![第 4 课图 25　约翰·聂夫是怎么熬过来的？](images/04/25.jpg)](images/04/25.jpg)
+[![第 4 课图 25　约翰·聂夫是怎么熬过来的？](../../docs/assets/handouts/neff-04/04/25.webp)](../../docs/assets/handouts/neff-04/04/25.webp)
 
 *图 25　约翰·聂夫是怎么熬过来的？ · [回看 25:43](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1543)*
 
 好，那些都是常识，我们来看这个方法论。那么困难的日子，John Neff 是怎么熬过来的呢？熬，请把“熬”打在屏幕上。你不要打那个嗷，那个嗷嗷叫的嗷，你要打这个煎熬的熬，你不要打错了。你不要打那个嗷嗷叫的，嗷呜这样子，不行的啊。我们是很严谨的学习的一个环境。
 
-[![第 4 课图 26　往火炉里加煤](images/04/26.jpg)](images/04/26.jpg)
+[![第 4 课图 26　往火炉里加煤](../../docs/assets/handouts/neff-04/04/26.webp)](../../docs/assets/handouts/neff-04/04/26.webp)
 
 *图 26　往火炉里加煤 · [回看 26:06](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1566)*
 
@@ -248,13 +248,13 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 所以不能够说，哎，你要有恒心啊，这样。恒心怎么来？就是一份责任感。恒心来自一份责任感，舍我其谁，责任感。所以我不会轻易地说，小伙伴们你们要有恒心啊。你们没有这份责任感的时候，你们是不可能有恒心的。但是希望你们有这份责任感的时候，恒心一定要来，不然的话会一事无成的。
 
-[![第 4 课图 27　不走捷径](images/04/27.jpg)](images/04/27.jpg)
+[![第 4 课图 27　不走捷径](../../docs/assets/handouts/neff-04/04/27.webp)](../../docs/assets/handouts/neff-04/04/27.webp)
 
 *图 27　不走捷径 · [回看 27:57](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1677)*
 
 好，第二个就是什么？不走捷径，不走捷径。很多这热门的东西其实都是陷阱。约翰·聂夫说，在前进的铁轨上涂了这个润滑油，也可以让你快，但也可以让你倒退滑倒，你控制不了的。更多的市场热点就如海市蜃楼一般，凭空捏造，来得快去得也快。那怎么办呢？不走捷径就好了。
 
-[![第 4 课图 28　对能力圈内的事业，要有恒心](images/04/28.jpg)](images/04/28.jpg)
+[![第 4 课图 28　对能力圈内的事业，要有恒心](../../docs/assets/handouts/neff-04/04/28.webp)](../../docs/assets/handouts/neff-04/04/28.webp)
 
 *图 28　对能力圈内的事业，要有恒心 · [回看 28:29](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1709)*
 
@@ -262,13 +262,13 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 弱周期产业特征
 
-[![第 4 课图 29　传统消费品的用户群体代际迁移](images/04/29.jpg)](images/04/29.jpg)
+[![第 4 课图 29　传统消费品的用户群体代际迁移](../../docs/assets/handouts/neff-04/04/29.webp)](../../docs/assets/handouts/neff-04/04/29.webp)
 
 *图 29　传统消费品的用户群体代际迁移 · [回看 29:03](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1743)*
 
 好，来了，看你有没有答对啊。弱周期产业的特征，这几个字价值连城。手抄，传统消费品的用户群体代际迁移。有些传统消费品你觉得它没什么增长了，错了。有一代人成长起来了，到使用这些消费品的年龄了，会产生新的品牌，会产生新的需求增长。
 
-[![第 4 课图 30　综合性企业与好莱坞影业繁荣期](images/04/30.jpg)](images/04/30.jpg)
+[![第 4 课图 30　综合性企业与好莱坞影业繁荣期](../../docs/assets/handouts/neff-04/04/30.webp)](../../docs/assets/handouts/neff-04/04/30.webp)
 
 *图 30　综合性企业与好莱坞影业繁荣期 · [回看 29:41](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1781)*
 
@@ -276,7 +276,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 为什么？富兰克林·罗斯福总结过，在大萧条时期，当人们的精神比任何时候都低落的时候，只要花 15 美分，一个美国人就可以去看电影，看看婴儿的笑脸，忘记他的烦恼。这是一件了不起的事情。这是什么？像喝可乐一样咯，让整个人开心起来，而且非常廉价。抗压抑，理解吗？
 
-[![第 4 课图 31　电影营销空前重要](images/04/31.jpg)](images/04/31.jpg)
+[![第 4 课图 31　电影营销空前重要](../../docs/assets/handouts/neff-04/04/31.webp)](../../docs/assets/handouts/neff-04/04/31.webp)
 
 *图 31　电影营销空前重要 · [回看 30:41](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1841)*
 
@@ -286,7 +286,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 那当时的一个电影产业有了一个新的变化。你看这个《教父》，1973 年该片获得第 45 届奥斯卡奖最佳电影、最佳男主角、最佳改编剧本奖。它经典对白之一就是：“有些事必须干，你干就是了。”少废话，对不对？
 
-[![第 4 课图 32　聂夫能力圈与综合性企业](images/04/32.jpg)](images/04/32.jpg)
+[![第 4 课图 32　聂夫能力圈与综合性企业](../../docs/assets/handouts/neff-04/04/32.webp)](../../docs/assets/handouts/neff-04/04/32.webp)
 
 *图 32　聂夫能力圈与综合性企业 · [回看 32:15](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=1935)*
 
@@ -298,7 +298,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 美国开始普及个人电脑
 
-[![第 4 课图 33　新兴消费品的全市场渗透率快速提升](images/04/33.jpg)](images/04/33.jpg)
+[![第 4 课图 33　新兴消费品的全市场渗透率快速提升](../../docs/assets/handouts/neff-04/04/33.webp)](../../docs/assets/handouts/neff-04/04/33.webp)
 
 *图 33　新兴消费品的全市场渗透率快速提升 · [回看 33:29](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=2009)*
 
@@ -306,7 +306,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 上世纪 70 年代，美国人开始普及个人电脑了。没错，就是普及个人电脑。你当然可能还会想，哎，苹果电脑不是 80 年代的吗？嘿嘿，你就不了解苹果电脑之前的历史。在苹果电脑之前，其实这个个人电脑就已经开始普及了，并不是你们看的那些商业历史上面说，由苹果电脑打开了这个个人电脑的市场。不是这样的。
 
-[![第 4 课图 34　坦迪与 RadioShack](images/04/34.jpg)](images/04/34.jpg)
+[![第 4 课图 34　坦迪与 RadioShack](../../docs/assets/handouts/neff-04/04/34.webp)](../../docs/assets/handouts/neff-04/04/34.webp)
 
 *图 34　坦迪与 RadioShack · [回看 34:19](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=2059)*
 
@@ -322,7 +322,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 乔布斯也在这个 RadioShack 里面买这个二极管和晶体管，做一个蓝盒装置。但是我不是很理解他为什么要误导手机系统，致使其自动拨打长途电话，不是很理解。
 
-[![第 4 课图 35　TRS-80](images/04/35.jpg)](images/04/35.jpg)
+[![第 4 课图 35　TRS-80](../../docs/assets/handouts/neff-04/04/35.webp)](../../docs/assets/handouts/neff-04/04/35.webp)
 
 *图 35　TRS-80 · [回看 36:48](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=2208)*
 
@@ -332,7 +332,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 开头这个坦迪这个品牌还以为这个东西不好卖，生产了一千台，结果哗啦一下全部卖掉，卖爆了，知道吧？所以就是这个台式机全国渗透率的一个，全美国啊，当时全美国渗透率的一个快速的增长，就带来了它的一个增长。
 
-[![第 4 课图 36　查尔斯·坦迪与七千多家连锁店](images/04/36.jpg)](images/04/36.jpg)
+[![第 4 课图 36　查尔斯·坦迪与七千多家连锁店](../../docs/assets/handouts/neff-04/04/36.webp)](../../docs/assets/handouts/neff-04/04/36.webp)
 
 *图 36　查尔斯·坦迪与七千多家连锁店 · [回看 38:18](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=2298)*
 
@@ -342,7 +342,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 ## 滞胀与聂夫能力圈
 
-[![第 4 课图 37　价格上涨的潜在受益者](images/04/37.jpg)](images/04/37.jpg)
+[![第 4 课图 37　价格上涨的潜在受益者](../../docs/assets/handouts/neff-04/04/37.webp)](../../docs/assets/handouts/neff-04/04/37.webp)
 
 *图 37　价格上涨的潜在受益者 · [回看 39:36](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=2376)*
 
@@ -350,7 +350,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 是不是要打一些什么东西在屏幕上啊，跟我互动一下？你看到这句话之后是不是有话跟我讲啊？打在屏幕上吧。我不说打什么了，好不好？你们手抄一遍。如果你们一直都有学习这个奇衡涨知识系列的，那么你对于这种常识的积累，你对这段话不会觉得陌生。如果你觉得很陌生的话，也没关系，因为你已经学到了，学到了常识。
 
-[![第 4 课图 38　我们伤痕累累，但是毫不屈服](images/04/38.jpg)](images/04/38.jpg)
+[![第 4 课图 38　我们伤痕累累，但是毫不屈服](../../docs/assets/handouts/neff-04/04/38.webp)](../../docs/assets/handouts/neff-04/04/38.webp)
 
 *图 38　我们伤痕累累，但是毫不屈服 · [回看 40:33](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=2433)*
 
@@ -358,7 +358,7 @@ A，资源采掘业。B，电影业。C，电脑生产销售行业。D，金融�
 
 聂夫说：“我们对自身商业哲学的忠诚没有丝毫改变，市场马上就要证明我们是多么正确了。”
 
-[![第 4 课图 39　期待第五课](images/04/39.jpg)](images/04/39.jpg)
+[![第 4 课图 39　期待第五课](../../docs/assets/handouts/neff-04/04/39.webp)](../../docs/assets/handouts/neff-04/04/39.webp)
 
 *图 39　期待第五课 · [回看 41:04](https://www.bilibili.com/video/BV1rB4y1o7xC/?t=2464)*
 

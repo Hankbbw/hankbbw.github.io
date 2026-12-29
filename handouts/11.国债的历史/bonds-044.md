@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.10 · [今日头条原视频 ↗](https://www.toutiao.com/video/7017114432618627597/)
 
-[![第 044 课图 01　原课件](images/044-01.jpg)](images/044-01.jpg)
+[![第 044 课图 01　原课件](../../docs/assets/handouts/bonds-044/044-01.webp)](../../docs/assets/handouts/bonds-044/044-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7017114432618627597/?t=0)*
 
@@ -10,7 +10,7 @@
 
 我们继续讲这个《国债历史》这本书，阿姆斯特丹的外债市场。这个外债主要指的是谁呢？那么你看这节课的标题，为什么说光荣革命是荷兰人带资进剧组？很清晰了，虽然有400多种外债，但是主要还是对英国。我是奇衡 DK-Capital，长按点赞，强烈推荐。
 
-[![第 044 课图 02　原课件](images/044-02.jpg)](images/044-02.jpg)
+[![第 044 课图 02　原课件](../../docs/assets/handouts/bonds-044/044-02.webp)](../../docs/assets/handouts/bonds-044/044-02.webp)
 
 *图 02 · [回看 00:35](https://www.toutiao.com/video/7017114432618627597/?t=35)*
 
@@ -30,7 +30,7 @@
 
 那么阿姆斯特丹交易所呢，曾经是世界各国公债发行的重要市场。这个我们就不展开了，因为他虽然有一个初创的一个作用，但是呢，实际上真正各国公债发行的重要市场，我们后面会讲，他是在伦敦的，那个世界影响力会更强更大一点。但是呢，这一块，他给到英国一个启发就是，你集中交易，更方便融资和更方便定价，利率更方便定价。
 
-[![第 044 课图 03　原课件](images/044-03.jpg)](images/044-03.jpg)
+[![第 044 课图 03　原课件](../../docs/assets/handouts/bonds-044/044-03.webp)](../../docs/assets/handouts/bonds-044/044-03.webp)
 
 *图 03 · [回看 04:08](https://www.toutiao.com/video/7017114432618627597/?t=248)*
 

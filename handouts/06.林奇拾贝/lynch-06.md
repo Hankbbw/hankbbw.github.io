@@ -4,7 +4,7 @@
 
 ## 守点必败，占边为王
 
-[![第 6 课图 01](images/06/01.jpg)](images/06/01.jpg)
+[![第 6 课图 01](../../docs/assets/handouts/lynch-06/06/01.webp)](../../docs/assets/handouts/lynch-06/06/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=0)*
 
@@ -26,25 +26,25 @@
 
 ## 零售业不可能三角
 
-[![第 6 课图 02](images/06/02.jpg)](images/06/02.jpg)
+[![第 6 课图 02](../../docs/assets/handouts/lynch-06/06/02.webp)](../../docs/assets/handouts/lynch-06/06/02.webp)
 
 *图 02 · [回看 03:30](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=210)*
 
 这个零售业不可能三角呢，把它放大一点。高毛利等于什么？溢价品对吧？我们通俗一点来讲。那低成本等于什么？低投入包括低的运营投入，和低的广告投入。还有高周转率。高周转率通俗来说的话呢，就是卖得快了，存货周转得快了。那存货周转快的话，最核心的是什么？你可以种类多，但是每一个种类的SKU要少。
 
-[![第 6 课图 03](images/06/03.jpg)](images/06/03.jpg)
+[![第 6 课图 03](../../docs/assets/handouts/lynch-06/06/03.webp)](../../docs/assets/handouts/lynch-06/06/03.webp)
 
 *图 03 · [回看 04:04](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=244)*
 
 这个是零售不可能三角，不可能三者同时得到。然后，这个是本课解锁的模型。前面第一个是连锁扩张，第二个是蝗虫线，第三个呢，是这个零售不可能三角。后面每一课都会解锁一个模型的大课。
 
-[![第 6 课图 04](images/06/04.jpg)](images/06/04.jpg)
+[![第 6 课图 04](../../docs/assets/handouts/lynch-06/06/04.webp)](../../docs/assets/handouts/lynch-06/06/04.webp)
 
 *图 04 · [回看 04:21](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=261)*
 
 好了，那你要先学完我收藏夹里面的4加1系列公开课。四是四个学招式的，一是《与弈》，学内功的。你看这个每一课都像大片一样的。有的小伙伴说不对，简直就是大片。同意请扣一下一。《与弈》。
 
-[![第 6 课图 05](images/06/05.jpg)](images/06/05.jpg)
+[![第 6 课图 05](../../docs/assets/handouts/lynch-06/06/05.webp)](../../docs/assets/handouts/lynch-06/06/05.webp)
 
 *图 05 · [回看 04:44](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=284)*
 
@@ -52,29 +52,29 @@
 
 好，那么息价原则、取舍原则、坐标原则。然后这三个原则的话呢，会在这个内容里面不断的渗透。然后本系列重点是讲值价校验，就是坐标原则。那么这个就是整个框架了，整个案例课这个框架了。
 
-[![第 6 课图 06](images/06/06.jpg)](images/06/06.jpg)
+[![第 6 课图 06](../../docs/assets/handouts/lynch-06/06/06.webp)](../../docs/assets/handouts/lynch-06/06/06.webp)
 
 *图 06 · [回看 05:35](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=335)*
 
 林奇与聂夫，林奇13年，就会讲林奇的这些主要的一个投资的案例。然后会加一些案例课，加餐。本课就是开市客，零售价不涨，会员价涨。那么讲完这些内容之后，我们会开启下半部分聂夫30年，这个是我称为有生之年系列。希望大家能坚持学习下去，坚持学习，打在屏幕上。
 
-[![第 6 课图 07](images/06/07.jpg)](images/06/07.jpg)
+[![第 6 课图 07](../../docs/assets/handouts/lynch-06/06/07.webp)](../../docs/assets/handouts/lynch-06/06/07.webp)
 
 *图 07 · [回看 06:15](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=375)*
 
 好，彼得·林奇，Do your research。最欣赏他，是吧？问苍生，不问鬼神，这个才是务实的态度。无论是做投资还是做生意都要这样，知道吧？好，彼得·林奇开市客的案例精读，准备开始了。在90年到2022年，这个开市客Costco，不受经济周期的影响，直接来到了12林奇的一个单位。
 
-[![第 6 课图 08](images/06/08.jpg)](images/06/08.jpg)
+[![第 6 课图 08](../../docs/assets/handouts/lynch-06/06/08.webp)](../../docs/assets/handouts/lynch-06/06/08.webp)
 
 *图 08 · [回看 06:29](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=389)*
 
-[![第 6 课图 09](images/06/09.jpg)](images/06/09.jpg)
+[![第 6 课图 09](../../docs/assets/handouts/lynch-06/06/09.webp)](../../docs/assets/handouts/lynch-06/06/09.webp)
 
 *图 09 · [回看 06:53](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=413)*
 
 它是麦哲伦基金在1977年到1990年期间，50只重仓百货零售业股票里面的其中一只Costco，它叫批发店。好我们会分四部分的内容。第一部分叫做Costco等于4000SKU，这是大概数，现在大概是3700左右，加上14%的毛利。这个是它几乎成了一句广告语了，就说超过14%的毛利的单品的话，要经过这个老大审批，公司的老大审批。
 
-[![第 6 课图 10](images/06/10.jpg)](images/06/10.jpg)
+[![第 6 课图 10](../../docs/assets/handouts/lynch-06/06/10.webp)](../../docs/assets/handouts/lynch-06/06/10.webp)
 
 *图 10 · [回看 07:21](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=441)*
 
@@ -106,7 +106,7 @@
 
 那么你就能够理解雷布斯，不断地强调自己的这个硬件，这个净利润率，不会超过5%，这样一些说法，其实也是参考了这个会员仓储店的一种宣传或者说营销的模式，营销的策略。他的会员卡呢，就是那部手机了。然后这本身雷布斯呢，他也是Costco的深度粉丝。人家研究透了。他玩的这个模式，其实就是Costco的模式。
 
-[![第 6 课图 11](images/06/11.jpg)](images/06/11.jpg)
+[![第 6 课图 11](../../docs/assets/handouts/lynch-06/06/11.webp)](../../docs/assets/handouts/lynch-06/06/11.webp)
 
 *图 11 · [回看 12:39](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=759)*
 
@@ -118,7 +118,7 @@
 
 中产阶层在很多数据报告里面都是一个美好的词，但是对于我来说的话，大家要直面这个残酷的人生。什么叫中产阶层？中产阶层，对于这个概念的理解，你对这个消费升级的理解也会更深的。
 
-[![第 6 课图 12](images/06/12.jpg)](images/06/12.jpg)
+[![第 6 课图 12](../../docs/assets/handouts/lynch-06/06/12.webp)](../../docs/assets/handouts/lynch-06/06/12.webp)
 
 *图 12 · [回看 13:42](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=822)*
 
@@ -156,7 +156,7 @@
 
 ## Costco的前身Price Club
 
-[![第 6 课图 13](images/06/13.jpg)](images/06/13.jpg)
+[![第 6 课图 13](../../docs/assets/handouts/lynch-06/06/13.webp)](../../docs/assets/handouts/lynch-06/06/13.webp)
 
 *图 13 · [回看 20:05](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=1205)*
 
@@ -166,7 +166,7 @@
 
 通过SKU来获客，增加种类来获客。然后，会员店诞生原因，在里面有。低价销售不等于折扣销售，在里面有。为什么要发展自有品牌？在里面有。自营还是加盟？这里面有。这对小伙伴们非常非常重要。很多人，讲究诗与远方，打工打着打着，有点储蓄了，一言不合就去开店，去加盟。你先学完这一课。
 
-[![第 6 课图 14](images/06/14.jpg)](images/06/14.jpg)
+[![第 6 课图 14](../../docs/assets/handouts/lynch-06/06/14.webp)](../../docs/assets/handouts/lynch-06/06/14.webp)
 
 *图 14 · [回看 21:40](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=1300)*
 
@@ -188,7 +188,7 @@
 
 ## 被Fair Trade Law逼出了创新
 
-[![第 6 课图 15](images/06/15.jpg)](images/06/15.jpg)
+[![第 6 课图 15](../../docs/assets/handouts/lynch-06/06/15.webp)](../../docs/assets/handouts/lynch-06/06/15.webp)
 
 *图 15 · [回看 24:36](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=1476)*
 
@@ -208,7 +208,7 @@ Fair Trade Law是什么？是说当时生产厂家，美国拥有设定零售底
 
 这个就是会员制仓储店的来历了。为什么是会员制？为了绕开这个法律，搞了一个会员制。所以最初呢，不是用会员费来赚钱的。会员费就随便设了一个价。他主要是为了把这个业态一改变，就绕开了这个法律，管不着，对吧？你法律管不着怎么办？
 
-[![第 6 课图 16](images/06/16.jpg)](images/06/16.jpg)
+[![第 6 课图 16](../../docs/assets/handouts/lynch-06/06/16.webp)](../../docs/assets/handouts/lynch-06/06/16.webp)
 
 *图 16 · [回看 28:09](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=1689)*
 
@@ -238,7 +238,7 @@ Fair Trade Law是什么？是说当时生产厂家，美国拥有设定零售底
 
 好了，同时选定了在这个什么什么，开了第二家店同样获得成功，就证明了模式的可行性了。好了，模式可行之后的话呢，就开始讲这个经验和理念，客户第一、员工第二、股东第三。
 
-[![第 6 课图 17](images/06/17.jpg)](images/06/17.jpg)
+[![第 6 课图 17](../../docs/assets/handouts/lynch-06/06/17.webp)](../../docs/assets/handouts/lynch-06/06/17.webp)
 
 *图 17 · [回看 31:53](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=1913)*
 
@@ -262,7 +262,7 @@ Fair Trade Law是什么？是说当时生产厂家，美国拥有设定零售底
 
 ## FedMart自己搞了一个自有品牌
 
-[![第 6 课图 18](images/06/18.jpg)](images/06/18.jpg)
+[![第 6 课图 18](../../docs/assets/handouts/lynch-06/06/18.webp)](../../docs/assets/handouts/lynch-06/06/18.webp)
 
 *图 18 · [回看 35:00](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2100)*
 
@@ -284,7 +284,7 @@ Fair Trade Law是什么？是说当时生产厂家，美国拥有设定零售底
 
 所以这个时候大家知道，商店只是一个很表面、很浅层的一个环节。你做零售，最核心的就是你的供应链。请把供应链打在屏幕上。有了供应链，这个FedMart才会进入快车道。
 
-[![第 6 课图 19](images/06/19.jpg)](images/06/19.jpg)
+[![第 6 课图 19](../../docs/assets/handouts/lynch-06/06/19.webp)](../../docs/assets/handouts/lynch-06/06/19.webp)
 
 *图 19 · [回看 37:47](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2267)*
 
@@ -308,7 +308,7 @@ Fair Trade Law是什么？是说当时生产厂家，美国拥有设定零售底
 
 ## Price Club就诞生了
 
-[![第 6 课图 20](images/06/20.jpg)](images/06/20.jpg)
+[![第 6 课图 20](../../docs/assets/handouts/lynch-06/06/20.webp)](../../docs/assets/handouts/lynch-06/06/20.webp)
 
 *图 20 · [回看 40:10](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2410)*
 
@@ -340,7 +340,7 @@ Fair Trade Law是什么？是说当时生产厂家，美国拥有设定零售底
 
 ## 这Price Club本来就只想做一个付费的淘特
 
-[![第 6 课图 21](images/06/21.jpg)](images/06/21.jpg)
+[![第 6 课图 21](../../docs/assets/handouts/lynch-06/06/21.webp)](../../docs/assets/handouts/lynch-06/06/21.webp)
 
 *图 21 · [回看 43:42](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2622)*
 
@@ -358,7 +358,7 @@ Fair Trade Law是什么？是说当时生产厂家，美国拥有设定零售底
 
 两者一拍即合，这个信用卡联盟其实就是Price Club的低成本的流量。好了，有了流量之后，这种Price Club的模式就玩转了，就玩转了。所以它玩转了之后呢，它启发了整个美国的零售业。
 
-[![第 6 课图 22](images/06/22.jpg)](images/06/22.jpg)
+[![第 6 课图 22](../../docs/assets/handouts/lynch-06/06/22.webp)](../../docs/assets/handouts/lynch-06/06/22.webp)
 
 *图 22 · [回看 45:24](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2724)*
 
@@ -368,7 +368,7 @@ Price Club为了增强这个福利感，还开发出了至今依然是网红食�
 
 ## 这是一个三国杀
 
-[![第 6 课图 23](images/06/23.jpg)](images/06/23.jpg)
+[![第 6 课图 23](../../docs/assets/handouts/lynch-06/06/23.webp)](../../docs/assets/handouts/lynch-06/06/23.webp)
 
 *图 23 · [回看 46:06](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2766)*
 
@@ -386,7 +386,7 @@ Price Club为了增强这个福利感，还开发出了至今依然是网红食�
 
 ## 这个叫老冤家的诞生
 
-[![第 6 课图 24](images/06/24.jpg)](images/06/24.jpg)
+[![第 6 课图 24](../../docs/assets/handouts/lynch-06/06/24.webp)](../../docs/assets/handouts/lynch-06/06/24.webp)
 
 *图 24 · [回看 48:05](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2885)*
 
@@ -398,7 +398,7 @@ Price Club为了增强这个福利感，还开发出了至今依然是网红食�
 
 ## 比比，你会选哪一个？
 
-[![第 6 课图 25](images/06/25.jpg)](images/06/25.jpg)
+[![第 6 课图 25](../../docs/assets/handouts/lynch-06/06/25.webp)](../../docs/assets/handouts/lynch-06/06/25.webp)
 
 *图 25 · [回看 49:06](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2946)*
 
@@ -406,7 +406,7 @@ Price Club为了增强这个福利感，还开发出了至今依然是网红食�
 
 十、九、八、七、六、五、四、三、二、一。你们是不是真的选了？
 
-[![第 6 课图 26](images/06/26.jpg)](images/06/26.jpg)
+[![第 6 课图 26](../../docs/assets/handouts/lynch-06/06/26.webp)](../../docs/assets/handouts/lynch-06/06/26.webp)
 
 *图 26 · [回看 49:45](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=2985)*
 
@@ -420,7 +420,7 @@ Price Club为了增强这个福利感，还开发出了至今依然是网红食�
 
 ## 守点必败
 
-[![第 6 课图 27](images/06/27.jpg)](images/06/27.jpg)
+[![第 6 课图 27](../../docs/assets/handouts/lynch-06/06/27.webp)](../../docs/assets/handouts/lynch-06/06/27.webp)
 
 *图 27 · [回看 50:47](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=3047)*
 
@@ -456,7 +456,7 @@ Price Club为了增强这个福利感，还开发出了至今依然是网红食�
 
 ## 商品零售价不涨，涨会员价
 
-[![第 6 课图 28](images/06/28.jpg)](images/06/28.jpg)
+[![第 6 课图 28](../../docs/assets/handouts/lynch-06/06/28.webp)](../../docs/assets/handouts/lynch-06/06/28.webp)
 
 *图 28 · [回看 55:01](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=3301)*
 
@@ -466,7 +466,7 @@ Price Club为了增强这个福利感，还开发出了至今依然是网红食�
 
 ## 课后练习
 
-[![第 6 课图 29](images/06/29.jpg)](images/06/29.jpg)
+[![第 6 课图 29](../../docs/assets/handouts/lynch-06/06/29.webp)](../../docs/assets/handouts/lynch-06/06/29.webp)
 
 *图 29 · [回看 55:57](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=3357)*
 
@@ -480,7 +480,7 @@ B，折扣店连锁扩张的高峰已经过了。新开会员店追求少SKU、�
 
 这个不像课后练习。根据我们丰富的做题经验，选项最长那个，选最长那个，是吧？
 
-[![第 6 课图 30](images/06/30.jpg)](images/06/30.jpg)
+[![第 6 课图 30](../../docs/assets/handouts/lynch-06/06/30.webp)](../../docs/assets/handouts/lynch-06/06/30.webp)
 
 *图 30 · [回看 57:29](https://www.bilibili.com/video/BV1pB4y1z7TT/?t=3449)*
 

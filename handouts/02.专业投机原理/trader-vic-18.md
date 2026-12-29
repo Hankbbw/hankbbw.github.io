@@ -4,7 +4,7 @@
 
 ## 技术分析（下）
 
-[![第 18 课图 01　技术分析（下）](images/18/01.jpg)](images/18/01.jpg)
+[![第 18 课图 01　技术分析（下）](../../docs/assets/handouts/trader-vic-18/18/01.webp)](../../docs/assets/handouts/trader-vic-18/18/01.webp)
 
 *图 01　技术分析（下） · [回看 00:00](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=0)*
 
@@ -16,7 +16,7 @@
 
 ## 从“我近日为什么卖出比亚迪”讲起
 
-[![第 18 课图 02　从“我近日为什么卖出比亚迪”讲起](images/18/02.jpg)](images/18/02.jpg)
+[![第 18 课图 02　从“我近日为什么卖出比亚迪”讲起](../../docs/assets/handouts/trader-vic-18/18/02.webp)](../../docs/assets/handouts/trader-vic-18/18/02.webp)
 
 *图 02　从“我近日为什么卖出比亚迪”讲起 · [回看 01:17](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=77)*
 
@@ -28,7 +28,7 @@
 
 然后最少的理由就是有一票了，卖错了，后续的上涨抓不到。所以还是有人认为，这个会不会有一个少数掌握了一个真理呢？我来讲一下，我来点评一下。
 
-[![第 18 课图 03　卖出理由与投票](images/18/03.jpg)](images/18/03.jpg)
+[![第 18 课图 03　卖出理由与投票](../../docs/assets/handouts/trader-vic-18/18/03.webp)](../../docs/assets/handouts/trader-vic-18/18/03.webp)
 
 *图 03　卖出理由与投票 · [回看 02:23](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=143)*
 
@@ -44,7 +44,7 @@
 
 所以关键问题是在特斯拉。恭喜那18票了，恭喜18票，你们已经得到了灵魂的升华了，交易的技术又上升到一个新的层次了。也代表大家是有认真听课，那18票。那也不代表其他人没有认真听课，只是那18票是特别理解了我的理念的。
 
-[![第 18 课图 04　交易记录与三个知识点](images/18/04.jpg)](images/18/04.jpg)
+[![第 18 课图 04　交易记录与三个知识点](../../docs/assets/handouts/trader-vic-18/18/04.webp)](../../docs/assets/handouts/trader-vic-18/18/04.webp)
 
 *图 04　交易记录与三个知识点 · [回看 04:30](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=270)*
 
@@ -68,7 +68,7 @@
 
 ## 操作特斯拉
 
-[![第 18 课图 05　操作特斯拉](images/18/05.jpg)](images/18/05.jpg)
+[![第 18 课图 05　操作特斯拉](../../docs/assets/handouts/trader-vic-18/18/05.webp)](../../docs/assets/handouts/trader-vic-18/18/05.webp)
 
 *图 05　操作特斯拉 · [回看 07:47](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=467)*
 
@@ -100,7 +100,7 @@
 
 好，那我卖出的话，锁定收益咯。锁定收益，你担心错过后市怎么样？你要有后招。后招是什么？替代品。学过经济学没有？没学过的去翻一下，大概在前50页就会找到了，替代品。
 
-[![第 18 课图 06　比亚迪与特斯拉](images/18/06.jpg)](images/18/06.jpg)
+[![第 18 课图 06　比亚迪与特斯拉](../../docs/assets/handouts/trader-vic-18/18/06.webp)](../../docs/assets/handouts/trader-vic-18/18/06.webp)
 
 *图 06　比亚迪与特斯拉 · [回看 12:41](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=761)*
 
@@ -118,7 +118,7 @@
 
 ## 趋势的相互验证
 
-[![第 18 课图 07　趋势的相互验证](images/18/07.jpg)](images/18/07.jpg)
+[![第 18 课图 07　趋势的相互验证](../../docs/assets/handouts/trader-vic-18/18/07.webp)](../../docs/assets/handouts/trader-vic-18/18/07.webp)
 
 *图 07　趋势的相互验证 · [回看 14:46](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=886)*
 
@@ -148,7 +148,7 @@
 
 你把这个上证指数弄一个月线图出来，发现尽管它牛短熊长，但是你发现月线图来看，整体来看，它低点还是不断抬高的，所以它还在一个上涨趋势里面。
 
-[![第 18 课图 08　特斯拉创新高](images/18/08.jpg)](images/18/08.jpg)
+[![第 18 课图 08　特斯拉创新高](../../docs/assets/handouts/trader-vic-18/18/08.webp)](../../docs/assets/handouts/trader-vic-18/18/08.webp)
 
 *图 08　特斯拉创新高 · [回看 18:55](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=1135)*
 
@@ -170,7 +170,7 @@
 
 《证券分析》就是你要交易A，必须要找到B作为价值坐标。如果B的价值远高于A，那么你买A就有安全边际了。是一句话就讲完了整本《证券分析》了。
 
-[![第 18 课图 09　第一处难点](images/18/09.jpg)](images/18/09.jpg)
+[![第 18 课图 09　第一处难点](../../docs/assets/handouts/trader-vic-18/18/09.webp)](../../docs/assets/handouts/trader-vic-18/18/09.webp)
 
 *图 09　第一处难点 · [回看 22:15](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=1335)*
 
@@ -182,7 +182,7 @@
 
 然后，所以当时就买了。它那么低迷，是吧？我也心大心小啊，当时这个也挺忐忑的。但是你用罗杰斯的一句话就是，当你感到害怕的时候怎么办？买进。
 
-[![第 18 课图 10　第二处难点](images/18/10.jpg)](images/18/10.jpg)
+[![第 18 课图 10　第二处难点](../../docs/assets/handouts/trader-vic-18/18/10.webp)](../../docs/assets/handouts/trader-vic-18/18/10.webp)
 
 *图 10　第二处难点 · [回看 23:56](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=1436)*
 
@@ -202,7 +202,7 @@
 
 ## 为什么我没有在判断特斯拉反转后买它呢？
 
-[![第 18 课图 11　为什么我没有在判断特斯拉反转后买它呢？](images/18/11.jpg)](images/18/11.jpg)
+[![第 18 课图 11　为什么我没有在判断特斯拉反转后买它呢？](../../docs/assets/handouts/trader-vic-18/18/11.webp)](../../docs/assets/handouts/trader-vic-18/18/11.webp)
 
 *图 11　为什么我没有在判断特斯拉反转后买它呢？ · [回看 26:03](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=1563)*
 
@@ -220,7 +220,7 @@
 
 ## 特斯拉的五浪造型
 
-[![第 18 课图 12　特斯拉的五浪造型](images/18/12.jpg)](images/18/12.jpg)
+[![第 18 课图 12　特斯拉的五浪造型](../../docs/assets/handouts/trader-vic-18/18/12.webp)](../../docs/assets/handouts/trader-vic-18/18/12.webp)
 
 *图 12　特斯拉的五浪造型 · [回看 27:46](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=1666)*
 
@@ -242,7 +242,7 @@
 
 那么后面就会有分歧，三浪、四浪、五浪会有分歧。正常来说的话，肉眼判断，特斯拉的五浪已经走完了，这里是A、B，有可能会走一个大C浪。
 
-[![第 18 课图 13　第三浪与第五浪](images/18/13.jpg)](images/18/13.jpg)
+[![第 18 课图 13　第三浪与第五浪](../../docs/assets/handouts/trader-vic-18/18/13.webp)](../../docs/assets/handouts/trader-vic-18/18/13.webp)
 
 *图 13　第三浪与第五浪 · [回看 30:43](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=1843)*
 
@@ -256,7 +256,7 @@
 
 ## 2B结构的本质是创新高失败
 
-[![第 18 课图 14　2B结构的本质是创新高失败](images/18/14.jpg)](images/18/14.jpg)
+[![第 18 课图 14　2B结构的本质是创新高失败](../../docs/assets/handouts/trader-vic-18/18/14.webp)](../../docs/assets/handouts/trader-vic-18/18/14.webp)
 
 *图 14　2B结构的本质是创新高失败 · [回看 31:37](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=1897)*
 
@@ -280,7 +280,7 @@
 
 我不担心卖飞的，我是卖飞专业户啊，记住，但是我会赚钱，赚钱是我的初心，知道吧？
 
-[![第 18 课图 15　基本面不够，技术面来凑](images/18/15.jpg)](images/18/15.jpg)
+[![第 18 课图 15　基本面不够，技术面来凑](../../docs/assets/handouts/trader-vic-18/18/15.webp)](../../docs/assets/handouts/trader-vic-18/18/15.webp)
 
 *图 15　基本面不够，技术面来凑 · [回看 34:41](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=2081)*
 
@@ -290,7 +290,7 @@
 
 那么讲到这里，你懂前面这个18课，你砖头就已经是消化了70%了。其他的那些我觉得有点过时了，没什么用的，当然你喜欢可以当小说看。那就全剧终了。
 
-[![第 18 课图 16　下一套课程](images/18/16.jpg)](images/18/16.jpg)
+[![第 18 课图 16　下一套课程](../../docs/assets/handouts/trader-vic-18/18/16.webp)](../../docs/assets/handouts/trader-vic-18/18/16.webp)
 
 *图 16　下一套课程 · [回看 35:49](https://www.bilibili.com/video/BV1pD4y1d7ca/?t=2149)*
 

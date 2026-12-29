@@ -4,7 +4,7 @@
 
 ## 图形的交易法则
 
-[![第 22 课（上）图 01　图形的交易法则](images/22a/01.jpg)](images/22a/01.jpg)
+[![第 22 课（上）图 01　图形的交易法则](../../docs/assets/handouts/short-term-22a/22a/01.webp)](../../docs/assets/handouts/short-term-22a/22a/01.webp)
 
 *图 01　图形的交易法则 · [回看 00:00](https://www.bilibili.com/video/BV1b64y1i7TT/?t=0)*
 
@@ -20,7 +20,7 @@
 
 然后这节课对于很多很多做交易，尤其是做短线、做波段的朋友来说，是非常重要的。在学习这一课之前，你学再多的技术分析都没有用，尤其是看图，你学再多的看图都没有用。所以你身边有这样的在学习的一些朋友，你要给他看一看这节课。
 
-[![第 22 课（上）图 02　本课标记说明](images/22a/02.jpg)](images/22a/02.jpg)
+[![第 22 课（上）图 02　本课标记说明](../../docs/assets/handouts/short-term-22a/22a/02.webp)](../../docs/assets/handouts/short-term-22a/22a/02.webp)
 
 *图 02　本课标记说明 · [回看 02:41](https://www.bilibili.com/video/BV1b64y1i7TT/?t=161)*
 
@@ -36,7 +36,7 @@
 
 ## 当你记住所有图形之后
 
-[![第 22 课（上）图 03　传统图形分析](images/22a/03.jpg)](images/22a/03.jpg)
+[![第 22 课（上）图 03　传统图形分析](../../docs/assets/handouts/short-term-22a/22a/03.webp)](../../docs/assets/handouts/short-term-22a/22a/03.webp)
 
 *图 03　传统图形分析 · [回看 05:06](https://www.bilibili.com/video/BV1b64y1i7TT/?t=306)*
 
@@ -56,13 +56,13 @@
 
 ## 花那么多钱画K线图出来，要你见啥呢？
 
-[![第 22 课（上）图 04　你所见的，皆故意被你所见](images/22a/04.jpg)](images/22a/04.jpg)
+[![第 22 课（上）图 04　你所见的，皆故意被你所见](../../docs/assets/handouts/short-term-22a/22a/04.webp)](../../docs/assets/handouts/short-term-22a/22a/04.webp)
 
 *图 04　你所见的，皆故意被你所见 · [回看 07:39](https://www.bilibili.com/video/BV1b64y1i7TT/?t=459)*
 
 好啦，准备正片开始啦，正片准备开始啦。你所见的皆故意被你所见。花那么多钱画K线图出来，要你见啥呢？你知道比如说个股，个股它的流通盘越大，它要画一个K线图出来成本越高。我说真实流通盘。
 
-[![第 22 课（上）图 05　《证券法》](images/22a/05.jpg)](images/22a/05.jpg)
+[![第 22 课（上）图 05　《证券法》](../../docs/assets/handouts/short-term-22a/22a/05.webp)](../../docs/assets/handouts/short-term-22a/22a/05.webp)
 
 *图 05　《证券法》 · [回看 08:16](https://www.bilibili.com/video/BV1b64y1i7TT/?t=496)*
 
@@ -78,7 +78,7 @@
 
 为什么我要跟你们讲一讲《证券法》？那是因为我要跟你解释为什么人家要画K线图给你看，还要故意被你看见。然后你可能还不理解，我举个例子你就懂了。
 
-[![第 22 课（上）图 06　课件中的对话](images/22a/06.jpg)](images/22a/06.jpg)
+[![第 22 课（上）图 06　课件中的对话](../../docs/assets/handouts/short-term-22a/22a/06.webp)](../../docs/assets/handouts/short-term-22a/22a/06.webp)
 
 *图 06　课件中的对话 · [回看 10:42](https://www.bilibili.com/video/BV1b64y1i7TT/?t=642)*
 
@@ -94,7 +94,7 @@
 
 所以，会看K线图，会看图重不重要？重要的请扣1，不重要的请扣0。打在你们的屏幕上，打在屏幕上。
 
-[![第 22 课（上）图 07　基本图形与盘面语言之矩形](images/22a/07.jpg)](images/22a/07.jpg)
+[![第 22 课（上）图 07　基本图形与盘面语言之矩形](../../docs/assets/handouts/short-term-22a/22a/07.webp)](../../docs/assets/handouts/short-term-22a/22a/07.webp)
 
 *图 07　基本图形与盘面语言之矩形 · [回看 12:59](https://www.bilibili.com/video/BV1b64y1i7TT/?t=779)*
 
@@ -114,7 +114,7 @@
 
 ## 我在这里，不服来干
 
-[![第 22 课（上）图 08　我在这里，不服来干](images/22a/08.jpg)](images/22a/08.jpg)
+[![第 22 课（上）图 08　我在这里，不服来干](../../docs/assets/handouts/short-term-22a/22a/08.webp)](../../docs/assets/handouts/short-term-22a/22a/08.webp)
 
 *图 08　我在这里，不服来干 · [回看 16:01](https://www.bilibili.com/video/BV1b64y1i7TT/?t=961)*
 
@@ -132,7 +132,7 @@
 
 因为只要你有坐标系，你就可以把定义讲得非常清晰，没有半点模糊的地方。你记住，你做交易计划必须要没有半点模糊的地方。打在屏幕上，没有半点模糊。
 
-[![第 22 课（上）图 09　高位](images/22a/09.jpg)](images/22a/09.jpg)
+[![第 22 课（上）图 09　高位](../../docs/assets/handouts/short-term-22a/22a/09.webp)](../../docs/assets/handouts/short-term-22a/22a/09.webp)
 
 *图 09　高位 · [回看 18:40](https://www.bilibili.com/video/BV1b64y1i7TT/?t=1120)*
 
@@ -150,7 +150,7 @@
 
 ## 有没有人要锁筹码？
 
-[![第 22 课（上）图 10　低位](images/22a/10.jpg)](images/22a/10.jpg)
+[![第 22 课（上）图 10　低位](../../docs/assets/handouts/short-term-22a/22a/10.webp)](../../docs/assets/handouts/short-term-22a/22a/10.webp)
 
 *图 10　低位 · [回看 20:47](https://www.bilibili.com/video/BV1b64y1i7TT/?t=1247)*
 
@@ -200,7 +200,7 @@
 
 ## 巨型的矩形
 
-[![第 22 课（上）图 11　2010 年到 2014 年](images/22a/11.jpg)](images/22a/11.jpg)
+[![第 22 课（上）图 11　2010 年到 2014 年](../../docs/assets/handouts/short-term-22a/22a/11.webp)](../../docs/assets/handouts/short-term-22a/22a/11.webp)
 
 *图 11　2010 年到 2014 年 · [回看 28:47](https://www.bilibili.com/video/BV1b64y1i7TT/?t=1727)*
 
@@ -212,7 +212,7 @@
 
 到最后，你矩形买进去了死扛，发现矩形破位的时候，一群人肯定被吓出来了。吓出来的时候，新一轮周期就上涨了。你不知道人家5年一个库存周期，只是看着K线图，你不看基本面，结局就是标题上写的，标题上写的就不重复了。
 
-[![第 22 课（上）图 12　矩形交易规则](images/22a/12.jpg)](images/22a/12.jpg)
+[![第 22 课（上）图 12　矩形交易规则](../../docs/assets/handouts/short-term-22a/22a/12.webp)](../../docs/assets/handouts/short-term-22a/22a/12.webp)
 
 *图 12　矩形交易规则 · [回看 30:22](https://www.bilibili.com/video/BV1b64y1i7TT/?t=1822)*
 
@@ -268,7 +268,7 @@
 
 ## 矩形内部也有很多信息
 
-[![第 22 课（上）图 13　这怎么看也不像个矩形，但它就是](images/22a/13.jpg)](images/22a/13.jpg)
+[![第 22 课（上）图 13　这怎么看也不像个矩形，但它就是](../../docs/assets/handouts/short-term-22a/22a/13.webp)](../../docs/assets/handouts/short-term-22a/22a/13.webp)
 
 *图 13　这怎么看也不像个矩形，但它就是 · [回看 39:20](https://www.bilibili.com/video/BV1b64y1i7TT/?t=2360)*
 
@@ -282,7 +282,7 @@
 
 你比如说形成反转之后往上走，涨涨涨涨涨，这里震震震震震，又涨涨涨涨涨。它主升浪是这个，然后这里主跌浪是这个。所以基本上在70跟90之间，你看主升浪或者主跌浪，就能够发现它其实是个矩形。
 
-[![第 22 课（上）图 14　矩形内部的多空](images/22a/14.jpg)](images/22a/14.jpg)
+[![第 22 课（上）图 14　矩形内部的多空](../../docs/assets/handouts/short-term-22a/22a/14.webp)](../../docs/assets/handouts/short-term-22a/22a/14.webp)
 
 *图 14　矩形内部的多空 · [回看 41:31](https://www.bilibili.com/video/BV1b64y1i7TT/?t=2491)*
 
@@ -312,7 +312,7 @@
 
 然后你会看到，比如说这个它有个大的横盘，大的横盘之后，这个就叫做突破了。很多人说，哎，这个你都不知道是不是一个有效突破。你看到没有？这个创新高了，很多人说我等回踩，然后再买，是不是？又不知道是在什么书里面学来的。那些书赶紧把它扔了烧了，知道不？
 
-[![第 22 课（上）图 15　突破后的走势](images/22a/15.jpg)](images/22a/15.jpg)
+[![第 22 课（上）图 15　突破后的走势](../../docs/assets/handouts/short-term-22a/22a/15.webp)](../../docs/assets/handouts/short-term-22a/22a/15.webp)
 
 *图 15　突破后的走势 · [回看 46:49](https://www.bilibili.com/video/BV1b64y1i7TT/?t=2809)*
 
@@ -324,7 +324,7 @@
 
 人都在找。然后结果一群人都守株待兔，什么都没干成。要么就是那个回踩的时候一买进去，啪啪啪，然后杀下去，止损。要么就像这个根本没有回踩，直接上去了，然后回踩是一个超大幅度的回踩。
 
-[![第 22 课（上）图 16　矩形交易规则与实战](images/22a/16.jpg)](images/22a/16.jpg)
+[![第 22 课（上）图 16　矩形交易规则与实战](../../docs/assets/handouts/short-term-22a/22a/16.webp)](../../docs/assets/handouts/short-term-22a/22a/16.webp)
 
 *图 16　矩形交易规则与实战 · [回看 47:49](https://www.bilibili.com/video/BV1b64y1i7TT/?t=2869)*
 
@@ -334,13 +334,13 @@
 
 所以你发现技术分析的东西你学完之后，你进去实盘，有很多很多的细节它没有覆盖上。它只留下一些保证没错的说法。所以关键是回到里面怎么办，不回又怎么办？
 
-[![第 22 课（上）图 17　收盘价与盘中价格](images/22a/17.jpg)](images/22a/17.jpg)
+[![第 22 课（上）图 17　收盘价与盘中价格](../../docs/assets/handouts/short-term-22a/22a/17.webp)](../../docs/assets/handouts/short-term-22a/22a/17.webp)
 
 *图 17　收盘价与盘中价格 · [回看 48:54](https://www.bilibili.com/video/BV1b64y1i7TT/?t=2934)*
 
 正确的表述是什么呢？正确的表述是突破之后加仓的止损位是哪里？加仓止损位是哪里？请把你的想法打在屏幕上。突破之后加仓的止损位是在哪里？我说的突破肯定就是这个箱体刚刚突破的时候，加仓的止损位打在哪里？
 
-[![第 22 课（上）图 18　A、B、C](images/22a/18.jpg)](images/22a/18.jpg)
+[![第 22 课（上）图 18　A、B、C](../../docs/assets/handouts/short-term-22a/22a/18.webp)](../../docs/assets/handouts/short-term-22a/22a/18.webp)
 
 *图 18　A、B、C · [回看 49:22](https://www.bilibili.com/video/BV1b64y1i7TT/?t=2962)*
 
@@ -400,7 +400,7 @@ B点是矩形里面随便找一个位置你喜欢，你喜欢哪一天，比如�
 
 你们会发现这节课整天要你去打这个屏幕的弹幕，让你印象深刻，你不认真学误终生。你完全没想到这C点是止损位，你肯定会想A点，想B点。C点才是你真正要面对的止损位。
 
-[![第 22 课（上）图 19　上涨过程又遇到一个矩形](images/22a/19.jpg)](images/22a/19.jpg)
+[![第 22 课（上）图 19　上涨过程又遇到一个矩形](../../docs/assets/handouts/short-term-22a/22a/19.webp)](../../docs/assets/handouts/short-term-22a/22a/19.webp)
 
 *图 19　上涨过程又遇到一个矩形 · [回看 59:23](https://www.bilibili.com/video/BV1b64y1i7TT/?t=3563)*
 
@@ -418,7 +418,7 @@ B点是矩形里面随便找一个位置你喜欢，你喜欢哪一天，比如�
 
 你看《股票作手回忆录》里面，它里面也讲到有一个老股神，他也一年也不怎么看盘，他就交易那一两个票。他还打电话去成交的，你去看一下原文就知道。就是那个跟主人公说，这个主人公叫他，喂，你不如减减仓，你股价可能要回调。这个老头就说，可这是牛市啊！多经典的对白。
 
-[![第 22 课（上）图 20　上涨后的走势](images/22a/20.jpg)](images/22a/20.jpg)
+[![第 22 课（上）图 20　上涨后的走势](../../docs/assets/handouts/short-term-22a/22a/20.webp)](../../docs/assets/handouts/short-term-22a/22a/20.webp)
 
 *图 20　上涨后的走势 · [回看 62:02](https://www.bilibili.com/video/BV1b64y1i7TT/?t=3722)*
 

@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.25 · [今日头条原视频 ↗](https://www.toutiao.com/video/7045644911219212807/)
 
-[![第 089 课图 01　原课件](images/089-01.jpg)](images/089-01.jpg)
+[![第 089 课图 01　原课件](../../docs/assets/handouts/bonds-089/089-01.webp)](../../docs/assets/handouts/bonds-089/089-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7045644911219212807/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那么这节课呢是讲这个西南战争与熊本熊，可能你都不知道熊本熊跟这个西南战争有什么关系。长按点赞，强烈推荐。
 
-[![第 089 课图 02　原课件](images/089-02.jpg)](images/089-02.jpg)
+[![第 089 课图 02　原课件](../../docs/assets/handouts/bonds-089/089-02.webp)](../../docs/assets/handouts/bonds-089/089-02.webp)
 
 *图 02 · [回看 00:34](https://www.toutiao.com/video/7045644911219212807/?t=34)*
 
@@ -22,7 +22,7 @@
 
 第三个矛盾呢，搞事情总会有一个人去带头。西乡隆盛因为征韩论而下野。实际上就是这个明治维新的几个主导人呢之间有一个政治方向和权力斗争，然后呢有一方失败了，这方不满意。所以三个矛盾加在一起就产生了西南战争，日本一次内战。要了解它。
 
-[![第 089 课图 03　原课件](images/089-03.jpg)](images/089-03.jpg)
+[![第 089 课图 03　原课件](../../docs/assets/handouts/bonds-089/089-03.webp)](../../docs/assets/handouts/bonds-089/089-03.webp)
 
 *图 03 · [回看 02:19](https://www.toutiao.com/video/7045644911219212807/?t=139)*
 

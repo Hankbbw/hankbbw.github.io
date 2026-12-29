@@ -4,7 +4,7 @@
 
 ## 你不懂这些就别炒股了
 
-[![第 10 课图 01　股票的价格形态](images/10/01.jpg)](images/10/01.jpg)
+[![第 10 课图 01　股票的价格形态](../../docs/assets/handouts/zuoshou-10/10/01.webp)](../../docs/assets/handouts/zuoshou-10/10/01.webp)
 
 *图 01　股票的价格形态 · [回看 00:05](https://www.bilibili.com/video/BV1sz411i76D/?t=5)*
 
@@ -34,7 +34,7 @@
 
 ## 波浪理论
 
-[![第 10 课图 02　卖方市场里的五浪上涨与ABC调整](images/10/02.jpg)](images/10/02.jpg)
+[![第 10 课图 02　卖方市场里的五浪上涨与ABC调整](../../docs/assets/handouts/zuoshou-10/10/02.webp)](../../docs/assets/handouts/zuoshou-10/10/02.webp)
 
 *图 02　卖方市场里的五浪上涨与ABC调整 · [回看 05:15](https://www.bilibili.com/video/BV1sz411i76D/?t=315)*
 
@@ -54,7 +54,7 @@
 
 ## 奇衡普适浪形
 
-[![第 10 课图 03　奇衡普适浪形与A股的横盘结构](images/10/03.jpg)](images/10/03.jpg)
+[![第 10 课图 03　奇衡普适浪形与A股的横盘结构](../../docs/assets/handouts/zuoshou-10/10/03.webp)](../../docs/assets/handouts/zuoshou-10/10/03.webp)
 
 *图 03　奇衡普适浪形与A股的横盘结构 · [回看 08:45](https://www.bilibili.com/video/BV1sz411i76D/?t=525)*
 
@@ -76,7 +76,7 @@
 
 ## 从买方市场变成卖方市场
 
-[![第 10 课图 04　沙特阿美的估值与发行定价](images/10/04.jpg)](images/10/04.jpg)
+[![第 10 课图 04　沙特阿美的估值与发行定价](../../docs/assets/handouts/zuoshou-10/10/04.webp)](../../docs/assets/handouts/zuoshou-10/10/04.webp)
 
 *图 04　沙特阿美的估值与发行定价 · [回看 12:09](https://www.bilibili.com/video/BV1sz411i76D/?t=729)*
 
@@ -92,7 +92,7 @@
 
 ## 我不预测价格运行
 
-[![第 10 课图 05　利弗莫尔的价格记录](images/10/05.jpg)](images/10/05.jpg)
+[![第 10 课图 05　利弗莫尔的价格记录](../../docs/assets/handouts/zuoshou-10/10/05.webp)](../../docs/assets/handouts/zuoshou-10/10/05.webp)
 
 *图 05　利弗莫尔的价格记录 · [回看 14:58](https://www.bilibili.com/video/BV1sz411i76D/?t=898)*
 
@@ -102,7 +102,7 @@
 
 要么你就是像我最初学习的时候那种手绘K线图，手绘日内分时图，把一个品种从上市以来全部画一遍。你的功力提升会比你看100本书、上100节课，以及亏100次，要来得更加深刻、更加有效、更加到位。
 
-[![第 10 课图 06　两手准备](images/10/06.jpg)](images/10/06.jpg)
+[![第 10 课图 06　两手准备](../../docs/assets/handouts/zuoshou-10/10/06.webp)](../../docs/assets/handouts/zuoshou-10/10/06.webp)
 
 *图 06　两手准备 · [回看 15:59](https://www.bilibili.com/video/BV1sz411i76D/?t=959)*
 
@@ -122,7 +122,7 @@
 
 ## 复习一下杰西·利弗莫尔的关键点
 
-[![第 10 课图 07　从40到45再到49](images/10/07.jpg)](images/10/07.jpg)
+[![第 10 课图 07　从40到45再到49](../../docs/assets/handouts/zuoshou-10/10/07.webp)](../../docs/assets/handouts/zuoshou-10/10/07.webp)
 
 *图 07　从40到45再到49 · [回看 18:18](https://www.bilibili.com/video/BV1sz411i76D/?t=1098)*
 
@@ -148,7 +148,7 @@
 
 ## 抄底你有四下会死
 
-[![第 10 课图 08　原油的四次抄底与右侧突破](images/10/08.jpg)](images/10/08.jpg)
+[![第 10 课图 08　原油的四次抄底与右侧突破](../../docs/assets/handouts/zuoshou-10/10/08.webp)](../../docs/assets/handouts/zuoshou-10/10/08.webp)
 
 *图 08　原油的四次抄底与右侧突破 · [回看 22:35](https://www.bilibili.com/video/BV1sz411i76D/?t=1355)*
 
@@ -166,7 +166,7 @@
 
 ## 瞳力
 
-[![第 10 课图 09　“瞳力”与重大价格形态](images/10/09.jpg)](images/10/09.jpg)
+[![第 10 课图 09　“瞳力”与重大价格形态](../../docs/assets/handouts/zuoshou-10/10/09.webp)](../../docs/assets/handouts/zuoshou-10/10/09.webp)
 
 *图 09　“瞳力”与重大价格形态 · [回看 25:05](https://www.bilibili.com/video/BV1sz411i76D/?t=1505)*
 
@@ -182,7 +182,7 @@
 
 ## 上证指数的2440到3288
 
-[![第 10 课图 10　上证指数的2440点至3288点区间](images/10/10.jpg)](images/10/10.jpg)
+[![第 10 课图 10　上证指数的2440点至3288点区间](../../docs/assets/handouts/zuoshou-10/10/10.webp)](../../docs/assets/handouts/zuoshou-10/10/10.webp)
 
 *图 10　上证指数的2440点至3288点区间 · [回看 27:05](https://www.bilibili.com/video/BV1sz411i76D/?t=1625)*
 
@@ -200,7 +200,7 @@
 
 ## 时间要素
 
-[![第 10 课图 11　时间要素与稳健货币政策](images/10/11.jpg)](images/10/11.jpg)
+[![第 10 课图 11　时间要素与稳健货币政策](../../docs/assets/handouts/zuoshou-10/10/11.webp)](../../docs/assets/handouts/zuoshou-10/10/11.webp)
 
 *图 11　时间要素与稳健货币政策 · [回看 29:55](https://www.bilibili.com/video/BV1sz411i76D/?t=1795)*
 
@@ -210,7 +210,7 @@
 
 ## 趋势比照
 
-[![第 10 课图 12　组合价格与趋势变化](images/10/12.jpg)](images/10/12.jpg)
+[![第 10 课图 12　组合价格与趋势变化](../../docs/assets/handouts/zuoshou-10/10/12.webp)](../../docs/assets/handouts/zuoshou-10/10/12.webp)
 
 *图 12　组合价格与趋势变化 · [回看 30:57](https://www.bilibili.com/video/BV1sz411i76D/?t=1857)*
 
@@ -234,7 +234,7 @@
 
 这概率，你胜率不高啊，你在二三季度去炒水泥股。然后你就盯住水泥股里面的龙头，有没有掉头向下，有没有创新高？它没有办法创新高的，我劝你就不要持有水泥股了，就那么简单。你不要管它业绩怎么样，业绩这个东西会不会一天改变10%？那股价会哦！它拉个涨停板，是不是代表它业绩今天比昨天突然间飙升10%？没有这个事儿吧？
 
-[![第 10 课图 13　黑麦与小麦的走势](images/10/13.jpg)](images/10/13.jpg)
+[![第 10 课图 13　黑麦与小麦的走势](../../docs/assets/handouts/zuoshou-10/10/13.webp)](../../docs/assets/handouts/zuoshou-10/10/13.webp)
 
 *图 13　黑麦与小麦的走势 · [回看 34:45](https://www.bilibili.com/video/BV1sz411i76D/?t=2085)*
 
@@ -242,7 +242,7 @@
 
 ## 每一位以交易为生的后浪，奥利给！
 
-[![第 10 课图 14　《股票作手操盘术》开篇的四个告诫](images/10/14.jpg)](images/10/14.jpg)
+[![第 10 课图 14　《股票作手操盘术》开篇的四个告诫](../../docs/assets/handouts/zuoshou-10/10/14.webp)](../../docs/assets/handouts/zuoshou-10/10/14.webp)
 
 *图 14　《股票作手操盘术》开篇的四个告诫 · [回看 35:05](https://www.bilibili.com/video/BV1sz411i76D/?t=2105)*
 
@@ -252,7 +252,7 @@
 
 但是第四点，大家都很难戒掉。所以很多人都是因为第四点死掉的，企图一夜暴富。
 
-[![第 10 课图 15　每一位以交易为生的后浪，奥利给！](images/10/15.jpg)](images/10/15.jpg)
+[![第 10 课图 15　每一位以交易为生的后浪，奥利给！](../../docs/assets/handouts/zuoshou-10/10/15.webp)](../../docs/assets/handouts/zuoshou-10/10/15.webp)
 
 *图 15　每一位以交易为生的后浪，奥利给！ · [回看 36:15](https://www.bilibili.com/video/BV1sz411i76D/?t=2175)*
 

@@ -2,13 +2,13 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.06 · [今日头条原视频 ↗](https://www.toutiao.com/video/7015957039973138958/)
 
-[![第 041 课图 01　原课件](images/041-01.jpg)](images/041-01.jpg)
+[![第 041 课图 01　原课件](../../docs/assets/handouts/bonds-041/041-01.webp)](../../docs/assets/handouts/bonds-041/041-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7015957039973138958/?t=0)*
 
 好，英国在18世纪的时候为什么可以对金本位进行高抛低吸呢？这什么意思？就是说他跟法国打的时候就停止兑付金银，然后打赢了之后又恢复金本位来维持这个信用。这个骚操作是怎么样一回事呢？他过程当中究竟做对了什么呢？看完这视频就解锁答案。我是奇衡 DK-Capital，长按点赞强烈推荐。
 
-[![第 041 课图 02　原课件](images/041-02.jpg)](images/041-02.jpg)
+[![第 041 课图 02　原课件](../../docs/assets/handouts/bonds-041/041-02.webp)](../../docs/assets/handouts/bonds-041/041-02.webp)
 
 *图 02 · [回看 00:34](https://www.toutiao.com/video/7015957039973138958/?t=34)*
 
@@ -20,7 +20,7 @@
 
 所以的话，我们从这个国债的一个情况就可以知道，拿破仑最终你无论赢多少这个战役最终会失败的，只要英国跟你车轮战，不断打不断打，最终会把你耗死的。拿破仑就是这样失败的，因为他成本上没有任何的优势。
 
-[![第 041 课图 03　原课件](images/041-03.jpg)](images/041-03.jpg)
+[![第 041 课图 03　原课件](../../docs/assets/handouts/bonds-041/041-03.webp)](../../docs/assets/handouts/bonds-041/041-03.webp)
 
 *图 03 · [回看 02:34](https://www.toutiao.com/video/7015957039973138958/?t=154)*
 
@@ -34,7 +34,7 @@
 
 那英国做了什么呢？
 
-[![第 041 课图 04　原课件](images/041-04.jpg)](images/041-04.jpg)
+[![第 041 课图 04　原课件](../../docs/assets/handouts/bonds-041/041-04.webp)](../../docs/assets/handouts/bonds-041/041-04.webp)
 
 *图 04 · [回看 04:26](https://www.toutiao.com/video/7015957039973138958/?t=266)*
 

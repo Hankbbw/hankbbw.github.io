@@ -4,7 +4,7 @@
 
 ## 讲生意模式，讲坐标原则，走在图形前面
 
-[![第 1 课图 01](images/01/01.jpg)](images/01/01.jpg)
+[![第 1 课图 01](../../docs/assets/handouts/lynch-01/01/01.webp)](../../docs/assets/handouts/lynch-01/01/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV16d4y1S722/?t=0)*
 
@@ -26,7 +26,7 @@
 
 ## 值价校验
 
-[![第 1 课图 02](images/01/02.jpg)](images/01/02.jpg)
+[![第 1 课图 02](../../docs/assets/handouts/lynch-01/01/02.webp)](../../docs/assets/handouts/lynch-01/01/02.webp)
 
 *图 02 · [回看 04:33](https://www.bilibili.com/video/BV16d4y1S722/?t=273)*
 
@@ -36,7 +36,7 @@
 
 然后怎么应用？把它抽离出来，建立一些原则，建立一些框架，拿去检验当前，还有没有这样的一个情况发生？然后课后练习。好，这个课程的话呢，它是融入了我一个整的大project，准备给大家准备的一个大project，就是林奇与聂夫。
 
-[![第 1 课图 03](images/01/03.jpg)](images/01/03.jpg)
+[![第 1 课图 03](../../docs/assets/handouts/lynch-01/01/03.webp)](../../docs/assets/handouts/lynch-01/01/03.webp)
 
 *图 03 · [回看 05:52](https://www.bilibili.com/video/BV16d4y1S722/?t=352)*
 
@@ -46,13 +46,13 @@
 
 ## 四大基本原则
 
-[![第 1 课图 04](images/01/04.jpg)](images/01/04.jpg)
+[![第 1 课图 04](../../docs/assets/handouts/lynch-01/01/04.webp)](../../docs/assets/handouts/lynch-01/01/04.webp)
 
 *图 04 · [回看 06:49](https://www.bilibili.com/video/BV16d4y1S722/?t=409)*
 
 那么学内功的有没有呢？有《与弈》，也刚刚讲完了，在6月底7月初的时候刚讲完了。《与弈》。注意这个《与市场先生的伟大博弈》，简称《与弈》又怎么写？请把《与弈》打在屏幕上，看你们采纳哪种写法。好，那么无论你跟我学什么，都要坚持四大基本原则。讲完这个才会开始正文，才是开始这个正片的。
 
-[![第 1 课图 05](images/01/05.jpg)](images/01/05.jpg)
+[![第 1 课图 05](../../docs/assets/handouts/lynch-01/01/05.webp)](../../docs/assets/handouts/lynch-01/01/05.webp)
 
 *图 05 · [回看 07:20](https://www.bilibili.com/video/BV16d4y1S722/?t=440)*
 
@@ -60,13 +60,13 @@
 
 ## 勤奋的兔子
 
-[![第 1 课图 06](images/01/06.jpg)](images/01/06.jpg)
+[![第 1 课图 06](../../docs/assets/handouts/lynch-01/01/06.webp)](../../docs/assets/handouts/lynch-01/01/06.webp)
 
 *图 06 · [回看 08:02](https://www.bilibili.com/video/BV16d4y1S722/?t=482)*
 
 好，彼得·林奇。一个人成功，必定是时代造就的。没有英雄造时势，永远都是时势造英雄。当时是布雷顿森林体系瓦解，就美元开始放飞自我了。但是它又挂钩石油，又有用，但是又比较放飞自我。然后美国70年代经历了一个滞胀。那么在滞胀中崛起的男人，彼得·林奇。他的前任，就是富达基金里面，富达基金里面在彼得·林奇崛起之前，华尔街之王是富达的蔡志勇，杰拉德·蔡。巴菲特当年经常怼杰拉德·蔡，在他的给投资者的信里面。那是因为巴菲特有相当长一段时间，回报率跑不赢杰拉德·蔡，就是这个蔡志勇。
 
-[![第 1 课图 07](images/01/07.jpg)](images/01/07.jpg)
+[![第 1 课图 07](../../docs/assets/handouts/lynch-01/01/07.webp)](../../docs/assets/handouts/lynch-01/01/07.webp)
 
 *图 07 · [回看 08:33](https://www.bilibili.com/video/BV16d4y1S722/?t=513)*
 
@@ -80,7 +80,7 @@
 
 那么这个图中呢，这个男的，很典型的一个生意脸。他就是内德·约翰逊，今年3月23号去世的，享年91岁。那么我对他的评价是，千里马常有，而伯乐不常有。彼得·林奇的崛起完全是因为这个人，把这个富达一哥这个位置给了林奇，然后给了林奇足够的时间去成长，然后彼得·林奇也没有辜负他的希望。
 
-[![第 1 课图 08](images/01/08.jpg)](images/01/08.jpg)
+[![第 1 课图 08](../../docs/assets/handouts/lynch-01/01/08.webp)](../../docs/assets/handouts/lynch-01/01/08.webp)
 
 *图 08 · [回看 11:29](https://www.bilibili.com/video/BV16d4y1S722/?t=689)*
 
@@ -96,7 +96,7 @@
 
 ## 调研什么？生意
 
-[![第 1 课图 09](images/01/09.jpg)](images/01/09.jpg)
+[![第 1 课图 09](../../docs/assets/handouts/lynch-01/01/09.webp)](../../docs/assets/handouts/lynch-01/01/09.webp)
 
 *图 09 · [回看 13:42](https://www.bilibili.com/video/BV16d4y1S722/?t=822)*
 
@@ -114,7 +114,7 @@
 
 那么，第一类生意常见于消费类，那模式是快鱼吃慢鱼。你如果选择了消费类，创业也好，事业发展也好，投资也好，一定是快鱼吃慢鱼的。你一定要快速地扩大自己的市场份额，因为持续激烈竞争会导致低毛利。活下来的唯一方法是什么？抢占对手市场份额，做大。
 
-[![第 1 课图 10](images/01/10.jpg)](images/01/10.jpg)
+[![第 1 课图 10](../../docs/assets/handouts/lynch-01/01/10.webp)](../../docs/assets/handouts/lynch-01/01/10.webp)
 
 *图 10 · [回看 17:03](https://www.bilibili.com/video/BV16d4y1S722/?t=1023)*
 
@@ -146,7 +146,7 @@
 
 ## 美体小铺的案例精读
 
-[![第 1 课图 11](images/01/11.jpg)](images/01/11.jpg)
+[![第 1 课图 11](../../docs/assets/handouts/lynch-01/01/11.webp)](../../docs/assets/handouts/lynch-01/01/11.webp)
 
 *图 11 · [回看 22:58](https://www.bilibili.com/video/BV16d4y1S722/?t=1378)*
 
@@ -182,7 +182,7 @@
 
 ## 西尔斯百货走过的路
 
-[![第 1 课图 12](images/01/12.jpg)](images/01/12.jpg)
+[![第 1 课图 12](../../docs/assets/handouts/lynch-01/01/12.webp)](../../docs/assets/handouts/lynch-01/01/12.webp)
 
 *图 12 · [回看 29:22](https://www.bilibili.com/video/BV16d4y1S722/?t=1762)*
 
@@ -220,7 +220,7 @@
 
 ## 坪效是小铺经营的理论依据
 
-[![第 1 课图 13](images/01/13.jpg)](images/01/13.jpg)
+[![第 1 课图 13](../../docs/assets/handouts/lynch-01/01/13.webp)](../../docs/assets/handouts/lynch-01/01/13.webp)
 
 *图 13 · [回看 37:18](https://www.bilibili.com/video/BV16d4y1S722/?t=2238)*
 
@@ -236,7 +236,7 @@
 
 那么现在怎么样去创造更大的坪效呢？就是O2O。线下的店尽可能少，它可能就是一个厨房，它没有现场吃饭或买东西的地方。但是呢，比如说他做餐饮呢，他把外卖给做大就行了，线上获客，这样坪效能做得极限、极致化。
 
-[![第 1 课图 14](images/01/14.jpg)](images/01/14.jpg)
+[![第 1 课图 14](../../docs/assets/handouts/lynch-01/01/14.webp)](../../docs/assets/handouts/lynch-01/01/14.webp)
 
 *图 14 · [回看 40:10](https://www.bilibili.com/video/BV16d4y1S722/?t=2410)*
 
@@ -246,7 +246,7 @@
 
 因为它的营业额和净利润增速和增长的持续性都有限。你要开很多的店。知道吧？那么单纯坪效高不是好目标。你如果自己掏钱出来，开店就把盈利又重新投出去。这个相当于你很长时间都没赚钱，你只是在扩张。那么你怎么样借别人的力量去扩张呢？就是你有坪效高的商业模式，再加上连锁就OK了。这个才是彼得·林奇的菜。这个他才继续研究下去，知道没有？千万不要说看到坪效好，就开始想入非非了，你要看他怎么扩张。
 
-[![第 1 课图 15](images/01/15.jpg)](images/01/15.jpg)
+[![第 1 课图 15](../../docs/assets/handouts/lynch-01/01/15.webp)](../../docs/assets/handouts/lynch-01/01/15.webp)
 
 *图 15 · [回看 41:42](https://www.bilibili.com/video/BV16d4y1S722/?t=2502)*
 
@@ -262,7 +262,7 @@
 
 不要整天什么，不问苍生问鬼神，是吧？我非常反对的就是很多人不问苍生问鬼神，整天在那里算概率。算概率，算数字，看报表，甚至都不看了，就在那里抛硬币。你要问苍生，怎么问？去到生意本身去调研，了解它的运作。
 
-[![第 1 课图 16](images/01/16.jpg)](images/01/16.jpg)
+[![第 1 课图 16](../../docs/assets/handouts/lynch-01/01/16.webp)](../../docs/assets/handouts/lynch-01/01/16.webp)
 
 *图 16 · [回看 43:57](https://www.bilibili.com/video/BV16d4y1S722/?t=2637)*
 
@@ -292,7 +292,7 @@
 
 ## 美体小铺经营策略的来历
 
-[![第 1 课图 17](images/01/17.jpg)](images/01/17.jpg)
+[![第 1 课图 17](../../docs/assets/handouts/lynch-01/01/17.webp)](../../docs/assets/handouts/lynch-01/01/17.webp)
 
 *图 17 · [回看 48:55](https://www.bilibili.com/video/BV16d4y1S722/?t=2935)*
 
@@ -312,7 +312,7 @@
 
 ## 定性分析先于定量分析
 
-[![第 1 课图 18](images/01/18.jpg)](images/01/18.jpg)
+[![第 1 课图 18](../../docs/assets/handouts/lynch-01/01/18.webp)](../../docs/assets/handouts/lynch-01/01/18.webp)
 
 *图 18 · [回看 52:04](https://www.bilibili.com/video/BV16d4y1S722/?t=3124)*
 
@@ -346,7 +346,7 @@
 
 ## 说到最后才讲估值
 
-[![第 1 课图 19](images/01/19.jpg)](images/01/19.jpg)
+[![第 1 课图 19](../../docs/assets/handouts/lynch-01/01/19.webp)](../../docs/assets/handouts/lynch-01/01/19.webp)
 
 *图 19 · [回看 58:04](https://www.bilibili.com/video/BV16d4y1S722/?t=3484)*
 
@@ -362,7 +362,7 @@
 
 他认为高增长、高市盈率会好过低增长、低市盈率。他是这么看的。他的前提是什么？可能我会在把彼得·林奇的这套课程讲完之后，我会重点的回复这个问题。但现在我只是抛出来给大家去思考，我先不给答案。
 
-[![第 1 课图 20](images/01/20.jpg)](images/01/20.jpg)
+[![第 1 课图 20](../../docs/assets/handouts/lynch-01/01/20.webp)](../../docs/assets/handouts/lynch-01/01/20.webp)
 
 *图 20 · [回看 60:07](https://www.bilibili.com/video/BV16d4y1S722/?t=3607)*
 
@@ -370,7 +370,7 @@
 
 那彼得·林奇认为呢，市盈率不适合用于分析持续扩张的业态。把手抄一遍吧，好不好？手抄一遍发给我吧，市盈率不适合用于分析持续扩张的业态。
 
-[![第 1 课图 21](images/01/21.jpg)](images/01/21.jpg)
+[![第 1 课图 21](../../docs/assets/handouts/lynch-01/01/21.webp)](../../docs/assets/handouts/lynch-01/01/21.webp)
 
 *图 21 · [回看 60:56](https://www.bilibili.com/video/BV16d4y1S722/?t=3656)*
 
@@ -382,7 +382,7 @@
 
 好，看大家听懂了没有？听懂也没听懂，听懂没听懂也没关系。练习一下，课后练习。特许连锁，借鸡生蛋，检验一下。你听课的时候可能会觉得似懂非懂，但是呢，换一个场景，就能够检验出你懂不懂。
 
-[![第 1 课图 22](images/01/22.jpg)](images/01/22.jpg)
+[![第 1 课图 22](../../docs/assets/handouts/lynch-01/01/22.webp)](../../docs/assets/handouts/lynch-01/01/22.webp)
 
 *图 22 · [回看 62:00](https://www.bilibili.com/video/BV16d4y1S722/?t=3720)*
 
@@ -396,7 +396,7 @@ A、创始人刚开始摆摊卤鸭脖的阶段。B、在这个创始人起家的
 
 时过境迁，沧海桑田，现在谁是坪效和连锁的模式？你能凭自己眼光找到吗？这个就是大家课后要去努力的方向了。
 
-[![第 1 课图 23](images/01/23.jpg)](images/01/23.jpg)
+[![第 1 课图 23](../../docs/assets/handouts/lynch-01/01/23.webp)](../../docs/assets/handouts/lynch-01/01/23.webp)
 
 *图 23 · [回看 64:16](https://www.bilibili.com/video/BV16d4y1S722/?t=3856)*
 

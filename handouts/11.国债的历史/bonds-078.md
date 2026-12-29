@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.12.05 · [今日头条原视频 ↗](https://www.toutiao.com/video/7038025380653072926/)
 
-[![第 078 课图 01　原课件](images/078-01.jpg)](images/078-01.jpg)
+[![第 078 课图 01　原课件](../../docs/assets/handouts/bonds-078/078-01.webp)](../../docs/assets/handouts/bonds-078/078-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7038025380653072926/?t=0)*
 
@@ -10,7 +10,7 @@
 
 那么先讲一下幕府是怎么输了，为什么会有人倒幕——玩改铸？幕府你作死。长按点赞，强烈推荐。
 
-[![第 078 课图 02　原课件](images/078-02.jpg)](images/078-02.jpg)
+[![第 078 课图 02　原课件](../../docs/assets/handouts/bonds-078/078-02.webp)](../../docs/assets/handouts/bonds-078/078-02.webp)
 
 *图 02 · [回看 00:33](https://www.toutiao.com/video/7038025380653072926/?t=33)*
 
@@ -38,7 +38,7 @@
 
 那么黄金大量流失的话呢，幕府又出了昏招了。
 
-[![第 078 课图 03　原课件](images/078-03.jpg)](images/078-03.jpg)
+[![第 078 课图 03　原课件](../../docs/assets/handouts/bonds-078/078-03.webp)](../../docs/assets/handouts/bonds-078/078-03.webp)
 
 *图 03 · [回看 05:42](https://www.toutiao.com/video/7038025380653072926/?t=342)*
 

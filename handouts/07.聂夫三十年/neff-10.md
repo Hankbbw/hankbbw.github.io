@@ -4,7 +4,7 @@
 
 ## 选择与努力同样重要
 
-[![第 10 课图 01　选择与努力同样重要](images/10/01.jpg)](images/10/01.jpg)
+[![第 10 课图 01　选择与努力同样重要](../../docs/assets/handouts/neff-10/10/01.webp)](../../docs/assets/handouts/neff-10/10/01.webp)
 
 *图 01　选择与努力同样重要 · [回看 00:00](https://www.bilibili.com/video/BV12i421275a/?t=0)*
 
@@ -16,7 +16,7 @@
 
 课程全部内容仅用于教学，不含任何投资建议，请自主决策，自负盈亏。越看到后面越精彩，收获越大。先把“坚持学习”打在屏幕上。
 
-[![第 10 课图 02　家国、息价、取舍、坐标](images/10/02.jpg)](images/10/02.jpg)
+[![第 10 课图 02　家国、息价、取舍、坐标](../../docs/assets/handouts/neff-10/10/02.webp)](../../docs/assets/handouts/neff-10/10/02.webp)
 
 *图 02　家国、息价、取舍、坐标 · [回看 01:10](https://www.bilibili.com/video/BV12i421275a/?t=70)*
 
@@ -24,7 +24,7 @@
 
 ## 人生至少有两条路
 
-[![第 10 课图 03　人生至少有两条路](images/10/03.jpg)](images/10/03.jpg)
+[![第 10 课图 03　人生至少有两条路](../../docs/assets/handouts/neff-10/10/03.webp)](../../docs/assets/handouts/neff-10/10/03.webp)
 
 *图 03　人生至少有两条路 · [回看 01:47](https://www.bilibili.com/video/BV12i421275a/?t=107)*
 
@@ -34,7 +34,7 @@
 
 好难选，对吧？能不能胜率又大，回报又大？你这么想，你是活在一个没有竞争的世界里面。你只能选一个，有人的地方就有江湖，只能选一个。选好了。
 
-[![第 10 课图 04　可以无视胜率吗？](images/10/04.jpg)](images/10/04.jpg)
+[![第 10 课图 04　可以无视胜率吗？](../../docs/assets/handouts/neff-10/10/04.webp)](../../docs/assets/handouts/neff-10/10/04.webp)
 
 *图 04　可以无视胜率吗？ · [回看 02:58](https://www.bilibili.com/video/BV12i421275a/?t=178)*
 
@@ -50,7 +50,7 @@
 
 ## 一生一次的机会
 
-[![第 10 课图 05　One Shot，一生一次的机会](images/10/05.jpg)](images/10/05.jpg)
+[![第 10 课图 05　One Shot，一生一次的机会](../../docs/assets/handouts/neff-10/10/05.webp)](../../docs/assets/handouts/neff-10/10/05.webp)
 
 *图 05　One Shot，一生一次的机会 · [回看 05:05](https://www.bilibili.com/video/BV12i421275a/?t=305)*
 
@@ -68,7 +68,7 @@
 
 ## 你应该多读书，学一门手艺
 
-[![第 10 课图 06　《钢铁是怎样炼成的》](images/10/06.jpg)](images/10/06.jpg)
+[![第 10 课图 06　《钢铁是怎样炼成的》](../../docs/assets/handouts/neff-10/10/06.webp)](../../docs/assets/handouts/neff-10/10/06.webp)
 
 *图 06　《钢铁是怎样炼成的》 · [回看 06:51](https://www.bilibili.com/video/BV12i421275a/?t=411)*
 
@@ -88,7 +88,7 @@
 
 ## 先做减法
 
-[![第 10 课图 07　选择与努力同样重要](images/10/07.jpg)](images/10/07.jpg)
+[![第 10 课图 07　选择与努力同样重要](../../docs/assets/handouts/neff-10/10/07.webp)](../../docs/assets/handouts/neff-10/10/07.webp)
 
 *图 07　选择与努力同样重要 · [回看 10:24](https://www.bilibili.com/video/BV12i421275a/?t=624)*
 
@@ -114,13 +114,13 @@
 
 ## 关于人生选择的“一票否决”
 
-[![第 10 课图 08　如何减少选项？](images/10/08.jpg)](images/10/08.jpg)
+[![第 10 课图 08　如何减少选项？](../../docs/assets/handouts/neff-10/10/08.webp)](../../docs/assets/handouts/neff-10/10/08.webp)
 
 *图 08　如何减少选项？ · [回看 14:48](https://www.bilibili.com/video/BV12i421275a/?t=888)*
 
 好，现在来到技术含量很高的环节了。如何减少这个选项，关于人生选择的一票否决，来了。本课暂时只教你两招，先教你第一招，对疑似 P 等于 0 的一票否决。
 
-[![第 10 课图 09　未来现金流折现 DCF](images/10/09.jpg)](images/10/09.jpg)
+[![第 10 课图 09　未来现金流折现 DCF](../../docs/assets/handouts/neff-10/10/09.webp)](../../docs/assets/handouts/neff-10/10/09.webp)
 
 *图 09　未来现金流折现 DCF · [回看 15:04](https://www.bilibili.com/video/BV12i421275a/?t=904)*
 
@@ -158,7 +158,7 @@
 
 ## 何为谨慎预测？
 
-[![第 10 课图 10　要计算 DCF，就要计算自由现金流 FCF](images/10/10.jpg)](images/10/10.jpg)
+[![第 10 课图 10　要计算 DCF，就要计算自由现金流 FCF](../../docs/assets/handouts/neff-10/10/10.webp)](../../docs/assets/handouts/neff-10/10/10.webp)
 
 *图 10　要计算 DCF，就要计算自由现金流 FCF · [回看 21:27](https://www.bilibili.com/video/BV12i421275a/?t=1287)*
 
@@ -172,7 +172,7 @@
 
 ## 息税折旧摊销前利润
 
-[![第 10 课图 11　自由现金流 FCF 公式的源头](images/10/11.jpg)](images/10/11.jpg)
+[![第 10 课图 11　自由现金流 FCF 公式的源头](../../docs/assets/handouts/neff-10/10/11.webp)](../../docs/assets/handouts/neff-10/10/11.webp)
 
 *图 11　自由现金流 FCF 公式的源头 · [回看 22:59](https://www.bilibili.com/video/BV12i421275a/?t=1379)*
 
@@ -230,7 +230,7 @@
 
 ## 为什么我是用减？
 
-[![第 10 课图 12　保全性资本支出和扩张性资本支出](images/10/12.jpg)](images/10/12.jpg)
+[![第 10 课图 12　保全性资本支出和扩张性资本支出](../../docs/assets/handouts/neff-10/10/12.webp)](../../docs/assets/handouts/neff-10/10/12.webp)
 
 *图 12　保全性资本支出和扩张性资本支出 · [回看 33:40](https://www.bilibili.com/video/BV12i421275a/?t=2020)*
 
@@ -248,7 +248,7 @@
 
 不是说你投入了之后搞了一栋厂房，那个钱就一次性投入了，这个现金流你不用留着将来用。你如果不留着将来用的话，你将来又要问银行借，又要问股东拿。
 
-[![第 10 课图 13　画的饼比未来自由现金流总和还要大](images/10/13.jpg)](images/10/13.jpg)
+[![第 10 课图 13　画的饼比未来自由现金流总和还要大](../../docs/assets/handouts/neff-10/10/13.webp)](../../docs/assets/handouts/neff-10/10/13.webp)
 
 *图 13　画的饼比未来自由现金流总和还要大 · [回看 36:36](https://www.bilibili.com/video/BV12i421275a/?t=2196)*
 
@@ -256,7 +256,7 @@
 
 ## 开拓新财源，还是开启新裁员？
 
-[![第 10 课图 14　诺威格定理](images/10/14.jpg)](images/10/14.jpg)
+[![第 10 课图 14　诺威格定理](../../docs/assets/handouts/neff-10/10/14.webp)](../../docs/assets/handouts/neff-10/10/14.webp)
 
 *图 14　诺威格定理 · [回看 37:08](https://www.bilibili.com/video/BV12i421275a/?t=2228)*
 
@@ -278,7 +278,7 @@
 
 ## 朗讯
 
-[![第 10 课图 15　案例，朗讯](images/10/15.jpg)](images/10/15.jpg)
+[![第 10 课图 15　案例，朗讯](../../docs/assets/handouts/neff-10/10/15.webp)](../../docs/assets/handouts/neff-10/10/15.webp)
 
 *图 15　案例，朗讯 · [回看 40:50](https://www.bilibili.com/video/BV12i421275a/?t=2450)*
 
@@ -298,7 +298,7 @@
 
 ## 学以致用
 
-[![第 10 课图 16　学以致用](images/10/16.jpg)](images/10/16.jpg)
+[![第 10 课图 16　学以致用](../../docs/assets/handouts/neff-10/10/16.webp)](../../docs/assets/handouts/neff-10/10/16.webp)
 
 *图 16　学以致用 · [回看 43:40](https://www.bilibili.com/video/BV12i421275a/?t=2620)*
 
@@ -314,7 +314,7 @@
 
 如果你说我只是为了谋生，那你赶紧找份工作挣钱谋生。但如果你是在做职业生涯规划的话，那么这节课的知识就对你有用。
 
-[![第 10 课图 17　不思进取或者转型未成](images/10/17.jpg)](images/10/17.jpg)
+[![第 10 课图 17　不思进取或者转型未成](../../docs/assets/handouts/neff-10/10/17.webp)](../../docs/assets/handouts/neff-10/10/17.webp)
 
 *图 17　不思进取或者转型未成 · [回看 46:05](https://www.bilibili.com/video/BV12i421275a/?t=2765)*
 
@@ -324,7 +324,7 @@
 
 ## 人生规划
 
-[![第 10 课图 18　在时间和空间里面寻找周而复始的刚刚发生](images/10/18.jpg)](images/10/18.jpg)
+[![第 10 课图 18　在时间和空间里面寻找周而复始的刚刚发生](../../docs/assets/handouts/neff-10/10/18.webp)](../../docs/assets/handouts/neff-10/10/18.webp)
 
 *图 18　在时间和空间里面寻找周而复始的刚刚发生 · [回看 46:58](https://www.bilibili.com/video/BV12i421275a/?t=2818)*
 
@@ -336,7 +336,7 @@
 
 那么希望每一位小伙伴，在坚持的过程当中，为正确的事情坚持到底的过程当中，都能够遇上自己的 one shot，实现自己人生的目标。好吧，讲到这里。
 
-[![第 10 课图 19　To be continued](images/10/19.jpg)](images/10/19.jpg)
+[![第 10 课图 19　To be continued](../../docs/assets/handouts/neff-10/10/19.webp)](../../docs/assets/handouts/neff-10/10/19.webp)
 
 *图 19　To be continued · [回看 48:24](https://www.bilibili.com/video/BV12i421275a/?t=2904)*
 

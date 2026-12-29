@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.03.13 · [今日头条原视频 ↗](https://www.toutiao.com/video/7074504350961238564/)
 
-[![第 102 课图 01　原课件](images/102-01.jpg)](images/102-01.jpg)
+[![第 102 课图 01　原课件](../../docs/assets/handouts/bonds-102/102-01.webp)](../../docs/assets/handouts/bonds-102/102-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7074504350961238564/?t=0)*
 
@@ -14,7 +14,7 @@
 
 长按点赞，强烈推荐。
 
-[![第 102 课图 02　原课件](images/102-02.jpg)](images/102-02.jpg)
+[![第 102 课图 02　原课件](../../docs/assets/handouts/bonds-102/102-02.webp)](../../docs/assets/handouts/bonds-102/102-02.webp)
 
 *图 02 · [回看 00:46](https://www.toutiao.com/video/7074504350961238564/?t=46)*
 
@@ -34,7 +34,7 @@
 
 那么南美，阿根廷、巴西和智利这些，他的财政赤字呢反复扩大，所以他想实施金本位也断断续续。这个是当时的一些情况。
 
-[![第 102 课图 03　原课件](images/102-03.jpg)](images/102-03.jpg)
+[![第 102 课图 03　原课件](../../docs/assets/handouts/bonds-102/102-03.webp)](../../docs/assets/handouts/bonds-102/102-03.webp)
 
 *图 03 · [回看 04:15](https://www.toutiao.com/video/7074504350961238564/?t=255)*
 
@@ -46,7 +46,7 @@
 
 但是如果你挂钩这个黄金建立金本位的话呢，你在伦敦市场发国债，你的利率就会向统一公债2.5%啊、3%啊这个水平靠拢。就金本位它就相当于是一个发债的一个会员入场券、会员机制、会籍那样子。
 
-[![第 102 课图 04　原课件](images/102-04.jpg)](images/102-04.jpg)
+[![第 102 课图 04　原课件](../../docs/assets/handouts/bonds-102/102-04.webp)](../../docs/assets/handouts/bonds-102/102-04.webp)
 
 *图 04 · [回看 06:25](https://www.toutiao.com/video/7074504350961238564/?t=385)*
 

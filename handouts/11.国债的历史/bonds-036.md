@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2021.10.02 · [今日头条原视频 ↗](https://www.toutiao.com/video/7014367544253350431/)
 
-[![第 036 课图 01　原课件](images/036-01.jpg)](images/036-01.jpg)
+[![第 036 课图 01　原课件](../../docs/assets/handouts/bonds-036/036-01.webp)](../../docs/assets/handouts/bonds-036/036-01.webp)
 
 *图 01 · [回看 00:05](https://www.toutiao.com/video/7014367544253350431/?t=5)*
 
@@ -16,7 +16,7 @@
 
 好，我们来看一看数据啊。
 
-[![第 036 课图 02　原课件](images/036-02.jpg)](images/036-02.jpg)
+[![第 036 课图 02　原课件](../../docs/assets/handouts/bonds-036/036-02.webp)](../../docs/assets/handouts/bonds-036/036-02.webp)
 
 *图 02 · [回看 01:28](https://www.toutiao.com/video/7014367544253350431/?t=88)*
 
@@ -28,7 +28,7 @@
 
 所以我们也不要片面的认为某一个国家他不断的加杠杆然后最终他就死定了，不要整天有这样固定的思维，要看一下国家与国家之间力量的对比。
 
-[![第 036 课图 03　原课件](images/036-03.jpg)](images/036-03.jpg)
+[![第 036 课图 03　原课件](../../docs/assets/handouts/bonds-036/036-03.webp)](../../docs/assets/handouts/bonds-036/036-03.webp)
 
 *图 03 · [回看 03:22](https://www.toutiao.com/video/7014367544253350431/?t=202)*
 
@@ -40,7 +40,7 @@
 
 他自己开个英格兰银行，通过赚这个国债的利差赚得盆满钵满，他发得越多越好。所以的话，这个对与不对，是有各方的观点的，大家自己判断。
 
-[![第 036 课图 04　原课件](images/036-04.jpg)](images/036-04.jpg)
+[![第 036 课图 04　原课件](../../docs/assets/handouts/bonds-036/036-04.webp)](../../docs/assets/handouts/bonds-036/036-04.webp)
 
 *图 04 · [回看 04:59](https://www.toutiao.com/video/7014367544253350431/?t=299)*
 
@@ -58,7 +58,7 @@
 
 这个东西废止也是迟早的事情，因为在1787年的时候，我印象当中啊这个沃波尔已经下野了，沃波尔下野，所以他下野之后的话呢，这个其他支出可能就没有这个必要了，也很难再维持下去了。
 
-[![第 036 课图 05　原课件](images/036-05.jpg)](images/036-05.jpg)
+[![第 036 课图 05　原课件](../../docs/assets/handouts/bonds-036/036-05.webp)](../../docs/assets/handouts/bonds-036/036-05.webp)
 
 *图 05 · [回看 07:51](https://www.toutiao.com/video/7014367544253350431/?t=471)*
 

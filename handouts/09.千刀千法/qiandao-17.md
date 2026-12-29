@@ -4,7 +4,7 @@
 
 ## 不赊销丢客户，赊销丢性命
 
-[![第 17 课图 01　不赊销丢客户，赊销丢性命](images/17/01.jpg)](images/17/01.jpg)
+[![第 17 课图 01　不赊销丢客户，赊销丢性命](../../docs/assets/handouts/qiandao-17/17/01.webp)](../../docs/assets/handouts/qiandao-17/17/01.webp)
 
 *图 01　不赊销丢客户，赊销丢性命 · [回看 00:00](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=0)*
 
@@ -20,13 +20,13 @@
 
 这里面它是整个商业世界里面有一套很完善的规则，它一切都是关于投入产出的计算的，不是你想象的，你多做了一个东西，然后这个社会的这个财富的这个总蛋糕就多了一点，然后你就要分。不是这样的。所以你要知道这些常识。
 
-[![第 17 课图 02　反直觉的常识](images/17/02.jpg)](images/17/02.jpg)
+[![第 17 课图 02　反直觉的常识](../../docs/assets/handouts/qiandao-17/17/02.webp)](../../docs/assets/handouts/qiandao-17/17/02.webp)
 
 *图 02　反直觉的常识 · [回看 02:27](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=147)*
 
 如果你不储备反直觉的常识的话，你将困于反常识的直觉，这个是开课之前你要知道的。
 
-[![第 17 课图 03　四大原则](images/17/03.jpg)](images/17/03.jpg)
+[![第 17 课图 03　四大原则](../../docs/assets/handouts/qiandao-17/17/03.webp)](../../docs/assets/handouts/qiandao-17/17/03.webp)
 
 *图 03　四大原则 · [回看 02:36](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=156)*
 
@@ -34,7 +34,7 @@
 
 ## Selling
 
-[![第 17 课图 04　Selling](images/17/04.jpg)](images/17/04.jpg)
+[![第 17 课图 04　Selling](../../docs/assets/handouts/qiandao-17/17/04.webp)](../../docs/assets/handouts/qiandao-17/17/04.webp)
 
 *图 04　Selling · [回看 03:19](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=199)*
 
@@ -58,7 +58,7 @@
 
 ## 三个问题与六个因素
 
-[![第 17 课图 05　三个问题与六个因素](images/17/05.jpg)](images/17/05.jpg)
+[![第 17 课图 05　三个问题与六个因素](../../docs/assets/handouts/qiandao-17/17/05.webp)](../../docs/assets/handouts/qiandao-17/17/05.webp)
 
 *图 05　三个问题与六个因素 · [回看 06:42](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=402)*
 
@@ -74,7 +74,7 @@
 
 ## 沙利文的佣金
 
-[![第 17 课图 06　沙利文的佣金](images/17/06.jpg)](images/17/06.jpg)
+[![第 17 课图 06　沙利文的佣金](../../docs/assets/handouts/qiandao-17/17/06.webp)](../../docs/assets/handouts/qiandao-17/17/06.webp)
 
 *图 06　沙利文的佣金 · [回看 08:29](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=509)*
 
@@ -102,7 +102,7 @@
 
 ## 应收账款
 
-[![第 17 课图 07　应收账款与型号](images/17/07.jpg)](images/17/07.jpg)
+[![第 17 课图 07　应收账款与型号](../../docs/assets/handouts/qiandao-17/17/07.webp)](../../docs/assets/handouts/qiandao-17/17/07.webp)
 
 *图 07　应收账款与型号 · [回看 13:31](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=811)*
 
@@ -134,7 +134,7 @@
 
 ## 保理与社会分工
 
-[![第 17 课图 08　保理与风险转嫁](images/17/08.jpg)](images/17/08.jpg)
+[![第 17 课图 08　保理与风险转嫁](../../docs/assets/handouts/qiandao-17/17/08.webp)](../../docs/assets/handouts/qiandao-17/17/08.webp)
 
 *图 08　保理与风险转嫁 · [回看 18:32](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=1112)*
 
@@ -180,7 +180,7 @@
 
 ## 会计成本与投入产出比
 
-[![第 17 课图 09　会计成本与投入产出比](images/17/09.jpg)](images/17/09.jpg)
+[![第 17 课图 09　会计成本与投入产出比](../../docs/assets/handouts/qiandao-17/17/09.webp)](../../docs/assets/handouts/qiandao-17/17/09.webp)
 
 *图 09　会计成本与投入产出比 · [回看 26:54](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=1614)*
 
@@ -220,7 +220,7 @@
 
 你向你的领导营销自己，让你升迁，最重要的不是你自己有多牛，而是领导这个时候，在整个业务线条里面，最需要解决的是什么问题？他的成本约束在哪里？为什么他现在不解决？你能不能够更低成本地帮助他解决这个问题？
 
-[![第 17 课图 10　《千刀千法》课程目录](images/17/10.jpg)](images/17/10.jpg)
+[![第 17 课图 10　《千刀千法》课程目录](../../docs/assets/handouts/qiandao-17/17/10.webp)](../../docs/assets/handouts/qiandao-17/17/10.webp)
 
 *图 10　《千刀千法》课程目录 · [回看 35:13](https://www.bilibili.com/video/BV1QJYe6PEZv/?t=2113)*
 

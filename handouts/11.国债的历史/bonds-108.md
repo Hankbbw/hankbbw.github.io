@@ -2,7 +2,7 @@
 
 [奇衡DK-Capital](https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/) · [国债的历史](/handouts/#course-11) · 2022.04.04 · [今日头条原视频 ↗](https://www.toutiao.com/video/7082412249171624456/)
 
-[![第 108 课图 01　原课件](images/108-01.jpg)](images/108-01.jpg)
+[![第 108 课图 01　原课件](../../docs/assets/handouts/bonds-108/108-01.webp)](../../docs/assets/handouts/bonds-108/108-01.webp)
 
 *图 01 · [回看 00:00](https://www.toutiao.com/video/7082412249171624456/?t=0)*
 
@@ -10,7 +10,7 @@
 
 长按点赞，强烈推荐。
 
-[![第 108 课图 02　原课件](images/108-02.jpg)](images/108-02.jpg)
+[![第 108 课图 02　原课件](../../docs/assets/handouts/bonds-108/108-02.webp)](../../docs/assets/handouts/bonds-108/108-02.webp)
 
 *图 02 · [回看 00:26](https://www.toutiao.com/video/7082412249171624456/?t=26)*
 
@@ -22,7 +22,7 @@
 
 那么虽然迦太基式和平呢也可能会带来长时间的和平，但是这种和平从来都不是平等、富裕的，相反是仇恨、贫困、犯罪甚至战争。
 
-[![第 108 课图 03　原课件](images/108-03.jpg)](images/108-03.jpg)
+[![第 108 课图 03　原课件](../../docs/assets/handouts/bonds-108/108-03.webp)](../../docs/assets/handouts/bonds-108/108-03.webp)
 
 *图 03 · [回看 01:46](https://www.toutiao.com/video/7082412249171624456/?t=106)*
 
