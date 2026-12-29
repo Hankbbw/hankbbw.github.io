@@ -161,7 +161,7 @@ def overview(folder, handouts):
       </section>
       <h2 class="supplement"><a href="#course-11">{names['11']}
         <img src="/assets/bonds.webp" width="1008" height="336" alt="">
-        <span class="trail"><span class="length">{book}{count('11')}<span>· 图文讲义</span></span>{arrow}</span>
+        <span class="trail"><span class="length">{play}课程视频</span><span class="length">{book}图文讲义</span>{arrow}</span>
       </a></h2>
     </div>
     <section class="results" hidden aria-label="搜索结果">
