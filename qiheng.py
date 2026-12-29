@@ -159,10 +159,15 @@ def overview(folder, handouts):
       <section class="series" id="series" aria-label="{layout} 课程体系">
         {''.join(group(*g) for g in groups)}
       </section>
-      <h2 class="supplement"><a href="#course-11">{names['11']}
+      <section class="supplement">
+        <h2>{names['11']}</h2>
         <img src="/assets/bonds.webp" width="1008" height="336" alt="">
-        <span class="trail"><span class="length">{play}课程视频</span><span class="length">{book}图文讲义</span>{arrow}</span>
-      </a></h2>
+        <div class="trail">
+          <a class="length video" href="https://www.toutiao.com/c/user/token/MS4wLjABAAAAHnbnLNumeQOXryF7x5TLBiVJf5RJAQvzGqWzFi1qKjo/?tab=video" target="_blank" rel="noopener"
+             aria-label="课程视频，{names['11']}，在今日头条打开" title="奇衡的头条视频">{play}课程视频</a>
+          <a class="length handout" href="#course-11" aria-label="{count('11')}，{names['11']}图文讲义" title="图文讲义">{book}{count('11')}{arrow}</a>
+        </div>
+      </section>
     </div>
     <section class="results" hidden aria-label="搜索结果">
       <div class="result-summary">

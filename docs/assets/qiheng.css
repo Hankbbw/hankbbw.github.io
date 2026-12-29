@@ -45,16 +45,20 @@
 .extras section>div { flex:1; min-width:0 }
 .extras .symbol { flex:none; width:47px; height:47px; stroke-width:1.8; align-self:flex-start; margin-top:6px }
 .symbol .tint { stroke:var(--accent) }
-.extras h2, .supplement { font-size:1.5rem; line-height:1.35; letter-spacing:.04em }
+.extras h2, .supplement h2 { font-size:1.5rem; line-height:1.35; letter-spacing:.04em }
 .extras h2 a { display:flex; align-items:center; justify-content:space-between }
 .extras .arrow, .supplement .arrow { width:21px; stroke-width:1.35 }
-.supplement { border-top:1px solid var(--ink) }
-.supplement a { display:grid; grid-template-columns:1fr 192px 1fr; align-items:center; padding-top:9px }
+.supplement { position:relative; display:grid; grid-template-columns:1fr 192px 1fr; align-items:center; border-top:1px solid var(--ink); padding-top:9px }
 .supplement img { display:block; width:100%; justify-self:center }
-.supplement .trail { --space:14px; font:normal 1rem var(--sans); letter-spacing:0; gap:var(--space) }
-.supplement .length { font-size:.94rem; line-height:1; white-space:nowrap }
-.supplement .length + .length { border-left:1px solid var(--rule); padding-left:var(--space) }
-.supplement a:hover :is(.length, .arrow) { color:var(--accent) }
+.supplement .trail { --space:14px; gap:0 }
+.supplement .length { font-size:.94rem; line-height:1; white-space:nowrap; padding-block:14px }
+.supplement .video { position:relative; z-index:1; padding-right:var(--space) }
+.supplement .video::after { content:""; position:absolute; right:0; height:1em; border-right:1px solid var(--rule) }
+.supplement .handout { padding-left:var(--space) }
+/* Keep the title and illustration linked to the directory, below the video link. */
+.supplement .handout::before { content:""; position:absolute; inset:0 }
+.supplement .arrow { height:16px; margin-left:calc(var(--space) - 6px) }
+.supplement:has(.handout:hover) h2, .supplement a:hover .arrow { color:var(--accent) }
 .years, .newest { display:flex; flex-wrap:wrap; align-items:baseline; margin-top:10px; line-height:1.6 }
 .years a { font:normal 1.05rem/1.55 Georgia,serif; padding:0 clamp(9px,1.1vw,18px); position:relative }
 .years a:first-child { padding-left:0; color:var(--accent) }
@@ -151,9 +155,10 @@
   #part-05 .volume img { grid-column:2; grid-row:1/3; margin:0; width:100%; max-width:280px; justify-self:center }
   #part-05 .trail { margin-left:34px }
   #part-05 i { display:inline-block; margin-right:12px }
-  .supplement a { grid-template-columns:1fr 35%; padding-top:12px; gap:3px 16px }
+  .supplement { grid-template-columns:1fr 35%; padding-top:12px; gap:3px 16px }
   .supplement img { grid-column:2; grid-row:1/3; max-width:162px }
   .supplement .trail { --space:12px; margin-left:0 }
+  .supplement .length { padding-block:3px 10px; margin-block:-3px -10px }
   .jump { display:flex; border-top:1px solid var(--ink); justify-content:space-around; font-size:.96rem; font-weight:600 }
   .jump a { min-height:57px; display:flex; gap:6px; align-items:center }
   .jump em, .jump b { font:normal 1.35rem "Times New Roman",serif; color:var(--accent) }
@@ -215,8 +220,8 @@
   #part-05 .volume img { width:120%; justify-self:end }
   .extras section, .extras section+section { gap:12px; padding:19px 0 16px }
   .extras .symbol { width:29px; height:29px; margin-top:1px }
-  .extras h2, .supplement { font-size:1.28rem }
-  .supplement a { grid-template-columns:1fr 38%; column-gap:8px }
+  .extras h2, .supplement h2 { font-size:1.28rem }
+  .supplement { grid-template-columns:1fr 38%; column-gap:8px }
   .supplement img { max-width:132px }
   .supplement .trail { --space:8px }
   .supplement .arrow { width:16px }
@@ -229,7 +234,7 @@
   .results .lesson i { min-width:2.5em }
 }
 @media(max-width:370px) {
-  .supplement a { grid-template-columns:1fr 35% }
+  .supplement { grid-template-columns:1fr 35% }
   .supplement .arrow { display:none }
   .jump { font-size:.78rem }
   .jump a { gap:3px }
