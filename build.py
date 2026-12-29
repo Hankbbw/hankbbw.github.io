@@ -1,11 +1,15 @@
 """Render a Markdown journal into the docs/ folder published by GitHub Pages."""
 from datetime import date, datetime, timezone, timedelta
 from email.utils import format_datetime
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 from shutil import copyfile
 from subprocess import run
+import json
 import re
+
+import qiheng
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'docs'
@@ -104,22 +108,34 @@ def read_handout(path):
     main, divider, tail = body.rpartition('<hr />')
     if divider and 'href="/handouts/"' in tail:
         body, back = main, tail.strip()
+        back = back.replace('href="/handouts/">全部讲义',
+                            f'href="/handouts/#course-{number}">{escape(course)}目录')
     for post in posts:
         if f'href="/handouts/{path.stem}/' in post['body']:
             back += f'<a href="{post["url"]}">{escape(post["title"])} ↗</a>'
+    body, passages = qiheng.index_body(body)
     return dict(title=title, parts=parts, source=render_text(source)[0].strip(),
-                course=course, anchor=f'course-{number}', order=order,
+                number=number, slug=path.stem, order=order, passages=passages,
                 slides=body.count('<figure class="slide">'), back=back,
                 intro=f'奇衡DK-CAPITAL《{title}》图文讲义，按课程顺序整理口播与课件。',
                 body=body, headings=headings, url=f'/handouts/{path.stem}/')
 
 
-def page(route, title, description, content, active='', cover=''):
+def asset_pair(name, extra=''):
+    # The catalogue script loads passages.js with the same content version.
+    assets = OUT/'assets'
+    content = (assets/f'{name}.css').read_bytes() + (assets/f'{name}.js').read_bytes()
+    version = sha256(content + extra.encode()).hexdigest()[:12]
+    return (f'<link rel="stylesheet" href="/assets/{name}.css?v={version}">\n'
+            f'<script defer src="/assets/{name}.js?v={version}"></script>\n')
+
+
+def page(route, title, description, content, active='', cover='', assets=''):
     target = OUT / route.lstrip('/')
     target.mkdir(exist_ok=True, parents=True)
     title = escape(title) + ' · ' + NAME if title else NAME
     nav = ''.join(f'<a href="{url}"' + (' aria-current="page"' if label == active else '') +
-                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡讲义','/handouts/'),
+                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),
                                                    ('归档','/archive/'),('关于','/#about')])
     image = f'<meta property="og:image" content="{BASE}{cover}">' if cover else ''
     (target/'index.html').write_text(f'''<!doctype html>
@@ -140,7 +156,7 @@ def page(route, title, description, content, active='', cover=''):
 {image}
 <link rel="stylesheet" href="/assets/journal.css">
 <script src="/assets/journal.js" defer></script>
-</head>
+{assets}</head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
 <header class="mast wrap">
@@ -205,7 +221,7 @@ def article(p):
         title = ''.join(f'<span>{escape(part)}</span>' for part in p['parts'])
         kind = '讲义'
         header = f'<div class="source">{p["source"]}</div>'
-        credit = '主讲与课件 · 奇衡DK-CAPITAL'
+        credit = 'B 站 UP 主：奇衡DK-CAPITAL'
         back = p['back']
     else:
         title = escape(p['title'])
@@ -230,29 +246,18 @@ def article(p):
       </div>
     </div>
   </article>
-</main>''', active='奇衡讲义' if 'source' in p else '',
-         cover=cover_for(p) if 'slug' in p else '')
+</main>''', active='奇衡' if 'source' in p else '',
+         cover='' if 'source' in p else cover_for(p),
+         assets=search_assets if 'source' in p else '')
 
 
 def handout_index():
-    courses = {}
-    for lesson in handouts:
-        courses.setdefault(lesson['anchor'], []).append(lesson)
-    sections = []
-    for anchor, lessons in courses.items():
-        name = lessons[0]['course']
-        lessons.sort(key=lambda p: p['order'], reverse=name in ('投资日历', '奇衡涨知识'))
-        rows = ''.join(
-            f'<a class="entry" href="{p["url"]}"><strong>{escape(p["title"])}</strong>'
-            f'<span>{len(p["headings"])} 节 · {p["slides"]} 张课件</span>{RIGHT}</a>'
-            for p in lessons)
-        sections.append(f'<section class="course" id="{anchor}">'
-                        f'<h2>{escape(name)}<small>{len(lessons)} 篇</small></h2><div>{rows}</div></section>')
-    description = '奇衡DK-CAPITAL 图文讲义，按课程收录原课讲解、课件与视频。'
-    page('/handouts/', '奇衡讲义', description, f'''<main class="wrap archive library" id="main">
-  <header><h1>奇衡讲义</h1><p>主讲与课件 · <a class="text-link" href="https://space.bilibili.com/473168952">奇衡DK-CAPITAL ↗</a></p></header>
-  {''.join(sections)}
-</main>''', '奇衡讲义')
+    index = {p['slug']: p['passages'] for p in handouts}
+    data = json.dumps(index, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    (OUT/'assets/passages.js').write_text('window.qhPassages=' + data + ';\n')
+    description = '奇衡投资体系，收录投资日历、涨知识和 4 + 1 + 4 系列课程，支持按标题和正文搜索讲义。'
+    page('/handouts/', '奇衡', description, qiheng.overview(ROOT/'handouts', handouts),
+         '奇衡', assets=search_assets + asset_pair('qiheng', data))
 
 
 def archive():
@@ -287,6 +292,7 @@ handouts = [read_handout(f) for f in sorted((ROOT/'handouts').glob('[0-9][0-9].*
             if f.name != 'README.md']
 assert len({p['slug'] for p in posts}) == len(posts), 'Duplicate post slug'
 assert len({p['url'] for p in handouts}) == len(handouts), 'Duplicate handout slug'
+search_assets = asset_pair('search')
 home(posts[0])
 handout_index()
 archive()

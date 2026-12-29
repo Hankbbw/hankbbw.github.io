@@ -2,7 +2,7 @@
 
 Hank 的个人投资博客，写金融史、货币政策和企业估值。
 
-[博客首页](https://hankbbw.github.io/) · [奇衡讲义](https://hankbbw.github.io/handouts/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
+[博客首页](https://hankbbw.github.io/) · [奇衡](https://hankbbw.github.io/handouts/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
 
 文章原稿在 `posts/`，GitHub Pages 从 `main` 的 `/docs` 发布静态页面。
 
@@ -27,7 +27,9 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 第一段用一级标题，第二段写主讲人和原视频链接，正文用二级标题分节。可参考 `handouts/00.投资日历/calendar-2021.md`，图片使用课程目录下的 `images/` 相对路径。
 
-运行 `python3 build.py` 后，`/handouts/` 会按目录编号分组。空课程、`README.md` 和本地合订版不会单独列出。文章归档和 RSS 仍只收录博客文章。
+运行 `python3 build.py` 后，`/handouts/` 先展示投资日历和涨知识，再按 4 + 1 + 4 展示课程。暂无讲义的系列从 `handouts/videos.json` 读取 B 站原课目录，仅支持标题搜索。文章归档和 RSS 仍只收录博客文章。
+
+构建时会给讲义正文添加段落锚点，并同步生成 `docs/assets/passages.js`。搜索时才加载正文索引，点击结果可定位并高亮原文。更新讲义后请一并提交生成的页面和索引。
 
 - 投资日历按年份倒序，文件名用 `calendar-2026.md`，标题用“2026 年投资日历”。
 - 奇衡涨知识按原视频发布日期倒序，标题统一为“2026年12月26日 · 假如你穿越成为1720年的牛顿”这样的格式。

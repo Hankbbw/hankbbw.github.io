@@ -1,0 +1,17 @@
+.qh mark, .prose .found mark { background:#ffe0a3; color:#6c280d; border-radius:2px }
+.prose .found { scroll-margin-top:16vh; outline:none }
+.prose .found:target {
+  background:#fbf1db; box-shadow:-10px 0 #fbf1db, -13px 0 var(--accent), 9px 0 #fbf1db;
+}
+.prose .found mark { scroll-margin:0; background:#ffd079 }
+.back-to-search { color:var(--accent); font-size:.92rem; padding:0 0 16px }
+.back-to-search:hover { text-decoration:underline; text-underline-offset:4px }
+.reading > .back-to-search { display:none }
+@media(max-width:850px) {
+  .reading > .back-to-search {
+    display:block; position:fixed; bottom:calc(12px + env(safe-area-inset-bottom)); right:5%;
+    padding:9px 14px; border:1px solid var(--rule); border-radius:4px;
+    background:var(--paper); box-shadow:0 2px 8px #142d4612;
+  }
+}
+@media print { .back-to-search, .reading > .back-to-search { display:none } }

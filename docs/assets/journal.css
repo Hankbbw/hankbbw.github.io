@@ -64,15 +64,6 @@ footer a:last-child { margin-left:auto }
 .entry strong { font-size:1.38rem }
 .entry time { font-family:Georgia,serif }
 .entry span { font-size:.88rem; margin-left:auto; color:var(--muted) }
-.library header { display:flex; align-items:baseline; flex-wrap:wrap; justify-content:space-between; gap:12px; padding-bottom:34px }
-.library header p, .course small { margin:0; color:var(--muted); font:normal .92rem/1.6 var(--sans) }
-.course { display:grid; grid-template-columns:28% 1fr; gap:4%; border-top:1px solid var(--ink); padding:14px 0 28px }
-.course h2 { margin:17px 0 0; font-weight:700 }
-.course small { display:block; margin-top:.6rem }
-.course .entry { padding:18px 0; gap:24px }
-.course .entry:last-child { border:0 }
-.course .entry strong { font-size:1.25rem; line-height:1.55 }
-.course .entry span, .course .entry svg { flex-shrink:0 }
 .progress { position:fixed; z-index:2; left:0; right:0; top:0; height:3px; transform-origin:left; transform:scaleX(0); background:#d45425 }
 .headline { padding:66px 0 42px; border-bottom:1px solid var(--rule); text-align:center }
 .headline h1 { font-size:clamp(2rem,4.4vw,3.5rem) }
@@ -183,13 +174,6 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
   .entry strong { font-size:1.1rem }
   .entry span { display:none }
   .entry svg { margin-left:auto }
-  .library header { display:block; padding-bottom:24px }
-  .library header p { margin-top:12px; font-size:.86rem }
-  .course { display:block; padding:22px 0 14px }
-  .course h2 { display:flex; align-items:baseline; gap:14px; margin:0 0 6px; font-size:1.38rem }
-  .course small { margin:0; font-size:.83rem }
-  .course .entry { padding:14px 0; gap:14px }
-  .course .entry strong { font-size:1.08rem }
   .headline { text-align:left; padding-top:36px }
   .headline h1 { font-size:clamp(1.65rem,7.9vw,2.8rem) }
   .headline .meta { justify-content:start }
