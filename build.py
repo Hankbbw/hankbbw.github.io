@@ -3,6 +3,7 @@ from datetime import date, datetime, timezone, timedelta
 from email.utils import format_datetime
 from html import escape
 from pathlib import Path
+from shutil import copyfile
 from subprocess import run
 import re
 
@@ -52,13 +53,52 @@ def read_post(path):
                 minutes=minutes, headings=headings, url=f'/posts/{slug}/')
 
 
+def handout_body(path, text):
+    # Keep course folders portable. Only publish images used by a lecture.
+    body, headings = render_text(text)
+    images = re.findall(r'<img src="(images/[^"]+)"', body)
+    for i, src in enumerate(dict.fromkeys(images)):
+        relative = Path(src).relative_to('images')
+        if '..' in relative.parts:
+            raise ValueError(f'Invalid course image: {src}')
+        dest = OUT/'assets/handouts'/path.stem/relative
+        dest.parent.mkdir(exist_ok=True, parents=True)
+        copyfile(path.parent/src, dest)
+        url = '/' + dest.relative_to(OUT).as_posix()
+        loading = 'lazy' if i else 'eager'
+        body = body.replace(f'src="{src}"', f'src="{url}" loading="{loading}"')
+        body = body.replace(f'href="{src}"', f'href="{url}"')
+
+    # Linked slide and its replay caption form a single figure.
+    body = re.sub(r'<p>(<a href="/assets/handouts/[^"]+"><img [^>]+></a>)</p>\s*'
+                  r'<p><em>(图 .*?)</em></p>',
+                  r'<figure class="slide">\1<figcaption>\2</figcaption></figure>', body)
+    body = re.sub(r'href="([a-z0-9-]+)\.md([#][^"]*)?"', r'href="/handouts/\1/\2"', body)
+    return body.replace('href="README.md"', 'href="/handouts/"'), headings
+
+
 def read_handout(path):
+    assert re.fullmatch('[a-z0-9-]+', path.stem), path
+    number, course = path.parent.name.split('.', 1)
     title, source, text = path.read_text().strip().split('\n\n', 2)
     assert title.startswith('# ')
+    lesson = re.search(r'第\s*(\d+)\s*课', source)
+    key = lesson[1] if lesson else path.stem
+    order = [int(part) if part.isdigit() else part for part in re.split(r'(\d+)', key)]
     parts = title[2:].split('<wbr>')
     title = ''.join(parts)
-    body, headings = render_text(text)
+    body, headings = handout_body(path, text)
+    # Reuse the offline edition's previous/next links in the page footer.
+    back = f'<a href="/handouts/#course-{number}">← {escape(course)}</a>'
+    main, divider, tail = body.rpartition('<hr />')
+    if divider and 'href="/handouts/"' in tail:
+        body, back = main, tail.strip()
+    for post in posts:
+        if f'href="/handouts/{path.stem}/' in post['body']:
+            back += f'<a href="{post["url"]}">{escape(post["title"])} ↗</a>'
     return dict(title=title, parts=parts, source=render_text(source)[0].strip(),
+                course=course, anchor=f'course-{number}', order=order,
+                slides=body.count('<figure class="slide">'), back=back,
                 intro=f'奇衡DK-CAPITAL《{title}》图文讲义，按课程顺序整理口播与课件。',
                 body=body, headings=headings, url=f'/handouts/{path.stem}/')
 
@@ -68,7 +108,8 @@ def page(route, title, description, content, active='', cover=''):
     target.mkdir(exist_ok=True, parents=True)
     title = escape(title) + ' · ' + NAME if title else NAME
     nav = ''.join(f'<a href="{url}"' + (' aria-current="page"' if label == active else '') +
-                  f'>{label}</a>' for label, url in [('首页','/'),('归档','/archive/'),('关于','/#about')])
+                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡讲义','/handouts/'),
+                                                   ('归档','/archive/'),('关于','/#about')])
     image = f'<meta property="og:image" content="{BASE}{cover}">' if cover else ''
     (target/'index.html').write_text(f'''<!doctype html>
 <html lang="zh-CN">
@@ -82,7 +123,7 @@ def page(route, title, description, content, active='', cover=''):
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="{NAME}">
 <meta property="og:title" content="{title}">
-<meta property="og:type" content="{'article' if route.startswith(('/posts/', '/handouts/')) else 'website'}">
+<meta property="og:type" content="{'article' if route.startswith(('/posts/', '/handouts/')) and route != '/handouts/' else 'website'}">
 <meta property="og:description" content="{escape(description)}">
 <meta property="og:url" content="{BASE}{route}">
 {image}
@@ -154,7 +195,7 @@ def article(p):
         kind = '讲义'
         header = f'<div class="source">{p["source"]}</div>'
         credit = '主讲与课件 · 奇衡DK-CAPITAL'
-        back = '<a href="/posts/bubbles-and-bonds/">← 英法如何借泡沫重组国债</a>'
+        back = p['back']
     else:
         title = escape(p['title'])
         kind = '文章'
@@ -178,7 +219,29 @@ def article(p):
       </div>
     </div>
   </article>
-</main>''', cover=cover_for(p) if 'slug' in p else '')
+</main>''', active='奇衡讲义' if 'source' in p else '',
+         cover=cover_for(p) if 'slug' in p else '')
+
+
+def handout_index():
+    courses = {}
+    for lesson in handouts:
+        courses.setdefault(lesson['anchor'], []).append(lesson)
+    sections = []
+    for anchor, lessons in courses.items():
+        name = lessons[0]['course']
+        lessons.sort(key=lambda p: p['order'], reverse=name == '投资日历')
+        rows = ''.join(
+            f'<a class="entry" href="{p["url"]}"><strong>{escape(p["title"])}</strong>'
+            f'<span>{len(p["headings"])} 节 · {p["slides"]} 张课件</span>{RIGHT}</a>'
+            for p in lessons)
+        sections.append(f'<section class="course" id="{anchor}">'
+                        f'<h2>{escape(name)}<small>{len(lessons)} 篇</small></h2><div>{rows}</div></section>')
+    description = '奇衡DK-CAPITAL 图文讲义，按课程收录原课讲解、课件与视频。'
+    page('/handouts/', '奇衡讲义', description, f'''<main class="wrap archive library" id="main">
+  <header><h1>奇衡讲义</h1><p>主讲与课件 · <a class="text-link" href="https://space.bilibili.com/473168952">奇衡DK-CAPITAL ↗</a></p></header>
+  {''.join(sections)}
+</main>''', '奇衡讲义')
 
 
 def archive():
@@ -203,15 +266,18 @@ def feed():
 <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
 {''.join(items)}
 </channel></rss>''')
-    paths = ['/', '/archive/'] + [p['url'] for p in posts + handouts]
+    paths = ['/', '/handouts/', '/archive/'] + [p['url'] for p in posts + handouts]
     (OUT/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         ''.join(f'<url><loc>{BASE}{path}</loc></url>' for path in paths) + '</urlset>')
 
 
 posts = [read_post(f) for f in sorted((ROOT/'posts').glob('*.md'), reverse=True)]
-handouts = [read_handout(f) for f in sorted((ROOT/'handouts').glob('*.md'))]
+handouts = [read_handout(f) for f in sorted((ROOT/'handouts').glob('[0-9][0-9].*/*.md'))
+            if f.name != 'README.md']
 assert len({p['slug'] for p in posts}) == len(posts), 'Duplicate post slug'
+assert len({p['url'] for p in handouts}) == len(handouts), 'Duplicate handout slug'
 home(posts[0])
+handout_index()
 archive()
 for post in posts + handouts:
     article(post)

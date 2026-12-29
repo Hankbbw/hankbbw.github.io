@@ -2,7 +2,7 @@
 
 Hank 的个人投资博客，写金融史、货币政策和企业估值。
 
-[博客首页](https://hankbbw.github.io/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
+[博客首页](https://hankbbw.github.io/) · [奇衡讲义](https://hankbbw.github.io/handouts/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
 
 文章原稿在 `posts/`，GitHub Pages 从 `main` 的 `/docs` 发布静态页面。
 
@@ -20,3 +20,11 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 打开 [本地预览](http://127.0.0.1:8080/)，检查首页、目录和正文。将原稿和生成的 `docs/` 一起提交到 `main` 后，GitHub Pages 会发布更新。
 
 文章中出现的 `<!-- reserves -->` 会嵌入稳定币储备算例，模板位于 `reserves.html`。其他文章不需要这个标记。
+
+## 添加奇衡讲义
+
+把讲义放在 `handouts/两位编号.课程名/` 下。每篇用全站唯一的英文小写文件名，可含数字和连字符。文件名决定网址，移动到其他课程目录不会改变原有链接。
+
+第一段用一级标题，第二段写主讲人和原视频链接，正文用二级标题分节。可参考 `handouts/00.投资日历/calendar-2021.md`，图片使用课程目录下的 `images/` 相对路径。
+
+运行 `python3 build.py` 后，`/handouts/` 会按目录编号分组。投资日历按年份倒序，其他课程按来源行里的“第 15 课”这类课次正序排列，未注明课次时按文件名自然排序。空课程、`README.md` 和本地合订版不会单独列出。文章归档和 RSS 仍只收录博客文章。
