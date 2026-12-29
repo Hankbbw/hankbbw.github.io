@@ -77,6 +77,15 @@ def handout_body(path, text):
     body = re.sub(r'<p>(<a href="/assets/handouts/[^"]+"><img [^>]+></a>)</p>\s*'
                   r'<p><em>(图 .*?)</em></p>',
                   r'<figure class="slide">\1<figcaption>\2</figcaption></figure>', body)
+    # For uninterrupted transcripts, use the original page changes as the outline.
+    if not headings:
+        def page_mark(match):
+            ident = f'section-{len(headings) + 1}'
+            headings.append((ident, f'原课件　{match[1]}'))
+            return match[0].replace('<figure class="slide">', f'<figure class="slide" id="{ident}">', 1)
+
+        body = re.sub(r'<figure class="slide">[^\n]*?回看 (\d+:\d\d)</a></figcaption></figure>',
+                      page_mark, body)
     body = re.sub(r'href="([a-z0-9-]+)\.md([#][^"]*)?"', r'href="/handouts/\1/\2"', body)
     return body.replace('href="README.md"', 'href="/handouts/"'), headings
 
@@ -104,9 +113,9 @@ def read_handout(path):
     parts = title[2:].split('<wbr>')
     title = ''.join(parts)
     order = handout_order(course, title)
-    video = re.search(r'\((https://www\.bilibili\.com/video/[^)]+)\)', source)
+    video = re.search(r'\((https://www\.(?:bilibili\.com/video/[^)]+|toutiao\.com/video/\d+/))\)', source)
     if not video:
-        raise ValueError(f'{path} 的第二段缺少 B 站原视频链接')
+        raise ValueError(f'{path} 的第二段缺少原视频链接')
     body, headings = handout_body(path, text)
     # Reuse the offline edition's previous/next links in the page footer.
     back = f'<a href="/handouts/#course-{number}">← {escape(course)}</a>'
@@ -226,7 +235,7 @@ def article(p):
         title = ''.join(f'<span>{escape(part)}</span>' for part in p['parts'])
         kind = '讲义'
         header = f'<div class="source">{p["source"]}</div>'
-        credit = 'B 站 UP 主：奇衡DK-CAPITAL'
+        credit = '主讲人：奇衡DK-CAPITAL' if 'toutiao.com/' in p['video'] else 'B 站 UP 主：奇衡DK-CAPITAL'
         back = p['back']
     else:
         title = escape(p['title'])
@@ -260,7 +269,7 @@ def handout_index():
     index = {p['slug']: p['passages'] for p in handouts}
     data = json.dumps(index, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     (OUT/'assets/passages.js').write_text('window.qhPassages=' + data + ';\n')
-    description = '奇衡投资体系，收录投资日历、涨知识和 4 + 1 + 4 系列课程，支持按标题和正文搜索讲义。'
+    description = f'奇衡投资体系，收录投资日历、涨知识和 {qiheng.layout} 系列课程，支持按标题和正文搜索讲义。'
     page('/handouts/', '奇衡', description, qiheng.overview(ROOT/'handouts', handouts),
          '奇衡', assets=search_assets + asset_pair('qiheng', data))
 

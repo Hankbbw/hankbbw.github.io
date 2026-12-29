@@ -21,7 +21,8 @@ def index_body(body):
     return body, passages
 
 
-groups = [('交易方法', ['01', '02', '03', '04']), ('金融史', ['05']), ('进阶专题', ['06', '07', '08', '09'])]
+groups = [('交易方法', ['01', '02', '03', '04']), ('金融史', ['05', '11']), ('进阶专题', ['06', '07', '08', '09'])]
+layout = ' + '.join(str(len(keys)) for _, keys in groups)
 descriptions = {
     '01': '跟着利弗莫尔找领头羊，判断在哪个关键点进场。',
     '02': '从美元周期到趋势线，辨别行情里的信号与干扰。',
@@ -34,6 +35,7 @@ descriptions = {
     '09': '从一台便士秤出发，看生意人去哪里找顾客，如何把货卖出去。',
     '00': '从元旦翻到年末，看看奇衡每年都在日历上圈出了哪些日子。',
     '10': '一天在涨知识，一辈子都在涨知识。',
+    '11': '奇衡 DK 读书会，每课学点金融史。',
 }
 
 def svg(path, cls=''):
@@ -91,21 +93,21 @@ def overview(folder, handouts):
         media = key not in courses
         kind = '原课视频' if media else '图文讲义'
         meta = f'<span class="length" title="{kind}">{play if media else book}{count(key)}</span>'
-        if key == '05':
-            title = f'<img src="/assets/exchange.webp" alt="" width="1008" height="336"><span>{title}</span>'
         return f'''<a class="volume" href="#course-{key}" aria-label="{key} {names[key]}，{count(key)}，{kind}">
             {title}<span class="trail">{meta}{arrow}</span></a>'''
 
     def group(name, keys):
+        art = '<img src="/assets/exchange.webp" alt="" width="1008" height="336">' if name == '金融史' else ''
         return f'''<section class="part" id="part-{keys[0]}">
           <h2><em>{len(keys)}</em>{name}</h2>
-          <div>{''.join(map(tile, keys))}</div>
+          <div>{art}{''.join(map(tile, keys))}</div>
         </section>'''
 
     def lesson_row(number, name, handout, video):
         video_attrs = f'href="{escape(video)}" target="_blank" rel="noopener"'
         title_attrs = video_attrs
-        actions = f'<a class="video" {video_attrs} aria-label="B站视频 · {escape(name)}">{play}B站视频</a>'
+        label = '头条视频' if 'toutiao.com/' in video else 'B站视频'
+        actions = f'<a class="video" {video_attrs} aria-label="{label} · {escape(name)}">{play}{label}</a>'
         if handout:
             title_attrs = f'href="{escape(handout)}"'
             actions += f'<a class="handout" {title_attrs} aria-label="图文讲义 · {escape(name)}">{book}图文讲义</a>'
@@ -118,7 +120,8 @@ def overview(folder, handouts):
         kind = 'B 站原课' if media else '图文讲义'
         if len(lessons[key]) != lesson_count(key):
             kind = str(len(lessons[key])) + (' 个原视频' if media else ' 篇图文讲义')
-        note = {'08':'7 节正课，4 节补充课', '09':'沿用原片编号，从 01 跳至 03'}.get(key, '')
+        note = {'08':'7 节正课，4 节补充课', '09':'沿用原片编号，从 01 跳至 03',
+                '11':'若头条从头播放，请按课件下方的分秒定位。'}.get(key, '')
         rows = ''.join(lesson_row(*row) for row in lessons[key])
         hint = f'<p class="note">{note}</p>' if note else ''
         return f'''<section class="directory" id="course-{key}" data-name="{names[key]}" data-part="{group_name}">
@@ -151,8 +154,8 @@ def overview(folder, handouts):
         <section>{calendar}<div><h2><a href="#course-00">投资日历{arrow}</a></h2><div class="years">{years}</div></div></section>
         <section>{light}<div><h2><a href="#course-10">涨知识{arrow}</a></h2><a class="newest" href="{url}"><time>{day}</time>{escape(title)}</a></div></section>
       </div>
-      <nav class="jump" aria-label="4 + 1 + 4 课程导航">{jumps}</nav>
-      <section class="series" id="series" aria-label="4 + 1 + 4 课程体系">
+      <nav class="jump" aria-label="{layout} 课程导航">{jumps}</nav>
+      <section class="series" id="series" aria-label="{layout} 课程体系">
         {''.join(group(*g) for g in groups)}
       </section>
     </div>

@@ -33,7 +33,7 @@ if (copy) {
 
 const progress = document.querySelector('.progress')
 if (progress) {
-  const headings = Array.from(document.querySelectorAll('.prose h2'))
+  const headings = Array.from(document.querySelectorAll('.prose h2, .prose figure.slide[id]'))
   const links = document.querySelectorAll('aside li a')
   function updateReading() {
     const distance = document.documentElement.scrollHeight - innerHeight
