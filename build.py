@@ -89,6 +89,8 @@ def handout_order(course, title):
         raise ValueError(f'《{course}》标题缺少“ · 课名”：{title}')
     if course == '奇衡涨知识':
         return datetime.strptime(prefix, '%Y年%m月%d日').date()
+    if course == 'AM2025' and re.fullmatch(r'[0-9]+(?:-[0-9]+)?', prefix):
+        return tuple(map(int, prefix.split('-')))
     if not prefix.isdecimal():
         raise ValueError(f'《{course}》标题应为“序号 · 课名”：{title}')
     return int(prefix)
