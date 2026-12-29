@@ -21,7 +21,7 @@ def index_body(body):
     return body, passages
 
 
-groups = [('交易方法', ['01', '02', '03', '04']), ('金融史', ['05', '11']), ('进阶专题', ['06', '07', '08', '09'])]
+groups = [('交易方法', ['01', '02', '03', '04']), ('金融史', ['05']), ('进阶专题', ['06', '07', '08', '09'])]
 layout = ' + '.join(str(len(keys)) for _, keys in groups)
 descriptions = {
     '01': '跟着利弗莫尔找领头羊，判断在哪个关键点进场。',
@@ -93,14 +93,15 @@ def overview(folder, handouts):
         media = key not in courses
         kind = '原课视频' if media else '图文讲义'
         meta = f'<span class="length" title="{kind}">{play if media else book}{count(key)}</span>'
+        if key == '05':
+            title = f'<img src="/assets/exchange.webp" alt="" width="1008" height="336"><span>{title}</span>'
         return f'''<a class="volume" href="#course-{key}" aria-label="{key} {names[key]}，{count(key)}，{kind}">
             {title}<span class="trail">{meta}{arrow}</span></a>'''
 
     def group(name, keys):
-        art = '<img src="/assets/exchange.webp" alt="" width="1008" height="336">' if name == '金融史' else ''
         return f'''<section class="part" id="part-{keys[0]}">
           <h2><em>{len(keys)}</em>{name}</h2>
-          <div>{art}{''.join(map(tile, keys))}</div>
+          <div>{''.join(map(tile, keys))}</div>
         </section>'''
 
     def lesson_row(number, name, handout, video):
@@ -158,6 +159,10 @@ def overview(folder, handouts):
       <section class="series" id="series" aria-label="{layout} 课程体系">
         {''.join(group(*g) for g in groups)}
       </section>
+      <h2 class="supplement"><a href="#course-11">{names['11']}
+        <img src="/assets/bonds.webp" width="1008" height="336" alt="">
+        <span class="trail"><span class="length">{book}{count('11')}<span>· 图文讲义</span></span>{arrow}</span>
+      </a></h2>
     </div>
     <section class="results" hidden aria-label="搜索结果">
       <div class="result-summary">
@@ -173,5 +178,5 @@ def overview(folder, handouts):
       <button type="button" id="more" hidden>显示更多结果</button>
     </section>
   </div>
-  {detail('00', '年度专题')}{detail('10', '专题讲义')}{directories}
+  {detail('00', '年度专题')}{detail('10', '专题讲义')}{directories}{detail('11', '金融史')}
 </main>'''

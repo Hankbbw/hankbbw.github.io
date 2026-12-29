@@ -269,7 +269,7 @@ def handout_index():
     index = {p['slug']: p['passages'] for p in handouts}
     data = json.dumps(index, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     (OUT/'assets/passages.js').write_text('window.qhPassages=' + data + ';\n')
-    description = f'奇衡投资体系，收录投资日历、涨知识和 {qiheng.layout} 系列课程，支持按标题和正文搜索讲义。'
+    description = f'奇衡投资体系，收录投资日历、涨知识、{qiheng.layout} 系列课程和《国债的历史》，支持按标题和正文搜索讲义。'
     page('/handouts/', '奇衡', description, qiheng.overview(ROOT/'handouts', handouts),
          '奇衡', assets=search_assets + asset_pair('qiheng', data))
 
