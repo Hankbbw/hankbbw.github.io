@@ -68,16 +68,15 @@ def overview(folder, handouts):
             number, _, title = item['title'].partition(' · ')
             if key == '00':
                 number, title = number[:4], number
-            meta = f'{len(item["headings"])} 节 · {item["slides"]} 张课件'
-            rows.append((number, title, item['url'], meta))
+            rows.append((number, title, item['url'], item['video']))
         lessons[key] = rows
 
     # Series with no handouts can still be browsed by original video number.
     videos = json.loads((folder/'videos.json').read_text())
     for key, items in videos.items():
         if key not in lessons:
-            lessons[key] = [(v['number'], v['title'], f'https://www.bilibili.com/video/{v["bvid"]}/',
-                             'B 站原课') for v in items]
+            lessons[key] = [(v['number'], v['title'], None, f'https://www.bilibili.com/video/{v["bvid"]}/')
+                            for v in items]
 
     def lesson_count(key):
         # The two perspectives of a split lesson share a course number.
@@ -89,7 +88,7 @@ def overview(folder, handouts):
 
     def tile(key):
         title = f'<i>{key}</i><strong>{names[key]}</strong>'
-        media = lessons[key][0][2].startswith('https:')
+        media = key not in courses
         kind = '原课视频' if media else '图文讲义'
         meta = f'<span class="length" title="{kind}">{play if media else book}{count(key)}</span>'
         if key == '05':
@@ -103,18 +102,24 @@ def overview(folder, handouts):
           <div>{''.join(map(tile, keys))}</div>
         </section>'''
 
+    def lesson_row(number, name, handout, video):
+        video_attrs = f'href="{escape(video)}" target="_blank" rel="noopener"'
+        title_attrs = video_attrs
+        actions = f'<a class="video" {video_attrs} aria-label="B站视频 · {escape(name)}">{play}B站视频</a>'
+        if handout:
+            title_attrs = f'href="{escape(handout)}"'
+            actions += f'<a class="handout" {title_attrs} aria-label="图文讲义 · {escape(name)}">{book}图文讲义</a>'
+        return f'''<div class="lesson">
+              <i>{escape(number)}</i><a class="lesson-title" {title_attrs}>{escape(name)}</a>
+              <div class="lesson-links">{actions}</div></div>'''
+
     def detail(key, group_name):
-        media = lessons[key][0][2].startswith('https:')
+        media = key not in courses
         kind = 'B 站原课' if media else '图文讲义'
         if len(lessons[key]) != lesson_count(key):
             kind = str(len(lessons[key])) + (' 个原视频' if media else ' 篇图文讲义')
         note = {'08':'7 节正课，4 节补充课', '09':'沿用原片编号，从 01 跳至 03'}.get(key, '')
-        rows = []
-        for number, name, url, meta in lessons[key]:
-            attrs = ' target="_blank" rel="noopener"' if media else ''
-            rows.append(f'''<a class="lesson" href="{escape(url)}"{attrs}>
-              <i>{escape(number)}</i><span>{escape(name)}</span>
-              <small>{meta}</small>{external if media else arrow}</a>''')
+        rows = ''.join(lesson_row(*row) for row in lessons[key])
         hint = f'<p class="note">{note}</p>' if note else ''
         return f'''<section class="directory" id="course-{key}" data-name="{names[key]}" data-part="{group_name}">
           <div class="breadcrumb"><a href="#top">{arrow}奇衡总览</a><span>{group_name}</span></div>
@@ -123,7 +128,7 @@ def overview(folder, handouts):
             <div class="format">{play if media else book}{count(key)} · {kind}</div>
             <p>{descriptions[key]}</p>{hint}
           </div>
-          <div class="lessons">{''.join(rows)}</div>
+          <div class="lessons">{rows}</div>
         </section>'''
 
     jumps = '<b aria-hidden="true">+</b>'.join(f'<a href="#part-{keys[0]}"><em>{len(keys)}</em>{name}</a>' for name, keys in groups)

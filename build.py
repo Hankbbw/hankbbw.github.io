@@ -102,6 +102,9 @@ def read_handout(path):
     parts = title[2:].split('<wbr>')
     title = ''.join(parts)
     order = handout_order(course, title)
+    video = re.search(r'\((https://www\.bilibili\.com/video/[^)]+)\)', source)
+    if not video:
+        raise ValueError(f'{path} 的第二段缺少 B 站原视频链接')
     body, headings = handout_body(path, text)
     # Reuse the offline edition's previous/next links in the page footer.
     back = f'<a href="/handouts/#course-{number}">← {escape(course)}</a>'
@@ -116,7 +119,7 @@ def read_handout(path):
     body, passages = qiheng.index_body(body)
     return dict(title=title, parts=parts, source=render_text(source)[0].strip(),
                 number=number, slug=path.stem, order=order, passages=passages,
-                slides=body.count('<figure class="slide">'), back=back,
+                video=video[1], back=back,
                 intro=f'奇衡DK-CAPITAL《{title}》图文讲义，按课程顺序整理口播与课件。',
                 body=body, headings=headings, url=f'/handouts/{path.stem}/')
 

@@ -18,8 +18,8 @@ const catalogue = [...document.querySelectorAll('.directory .lesson')].map(row =
   const part = row.closest('.directory')
   const course = part.dataset.name
   const number = row.querySelector('i').textContent
-  const title = row.querySelector('span').textContent
-  const source = row.getAttribute('href')
+  const title = row.querySelector('.lesson-title').textContent
+  const source = row.querySelector('.handout')?.getAttribute('href')
   return {row, part, course, number, title, source, passages:[],
     key:fold(course + part.dataset.part + number + title)}
 })
@@ -34,6 +34,7 @@ function loadPassages() {
   script.src = indexURL
   script.onload = () => {
     for (const lesson of catalogue) {
+      if (!lesson.source) continue
       const slug = lesson.source.split('/').at(-2)
       let heading = ''
       for (const [id, text] of window.qhPassages[slug] || []) {
@@ -198,11 +199,11 @@ for (const button of filters) {
   })
 }
 more.addEventListener('click', () => {
-  const firstNew = matches.querySelectorAll('.lesson,.passage').length
+  const firstNew = matches.querySelectorAll('.lesson-title,.passage').length
   limit += batch
   remember()
   render()
-  matches.querySelectorAll('.lesson,.passage')[firstNew]?.focus({preventScroll:true})
+  matches.querySelectorAll('.lesson-title,.passage')[firstNew]?.focus({preventScroll:true})
 })
 // The fragment selects the course. Keep it when moving within the same page.
 document.querySelector('footer a[href="#top"]').addEventListener('click', event => {
