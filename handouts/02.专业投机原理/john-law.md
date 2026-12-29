@@ -1,4 +1,4 @@
-# 纪念约翰罗：一课读懂<wbr>经济、金融和财政
+# 15 · 纪念约翰罗：<wbr>一课读懂<wbr>经济、金融和财政
 
 [奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>《专业投机原理》第 15 课</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1CD4y1o7PC/)</span>
 

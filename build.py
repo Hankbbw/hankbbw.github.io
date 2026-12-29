@@ -77,16 +77,27 @@ def handout_body(path, text):
     return body.replace('href="README.md"', 'href="/handouts/"'), headings
 
 
+def handout_order(course, title):
+    if course == '投资日历':
+        return datetime.strptime(title, '%Y 年投资日历').year
+    prefix, _, name = title.partition(' · ')
+    if not name.strip():
+        raise ValueError(f'《{course}》标题缺少“ · 课名”：{title}')
+    if course == '奇衡涨知识':
+        return datetime.strptime(prefix, '%Y年%m月%d日').date()
+    if not prefix.isdecimal():
+        raise ValueError(f'《{course}》标题应为“序号 · 课名”：{title}')
+    return int(prefix)
+
+
 def read_handout(path):
     assert re.fullmatch('[a-z0-9-]+', path.stem), path
     number, course = path.parent.name.split('.', 1)
     title, source, text = path.read_text().strip().split('\n\n', 2)
     assert title.startswith('# ')
-    lesson = re.search(r'第\s*(\d+)\s*课', source)
-    key = lesson[1] if lesson else path.stem
-    order = [int(part) if part.isdigit() else part for part in re.split(r'(\d+)', key)]
     parts = title[2:].split('<wbr>')
     title = ''.join(parts)
+    order = handout_order(course, title)
     body, headings = handout_body(path, text)
     # Reuse the offline edition's previous/next links in the page footer.
     back = f'<a href="/handouts/#course-{number}">← {escape(course)}</a>'
@@ -230,7 +241,7 @@ def handout_index():
     sections = []
     for anchor, lessons in courses.items():
         name = lessons[0]['course']
-        lessons.sort(key=lambda p: p['order'], reverse=name == '投资日历')
+        lessons.sort(key=lambda p: p['order'], reverse=name in ('投资日历', '奇衡涨知识'))
         rows = ''.join(
             f'<a class="entry" href="{p["url"]}"><strong>{escape(p["title"])}</strong>'
             f'<span>{len(p["headings"])} 节 · {p["slides"]} 张课件</span>{RIGHT}</a>'
