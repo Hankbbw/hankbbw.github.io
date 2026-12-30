@@ -9,6 +9,7 @@ import json
 import re
 
 import qiheng
+import luming
 import slides
 
 ROOT = Path(__file__).resolve().parent
@@ -59,7 +60,8 @@ def read_post(path):
 
 def handout_body(path, text):
     body, headings = render_text(text)
-    body = body.replace(f'="{slides.PREFIX}', '="/assets/handouts/')
+    prefix = '../docs/assets/handouts/' if path.parent == ROOT/'luming' else slides.PREFIX
+    body = body.replace(f'="{prefix}', '="/assets/handouts/')
     for target, src in re.findall(r'<a href="([^"]+)"[^>]*>\s*<img [^>]*?src="([^"]+)"', body):
         if target != src:
             raise ValueError(f'Slide link mismatch in {path}: {target} != {src}')
@@ -82,7 +84,7 @@ def handout_body(path, text):
 
     # Linked slide and its replay caption form a single figure.
     body = re.sub(r'<p>(<a href="/assets/handouts/[^"]+"><img [^>]+></a>)</p>\s*'
-                  r'<p><em>(图 .*?)</em></p>',
+                  r'<p><em>((?:图 |课件第 ).*?)</em></p>',
                   r'<figure class="slide">\1<figcaption>\2</figcaption></figure>', body)
     if path.parent.name == '10.奇衡涨知识':
         # Keep the original section-N anchors when adding topics within a slide.
@@ -177,7 +179,7 @@ def page(route, title, description, content, active='', cover='', assets='', ver
     target.mkdir(exist_ok=True, parents=True)
     title = escape(title) + ' · ' + NAME if title else NAME
     nav = ''.join(f'<a href="{url}"' + (' aria-current="page"' if label == active else '') +
-                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),
+                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),('陆铭','/luming/'),
                                                    ('归档','/archive/'),('关于','/#about')])
     image = f'<meta property="og:image" content="{BASE}{cover}">' if cover else ''
     journal = '/assets/journal.js'
@@ -195,7 +197,7 @@ def page(route, title, description, content, active='', cover='', assets='', ver
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="{NAME}">
 <meta property="og:title" content="{title}">
-<meta property="og:type" content="{'article' if route.startswith(('/posts/', '/handouts/')) and route != '/handouts/' else 'website'}">
+<meta property="og:type" content="{'article' if route.startswith(('/posts/', '/handouts/', '/luming/')) and route.count('/') > 2 else 'website'}">
 <meta property="og:description" content="{escape(description)}">
 <meta property="og:url" content="{BASE}{route}">
 {image}
@@ -262,12 +264,13 @@ def home(p):
 
 def article(p):
     links = contents(p)
+    section = p.get('section', '奇衡') if 'source' in p else ''
     if 'source' in p:
         title = ''.join(f'<span>{escape(part)}</span>' for part in p['parts'])
         kind = '讲义'
         header = f'<div class="source">{p["source"]}</div>'
         author, *guests = p['contributors'] or ['奇衡DK-CAPITAL']
-        credit = ('主讲人：' if 'toutiao.com/' in p['video'] else 'B 站 UP 主：') + escape(author)
+        credit = ('主讲人：' if section == '陆铭' or 'toutiao.com/' in p['video'] else 'B 站 UP 主：') + escape(author)
         if guests:
             credit += f' · 参演：{escape("、".join(guests))}'
         back = p['back']
@@ -294,18 +297,30 @@ def article(p):
       </div>
     </div>
   </article>
-</main>''', active='奇衡' if 'source' in p else '',
-         cover='' if 'source' in p else cover_for(p),
-         assets=search_assets if 'source' in p else '', version_journal=p.get('number') == '10')
+</main>''', active=section,
+         cover='/assets/luming.webp' if section == '陆铭' else ('' if section else cover_for(p)),
+         assets=search_assets if section else '', version_journal=p.get('number') == '10' or section == '陆铭')
+
+
+def catalogue_assets(lessons, filename):
+    index = {p['slug']: p['passages'] for p in lessons}
+    data = json.dumps(index, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+    (OUT/'assets'/filename).write_text('window.qhPassages=' + data + ';\n')
+    return search_assets + asset_pair('qiheng', data)
 
 
 def handout_index():
-    index = {p['slug']: p['passages'] for p in handouts}
-    data = json.dumps(index, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
-    (OUT/'assets/passages.js').write_text('window.qhPassages=' + data + ';\n')
     description = f'奇衡投资体系，收录投资日历、涨知识、{qiheng.layout} 系列课程和《国债的历史》，支持按标题和正文搜索讲义。'
     page('/handouts/', '奇衡', description, qiheng.overview(ROOT/'handouts', handouts),
-         '奇衡', assets=search_assets + asset_pair('qiheng', data))
+         '奇衡', assets=catalogue_assets(handouts, 'passages.js'))
+
+
+def luming_index():
+    css = sha256((OUT/'assets/luming.css').read_bytes()).hexdigest()[:12]
+    assets = catalogue_assets(lu_lessons, 'luming-passages.js')
+    page('/luming/', '陆铭 · ' + luming.title, luming.description,
+         luming.overview(lu_lessons), '陆铭', '/assets/luming.webp',
+         assets + f'<link rel="stylesheet" href="/assets/luming.css?v={css}">\n')
 
 
 def archive():
@@ -330,12 +345,13 @@ def feed():
 <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
 {''.join(items)}
 </channel></rss>''')
-    paths = ['/', '/handouts/', '/archive/'] + [p['url'] for p in posts + handouts]
+    paths = ['/', '/handouts/', '/luming/', '/archive/'] + [p['url'] for p in posts + handouts + lu_lessons]
     (OUT/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         ''.join(f'<url><loc>{BASE}{path}</loc></url>' for path in paths) + '</urlset>')
 
 
 posts = [read_post(f) for f in sorted((ROOT/'posts').glob('*.md'), reverse=True)]
+lu_lessons = luming.read(ROOT/'luming', handout_body)
 texts = {f: f.read_text() for f in sorted((ROOT/'handouts').glob('[0-9][0-9].*/*.md'))
          if f.name != 'README.md'}
 edits, sources = slides.prepare(ROOT, texts)
@@ -345,8 +361,9 @@ assert len({p['url'] for p in handouts}) == len(handouts), 'Duplicate handout sl
 search_assets = asset_pair('search')
 home(posts[0])
 handout_index()
+luming_index()
 archive()
-for post in posts + handouts:
+for post in posts + handouts + lu_lessons:
     article(post)
 feed()
 slides.finish(edits, sources)

@@ -61,6 +61,21 @@ light = '''<svg viewBox="0 0 54 54" aria-hidden="true" class="symbol">
 </svg>'''
 
 
+search_results = '''    <section class="results" hidden aria-label="搜索结果">
+      <div class="result-summary">
+        <div class="filters" role="group" aria-label="筛选搜索结果">
+          <button type="button" data-scope="all" aria-pressed="true">全部</button>
+          <button type="button" data-scope="titles" aria-pressed="false">标题 <span></span></button>
+          <button type="button" data-scope="body" aria-pressed="false">正文 <span></span></button>
+        </div>
+        <button type="button" id="clear">清除搜索</button>
+      </div>
+      <p role="status"></p>
+      <div id="matches"></div>
+      <button type="button" id="more" hidden>显示更多结果</button>
+    </section>'''
+
+
 def overview(folder, handouts):
     names = {d.name[:2]: d.name[3:] for d in folder.glob('[0-9][0-9].*') if d.is_dir()}
     names['10'] = '涨知识'
@@ -197,19 +212,7 @@ def overview(folder, handouts):
         </div>
       </section>
     </div>
-    <section class="results" hidden aria-label="搜索结果">
-      <div class="result-summary">
-        <div class="filters" role="group" aria-label="筛选搜索结果">
-          <button type="button" data-scope="all" aria-pressed="true">全部</button>
-          <button type="button" data-scope="titles" aria-pressed="false">标题 <span></span></button>
-          <button type="button" data-scope="body" aria-pressed="false">正文 <span></span></button>
-        </div>
-        <button type="button" id="clear">清除搜索</button>
-      </div>
-      <p role="status"></p>
-      <div id="matches"></div>
-      <button type="button" id="more" hidden>显示更多结果</button>
-    </section>
+{search_results}
   </div>
   {detail('00', '年度专题')}{detail('10', '专题讲义')}{directories}{detail('11', '金融史')}
 </main>'''

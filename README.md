@@ -2,7 +2,7 @@
 
 Hank 的个人投资博客，写金融史、货币政策和企业估值。
 
-[博客首页](https://hankbbw.github.io/) · [奇衡](https://hankbbw.github.io/handouts/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
+[博客首页](https://hankbbw.github.io/) · [奇衡](https://hankbbw.github.io/handouts/) · [陆铭](https://hankbbw.github.io/luming/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
 
 文章原稿在 `posts/`，GitHub Pages 从 `main` 的 `/docs` 发布静态页面。
 
@@ -20,6 +20,12 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 打开 [本地预览](http://127.0.0.1:8080/)，检查首页、目录和正文。将原稿和生成的 `docs/` 一起提交到 `main` 后，GitHub Pages 会发布更新。
 
 文章中出现的 `<!-- reserves -->` 会嵌入稳定币储备算例，模板位于 `reserves.html`。其他文章不需要这个标记。
+
+## 陆铭《穿越周期》
+
+`/luming/` 按导语和 01 至 20 讲排列。课程目录、讲题、时长与 B 站地址在 `luming/lessons.json`，正文在同目录的两位编号 Markdown 中。正文和课件图注的时间戳指向各讲的 B 站原视频。站点只收录图文讲义，视频播放权限由 B 站管理。
+
+课件图存放在 `docs/assets/handouts/luming-编号/`。更新后运行 `python3 build.py`，一并提交原稿、课件、生成页、站点地图和独立的全文索引 `docs/assets/luming-passages.js`。奇衡和陆铭共用阅读与搜索界面，各自按需加载本栏索引。
 
 ## 添加奇衡讲义
 

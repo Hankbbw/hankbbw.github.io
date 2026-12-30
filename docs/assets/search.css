@@ -1,4 +1,6 @@
 .qh mark, .prose .found mark { background:#ffe0a3; color:#6c280d; border-radius:2px }
+.prose p .lm-clock { margin-right:.05em; font:normal .82em Georgia,serif; font-variant-numeric:tabular-nums; color:var(--muted); text-decoration:none }
+.prose p .lm-clock:hover { color:var(--accent); text-decoration:underline }
 .prose .found { scroll-margin-top:16vh; outline:none }
 .prose .found:target {
   background:#fbf1db; box-shadow:-10px 0 #fbf1db, -13px 0 var(--accent), 9px 0 #fbf1db;

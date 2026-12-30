@@ -6,7 +6,8 @@ const statusLine = results.querySelector('[role="status"]')
 const filters = [...results.querySelectorAll('[data-scope]')]
 const more = document.querySelector('#more')
 const pageTitle = document.title
-const indexURL = document.currentScript.src.replace('qiheng.js', 'passages.js')
+const indexURL = document.currentScript.src.replace('qiheng.js', shelves.dataset.index || 'passages.js')
+const resultIcon = document.querySelector('#result-icon')?.content.firstElementChild || document.querySelector('.volume .arrow')
 const batch = 20
 let scope = 'all'
 let limit = batch
@@ -14,8 +15,8 @@ let loading = false
 let failed = false
 let titles = []
 let bodyHits = []
-const catalogue = [...document.querySelectorAll('.directory .lesson')].map(row => {
-  const part = row.closest('.directory')
+const catalogue = [...document.querySelectorAll('[data-name] .lesson')].map(row => {
+  const part = row.closest('[data-name]')
   const course = part.dataset.name
   const number = row.querySelector('i').textContent
   const title = row.querySelector('.lesson-title').textContent
@@ -94,7 +95,7 @@ function passageLink(lesson, passage) {
     heading.textContent = passage.heading
     label.append(heading)
   }
-  link.append(label, excerpt(passage.text, fold(find.value)), document.querySelector('.volume .arrow').cloneNode(true))
+  link.append(label, excerpt(passage.text, fold(find.value)), resultIcon.cloneNode(true))
   return link
 }
 
@@ -117,14 +118,15 @@ function render() {
       group = document.createElement('section')
       const heading = document.createElement('h3')
       const link = document.createElement('a')
-      link.href = '#' + current.id
+      link.href = '#' + (current.id || 'top')
       link.textContent = lesson.course
-      link.append(document.querySelector('.volume .arrow').cloneNode(true))
+      link.append(resultIcon.cloneNode(true))
       heading.append(link)
       group.append(heading)
       matches.append(group)
     }
     const copy = lesson.row.cloneNode(true)
+    copy.removeAttribute('id')
     if (current.id === 'course-10') copy.querySelector('i').className = 'long'
     group.append(copy)
   }

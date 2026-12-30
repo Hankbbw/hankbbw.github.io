@@ -64,7 +64,7 @@ if (passageTarget?.closest('.prose') && keyword && /^(p|section)-\d+$/.test(pass
   highlightPassage(passageTarget, fold(keyword))
   const back = document.createElement('a')
   back.className = 'back-to-search'
-  back.href = '/handouts/#q=' + encodeURIComponent(keyword)
+  back.href = document.querySelector('.mast nav [aria-current]').href + '#q=' + encodeURIComponent(keyword)
   back.textContent = '← 返回搜索结果'
   document.querySelector('aside nav').prepend(back)
   const reading = document.querySelector('.reading')
