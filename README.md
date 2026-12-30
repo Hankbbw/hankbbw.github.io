@@ -6,43 +6,51 @@ Hank 的个人投资博客，写金融史、货币政策和企业估值。
 
 文章原稿在 `posts/`，GitHub Pages 从 `main` 的 `/docs` 发布静态页面。
 
+## 构建站点
+
+在仓库根目录运行 `python3 scripts/build.py`。构建入口统一生成文章、课程目录、讲义、搜索索引、RSS 和站点地图。需要 Python 3 和 Pandoc，导入新课件时另需 cwebp。
+
+- `handouts/` 按讲者、课程存放源稿。移动课程时请同步调整 Markdown 里的课件相对路径。
+- `scripts/handouts.py` 读取两位讲者的源稿，处理课件和段落索引。`scripts/catalogue.py` 渲染两个栏目。
+- `docs/` 是 GitHub Pages 的发布目录。奇衡和陆铭分别使用 `/handouts/` 和 `/luming/`，浏览器加载的资源保留在 `docs/assets/`。
+
 ## 写一篇文章
 
 1. 在 `posts/` 新建 `YYYY-MM-DD-english-slug.md`。第一段为一级标题，第二段为摘要，两段之间和摘要之后均需留空行。可在摘要后添加 `<!-- 分类：金融史、货币政策 -->`。二级标题自动进入阅读目录。
 2. 如需封面，把横向插图保存到 `docs/assets/english-slug.webp`。图片文件名和文章文件名去掉日期后的部分一致。
-3. 在仓库根目录运行以下命令。生成器使用 Python 3 和 Pandoc，无需前端构建工具。
+3. 在仓库根目录构建并预览。
 
 ```sh
-python3 build.py
+python3 scripts/build.py
 python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 ```
 
 打开 [本地预览](http://127.0.0.1:8080/)，检查首页、目录和正文。将原稿和生成的 `docs/` 一起提交到 `main` 后，GitHub Pages 会发布更新。
 
-文章中出现的 `<!-- reserves -->` 会嵌入稳定币储备算例，模板位于 `reserves.html`。其他文章不需要这个标记。
+文章中出现的 `<!-- reserves -->` 会嵌入稳定币储备算例，模板位于 `scripts/reserves.html`。其他文章不需要这个标记。
 
 ## 陆铭《穿越周期》
 
-`/luming/` 按导语和 01 至 20 讲排列。课程目录、讲题、时长与 B 站地址在 `handouts/luming/lessons.json`，正文在同目录的两位编号 Markdown 中。正文和课件图注的时间戳指向各讲的 B 站原视频。站点只收录图文讲义，视频播放权限由 B 站管理。
+`/luming/` 按导语和 01 至 20 讲排列。课程目录、讲题、时长与 B 站地址在 `handouts/陆铭教授/穿越周期：中国经济的治理、结构与增长/lessons.json`，正文在同目录的两位编号 Markdown 中。正文和课件图注的时间戳指向各讲的 B 站原视频。站点只收录图文讲义，视频播放权限由 B 站管理。
 
-课件图存放在 `docs/assets/handouts/luming-编号/`。更新后运行 `python3 build.py`，一并提交原稿、课件、生成页、站点地图和独立的全文索引 `docs/assets/luming-passages.js`。奇衡和陆铭共用阅读与搜索界面，各自按需加载本栏索引。
+课件图存放在 `docs/assets/handouts/luming-编号/`。更新后运行 `python3 scripts/build.py`，一并提交原稿、课件、生成页、站点地图和独立的全文索引 `docs/assets/luming-passages.js`。奇衡和陆铭共用阅读与搜索界面，各自按需加载本栏索引。
 
 ## 添加奇衡讲义
 
-把讲义放在 `handouts/两位编号.课程名/` 下。每篇用全站唯一的英文小写文件名，可含数字和连字符。文件名决定网址，移动到其他课程目录不会改变原有链接。
+把讲义放在 `handouts/奇衡DK-Capital/两位编号.课程名/` 下。每篇用全站唯一的英文小写文件名，可含数字和连字符。文件名决定网址，移动到其他课程目录不会改变原有链接。
 
-第一段用一级标题，第二段写主讲人和原视频链接，正文用二级标题分节。可参考 `handouts/00.投资日历/calendar-2021.md`，课件图只保留在 `docs/assets/handouts/`。讲义用相对路径引用同一张 WebP，站点构建时转换为网站路径。
+第一段用一级标题，第二段写主讲人和原视频链接，正文用二级标题分节。可参考 `handouts/奇衡DK-Capital/00.投资日历/calendar-2021.md`，课件图只保留在 `docs/assets/handouts/`。讲义用相对路径引用同一张 WebP，站点构建时转换为网站路径。
 
 ### 导入新课件
 
 1. 原始截图留在仓库外。将待导入的 JPG 或 PNG **副本**放在课程目录下的 `images/`，例如 `images/2026/01.jpg`。同一讲义内使用不同的文件名或子目录。
 2. 照常写 `[![课件 01](images/2026/01.jpg)](images/2026/01.jpg)`。导入新图时，系统需能执行 `cwebp`。
-3. 运行 `python3 build.py`。新图按 `cwebp -m 6 -sharp_yuv -q 85` 编码，保留原始分辨率，内容相同的 WebP 共用一份。构建成功后会自动更新讲义和同目录离线合订版里的图片及大图链接，删除已导入的暂存副本。仅重建网站时不会再次编码。
+3. 运行 `python3 scripts/build.py`。新图按 `cwebp -m 6 -sharp_yuv -q 85` 编码，保留原始分辨率，内容相同的 WebP 共用一份。构建成功后会自动更新讲义和同目录离线合订版里的图片及大图链接，删除已导入的暂存副本。仅重建网站时不会再次编码。
 4. 一起提交更新后的讲义、WebP 和页面。不要清空 `docs/assets/handouts/`，这里存放唯一的课件图。若要替换某张图片，请使用新文件名导入，先检查旧图是否还被其他课次引用。
 
 ### 目录和搜索
 
-运行 `python3 build.py` 后，`/handouts/` 先展示投资日历和涨知识，再按 4 + 1 + 4 展示 01 至 09 系列课程。《国债的历史》在三栏下方单独展示，不标系列序号。暂无讲义的系列从 `handouts/videos.json` 读取 B 站原课目录，仅支持标题搜索。文章归档和 RSS 仍只收录博客文章。
+运行 `python3 scripts/build.py` 后，`/handouts/` 先展示投资日历和涨知识，再按 4 + 1 + 4 展示 01 至 09 系列课程。《国债的历史》在三栏下方单独展示，不标系列序号。暂无讲义的系列从 `handouts/奇衡DK-Capital/videos.json` 读取 B 站原课目录，仅支持标题搜索。文章归档和 RSS 仍只收录博客文章。
 
 《国债的历史》的「课程视频」在新标签页打开奇衡的头条视频列表。书本图标和课数打开本站讲义目录，按 001 至 118 排列。无二级标题的讲义以原课件和回看分秒生成目录。回看时间取该页第一次出现的位置，截图选用内容展开后的画面。头条播放器若从头播放，可按图下的分秒定位。
 
