@@ -60,8 +60,7 @@ def read_post(path):
 
 def handout_body(path, text):
     body, headings = render_text(text)
-    prefix = '../docs/assets/handouts/' if path.parent == ROOT/'luming' else slides.PREFIX
-    body = body.replace(f'="{prefix}', '="/assets/handouts/')
+    body = body.replace(f'="{slides.PREFIX}', '="/assets/handouts/')
     for target, src in re.findall(r'<a href="([^"]+)"[^>]*>\s*<img [^>]*?src="([^"]+)"', body):
         if target != src:
             raise ValueError(f'Slide link mismatch in {path}: {target} != {src}')
@@ -351,7 +350,7 @@ def feed():
 
 
 posts = [read_post(f) for f in sorted((ROOT/'posts').glob('*.md'), reverse=True)]
-lu_lessons = luming.read(ROOT/'luming', handout_body)
+lu_lessons = luming.read(ROOT/'handouts'/'luming', handout_body)
 texts = {f: f.read_text() for f in sorted((ROOT/'handouts').glob('[0-9][0-9].*/*.md'))
          if f.name != 'README.md'}
 edits, sources = slides.prepare(ROOT, texts)
