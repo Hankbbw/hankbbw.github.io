@@ -1,6 +1,6 @@
 # 奇衡涨知识
 
-[奇衡](https://hankbbw.github.io/handouts/#course-10) · 51 课
+[奇衡](https://hankbbw.github.io/handouts/#course-10) · 57 课
 
 [2026年12月26日 · 假如你穿越成为1720年的牛顿](newton-1720.md)
 
@@ -103,3 +103,15 @@
 [2021年11月26日 · 元宇宙，从看懂到看开](zhangzhishi-20211126.md)
 
 [2021年11月22日 · 冬躁是什么意思？](zhangzhishi-20211122.md)
+
+[2021年9月29日 · 过节期间复习什么才能过好今年四季度？](zhangzhishi-20210929.md)
+
+[2021年9月18日 · 帮小伙伴们推理如何年收入百万](zhangzhishi-20210918.md)
+
+[2021年9月8日 · 这个长假，我先放为敬](zhangzhishi-20210908.md)
+
+[2021年8月14日 · 做多中国的行动纲领（七）白马之战](zhangzhishi-20210814.md)
+
+[2021年7月6日 · 碳中和，修电网](zhangzhishi-20210706.md)
+
+[2021年7月5日 · 信贷会去哪儿？](zhangzhishi-20210705.md)
