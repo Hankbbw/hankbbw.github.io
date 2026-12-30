@@ -4,16 +4,21 @@ import json
 import re
 
 
-def index_body(body):
+def index_body(body, paragraph_start=None):
     """Number visible text blocks before adding the outline, credit and footer."""
     passages = []
 
     def anchor(match):
+        nonlocal paragraph_start
         tag, existing, content = match.groups()
         text = unescape(re.sub(r'<[^>]+>', '', content))
         if not text.strip() or text == '回主线剧情':
             return match[0]
-        ident = existing or f'p-{len(passages) + 1}'
+        if not existing and paragraph_start is not None:
+            ident = f'p-{paragraph_start}'
+            paragraph_start += 1
+        else:
+            ident = existing or f'p-{len(passages) + 1}'
         passages.append((ident, text))
         return f'<{tag} id="{ident}">{content}</{tag}>'
 
@@ -104,7 +109,7 @@ def overview(folder, handouts):
           <div>{''.join(map(tile, keys))}</div>
         </section>'''
 
-    def lesson_row(number, name, handout, video):
+    def lesson_row(number, name, handout, video, *, grouped=False):
         video_attrs = f'href="{escape(video)}" target="_blank" rel="noopener"'
         title_attrs = video_attrs
         label = '头条视频' if 'toutiao.com/' in video else 'B站视频'
@@ -112,9 +117,28 @@ def overview(folder, handouts):
         if handout:
             title_attrs = f'href="{escape(handout)}"'
             actions += f'<a class="handout" {title_attrs} aria-label="图文讲义 · {escape(name)}">{book}图文讲义</a>'
+        label = escape(number)
+        if grouped:
+            year, day = label.split('年', 1)
+            label = f'<span class="date-year">{year}年</span>{day}'
         return f'''<div class="lesson">
-              <i>{escape(number)}</i><a class="lesson-title" {title_attrs}>{escape(name)}</a>
+              <i>{label}</i><a class="lesson-title" {title_attrs}>{escape(name)}</a>
               <div class="lesson-links">{actions}</div></div>'''
+
+    def by_year(items):
+        years = {}
+        for row in items:
+            years.setdefault(row[0].split('年', 1)[0], []).append(row)
+        links, sections = [], []
+        for year, entries in years.items():
+            anchor = f'course-10-{year}'
+            size = f'{len(entries)} 篇'
+            links.append(f'<a href="#{anchor}" aria-label="{year} 年，{size}">{year}<span>{size}</span></a>')
+            content = ''.join(lesson_row(*row, grouped=True) for row in entries)
+            sections.append(f'''<section class="lesson-year" id="{anchor}" aria-labelledby="{anchor}-title">
+              <h2 id="{anchor}-title" tabindex="-1">{year} 年<span>{size}</span></h2>
+              {content}</section>''')
+        return f'<nav class="year-index" aria-label="按年份浏览">{"".join(links)}</nav>', ''.join(sections)
 
     def detail(key, group_name):
         media = key not in courses
@@ -123,14 +147,18 @@ def overview(folder, handouts):
             kind = str(len(lessons[key])) + (' 个原视频' if media else ' 篇图文讲义')
         note = {'08':'7 节正课，4 节补充课', '09':'沿用原片编号，从 01 跳至 03',
                 '11':'若头条从头播放，请按课件下方的分秒定位。'}.get(key, '')
-        rows = ''.join(lesson_row(*row) for row in lessons[key])
+        year_index = ''
+        if key == '10':
+            year_index, rows = by_year(lessons[key])
+        else:
+            rows = ''.join(lesson_row(*row) for row in lessons[key])
         hint = f'<p class="note">{note}</p>' if note else ''
         return f'''<section class="directory" id="course-{key}" data-name="{names[key]}" data-part="{group_name}">
           <div class="breadcrumb"><a href="#top">{arrow}奇衡总览</a><span>{group_name}</span></div>
           <div class="intro">
             <h1 tabindex="-1">{names[key]}</h1>
             <div class="format">{play if media else book}{count(key)} · {kind}</div>
-            <p>{descriptions[key]}</p>{hint}
+            <p>{descriptions[key]}</p>{hint}{year_index}
           </div>
           <div class="lessons">{rows}</div>
         </section>'''

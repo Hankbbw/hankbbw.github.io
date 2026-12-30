@@ -1,8 +1,10 @@
 # 2021年7月6日 · <wbr>碳中和，修电网
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1b44y1q7hQ/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1b44y1q7hQ/)</span>
 
-[![2021-07-06 原课件 01](../../docs/assets/handouts/zhangzhishi-20210706/20210706/01.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/01.webp)
+## 美国10年期国债收益率跌至1.355%
+
+[![2021-07-06 原课件 01 · 美国10年期国债收益率跌至1.355%](../../docs/assets/handouts/zhangzhishi-20210706/20210706/01.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1b44y1q7hQ/?t=0)*
 
@@ -10,7 +12,9 @@
 
 这个美国国债居然还涨了，它的十年期国债收益率居然还跌了，为什么呀？因为有人买喽，反正找到接盘了。
 
-[![2021-07-06 原课件 02](../../docs/assets/handouts/zhangzhishi-20210706/20210706/02.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/02.webp)
+## 电网投资两年下降态势是否会逆转？
+
+[![2021-07-06 原课件 02 · 电网投资两年下降态势是否会逆转？](../../docs/assets/handouts/zhangzhishi-20210706/20210706/02.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/02.webp)
 
 *图 02 · [回看 00:37](https://www.bilibili.com/video/BV1b44y1q7hQ/?t=37)*
 
@@ -24,7 +28,9 @@
 
 那电网投资的话，一块涉及到铜，金属铜，对吧？所以你看到尽管美元在涨，其他大宗商品都有一定程度的回调，但是铜很坚挺。另外一个就是电网的设备企业，整个板块，要关注它的景气度会不会反转，对吧？所以这个也值得跟进一下。
 
-[![2021-07-06 原课件 03](../../docs/assets/handouts/zhangzhishi-20210706/20210706/03.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/03.webp)
+## 《巴黎协定》下日本光伏的“KPI”
+
+[![2021-07-06 原课件 03 · 《巴黎协定》下日本光伏的“KPI”](../../docs/assets/handouts/zhangzhishi-20210706/20210706/03.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/03.webp)
 
 *图 03 · [回看 03:01](https://www.bilibili.com/video/BV1b44y1q7hQ/?t=181)*
 
@@ -36,7 +42,9 @@
 
 但是其实这个光伏的分布式发电，它就是消化产能、消化库存的一个很重要的一个方式。但是我们还是很纳闷的一个点，就是日本为什么突然间那么守信用，许下承诺就做啊，对吧？我们稍后探讨一下，我们存个疑。
 
-[![2021-07-06 原课件 04](../../docs/assets/handouts/zhangzhishi-20210706/20210706/04.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/04.webp)
+## 1.2亿吨以上的煤炭储备能力
+
+[![2021-07-06 原课件 04 · 1.2亿吨以上的煤炭储备能力](../../docs/assets/handouts/zhangzhishi-20210706/20210706/04.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/04.webp)
 
 *图 04 · [回看 05:04](https://www.bilibili.com/video/BV1b44y1q7hQ/?t=304)*
 
@@ -44,7 +52,9 @@
 
 所以的话煤炭还是很重要的，而且我们在十一五规划的期间上马了大量的火电的机组，现在其实还在用的。你不用的话就浪费了，对吧？
 
-[![2021-07-06 原课件 05](../../docs/assets/handouts/zhangzhishi-20210706/20210706/05.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/05.webp)
+## 欧盟碳关税呼之欲出
+
+[![2021-07-06 原课件 05 · 欧盟碳关税呼之欲出](../../docs/assets/handouts/zhangzhishi-20210706/20210706/05.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/05.webp)
 
 *图 05 · [回看 06:08](https://www.bilibili.com/video/BV1b44y1q7hQ/?t=368)*
 
@@ -62,7 +72,9 @@
 
 这个才是现代国际关系的正确的姿势，参与的正确的姿势，而不是动不动就说，我打你啊，你打我啊，我打你啊，打回你啊。不要这个像小孩子一样的这种外交，对不对？所以我们知道了。
 
-[![2021-07-06 原课件 06](../../docs/assets/handouts/zhangzhishi-20210706/20210706/06.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/06.webp)
+## 依法从严打击证券违法活动
+
+[![2021-07-06 原课件 06 · 依法从严打击证券违法活动](../../docs/assets/handouts/zhangzhishi-20210706/20210706/06.webp)](../../docs/assets/handouts/zhangzhishi-20210706/20210706/06.webp)
 
 *图 06 · [回看 09:46](https://www.bilibili.com/video/BV1b44y1q7hQ/?t=586)*
 

@@ -1,8 +1,10 @@
 # 2024年9月11日 · <wbr>他笑着、躺着就把钱挣了，因为他打通了奇衡DK商流链五个环节
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1WY4aeRE3R/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1WY4aeRE3R/)</span>
 
-[![2024-09-11 原课件 01](../../docs/assets/handouts/zhangzhishi-20240911/20240911/01.webp)](../../docs/assets/handouts/zhangzhishi-20240911/20240911/01.webp)
+## G胖、Valve与Steam
+
+[![2024-09-11 原课件 01 · G胖、Valve与Steam](../../docs/assets/handouts/zhangzhishi-20240911/20240911/01.webp)](../../docs/assets/handouts/zhangzhishi-20240911/20240911/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1WY4aeRE3R/?t=0)*
 
@@ -28,7 +30,9 @@ T型人才就是全能型的这个选手，既有深度又有广度。你特别�
 
 就好像这个G胖，这个胖子叫G胖，我们尊称他为G胖。他从一个游戏公司到做到今天，那也是一步一步积累走过来的。我们看一看，好吧？
 
-[![2024-09-11 原课件 02](../../docs/assets/handouts/zhangzhishi-20240911/20240911/02.webp)](../../docs/assets/handouts/zhangzhishi-20240911/20240911/02.webp)
+## 无老板制度与T型人才的自驱力
+
+[![2024-09-11 原课件 02 · 无老板制度与T型人才的自驱力](../../docs/assets/handouts/zhangzhishi-20240911/20240911/02.webp)](../../docs/assets/handouts/zhangzhishi-20240911/20240911/02.webp)
 
 *图 02 · [回看 05:15](https://www.bilibili.com/video/BV1WY4aeRE3R/?t=315)*
 
@@ -42,6 +46,10 @@ T型人才就是全能型的这个选手，既有深度又有广度。你特别�
 
 希望在国内也能看到更多人把握机遇，勇敢辍学，然后去创业。这样子的话，你那些没有辍学的同学毕业的时候不就有工作了吗，对吧？这也是一个解决就业问题的一个很重要的点。你没有人创业你怎么会有就业呢，是吧？现在就业难不就是因为老板少，创业的人不够吗？雇的人不够多吗？
 
+### 微软的271号员工
+
+*[回看 07:56](https://www.bilibili.com/video/BV1WY4aeRE3R/?t=476)*
+
 好，他在微软打杂工，突然间发现干中学比在学校里面学一些陈词滥调要好，所以他就毅然决然地辍学，成为了微软的271号员工。当时的微软还没那么强大，只是依托这个IBM的订单过着日子，没有后来跟英特尔软件硬件一起统治世界十余年的个人PC的一个赛道。
 
 当时微软还没有那么强，但是他已经进去了，他就是兴趣爱好嘛。他不是因为微软福利好跑进去的。现在很多人你有天赋，但是首选的不是把自己天赋最大化的一个赛道，而是福利最好的赛道。这个就会浪费了，埋没了自己的才华。
@@ -52,6 +60,10 @@ T型人才就是全能型的这个选手，既有深度又有广度。你特别�
 
 然后这个游戏的粉丝用这种模组，游戏模组，来制作了《反恐精英》CS。这个我就不用问你们玩过没有了，尤其是男生，没玩过的话赶紧补作业吧，你人生不完整。你凡是这个过过集体生活的，都用这个校内的局域网，宿舍之间联机打一下，是吧？
 
+### 《半条命2》捆绑在Steam平台上
+
+*[回看 10:40](https://www.bilibili.com/video/BV1WY4aeRE3R/?t=640)*
+
 然后他在发布了这个Steam平台，2003年之后就去了华盛顿办公。那么2004年发布了《半条命2》，然后捆绑在Steam平台上面。为什么呢？当时《半条命2》的源代码泄露了，所以他重新做。重新做的话就干脆就把它绑定在Steam平台上面，你只有注册Steam平台的用户才能够玩这个游戏。
 
 所以就通过一个爆品而增加了一个平台的用户，他就从奇衡DK商流链的货源进入了哪里啊？就进入了货场，就是一个游戏集市。从此那些小游戏就放在它上面去销售了，他自己的游戏也放到自己的平台上面。
@@ -60,7 +72,9 @@ T型人才就是全能型的这个选手，既有深度又有广度。你特别�
 
 当时他推出了这个The Orange Box，被称为史上最划算的交易，就折扣店嘛，折扣店的思路用来卖游戏嘛。绿标折扣营销套路，是吧？他就从货场变成了什么？渠道了。
 
-[![2024-09-11 原课件 03](../../docs/assets/handouts/zhangzhishi-20240911/20240911/03.webp)](../../docs/assets/handouts/zhangzhishi-20240911/20240911/03.webp)
+## Steam打通商流链五个环节
+
+[![2024-09-11 原课件 03 · Steam打通商流链五个环节](../../docs/assets/handouts/zhangzhishi-20240911/20240911/03.webp)](../../docs/assets/handouts/zhangzhishi-20240911/20240911/03.webp)
 
 *图 03 · [回看 12:36](https://www.bilibili.com/video/BV1WY4aeRE3R/?t=756)*
 

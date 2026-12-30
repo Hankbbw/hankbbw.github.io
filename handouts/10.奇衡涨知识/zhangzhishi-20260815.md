@@ -1,8 +1,10 @@
 # 2026年8月15日 · <wbr>怀才不遇？为何徐庶做军师，而诸葛亮能做到丞相？从《将进酒》到“三顾茅庐”
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1RdbC6RE1r/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1RdbC6RE1r/)</span>
 
-[![2026-08-15 原课件 01](../../docs/assets/handouts/zhangzhishi-20260815/20260815/01.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/01.webp)
+## 从《将进酒》到“三顾茅庐”
+
+[![2026-08-15 原课件 01 · 从《将进酒》到“三顾茅庐”](../../docs/assets/handouts/zhangzhishi-20260815/20260815/01.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=0)*
 
@@ -10,7 +12,9 @@
 
 我们在2026年6月20号讲了一课涨知识，叫做《天生我材必有用》，是吧？有没有看？看过的小伙伴扣一下1，在屏幕上，是吧？
 
-[![2026-08-15 原课件 02](../../docs/assets/handouts/zhangzhishi-20260815/20260815/02.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/02.webp)
+## 天生我材必有用，千金散尽还复来
+
+[![2026-08-15 原课件 02 · 天生我材必有用，千金散尽还复来](../../docs/assets/handouts/zhangzhishi-20260815/20260815/02.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/02.webp)
 
 *图 02 · [回看 00:28](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=28)*
 
@@ -46,7 +50,9 @@
 
 然后，好，开始讲之前就把“坚持学习”打在屏幕上，有点仪式感，好吧？来，重温一下这段三顾茅庐。
 
-[![2026-08-15 原课件 03](../../docs/assets/handouts/zhangzhishi-20260815/20260815/03.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/03.webp)
+## 徐庶推荐“此间有一奇士”
+
+[![2026-08-15 原课件 03 · 徐庶推荐“此间有一奇士”](../../docs/assets/handouts/zhangzhishi-20260815/20260815/03.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/03.webp)
 
 *图 03 · [回看 05:52](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=352)*
 
@@ -70,7 +76,9 @@
 
 然后经典一幕就来了。他就在路上，刘备在路上就遇到了东汉末年，ST东汉，东汉末年的这个灵活就业人员崔州平。孔明之友，又来了，朋友圈，对吧？但你会看，这个朋友是灵活就业人员，好像没什么特别的，对吧？
 
-[![2026-08-15 原课件 04](../../docs/assets/handouts/zhangzhishi-20260815/20260815/04.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/04.webp)
+## 崔州平是什么人？
+
+[![2026-08-15 原课件 04 · 崔州平是什么人？](../../docs/assets/handouts/zhangzhishi-20260815/20260815/04.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/04.webp)
 
 *图 04 · [回看 10:04](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=604)*
 
@@ -94,7 +102,9 @@
 
 有没有小伙伴知道虎贲中郎将，这个虎贲什么意思？像虎一样奔跑，是吧？
 
-[![2026-08-15 原课件 05](../../docs/assets/handouts/zhangzhishi-20260815/20260815/05.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/05.webp)
+## 虎贲中郎将与西河太守
+
+[![2026-08-15 原课件 05 · 虎贲中郎将与西河太守](../../docs/assets/handouts/zhangzhishi-20260815/20260815/05.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/05.webp)
 
 *图 05 · [回看 13:38](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=818)*
 
@@ -116,7 +126,9 @@
 
 当然你看到刘备最后的结局，但是你不能否认他从一个卖草鞋的变成一方的领主，对吧？这样他起码这个过程跌宕起伏，也努力过。所以大家要知道，不要说，哎呀，一下子那么悲观，一定要积极乐观，好吧？
 
-[![2026-08-15 原课件 06](../../docs/assets/handouts/zhangzhishi-20260815/20260815/06.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/06.webp)
+## 我乃卧龙之弟诸葛均
+
+[![2026-08-15 原课件 06 · 我乃卧龙之弟诸葛均](../../docs/assets/handouts/zhangzhishi-20260815/20260815/06.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/06.webp)
 
 *图 06 · [回看 17:00](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=1020)*
 
@@ -124,7 +136,9 @@
 
 这个诸葛均是负责管着大本营、养着诸葛亮的，这后勤部长，这个是诸葛家的后勤部长。那诸葛均就有一段话会介绍他的，这段话的信息量就很大。
 
-[![2026-08-15 原课件 07](../../docs/assets/handouts/zhangzhishi-20260815/20260815/07.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/07.webp)
+## 诸葛氏与襄阳望族
+
+[![2026-08-15 原课件 07 · 诸葛氏与襄阳望族](../../docs/assets/handouts/zhangzhishi-20260815/20260815/07.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/07.webp)
 
 *图 07 · [回看 17:31](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=1051)*
 
@@ -148,7 +162,9 @@
 
 为什么孟达在后面诸葛亮掌权的时候……对吧？你要理解。
 
-[![2026-08-15 原课件 08](../../docs/assets/handouts/zhangzhishi-20260815/20260815/08.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/08.webp)
+## 庞德公为年轻士人提供声望背书
+
+[![2026-08-15 原课件 08 · 庞德公为年轻士人提供声望背书](../../docs/assets/handouts/zhangzhishi-20260815/20260815/08.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/08.webp)
 
 *图 08 · [回看 21:20](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=1280)*
 
@@ -156,13 +172,17 @@
 
 然后诸葛亮跟庞统之间是认识的。然后你想一想庞统后面对诸葛亮的态度，你可以知道他们两个，就是没有写出来的剧情，就认识，年轻时候认识的时候，他们什么关系，对不对？很多这个故事里面的一些内容你都能解释清楚了。然后这个诸葛亮是庞德公的学生。
 
-[![2026-08-15 原课件 09](../../docs/assets/handouts/zhangzhishi-20260815/20260815/09.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/09.webp)
+## 家兄昨为崔州平相约
+
+[![2026-08-15 原课件 09 · 家兄昨为崔州平相约](../../docs/assets/handouts/zhangzhishi-20260815/20260815/09.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/09.webp)
 
 *图 09 · [回看 22:21](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=1341)*
 
 好，那round two的结果是什么呢？Round two的结果就是诸葛均说，诸葛亮跟这个崔州平去旅游了，是吧？然后刘备无语了。所以我给这个崔州平设计的对白就是，之前路上遇到一个骗子，说自己是皇亲国戚，我在皇宫统领禁军那么多年，从来没有见过他。
 
-[![2026-08-15 原课件 10](../../docs/assets/handouts/zhangzhishi-20260815/20260815/10.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/10.webp)
+## 刘备留书“备实乏经纶之策”
+
+[![2026-08-15 原课件 10 · 刘备留书“备实乏经纶之策”](../../docs/assets/handouts/zhangzhishi-20260815/20260815/10.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/10.webp)
 
 *图 10 · [回看 22:51](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=1371)*
 
@@ -176,7 +196,9 @@
 
 那诸葛亮就会这样做了。一开始刘备会觉得自己高高在上的，这个名头都已经那么长。但是第二次的时候，他承认自己没有这个能力，需要这样的人去做这个事情。
 
-[![2026-08-15 原课件 11](../../docs/assets/handouts/zhangzhishi-20260815/20260815/11.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/11.webp)
+## 黄承彦与荆州士族
+
+[![2026-08-15 原课件 11 · 黄承彦与荆州士族](../../docs/assets/handouts/zhangzhishi-20260815/20260815/11.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/11.webp)
 
 *图 11 · [回看 24:28](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=1468)*
 
@@ -204,13 +226,17 @@
 
 但是这里面你就会看到为什么这个诸葛亮他要去支持刘备了。因为刘备是当时各路军队少数敢跟曹操抗衡的，无论他有没有这个实力，反正刘备他是有这个态度敢跟这个曹操叫板的。所以敌人的敌人就是朋友，是这样的一个关系，才有第三次顾茅庐，然后答应出山，对吧？
 
-[![2026-08-15 原课件 12](../../docs/assets/handouts/zhangzhishi-20260815/20260815/12.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/12.webp)
+## 第三次顾茅庐，诸葛亮还在睡懒觉
+
+[![2026-08-15 原课件 12 · 第三次顾茅庐，诸葛亮还在睡懒觉](../../docs/assets/handouts/zhangzhishi-20260815/20260815/12.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/12.webp)
 
 *图 12 · [回看 28:43](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=1723)*
 
 所以round three再来的时候，你就会看到诸葛亮在睡懒觉，是吧？所以不是说要见他、要帮他，而是没办法，共同的敌人曹操太强大了，所以在第三次顾茅庐的时候，是吧，要联合起来，联合起来。
 
-[![2026-08-15 原课件 13](../../docs/assets/handouts/zhangzhishi-20260815/20260815/13.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/13.webp)
+## 《隆中对》中的荆州与益州
+
+[![2026-08-15 原课件 13 · 《隆中对》中的荆州与益州](../../docs/assets/handouts/zhangzhishi-20260815/20260815/13.webp)](../../docs/assets/handouts/zhangzhishi-20260815/20260815/13.webp)
 
 *图 13 · [回看 29:13](https://www.bilibili.com/video/BV1RdbC6RE1r/?t=1753)*
 
@@ -230,4 +256,4 @@
 
 ---
 
-[← 上一篇](zhangzhishi-20260927.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20260704.md)
+[← 上一篇](zhangzhishi-20260816.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20260809.md)

@@ -1,6 +1,6 @@
 # 2023年3月17日 · <wbr>创建世界一流示范企业和专精特新示范企业，你不可不知
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Sg4y147u1/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Sg4y147u1/)</span>
 
 ## 创建世界一流示范企业和专精特新示范企业名单
 
@@ -14,9 +14,13 @@
 
 那么我们在今天这个简短的视频里面，过一过这个附件，看一下这个名单里面有哪一些企业。
 
+## 七家地方国企
+
 *[回看 01:06](https://www.bilibili.com/video/BV1Sg4y147u1/?t=66)*
 
 首先我们看到这个地方国企有七家，大家可以看一看。这个目标是要创建世界一流的示范企业。
+
+## 200家世界一流专精特新示范企业
 
 *[回看 01:23](https://www.bilibili.com/video/BV1Sg4y147u1/?t=83)*
 

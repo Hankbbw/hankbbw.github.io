@@ -1,8 +1,10 @@
 # 2025年2月9日 · <wbr>拥抱AI热潮，同时保持理性与冷静
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1wQNmeGEj6/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1wQNmeGEj6/)</span>
 
-[![2025-02-09 原课件 01](../../docs/assets/handouts/zhangzhishi-20250209/20250209/01.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/01.webp)
+## 当前的AI应用本质上是搜索
+
+[![2025-02-09 原课件 01 · 当前的AI应用本质上是搜索](../../docs/assets/handouts/zhangzhishi-20250209/20250209/01.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1wQNmeGEj6/?t=0)*
 
@@ -22,7 +24,9 @@
 
 尤其是现在有很多打着这些幌子来忽悠人的，你们更加要回避，知道吗？好，这个封面上的一些要素还在，比如说增加了什么？奇衡DK小闪电充电勋章，是吧？累计的领取人数已经刷新到1433了，是吧？领取攻略在动态的置顶。
 
-[![2025-02-09 原课件 02](../../docs/assets/handouts/zhangzhishi-20250209/20250209/02.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/02.webp)
+## 当前AI应用的边界
+
+[![2025-02-09 原课件 02 · 当前AI应用的边界](../../docs/assets/handouts/zhangzhishi-20250209/20250209/02.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/02.webp)
 
 *图 02 · [回看 04:07](https://www.bilibili.com/video/BV1wQNmeGEj6/?t=247)*
 
@@ -42,7 +46,9 @@
 
 你看过那本书，然后你再去看它生成的东西，你就知道它在胡说八道的。所以投喂什么内容是很重要的。
 
-[![2025-02-09 原课件 03](../../docs/assets/handouts/zhangzhishi-20250209/20250209/03.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/03.webp)
+## 找费城CAVA餐厅图片，已读乱回
+
+[![2025-02-09 原课件 03 · 找费城CAVA餐厅图片，已读乱回](../../docs/assets/handouts/zhangzhishi-20250209/20250209/03.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/03.webp)
 
 *图 03 · [回看 07:43](https://www.bilibili.com/video/BV1wQNmeGEj6/?t=463)*
 
@@ -50,7 +56,9 @@
 
 已读乱回什么意思呢？你比如说问它，它会给出一大堆不相关的图片出来。不相关的图片，左手边这个还比较靠谱，因为它是这个，CAVA是地中海餐厅嘛，那么那些图片还比较靠谱。你看这个右手边这个图，这个出现了炖汤啊，是吧？出现了炖汤。
 
-[![2025-02-09 原课件 04](../../docs/assets/handouts/zhangzhishi-20250209/20250209/04.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/04.webp)
+## 读了31个网页，已读已回约等于没回
+
+[![2025-02-09 原课件 04 · 读了31个网页，已读已回约等于没回](../../docs/assets/handouts/zhangzhishi-20250209/20250209/04.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/04.webp)
 
 *图 04 · [回看 08:41](https://www.bilibili.com/video/BV1wQNmeGEj6/?t=521)*
 
@@ -64,7 +72,9 @@
 
 但是你说真正能够完全替代人工，还仍需努力，是吧？仍需努力。
 
-[![2025-02-09 原课件 05](../../docs/assets/handouts/zhangzhishi-20250209/20250209/05.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/05.webp)
+## Half Arugula是一道沙拉
+
+[![2025-02-09 原课件 05 · Half Arugula是一道沙拉](../../docs/assets/handouts/zhangzhishi-20250209/20250209/05.webp)](../../docs/assets/handouts/zhangzhishi-20250209/20250209/05.webp)
 
 *图 05 · [回看 10:30](https://www.bilibili.com/video/BV1wQNmeGEj6/?t=630)*
 

@@ -1,8 +1,10 @@
 # 2022年2月18日 · <wbr>90后和00后有机会完成人生逆袭的两个赛道之一
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV16R4y1V7RV/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV16R4y1V7RV/)</span>
 
-[![2022-02-18 原课件 01](../../docs/assets/handouts/zhangzhishi-20220218/20220218/01.webp)](../../docs/assets/handouts/zhangzhishi-20220218/20220218/01.webp)
+## 数据资产和碳排放权
+
+[![2022-02-18 原课件 01 · 数据资产和碳排放权](../../docs/assets/handouts/zhangzhishi-20220218/20220218/01.webp)](../../docs/assets/handouts/zhangzhishi-20220218/20220218/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV16R4y1V7RV/?t=0)*
 
@@ -22,7 +24,9 @@
 
 那么在介绍之前的话，强调一下我们的吉祥物依然是白鹭，白鹭飞处，吾等驻足。然后两道填空题的话也自觉地打在屏幕上，不断地复习，好吧？好，开始了。
 
-[![2022-02-18 原课件 02](../../docs/assets/handouts/zhangzhishi-20220218/20220218/02.webp)](../../docs/assets/handouts/zhangzhishi-20220218/20220218/02.webp)
+## 国家核证自愿减排量（CCER）
+
+[![2022-02-18 原课件 02 · 国家核证自愿减排量（CCER）](../../docs/assets/handouts/zhangzhishi-20220218/20220218/02.webp)](../../docs/assets/handouts/zhangzhishi-20220218/20220218/02.webp)
 
 *图 02 · [回看 04:09](https://www.bilibili.com/video/BV16R4y1V7RV/?t=249)*
 

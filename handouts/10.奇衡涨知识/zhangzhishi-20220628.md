@@ -1,8 +1,10 @@
 # 2022年6月28日 · <wbr>别以为身体涂白了我就认不出来这是柯南里的小黑人
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1bY4y137vP/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1bY4y137vP/)</span>
 
-[![2022-06-28 原课件 01](../../docs/assets/handouts/zhangzhishi-20220628/20220628/01.webp)](../../docs/assets/handouts/zhangzhishi-20220628/20220628/01.webp)
+## 特斯拉机器人与柯南里的黑影
+
+[![2022-06-28 原课件 01 · 特斯拉机器人与柯南里的黑影](../../docs/assets/handouts/zhangzhishi-20220628/20220628/01.webp)](../../docs/assets/handouts/zhangzhishi-20220628/20220628/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1bY4y137vP/?t=0)*
 
@@ -14,7 +16,9 @@
 
 那么这个特斯拉这个机器人，我一看，哎，是不是致敬？不要说抄袭，致敬柯南。看来马斯克也是柯南的小粉丝。开个玩笑。
 
-[![2022-06-28 原课件 02](../../docs/assets/handouts/zhangzhishi-20220628/20220628/02.webp)](../../docs/assets/handouts/zhangzhishi-20220628/20220628/02.webp)
+## 柯南和金田一里的黑影人
+
+[![2022-06-28 原课件 02 · 柯南和金田一里的黑影人](../../docs/assets/handouts/zhangzhishi-20220628/20220628/02.webp)](../../docs/assets/handouts/zhangzhishi-20220628/20220628/02.webp)
 
 *图 02 · [回看 01:40](https://www.bilibili.com/video/BV1bY4y137vP/?t=100)*
 
@@ -26,7 +30,9 @@
 
 然后这个小黑人由于生活所迫，后来也去了金田一那边去客串。客串，每一次都要领盒饭，像星爷的《喜剧之王》那样，去拍个戏，领个盒饭就走，没办法，生活所迫。所以你会看到，伴随我们童年成长的金田一和柯南，它里面都有这个黑影人。
 
-[![2022-06-28 原课件 03](../../docs/assets/handouts/zhangzhishi-20220628/20220628/03.webp)](../../docs/assets/handouts/zhangzhishi-20220628/20220628/03.webp)
+## 人形机器人“擎天柱”与劳动力短缺
+
+[![2022-06-28 原课件 03 · 人形机器人“擎天柱”与劳动力短缺](../../docs/assets/handouts/zhangzhishi-20220628/20220628/03.webp)](../../docs/assets/handouts/zhangzhishi-20220628/20220628/03.webp)
 
 *图 03 · [回看 03:23](https://www.bilibili.com/video/BV1bY4y137vP/?t=203)*
 
@@ -48,7 +54,9 @@
 
 好，然后马斯克认为劳动力短缺在未来会成为大问题，一旦机器人大范围应用，劳动力短缺问题将一劳永逸地解决，经济增长的上限将不复存在。这就是他投入机器人开发的重要的原因。放心吧，以后会有一个专门的工作，就是人类来维修这个机器人，劳动力依然会短缺。他想象的什么一劳永逸地解决问题，这是不切实际的。
 
-[![2022-06-28 原课件 04](../../docs/assets/handouts/zhangzhishi-20220628/20220628/04.webp)](../../docs/assets/handouts/zhangzhishi-20220628/20220628/04.webp)
+## 摄像头、神经网络和自研芯片
+
+[![2022-06-28 原课件 04 · 摄像头、神经网络和自研芯片](../../docs/assets/handouts/zhangzhishi-20220628/20220628/04.webp)](../../docs/assets/handouts/zhangzhishi-20220628/20220628/04.webp)
 
 *图 04 · [回看 08:00](https://www.bilibili.com/video/BV1bY4y137vP/?t=480)*
 
@@ -72,4 +80,4 @@
 
 ---
 
-[← 上一篇](zhangzhishi-20230204.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20220622.md)
+[← 上一篇](zhangzhishi-20220712.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20220622.md)

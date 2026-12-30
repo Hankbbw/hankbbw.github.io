@@ -1,8 +1,10 @@
 # 2025年5月2日 · <wbr>电商、即时零售与外卖
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV15QGBzLEgU/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV15QGBzLEgU/)</span>
 
-[![2025-05-02 原课件 01](../../docs/assets/handouts/zhangzhishi-20250502/20250502/01.webp)](../../docs/assets/handouts/zhangzhishi-20250502/20250502/01.webp)
+## 电商、即时零售与外卖
+
+[![2025-05-02 原课件 01 · 电商、即时零售与外卖](../../docs/assets/handouts/zhangzhishi-20250502/20250502/01.webp)](../../docs/assets/handouts/zhangzhishi-20250502/20250502/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV15QGBzLEgU/?t=0)*
 
@@ -10,7 +12,9 @@
 
 结合最近的新闻，但是我们主要是来辨析一下这些概念。所以五一期间最好就是花点时间用来学习，别人在玩，你在进步，对不对？那你就比别人走得快一点，好吧？请把“坚持学习”打在屏幕上。封面的一些要素不用介绍了，是吧？Prepare for the worst and hope for the best。我们直接进入主题了。
 
-[![2025-05-02 原课件 02](../../docs/assets/handouts/zhangzhishi-20250502/20250502/02.webp)](../../docs/assets/handouts/zhangzhishi-20250502/20250502/02.webp)
+## 商品是怎样从厂商流到我们手上的？
+
+[![2025-05-02 原课件 02 · 商品是怎样从厂商流到我们手上的？](../../docs/assets/handouts/zhangzhishi-20250502/20250502/02.webp)](../../docs/assets/handouts/zhangzhishi-20250502/20250502/02.webp)
 
 *图 02 · [回看 00:54](https://www.bilibili.com/video/BV15QGBzLEgU/?t=54)*
 
@@ -18,7 +22,9 @@
 
 所以线下商店之前是基本上躺赢的。直到时代的进步、技术的进步，出现了移动互联网。
 
-[![2025-05-02 原课件 03](../../docs/assets/handouts/zhangzhishi-20250502/20250502/03.webp)](../../docs/assets/handouts/zhangzhishi-20250502/20250502/03.webp)
+## 绕开商店，直接供货到消费者手上
+
+[![2025-05-02 原课件 03 · 绕开商店，直接供货到消费者手上](../../docs/assets/handouts/zhangzhishi-20250502/20250502/03.webp)](../../docs/assets/handouts/zhangzhishi-20250502/20250502/03.webp)
 
 *图 03 · [回看 01:39](https://www.bilibili.com/video/BV15QGBzLEgU/?t=99)*
 
@@ -32,7 +38,9 @@
 
 品牌通过这个移动互联网的电商化，涌现了一批新的品牌。然后仓储物流从以前To B的、只对商店的，变成什么？绕开商店，直接供货到消费者手上。这红色的闭环，然后产生了这个电商的黄金十年。
 
-[![2025-05-02 原课件 04](../../docs/assets/handouts/zhangzhishi-20250502/20250502/04.webp)](../../docs/assets/handouts/zhangzhishi-20250502/20250502/04.webp)
+## 本地生活平台、前置仓与同城送
+
+[![2025-05-02 原课件 04 · 本地生活平台、前置仓与同城送](../../docs/assets/handouts/zhangzhishi-20250502/20250502/04.webp)](../../docs/assets/handouts/zhangzhishi-20250502/20250502/04.webp)
 
 *图 04 · [回看 03:55](https://www.bilibili.com/video/BV15QGBzLEgU/?t=235)*
 

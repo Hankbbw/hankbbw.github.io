@@ -1,8 +1,10 @@
 # 2021年12月1日 · <wbr>少壮靠手气，老大徒伤悲！吸取韩国教训
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1RU4y1T7im/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1RU4y1T7im/)</span>
 
-[![2021-12-01 原课件 01](../../docs/assets/handouts/zhangzhishi-20211201/20211201/01.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/01.webp)
+## 少壮靠手气，老大徒伤悲
+
+[![2021-12-01 原课件 01 · 少壮靠手气，老大徒伤悲](../../docs/assets/handouts/zhangzhishi-20211201/20211201/01.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1RU4y1T7im/?t=0)*
 
@@ -14,7 +16,9 @@
 
 那么努力跟不够努力，其中一个很大的一个区分在于，就有这么一个群体，他们总希望暴富，总希望能够钻到一些空子。然后今天这节课的话，是给大家讲一下，大家千万不要认为自己是千万分之一、亿万分之一，我们要用这个普通人、平凡人的概率去思考和规划自己的人生。
 
-[![2021-12-01 原课件 02](../../docs/assets/handouts/zhangzhishi-20211201/20211201/02.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/02.webp)
+## 浮躁时代的印记
+
+[![2021-12-01 原课件 02 · 浮躁时代的印记](../../docs/assets/handouts/zhangzhishi-20211201/20211201/02.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/02.webp)
 
 *图 02 · [回看 02:17](https://www.bilibili.com/video/BV1RU4y1T7im/?t=137)*
 
@@ -30,7 +34,9 @@
 
 这个看完之后是逻辑碎了一地的，所以你必须要有很强的意志力，去抵制这种时代上面传播非常迅速的一种浮躁的思想，不要被它植入你的思想。
 
-[![2021-12-01 原课件 03](../../docs/assets/handouts/zhangzhishi-20211201/20211201/03.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/03.webp)
+## 买哨子还是买抛光布？
+
+[![2021-12-01 原课件 03 · 买哨子还是买抛光布？](../../docs/assets/handouts/zhangzhishi-20211201/20211201/03.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/03.webp)
 
 *图 03 · [回看 04:50](https://www.bilibili.com/video/BV1RU4y1T7im/?t=290)*
 
@@ -42,11 +48,15 @@
 
 现在正儿八经地搞实业的这些欧美的公司，当然欧洲无端躺枪，其实两家都是美国公司，那就美国的公司，这些搞实业的现在都开始征智商税了。
 
-因为他们已经圈了粉，圈了粉之后就开始收割这些粉丝了。这些思路就很像那些什么虚拟币那些。那么虚拟币的话，现在各国都人人喊打，围追堵截。那么欧美它又换了个名字叫NFT。
+因为他们已经圈了粉，圈了粉之后就开始收割这些粉丝了。这些思路就很像那些什么虚拟币那些。
 
-[![2021-12-01 原课件 04](../../docs/assets/handouts/zhangzhishi-20211201/20211201/04.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/04.webp)
+## 如何用常识理解NFT？
+
+[![2021-12-01 原课件 04 · 如何用常识理解NFT？](../../docs/assets/handouts/zhangzhishi-20211201/20211201/04.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/04.webp)
 
 *图 04 · [回看 06:28](https://www.bilibili.com/video/BV1RU4y1T7im/?t=388)*
+
+<p id="p-26">那么虚拟币的话，现在各国都人人喊打，围追堵截。那么欧美它又换了个名字叫NFT。</p>
 
 NFT的话，对于这个事情，我要求粉丝们要用常识去思考，不要用想象力去思考。没有什么头像是价值200多万的，没有这样的东西的，都是血汗钱，知道吗？
 
@@ -58,7 +68,9 @@ NFT的话，对于这个事情，我要求粉丝们要用常识去思考，不�
 
 尽管你口头是否认的，因为我们都很鄙视不劳而获的，但是你内心深处是非常希望不劳而获的。我们要坦然地面对自己，这种就是时代的浮躁。
 
-[![2021-12-01 原课件 05](../../docs/assets/handouts/zhangzhishi-20211201/20211201/05.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/05.webp)
+## 投机成风的结局？来自韩国的反思和警示
+
+[![2021-12-01 原课件 05 · 投机成风的结局？来自韩国的反思和警示](../../docs/assets/handouts/zhangzhishi-20211201/20211201/05.webp)](../../docs/assets/handouts/zhangzhishi-20211201/20211201/05.webp)
 
 *图 05 · [回看 08:38](https://www.bilibili.com/video/BV1RU4y1T7im/?t=518)*
 

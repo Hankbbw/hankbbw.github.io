@@ -1,8 +1,10 @@
 # 2023年7月18日 · <wbr>种子：农业的“芯片”
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1iX4y1Y7UZ/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1iX4y1Y7UZ/)</span>
 
-[![2023-07-18 原课件 01](../../docs/assets/handouts/zhangzhishi-20230718/20230718/01.webp)](../../docs/assets/handouts/zhangzhishi-20230718/20230718/01.webp)
+## 种子是农业的“芯片”
+
+[![2023-07-18 原课件 01 · 种子是农业的“芯片”](../../docs/assets/handouts/zhangzhishi-20230718/20230718/01.webp)](../../docs/assets/handouts/zhangzhishi-20230718/20230718/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1iX4y1Y7UZ/?t=0)*
 
@@ -16,7 +18,9 @@
 
 那么在更细致一点的领域，要注意，在加力扩种大豆油料的同时，还要深入实施饲用豆粕减量替代行动，这句话要记住的。然后还有加快玉米大豆生物育种产业化步伐。请把玉米和大豆打在屏幕上。也就是说，在今年讲到育种，讲到种子这样的一个话题的时候，不是说水稻不重要，而是更加倾向于突破玉米和大豆的育种。
 
-[![2023-07-18 原课件 02](../../docs/assets/handouts/zhangzhishi-20230718/20230718/02.webp)](../../docs/assets/handouts/zhangzhishi-20230718/20230718/02.webp)
+## 大豆和玉米的进口依赖
+
+[![2023-07-18 原课件 02 · 大豆和玉米的进口依赖](../../docs/assets/handouts/zhangzhishi-20230718/20230718/02.webp)](../../docs/assets/handouts/zhangzhishi-20230718/20230718/02.webp)
 
 *图 02 · [回看 03:08](https://www.bilibili.com/video/BV1iX4y1Y7UZ/?t=188)*
 
@@ -26,7 +30,9 @@
 
 这有什么危险呢？比如说你产量落后于先进水平，那么后续我们要解决吃饭问题，是吧？那进口依赖度就会增加，那个时候才去考虑补短板，去追赶，要搞自主可控可能已经晚了。现在就要开始布局，这个是很英明的一个决定。我们也要看到这一点的一个变化，对吧？为什么要着重发力，要提升我们的育种水平。
 
-[![2023-07-18 原课件 03](../../docs/assets/handouts/zhangzhishi-20230718/20230718/03.webp)](../../docs/assets/handouts/zhangzhishi-20230718/20230718/03.webp)
+## 种业发展新趋势与育种“国家队”
+
+[![2023-07-18 原课件 03 · 种业发展新趋势与育种“国家队”](../../docs/assets/handouts/zhangzhishi-20230718/20230718/03.webp)](../../docs/assets/handouts/zhangzhishi-20230718/20230718/03.webp)
 
 *图 03 · [回看 04:43](https://www.bilibili.com/video/BV1iX4y1Y7UZ/?t=283)*
 

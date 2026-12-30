@@ -1,8 +1,10 @@
 # 2021年11月30日 · <wbr>“最小阻力式”博弈？主力您费心了
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV18P4y137ow/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV18P4y137ow/)</span>
 
-[![2021-11-30 原课件 01](../../docs/assets/handouts/zhangzhishi-20211130/20211130/01.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/01.webp)
+## “最小阻力式”博弈
+
+[![2021-11-30 原课件 01 · “最小阻力式”博弈](../../docs/assets/handouts/zhangzhishi-20211130/20211130/01.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV18P4y137ow/?t=0)*
 
@@ -10,7 +12,9 @@
 
 好，我们的这个吉祥物还是白鹭，白鹭飞处，吾等驻足。但是很多小伙伴现在已经站不稳了。好，今天讲的这个新词叫做“最小阻力式”博弈。每个字都懂，但是放在一起就有点似懂非懂了。那我就有必要给大家解释一下了，阳光之下没有新鲜事。
 
-[![2021-11-30 原课件 02](../../docs/assets/handouts/zhangzhishi-20211130/20211130/02.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/02.webp)
+## “最小阻力式”博弈是一种轻功吗？
+
+[![2021-11-30 原课件 02 · “最小阻力式”博弈是一种轻功吗？](../../docs/assets/handouts/zhangzhishi-20211130/20211130/02.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/02.webp)
 
 *图 02 · [回看 01:04](https://www.bilibili.com/video/BV18P4y137ow/?t=64)*
 
@@ -26,13 +30,17 @@
 
 就好像你看《猫和老鼠》那样，你看到那只猫追着那只老鼠，去到一个地方，然后它可以悬停在空中几秒钟，看一下脚下，哎呀，没有东西了，然后掉下去，差不多是这个意思。所以首先大家要知道，“最小阻力式”博弈它不是现实发生的。如果有人告诉你，实际上他是在干嘛呢？我们在下一张PPT再讲。
 
-[![2021-11-30 原课件 03](../../docs/assets/handouts/zhangzhishi-20211130/20211130/03.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/03.webp)
+## 这个“凛”字为什么用得好？
+
+[![2021-11-30 原课件 03 · 这个“凛”字为什么用得好？](../../docs/assets/handouts/zhangzhishi-20211130/20211130/03.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/03.webp)
 
 *图 03 · [回看 03:44](https://www.bilibili.com/video/BV18P4y137ow/?t=224)*
 
 我们讲一下这个“凛”字为什么用得好。你看，凛，来自于《Fate/stay night》，对吧？这个小姐姐就叫做凛，是吧？跟我学汉字是不是印象特别深刻？你再也不会忘记这个字了，它的意境啊。然后《铸剑几星霜》里面的玉米差不多就是长这个样子的，但是真人比这个漂亮多了。
 
-[![2021-11-30 原课件 04](../../docs/assets/handouts/zhangzhishi-20211130/20211130/04.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/04.webp)
+## “最小阻力式”博弈，又叫“击鼓传花”
+
+[![2021-11-30 原课件 04 · “最小阻力式”博弈，又叫“击鼓传花”](../../docs/assets/handouts/zhangzhishi-20211130/20211130/04.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/04.webp)
 
 *图 04 · [回看 04:18](https://www.bilibili.com/video/BV18P4y137ow/?t=258)*
 
@@ -44,7 +52,9 @@
 
 大家要知道这个击鼓传花或者“最小阻力式”博弈最终的结果是什么呢？
 
-[![2021-11-30 原课件 05](../../docs/assets/handouts/zhangzhishi-20211130/20211130/05.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/05.webp)
+## “最小阻力式”博弈的结果
+
+[![2021-11-30 原课件 05 · “最小阻力式”博弈的结果](../../docs/assets/handouts/zhangzhishi-20211130/20211130/05.webp)](../../docs/assets/handouts/zhangzhishi-20211130/20211130/05.webp)
 
 *图 05 · [回看 05:58](https://www.bilibili.com/video/BV18P4y137ow/?t=358)*
 

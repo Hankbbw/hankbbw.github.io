@@ -1,8 +1,10 @@
 # 2025年1月31日 · <wbr>消费在“箱体”内周而复始的波动
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1NhFQeyESa/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1NhFQeyESa/)</span>
 
-[![2025-01-31 原课件 01](../../docs/assets/handouts/zhangzhishi-20250131/20250131/01.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/01.webp)
+## 消费在箱体内周而复始地波动
+
+[![2025-01-31 原课件 01 · 消费在箱体内周而复始地波动](../../docs/assets/handouts/zhangzhishi-20250131/20250131/01.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1NhFQeyESa/?t=0)*
 
@@ -12,7 +14,9 @@
 
 这个U依然是存在的，然后去年是小U，今年是大U，是吧？这个座右铭变成Prepare for the worst and hope for the best，是吧？然后“学以致用，奇衡DK干货专用章”依然存在的。然后还有这个小闪电，闪电勋章累计的领取人数增加了六位小伙伴，具体的攻略我放在了我的动态里面，大家可以看一看，好吧？
 
-[![2025-01-31 原课件 02](../../docs/assets/handouts/zhangzhishi-20250131/20250131/02.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/02.webp)
+## 消费箱体的上沿和下沿是什么？
+
+[![2025-01-31 原课件 02 · 消费箱体的上沿和下沿是什么？](../../docs/assets/handouts/zhangzhishi-20250131/20250131/02.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/02.webp)
 
 *图 02 · [回看 01:17](https://www.bilibili.com/video/BV1NhFQeyESa/?t=77)*
 
@@ -22,7 +26,9 @@
 
 然后问题一来了。既然它是个箱体，那么消费的箱体的下沿是什么，上沿又是什么呢？你们可以打在屏幕上，好吧？打在屏幕上，尝试一下回答。下沿，就它的底线是什么？消费，再苦也不能苦什么，对吧？然后上沿是什么呢？当你有钱的时候，你会怎么样改善生活？
 
-[![2025-01-31 原课件 03](../../docs/assets/handouts/zhangzhishi-20250131/20250131/03.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/03.webp)
+## 低价满足基本需求，溢价获取更好体验
+
+[![2025-01-31 原课件 03 · 低价满足基本需求，溢价获取更好体验](../../docs/assets/handouts/zhangzhishi-20250131/20250131/03.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/03.webp)
 
 *图 03 · [回看 02:26](https://www.bilibili.com/video/BV1NhFQeyESa/?t=146)*
 
@@ -38,6 +44,10 @@
 
 记住了，那个叫极致成本，以前在《林奇拾贝》里面讲过了，那叫极致成本。那具体来说的话，就是消费者心目中的低价，它的参照物就是相同质量里面报价最低的那个。这个才是你做生意市场竞争的真正的竞争对手。
 
+### 厂家直销与自有品牌渗透率的提升
+
+*[回看 04:45](https://www.bilibili.com/video/BV1NhFQeyESa/?t=285)*
+
 然后这里面有两条技术路线，会使得这个生产商和经销商、渠道产生一些进化。那么生产商他生产成本他没办法降的，他希望生产上面有一定的产品的利润，所以他会怎么样？压缩这个分销成本。他会怎么做？厂家直销。现在来说的话，就是厂家直接在社交媒体上面去营销，去卖货，直接To C。
 
 那么渠道和经销商他应对的策略是什么呢？难道坐以待毙啊，对吧？厂家自己卖货了，还需要你吗？如果厂家的规模上来了，还需要你吗？不需要，是不是？所以渠道和经销商自己打出品牌之后怎么样？自己找厂家，去卷厂家，去贴自己牌子。自有品牌渗透率的提升，这是另外一条路线。
@@ -47,6 +57,10 @@
 如果你的成本仅仅是低于市场上的平均报价，这一块的差价不是你的利润，这一块的差价只是你的营销成本，你迟早都要拿出来跟人家打价格战的。
 
 好了，那么上沿是什么呢？上沿是支付溢价获取更好体验。有钱了就想吃好一点，过好一点的生活，对吧？所以消费者是愿意支付溢价的。但很多人会想着，那我随便打个品牌出来，那我就收一个溢价咯，就像雪糕刺客，是吧？这样是不可长久的。
+
+### 怎么样的溢价是可以长久呢？
+
+*[回看 07:20](https://www.bilibili.com/video/BV1NhFQeyESa/?t=440)*
 
 怎么样的溢价是可以长久呢？商业社会也是适者生存的。你如果是打上沿，那你就要这样打。你要在消费者预算承受范围内产生、报这个溢价。你不要报一个天价的溢价，这只会使得你的这个消费群体、目标群体无限地收窄、缩小。
 
@@ -64,7 +78,9 @@
 
 就一般来说，如果它是两个不同的过程的话，它没办法并存的。这个东西又不是量子力学，是吧？怎么会升级和降级并存呢？难道这个真的那么不均匀吗？不平衡吗？当然不是了，这是大家认知上面的一个偏差。
 
-[![2025-01-31 原课件 04](../../docs/assets/handouts/zhangzhishi-20250131/20250131/04.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/04.webp)
+## 需求升级与预算升级
+
+[![2025-01-31 原课件 04 · 需求升级与预算升级](../../docs/assets/handouts/zhangzhishi-20250131/20250131/04.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/04.webp)
 
 *图 04 · [回看 10:36](https://www.bilibili.com/video/BV1NhFQeyESa/?t=636)*
 
@@ -74,7 +90,9 @@
 
 两者的周而复始变化驱动着消费在箱体里面周期性地波动。
 
-[![2025-01-31 原课件 05](../../docs/assets/handouts/zhangzhishi-20250131/20250131/05.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/05.webp)
+## 储蓄、当期收入和收入预期
+
+[![2025-01-31 原课件 05 · 储蓄、当期收入和收入预期](../../docs/assets/handouts/zhangzhishi-20250131/20250131/05.webp)](../../docs/assets/handouts/zhangzhishi-20250131/20250131/05.webp)
 
 *图 05 · [回看 11:40](https://www.bilibili.com/video/BV1NhFQeyESa/?t=700)*
 

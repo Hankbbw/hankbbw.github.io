@@ -84,8 +84,25 @@ def handout_body(path, text):
     body = re.sub(r'<p>(<a href="/assets/handouts/[^"]+"><img [^>]+></a>)</p>\s*'
                   r'<p><em>(图 .*?)</em></p>',
                   r'<figure class="slide">\1<figcaption>\2</figcaption></figure>', body)
-    # For uninterrupted transcripts, use the original page changes as the outline.
-    if not headings:
+    if path.parent.name == '10.奇衡涨知识':
+        # Keep the original section-N anchors when adding topics within a slide.
+        def topic(match):
+            ident = f'section-{len(headings) + 1}'
+            headings.append((ident, match[1]))
+            return f'<h2 id="{ident}">{match[1]}</h2>\n<p id="replay-{ident}">'
+
+        body = re.sub(r'<h3[^>]*>(.*?)</h3>\s*<p>(?=<em><a [^>]+>回看 )', topic, body)
+        headings = re.findall(r'<h2 id="(section-\d+)">(.*?)</h2>', body)
+        names = [name.strip() for _, name in headings]
+        figures = body.count('<figure class="slide">')
+        paired = re.findall(r'<h2 id="section-\d+">[^\n]+?</h2>\s*<figure class="slide">', body)
+        if (not names or len(set(names)) != len(names) or '<h3' in body
+                or any(not name or name.startswith('原课件') for name in names)
+                or len(paired) != figures or figures != body.count('<img ')
+                or len(names) != len(re.findall(r'>回看 \d+:\d\d</a>', body))):
+            raise ValueError(f'{path} 的章节标题、课件与回看链接未逐一对应')
+    # Other uninterrupted transcripts use original page changes as the outline.
+    elif not headings:
         def page_mark(match):
             ident = f'section-{len(headings) + 1}'
             headings.append((ident, f'原课件　{match[1]}'))
@@ -134,11 +151,15 @@ def read_handout(path, markdown):
     for post in posts:
         if f'href="/handouts/{path.stem}/' in post['body']:
             back += f'<a href="{post["url"]}">{escape(post["title"])} ↗</a>'
-    body, passages = qiheng.index_body(body)
+    # The first published slide-only transcripts numbered paragraphs without headings.
+    start = (1 if '<figure' in body else 2) if path.stem.startswith('zhangzhishi-') else None
+    body, passages = qiheng.index_body(body, paragraph_start=start)
+    contributors = re.findall(r'\[([^\]]+)\]\(https://space\.bilibili\.com/\d+\)', source) if course == '奇衡涨知识' else []
+    speakers = '、'.join(contributors) or '奇衡DK-CAPITAL'
     return dict(title=title, parts=parts, source=render_text(source)[0].strip(),
                 number=number, slug=path.stem, order=order, passages=passages,
-                video=video[1], back=back,
-                intro=f'奇衡DK-CAPITAL《{title}》图文讲义，按课程顺序整理口播与课件。',
+                video=video[1], back=back, contributors=contributors,
+                intro=f'{speakers}《{title}》图文讲义，按课程顺序整理口播与课件。',
                 body=body, headings=headings, url=f'/handouts/{path.stem}/')
 
 
@@ -151,7 +172,7 @@ def asset_pair(name, extra=''):
             f'<script defer src="/assets/{name}.js?v={version}"></script>\n')
 
 
-def page(route, title, description, content, active='', cover='', assets=''):
+def page(route, title, description, content, active='', cover='', assets='', version_journal=False):
     target = OUT / route.lstrip('/')
     target.mkdir(exist_ok=True, parents=True)
     title = escape(title) + ' · ' + NAME if title else NAME
@@ -159,6 +180,9 @@ def page(route, title, description, content, active='', cover='', assets=''):
                   f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),
                                                    ('归档','/archive/'),('关于','/#about')])
     image = f'<meta property="og:image" content="{BASE}{cover}">' if cover else ''
+    journal = '/assets/journal.js'
+    if version_journal:
+        journal += '?v=' + sha256((OUT/'assets/journal.js').read_bytes()).hexdigest()[:12]
     (target/'index.html').write_text(f'''<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -176,7 +200,7 @@ def page(route, title, description, content, active='', cover='', assets=''):
 <meta property="og:url" content="{BASE}{route}">
 {image}
 <link rel="stylesheet" href="/assets/journal.css">
-<script src="/assets/journal.js" defer></script>
+<script src="{journal}" defer></script>
 {assets}</head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
@@ -242,7 +266,10 @@ def article(p):
         title = ''.join(f'<span>{escape(part)}</span>' for part in p['parts'])
         kind = '讲义'
         header = f'<div class="source">{p["source"]}</div>'
-        credit = '主讲人：奇衡DK-CAPITAL' if 'toutiao.com/' in p['video'] else 'B 站 UP 主：奇衡DK-CAPITAL'
+        author, *guests = p['contributors'] or ['奇衡DK-CAPITAL']
+        credit = ('主讲人：' if 'toutiao.com/' in p['video'] else 'B 站 UP 主：') + escape(author)
+        if guests:
+            credit += f' · 参演：{escape("、".join(guests))}'
         back = p['back']
     else:
         title = escape(p['title'])
@@ -269,7 +296,7 @@ def article(p):
   </article>
 </main>''', active='奇衡' if 'source' in p else '',
          cover='' if 'source' in p else cover_for(p),
-         assets=search_assets if 'source' in p else '')
+         assets=search_assets if 'source' in p else '', version_journal=p.get('number') == '10')
 
 
 def handout_index():

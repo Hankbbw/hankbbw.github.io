@@ -1,8 +1,10 @@
 # 2024年1月17日 · <wbr>一粒碳 is out there somewhere
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1NV411X72K/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1NV411X72K/)</span>
 
-[![2024-01-17 原课件 01](../../docs/assets/handouts/zhangzhishi-20240117/20240117/01.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/01.webp)
+## 碳捕集与储存（CCS）
+
+[![2024-01-17 原课件 01 · 碳捕集与储存（CCS）](../../docs/assets/handouts/zhangzhishi-20240117/20240117/01.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1NV411X72K/?t=0)*
 
@@ -14,11 +16,13 @@
 
 那我们这个课的内容的话就会介绍一下，从一个案例讲一讲。那么左下角的话是Better late than never，这个U始终要完成的，大家要有这个信念。右上角不用多说，John Neff，坚持到底，是吧？
 
-[![2024-01-17 原课件 02](../../docs/assets/handouts/zhangzhishi-20240117/20240117/02.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/02.webp)
+## 世界上首个商业二氧化碳封存项目
+
+[![2024-01-17 原课件 02 · 世界上首个商业二氧化碳封存项目](../../docs/assets/handouts/zhangzhishi-20240117/20240117/02.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/02.webp)
 
 *图 02 · [回看 01:30](https://www.bilibili.com/video/BV1NV411X72K/?t=90)*
 
-好，这个碳捕集与储存，先讲一讲它商业化的历史。首先它是一个商业项目，盈利为目的的商业项目，它不是一个公益项目。世界上首个商业二氧化碳封存项目，在96年的挪威附近的这个北海建成。北海，著名的海上油田，是吧？
+好，这个碳捕集与储存，先讲一讲它商业化的历史。首先它是一个商业项目，以盈利为目的的商业项目，它不是一个公益项目。世界上首个商业二氧化碳封存项目，在96年的挪威附近的这个北海建成。北海，著名的海上油田，是吧？
 
 这个油田产生天然气，它从里面分离出二氧化碳，分离了之后，把这二氧化碳怎么样？注入600英尺厚的砂岩地层当中，把它封存起来。自从这个项目开始以来的话，就有超过1500万吨的二氧化碳被注入到这个地层里面，然后最终可能会容纳6000亿吨的二氧化碳。然后这个工厂最近是注入二氧化碳的成本约为17美元一吨。
 
@@ -26,7 +30,9 @@
 
 那么最初的话，它处理二氧化碳的方法是什么？把它封存到地层里面。这是我们对它的第一个印象。让我们想到什么？碳中和。碳中和才需要对这个传统的化石能源进行这种碳捕集。
 
-[![2024-01-17 原课件 03](../../docs/assets/handouts/zhangzhishi-20240117/20240117/03.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/03.webp)
+## 低碳足迹产品认证与碳捕集
+
+[![2024-01-17 原课件 03 · 低碳足迹产品认证与碳捕集](../../docs/assets/handouts/zhangzhishi-20240117/20240117/03.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/03.webp)
 
 *图 03 · [回看 03:19](https://www.bilibili.com/video/BV1NV411X72K/?t=199)*
 
@@ -38,9 +44,11 @@
 
 那一般来说的话，它是说直接从燃煤电厂或者其他工业进程当中捕获二氧化碳气体的过程，防止二氧化碳进入大气层，使得过量的温室气体影响进一步恶化。这个是它的一个主张，但是具体来说，它的作用是什么呢？克服国际绿色贸易壁垒。
 
-那么捕集二氧化碳会运输并封存在地下地质构造当中。那么燃烧后的碳捕获它有三种，一种是溶剂型，一种是固体吸附剂，还有一种是膜。没有说谁好谁不好，主要是看技术和成本。
+那么捕集二氧化碳会运输并封存在地下地质构造当中。那么燃烧后的碳捕获它有三种，一种溶剂型，一种是固体吸附剂，还有一种是膜。没有说谁好谁不好，主要是看技术和成本。
 
-[![2024-01-17 原课件 04](../../docs/assets/handouts/zhangzhishi-20240117/20240117/04.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/04.webp)
+## 二氧化碳的运输与封存
+
+[![2024-01-17 原课件 04 · 二氧化碳的运输与封存](../../docs/assets/handouts/zhangzhishi-20240117/20240117/04.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/04.webp)
 
 *图 04 · [回看 05:32](https://www.bilibili.com/video/BV1NV411X72K/?t=332)*
 
@@ -50,7 +58,9 @@
 
 那么二氧化碳必须被制成超临界流体，就意味着它必须加热和加压到特定的状态才能封存，这个就是它的一个技术含量所在，是吧？也就是说这个服务不是谁都能做的。你看这些埃克森美孚这种传统的能源生产商、石化能源生产商，现在变成了什么？绿色认证的服务的提供商。
 
-[![2024-01-17 原课件 05](../../docs/assets/handouts/zhangzhishi-20240117/20240117/05.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/05.webp)
+## 捕获的二氧化碳可以用来做什么？
+
+[![2024-01-17 原课件 05 · 捕获的二氧化碳可以用来做什么？](../../docs/assets/handouts/zhangzhishi-20240117/20240117/05.webp)](../../docs/assets/handouts/zhangzhishi-20240117/20240117/05.webp)
 
 *图 05 · [回看 07:25](https://www.bilibili.com/video/BV1NV411X72K/?t=445)*
 

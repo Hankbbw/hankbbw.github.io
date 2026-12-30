@@ -1,8 +1,10 @@
 # 2025年9月20日 · <wbr>AI眼镜和AI PC，AI终于来到了消费端？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV18SpXzuEEh/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV18SpXzuEEh/)</span>
 
-[![2025-09-20 原课件 01](../../docs/assets/handouts/zhangzhishi-20250920/20250920/01.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/01.webp)
+## AI眼镜和AI PC
+
+[![2025-09-20 原课件 01 · AI眼镜和AI PC](../../docs/assets/handouts/zhangzhishi-20250920/20250920/01.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV18SpXzuEEh/?t=0)*
 
@@ -26,7 +28,9 @@
 
 好，这个就在4+1+3里面一个比较经典的一个Logo，叫做“周而复始地刚刚发生”，周而复始地刚刚发生，是吧？然后用柏拉图的话来说，就是很简单，Everything comes around again。好吧？好，在开始之前，请把“坚持学习”打在屏幕上。坚持学习，好吧？
 
-[![2025-09-20 原课件 02](../../docs/assets/handouts/zhangzhishi-20250920/20250920/02.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/02.webp)
+## 半导体行业的周期
+
+[![2025-09-20 原课件 02 · 半导体行业的周期](../../docs/assets/handouts/zhangzhishi-20250920/20250920/02.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/02.webp)
 
 *图 02 · [回看 04:21](https://www.bilibili.com/video/BV18SpXzuEEh/?t=261)*
 
@@ -60,7 +64,9 @@
 
 那么可能这种To B的支出，就你说不到峰值，它也边际效应递减了，边际增长会有，边际增长速度也递减了，边际效应也递减了。但是在消费端的支出方兴未艾，消费端，所以这个我们就要看消费电子。
 
-[![2025-09-20 原课件 03](../../docs/assets/handouts/zhangzhishi-20250920/20250920/03.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/03.webp)
+## 两份稳增长方案的目标对比
+
+[![2025-09-20 原课件 03 · 两份稳增长方案的目标对比](../../docs/assets/handouts/zhangzhishi-20250920/20250920/03.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/03.webp)
 
 *图 03 · [回看 10:18](https://www.bilibili.com/video/BV18SpXzuEEh/?t=618)*
 
@@ -88,7 +94,9 @@
 
 反正我现在在家里面就不看电视了，那说不定后来出现了一个什么应用，又导致我去换一台新电视。然后就是个人计算机和手机向智能化、高端化迈进。
 
-[![2025-09-20 原课件 04](../../docs/assets/handouts/zhangzhishi-20250920/20250920/04.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/04.webp)
+## 扎克伯格能不能reinvent眼镜？
+
+[![2025-09-20 原课件 04 · 扎克伯格能不能reinvent眼镜？](../../docs/assets/handouts/zhangzhishi-20250920/20250920/04.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/04.webp)
 
 *图 04 · [回看 14:25](https://www.bilibili.com/video/BV18SpXzuEEh/?t=865)*
 
@@ -106,7 +114,9 @@
 
 以后会不会开发一些智能皮带，是吧？智能皮带、智能脚环，还有这个智能，智能耳塞有了，是吧？苹果有了。智能口罩好像有一家公司也搞了。算了，不猎奇了，我们回到主线。
 
-[![2025-09-20 原课件 05](../../docs/assets/handouts/zhangzhishi-20250920/20250920/05.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/05.webp)
+## AI PC是不是智商税？
+
+[![2025-09-20 原课件 05 · AI PC是不是智商税？](../../docs/assets/handouts/zhangzhishi-20250920/20250920/05.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/05.webp)
 
 *图 05 · [回看 18:05](https://www.bilibili.com/video/BV18SpXzuEEh/?t=1085)*
 
@@ -134,13 +144,17 @@
 
 这些技术公司就整天在搞垄断，但是不是说所有垄断都是违法的。你用垄断的地位来阻止别人跟你竞争，这种就违法了，对吧？所以大家要充分地理解，不要说垄断就不行。你不给人家有一定的护城河，你怎么赚钱呢，对吧？
 
-[![2025-09-20 原课件 06](../../docs/assets/handouts/zhangzhishi-20250920/20250920/06.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/06.webp)
+## 高性能轻量级扩展现实XR
+
+[![2025-09-20 原课件 06 · 高性能轻量级扩展现实XR](../../docs/assets/handouts/zhangzhishi-20250920/20250920/06.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/06.webp)
 
 *图 06 · [回看 23:30](https://www.bilibili.com/video/BV18SpXzuEEh/?t=1410)*
 
 好，然后就高性能轻量级扩展现实。这个XR在这个稳增长的方案里面，它是有轻量级扩展现实这个新设备这个提法的。所以大家要看这个华强……
 
-[![2025-09-20 原课件 07](../../docs/assets/handouts/zhangzhishi-20250920/20250920/07.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/07.webp)
+## 消费电子与扩大内需
+
+[![2025-09-20 原课件 07 · 消费电子与扩大内需](../../docs/assets/handouts/zhangzhishi-20250920/20250920/07.webp)](../../docs/assets/handouts/zhangzhishi-20250920/20250920/07.webp)
 
 *图 07 · [回看 24:01](https://www.bilibili.com/video/BV18SpXzuEEh/?t=1441)*
 

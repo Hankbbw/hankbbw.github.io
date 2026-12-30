@@ -1,8 +1,10 @@
 # 2024年9月3日 · <wbr>即时零售百仓大战已硝烟四起
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1EUHxeQEy5/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1EUHxeQEy5/)</span>
 
-[![2024-09-03 原课件 01](../../docs/assets/handouts/zhangzhishi-20240903/20240903/01.webp)](../../docs/assets/handouts/zhangzhishi-20240903/20240903/01.webp)
+## 如果人人都有，这叫义务
+
+[![2024-09-03 原课件 01 · 如果人人都有，这叫义务](../../docs/assets/handouts/zhangzhishi-20240903/20240903/01.webp)](../../docs/assets/handouts/zhangzhishi-20240903/20240903/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1EUHxeQEy5/?t=0)*
 
@@ -16,7 +18,9 @@
 
 他们想明白了什么呢？如果你有别人没有，这叫你的服务。如果人人都有，这叫义务。记住，在这个零售行业里面就是这样子的，是吧？
 
-[![2024-09-03 原课件 02](../../docs/assets/handouts/zhangzhishi-20240903/20240903/02.webp)](../../docs/assets/handouts/zhangzhishi-20240903/20240903/02.webp)
+## 即时零售百仓大战
+
+[![2024-09-03 原课件 02 · 即时零售百仓大战](../../docs/assets/handouts/zhangzhishi-20240903/20240903/02.webp)](../../docs/assets/handouts/zhangzhishi-20240903/20240903/02.webp)
 
 *图 02 · [回看 02:11](https://www.bilibili.com/video/BV1EUHxeQEy5/?t=131)*
 
@@ -32,7 +36,9 @@
 
 那么你会看到现在基本上大家都要去卷，你不卷的话可能就会被淘汰了。之前是看一看有没有人卷，观察一下，现在发现这个东西对于消费者来说非常有价值，而且终于找到一个维度能够战胜电商，是吧？所以就一群即时零售商卷起来。
 
-[![2024-09-03 原课件 03](../../docs/assets/handouts/zhangzhishi-20240903/20240903/03.webp)](../../docs/assets/handouts/zhangzhishi-20240903/20240903/03.webp)
+## 叮咚买菜与小象超市的跨界平替
+
+[![2024-09-03 原课件 03 · 叮咚买菜与小象超市的跨界平替](../../docs/assets/handouts/zhangzhishi-20240903/20240903/03.webp)](../../docs/assets/handouts/zhangzhishi-20240903/20240903/03.webp)
 
 *图 03 · [回看 05:26](https://www.bilibili.com/video/BV1EUHxeQEy5/?t=326)*
 
@@ -40,11 +46,15 @@
 
 我们也同时在8月中下旬吧，观察到这个小象，小象超市的一个跨界平替。它是怎么样的一个思路？你发现这个模式打通了，赶紧做，是吧？因为它也很有优势，很有优势，从百团大战跑出来的。
 
-[![2024-09-03 原课件 04](../../docs/assets/handouts/zhangzhishi-20240903/20240903/04.webp)](../../docs/assets/handouts/zhangzhishi-20240903/20240903/04.webp)
+在百仓大战里面它有经验去打。
+
+## 盒马鲜生重启前置仓模式
+
+[![2024-09-03 原课件 04 · 盒马鲜生重启前置仓模式](../../docs/assets/handouts/zhangzhishi-20240903/20240903/04.webp)](../../docs/assets/handouts/zhangzhishi-20240903/20240903/04.webp)
 
 *图 04 · [回看 06:38](https://www.bilibili.com/video/BV1EUHxeQEy5/?t=398)*
 
-在百仓大战里面它有经验去打。好，看到盒马鲜生重启这个四年前弃用的前置仓模式了，想到很多事情，比较感慨。这个很多事情你太早介入会怎么样？赶了个大早，结果一无所获。
+<p id="p-28">好，看到盒马鲜生重启这个四年前弃用的前置仓模式了，想到很多事情，比较感慨。这个很多事情你太早介入会怎么样？赶了个大早，结果一无所获。</p>
 
 但是你发现你的对手都在把这个事情琢磨透了，都在搞的时候，你又不能够思想僵化地说，哎，我之前搞过，没钱赚，不搞。不行，要跟上这个市场，不然的话就会落后了。主要是这个前置仓大家想明白了，在最后一公里能够绝杀电商。
 

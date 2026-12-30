@@ -1,8 +1,10 @@
 # 2024年1月30日 · <wbr>柿子管理必须纳入水果供应商的考核
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1hK421176F/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1hK421176F/)</span>
 
-[![2024-01-30 原课件 01](../../docs/assets/handouts/zhangzhishi-20240130/20240130/01.webp)](../../docs/assets/handouts/zhangzhishi-20240130/20240130/01.webp)
+## 柿子有管理和没管理，你买哪一个？
+
+[![2024-01-30 原课件 01 · 柿子有管理和没管理，你买哪一个？](../../docs/assets/handouts/zhangzhishi-20240130/20240130/01.webp)](../../docs/assets/handouts/zhangzhishi-20240130/20240130/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1hK421176F/?t=0)*
 
@@ -20,7 +22,9 @@
 
 那依然要提醒我的所有的粉丝、所有的小伙伴们，做什么事情，如果一开始就已经是定好了一个方向，你就不要半途而废，要怎么样？坚持到底。打在屏幕上，坚持到底。
 
-[![2024-01-30 原课件 02](../../docs/assets/handouts/zhangzhishi-20240130/20240130/02.webp)](../../docs/assets/handouts/zhangzhishi-20240130/20240130/02.webp)
+## 柿子为什么需要管理？
+
+[![2024-01-30 原课件 02 · 柿子为什么需要管理？](../../docs/assets/handouts/zhangzhishi-20240130/20240130/02.webp)](../../docs/assets/handouts/zhangzhishi-20240130/20240130/02.webp)
 
 *图 02 · [回看 02:52](https://www.bilibili.com/video/BV1hK421176F/?t=172)*
 
@@ -34,7 +38,9 @@
 
 因为为什么要管理啊？因为和感情一样，柿子是有保质期的。这个感情是会波动的，是会波动的。有的人和自己喜欢的东西、喜欢的人，对物、对人都有感情，是吧？但是这是有保质期的。因为会怎么样？人会通常对于一种没那么强烈地喜爱的、只是简单地喜欢的一种物品，他会喜新厌旧。这是消费者的一个很重要的一个特征。
 
-[![2024-01-30 原课件 03](../../docs/assets/handouts/zhangzhishi-20240130/20240130/03.webp)](../../docs/assets/handouts/zhangzhishi-20240130/20240130/03.webp)
+## 让整盘柿子保持好卖相
+
+[![2024-01-30 原课件 03 · 让整盘柿子保持好卖相](../../docs/assets/handouts/zhangzhishi-20240130/20240130/03.webp)](../../docs/assets/handouts/zhangzhishi-20240130/20240130/03.webp)
 
 *图 03 · [回看 05:44](https://www.bilibili.com/video/BV1hK421176F/?t=344)*
 

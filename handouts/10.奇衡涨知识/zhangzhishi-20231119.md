@@ -1,8 +1,10 @@
 # 2023年11月19日 · <wbr>AI PC：信息技术更新换代潮要来了？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1oC4y1A7CH/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1oC4y1A7CH/)</span>
 
-[![2023-11-19 原课件 01](../../docs/assets/handouts/zhangzhishi-20231119/20231119/01.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/01.webp)
+## AI PC与信息技术更新换代
+
+[![2023-11-19 原课件 01 · AI PC与信息技术更新换代](../../docs/assets/handouts/zhangzhishi-20231119/20231119/01.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1oC4y1A7CH/?t=0)*
 
@@ -20,7 +22,9 @@
 
 那我们的封面还有什么？这个2023年的一个U形，是吧？先把U字打在屏幕上，大写的U。还有就是我们的理念，坚持到底，是吧？约翰·聂夫的话12月份再更新，12月再更新，现在最近在看一些行业报告。
 
-[![2023-11-19 原课件 02](../../docs/assets/handouts/zhangzhishi-20231119/20231119/02.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/02.webp)
+## 萨姆·奥特曼被炒了？
+
+[![2023-11-19 原课件 02 · 萨姆·奥特曼被炒了？](../../docs/assets/handouts/zhangzhishi-20231119/20231119/02.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/02.webp)
 
 *图 02 · [回看 03:11](https://www.bilibili.com/video/BV1oC4y1A7CH/?t=191)*
 
@@ -36,7 +40,9 @@
 
 那么在这个奥特曼被赶出董事会、赶出公司，然后这个奥特曼马上就想搞一家新的公司，人工智能初创公司。然后仅仅一天，就OpenAI董事会就跟他商量，喂，还是回来吧，是吧？那么搞不搞笑？所以业界就怀疑OpenAI没有这个奥特曼在的话，可能它的生意急转直下。
 
-[![2023-11-19 原课件 03](../../docs/assets/handouts/zhangzhishi-20231119/20231119/03.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/03.webp)
+## 做人最重要是有自信，到哪里都一样
+
+[![2023-11-19 原课件 03 · 做人最重要是有自信，到哪里都一样](../../docs/assets/handouts/zhangzhishi-20231119/20231119/03.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/03.webp)
 
 *图 03 · [回看 06:11](https://www.bilibili.com/video/BV1oC4y1A7CH/?t=371)*
 
@@ -54,7 +60,9 @@
 
 这样子的生活你会越发感到无助，越发感到迷茫，然后你很害怕这个公司会把你抛弃。那么抛弃的话，你生活当中各种开支没办法覆盖，然后每天都处于惶惶不可终日的状态。没必要，是吧？自强不息就行了，坚持学习，知道吧？
 
-[![2023-11-19 原课件 04](../../docs/assets/handouts/zhangzhishi-20231119/20231119/04.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/04.webp)
+## 阿里云故障与云服务的维护
+
+[![2023-11-19 原课件 04 · 阿里云故障与云服务的维护](../../docs/assets/handouts/zhangzhishi-20231119/20231119/04.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/04.webp)
 
 *图 04 · [回看 09:52](https://www.bilibili.com/video/BV1oC4y1A7CH/?t=592)*
 
@@ -78,7 +86,9 @@
 
 你从阿里云这个事件你就知道，云这种生意，它也是有约束的。不是说，哦，我搞几台服务器就可以收租了，搞个云就收租了。以前是叫租服务器，现在就是租云，换了一种模式。但是这个租你还是要投入成本的，而不是说单纯地搭好一个台子就开始收钱。这种想法，在这个事件上面已经证明是不可行的。
 
-[![2023-11-19 原课件 05](../../docs/assets/handouts/zhangzhishi-20231119/20231119/05.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/05.webp)
+## 技术更新换代与就业岗位转移
+
+[![2023-11-19 原课件 05 · 技术更新换代与就业岗位转移](../../docs/assets/handouts/zhangzhishi-20231119/20231119/05.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/05.webp)
 
 *图 05 · [回看 15:01](https://www.bilibili.com/video/BV1oC4y1A7CH/?t=901)*
 
@@ -92,7 +102,9 @@
 
 简单来说就是，如果一个制造岗位被一个制造机器人替代了，那么这个机器人会产生一个维护机器人的新岗位。这样说可能大家就理解了。大家要换一个思维，不要沮丧，要积极地面对这个产业升级过程当中的一些各种困难。
 
-[![2023-11-19 原课件 06](../../docs/assets/handouts/zhangzhishi-20231119/20231119/06.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/06.webp)
+## 在PC上面运行大模型
+
+[![2023-11-19 原课件 06 · 在PC上面运行大模型](../../docs/assets/handouts/zhangzhishi-20231119/20231119/06.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/06.webp)
 
 *图 06 · [回看 17:24](https://www.bilibili.com/video/BV1oC4y1A7CH/?t=1044)*
 
@@ -104,7 +116,9 @@
 
 对，所以直到这个东数西算成形了，成规模了，这个租金才可能稳定下来。那么当前那个AI大模型主要运行在云端，那么终端设备需要联网才能够获得AI能力的加持。这个使得许多厂商看到了新的机会，试图将AI大模型带到移动终端设备中。也就是说，在PC上面运行大模型，这个就是AI PC了。
 
-[![2023-11-19 原课件 07](../../docs/assets/handouts/zhangzhishi-20231119/20231119/07.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/07.webp)
+## PC行业正迎来一次重生的机会
+
+[![2023-11-19 原课件 07 · PC行业正迎来一次重生的机会](../../docs/assets/handouts/zhangzhishi-20231119/20231119/07.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/07.webp)
 
 *图 07 · [回看 19:40](https://www.bilibili.com/video/BV1oC4y1A7CH/?t=1180)*
 
@@ -120,7 +134,9 @@
 
 那么今年10月，联想就已经展示了首款AI PC了，预计在明年的9月份以后上市。所以这个事情应该是明年三季度的事情。但是如果你明年三季度它的产品要上市的话，那么它相应的整个产业上中下游，在明年就会开始动起来了，那订单会出来的。这个值得关注一下，好吧？
 
-[![2023-11-19 原课件 08](../../docs/assets/handouts/zhangzhishi-20231119/20231119/08.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/08.webp)
+## 国产品牌能否在更新换代中腾飞？
+
+[![2023-11-19 原课件 08 · 国产品牌能否在更新换代中腾飞？](../../docs/assets/handouts/zhangzhishi-20231119/20231119/08.webp)](../../docs/assets/handouts/zhangzhishi-20231119/20231119/08.webp)
 
 *图 08 · [回看 23:03](https://www.bilibili.com/video/BV1oC4y1A7CH/?t=1383)*
 

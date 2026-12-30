@@ -1,8 +1,10 @@
 # 2024年1月2日 · <wbr>未来产业（2）：数据、氢能和AI
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1aw41137VJ/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1aw41137VJ/)</span>
 
-[![2024-01-02 原课件 01](../../docs/assets/handouts/zhangzhishi-20240102/20240102/01.webp)](../../docs/assets/handouts/zhangzhishi-20240102/20240102/01.webp)
+## 数据入表、氢能汽车和人形机器人
+
+[![2024-01-02 原课件 01 · 数据入表、氢能汽车和人形机器人](../../docs/assets/handouts/zhangzhishi-20240102/20240102/01.webp)](../../docs/assets/handouts/zhangzhishi-20240102/20240102/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1aw41137VJ/?t=0)*
 
@@ -14,7 +16,9 @@
 
 当然了，有一些留言说，这个坚持，坚持什么呀？是吧？坚持了几个月了，是吧？拜托，是坚持到成功为止，你别无选择。这个是现实生活当中你必须要面对的，客观的情况、客观的困难一定会有，而且往往会超出你的想象。你要做的是脚踏实地，仰望星空，不断地前进。
 
-[![2024-01-02 原课件 02](../../docs/assets/handouts/zhangzhishi-20240102/20240102/02.webp)](../../docs/assets/handouts/zhangzhishi-20240102/20240102/02.webp)
+## 数据入表与资产负债表
+
+[![2024-01-02 原课件 02 · 数据入表与资产负债表](../../docs/assets/handouts/zhangzhishi-20240102/20240102/02.webp)](../../docs/assets/handouts/zhangzhishi-20240102/20240102/02.webp)
 
 *图 02 · [回看 02:04](https://www.bilibili.com/video/BV1aw41137VJ/?t=124)*
 
@@ -34,7 +38,9 @@
 
 它的逻辑是这样的，所以我给大家普及一下这些常识，大家看新闻的时候就懂了。
 
-[![2024-01-02 原课件 03](../../docs/assets/handouts/zhangzhishi-20240102/20240102/03.webp)](../../docs/assets/handouts/zhangzhishi-20240102/20240102/03.webp)
+## 燃料电池汽车示范应用
+
+[![2024-01-02 原课件 03 · 燃料电池汽车示范应用](../../docs/assets/handouts/zhangzhishi-20240102/20240102/03.webp)](../../docs/assets/handouts/zhangzhishi-20240102/20240102/03.webp)
 
 *图 03 · [回看 05:13](https://www.bilibili.com/video/BV1aw41137VJ/?t=313)*
 
@@ -56,7 +62,9 @@
 
 绿氢的话就是这个风电和光电转成氢来储存，储能。
 
-[![2024-01-02 原课件 04](../../docs/assets/handouts/zhangzhishi-20240102/20240102/04.webp)](../../docs/assets/handouts/zhangzhishi-20240102/20240102/04.webp)
+## AI、半导体和机器人
+
+[![2024-01-02 原课件 04 · AI、半导体和机器人](../../docs/assets/handouts/zhangzhishi-20240102/20240102/04.webp)](../../docs/assets/handouts/zhangzhishi-20240102/20240102/04.webp)
 
 *图 04 · [回看 08:57](https://www.bilibili.com/video/BV1aw41137VJ/?t=537)*
 

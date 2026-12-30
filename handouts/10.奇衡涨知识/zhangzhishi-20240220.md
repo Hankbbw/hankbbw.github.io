@@ -1,8 +1,10 @@
 # 2024年2月20日 · <wbr>眼里有奇衡，心想事竟成
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Q1421Z7hS/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Q1421Z7hS/)</span>
 
-[![2024-02-20 原课件 01](../../docs/assets/handouts/zhangzhishi-20240220/20240220/01.webp)](../../docs/assets/handouts/zhangzhishi-20240220/20240220/01.webp)
+## 你想听钢炼还是想听炼钢？
+
+[![2024-02-20 原课件 01 · 你想听钢炼还是想听炼钢？](../../docs/assets/handouts/zhangzhishi-20240220/20240220/01.webp)](../../docs/assets/handouts/zhangzhishi-20240220/20240220/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Q1421Z7hS/?t=0)*
 
@@ -22,7 +24,9 @@
 
 那炼钢什么意思？炼钢就是炼钢啊，钢铁冶炼的意思。想听钢炼还是想听炼钢？打在屏幕上。这个封面内涵很丰富的，我不知道你们能够消化多少。
 
-[![2024-02-20 原课件 02](../../docs/assets/handouts/zhangzhishi-20240220/20240220/02.webp)](../../docs/assets/handouts/zhangzhishi-20240220/20240220/02.webp)
+## 等价交换，要想得到，必先失去
+
+[![2024-02-20 原课件 02 · 等价交换，要想得到，必先失去](../../docs/assets/handouts/zhangzhishi-20240220/20240220/02.webp)](../../docs/assets/handouts/zhangzhishi-20240220/20240220/02.webp)
 
 *图 02 · [回看 03:16](https://www.bilibili.com/video/BV1Q1421Z7hS/?t=196)*
 
@@ -30,7 +34,9 @@
 
 要想得到，必先失去，而所得未必与所失等价，但这就是等价交换。已经有点烧脑了，已经有点烧脑了，是吧？可能很多人已经理解不了了，三句话已经烧脑了。所以这是一个神剧啊，跟这个《浪客剑心》，还有什么，对吧？神剧。
 
-[![2024-02-20 原课件 03](../../docs/assets/handouts/zhangzhishi-20240220/20240220/03.webp)](../../docs/assets/handouts/zhangzhishi-20240220/20240220/03.webp)
+## 炼钢和不锈钢外骨骼车身
+
+[![2024-02-20 原课件 03 · 炼钢和不锈钢外骨骼车身](../../docs/assets/handouts/zhangzhishi-20240220/20240220/03.webp)](../../docs/assets/handouts/zhangzhishi-20240220/20240220/03.webp)
 
 *图 03 · [回看 04:25](https://www.bilibili.com/video/BV1Q1421Z7hS/?t=265)*
 
@@ -50,7 +56,9 @@
 
 这些是应用，你一眼看上去，大致上就能够了解炼钢是怎么一回事。这样才为我们后续在讲相关的主题、介绍相关的一些知识、涨知识过程当中打个基础。
 
-[![2024-02-20 原课件 04](../../docs/assets/handouts/zhangzhishi-20240220/20240220/04.webp)](../../docs/assets/handouts/zhangzhishi-20240220/20240220/04.webp)
+## 闷声发大财又叫低知名度成长
+
+[![2024-02-20 原课件 04 · 闷声发大财又叫低知名度成长](../../docs/assets/handouts/zhangzhishi-20240220/20240220/04.webp)](../../docs/assets/handouts/zhangzhishi-20240220/20240220/04.webp)
 
 *图 04 · [回看 08:24](https://www.bilibili.com/video/BV1Q1421Z7hS/?t=504)*
 
@@ -60,4 +68,4 @@
 
 ---
 
-[← 上一篇](zhangzhishi-20240827.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20240130.md)
+[← 上一篇](zhangzhishi-20240225.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20240130.md)

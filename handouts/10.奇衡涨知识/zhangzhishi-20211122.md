@@ -1,8 +1,10 @@
 # 2021年11月22日 · <wbr>冬躁是什么意思？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1yF411h7dU/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1yF411h7dU/)</span>
 
-[![2021-11-22 原课件 01](../../docs/assets/handouts/zhangzhishi-20211122/20211122/01.webp)](../../docs/assets/handouts/zhangzhishi-20211122/20211122/01.webp)
+## 冬躁是什么意思？
+
+[![2021-11-22 原课件 01 · 冬躁是什么意思？](../../docs/assets/handouts/zhangzhishi-20211122/20211122/01.webp)](../../docs/assets/handouts/zhangzhishi-20211122/20211122/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1yF411h7dU/?t=0)*
 
@@ -13,6 +15,10 @@
 另外一种理解是躁动。这个汉语言博大精深的，躁动。那个躁动怎么样去描述呢？这个其实它是一种心理活动。心理活动，尤其是一种群体的心理活动，你是很难具体地、详细地描述出来的。那么为了跟大家表达清楚冬躁的内心活动、群体内心活动是怎么样子的，我们就来看一下这个图。
 
 这个图，大家看到一个，这个图是什么呢？大家可以把你们的想法打在屏幕上。这个图我个人认为就最能够表达冬躁是什么意思了，我不知道你们能不能get到这个意思。
+
+### 水库的水奔涌而下
+
+*[回看 01:50](https://www.bilibili.com/video/BV1yF411h7dU/?t=110)*
 
 就是首先我们看到，这里是一个水库，对吧？水库。然后当水库的闸门打开的时候，你会看到这个水库的水奔涌而下，是吧？这种奔涌的状态就是冬躁这个词里面，在躁动这一层意思里面的一个比较形象的一个表达了。
 

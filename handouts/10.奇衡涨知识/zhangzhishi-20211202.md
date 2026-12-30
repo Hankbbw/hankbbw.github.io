@@ -1,8 +1,10 @@
 # 2021年12月2日 · <wbr>你的江湖是否已经人手一本《葵花宝典》？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV14q4y1z7er/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV14q4y1z7er/)</span>
 
-[![2021-12-02 原课件 01](../../docs/assets/handouts/zhangzhishi-20211202/20211202/01.webp)](../../docs/assets/handouts/zhangzhishi-20211202/20211202/01.webp)
+## 卷商，内卷的卷，智商的商
+
+[![2021-12-02 原课件 01 · 卷商，内卷的卷，智商的商](../../docs/assets/handouts/zhangzhishi-20211202/20211202/01.webp)](../../docs/assets/handouts/zhangzhishi-20211202/20211202/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV14q4y1z7er/?t=0)*
 
@@ -14,7 +16,9 @@
 
 话说古有稼轩年少，为赋新词强说愁。今有奇衡奔四，为说愁强赋新词。硬是造了一个新词出来。我们就来讨论一下，在当今的商业社会里面，当这个市场规模达到阶段性的瓶颈的时候，我们就会发现，哎，很多的参与的一个，这个市场的参与者，突然间这个卷商就提升了。
 
-[![2021-12-02 原课件 02](../../docs/assets/handouts/zhangzhishi-20211202/20211202/02.webp)](../../docs/assets/handouts/zhangzhishi-20211202/20211202/02.webp)
+## 什么是“内卷”？
+
+[![2021-12-02 原课件 02 · 什么是“内卷”？](../../docs/assets/handouts/zhangzhishi-20211202/20211202/02.webp)](../../docs/assets/handouts/zhangzhishi-20211202/20211202/02.webp)
 
 *图 02 · [回看 01:38](https://www.bilibili.com/video/BV14q4y1z7er/?t=98)*
 
@@ -28,7 +32,9 @@
 
 这个就是内卷的状态了，通常是在一个行业遇到这个发展天花板的时候，或者说阶段天花板的时候，就会这样子。
 
-[![2021-12-02 原课件 03](../../docs/assets/handouts/zhangzhishi-20211202/20211202/03.webp)](../../docs/assets/handouts/zhangzhishi-20211202/20211202/03.webp)
+## 坐商、行商、卷商
+
+[![2021-12-02 原课件 03 · 坐商、行商、卷商](../../docs/assets/handouts/zhangzhishi-20211202/20211202/03.webp)](../../docs/assets/handouts/zhangzhishi-20211202/20211202/03.webp)
 
 *图 03 · [回看 03:39](https://www.bilibili.com/video/BV14q4y1z7er/?t=219)*
 
@@ -46,7 +52,9 @@
 
 那么卷商的话，基本上它的逻辑就是走别人的路，让别人无路可走，胜者为王。这就是卷商，这个不需要专门去培育的，当市场达到一定阶段的时候，里面的参与者就会无师自通。
 
-[![2021-12-02 原课件 04](../../docs/assets/handouts/zhangzhishi-20211202/20211202/04.webp)](../../docs/assets/handouts/zhangzhishi-20211202/20211202/04.webp)
+## 收费点还卖包子的年卡
+
+[![2021-12-02 原课件 04 · 收费点还卖包子的年卡](../../docs/assets/handouts/zhangzhishi-20211202/20211202/04.webp)](../../docs/assets/handouts/zhangzhishi-20211202/20211202/04.webp)
 
 *图 04 · [回看 06:55](https://www.bilibili.com/video/BV14q4y1z7er/?t=415)*
 

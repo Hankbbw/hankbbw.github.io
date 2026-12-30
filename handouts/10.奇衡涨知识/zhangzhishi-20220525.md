@@ -1,8 +1,10 @@
 # 2022年5月25日 · <wbr>爱彼迎暂别，“散装酒店”业洗牌
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1LY4y1B7kY/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1LY4y1B7kY/)</span>
 
-[![2022-05-25 原课件 01](../../docs/assets/handouts/zhangzhishi-20220525/20220525/01.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/01.webp)
+## “散装酒店”行业洗牌
+
+[![2022-05-25 原课件 01 · “散装酒店”行业洗牌](../../docs/assets/handouts/zhangzhishi-20220525/20220525/01.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1LY4y1B7kY/?t=0)*
 
@@ -12,7 +14,9 @@
 
 我一向都不会正儿八经地用民宿这个词的，因为你要把它放在同一个领域里面去比较的话，就是传统酒店、连锁酒店跟散装酒店，逻辑就顺了。好，那我们的吉祥物依然是“白鹭飞处，吾等驻足”之中的白鹭。那么到了5月份之后，我们就变成“白鹭飞处，胜券在握”了，对吧？
 
-[![2022-05-25 原课件 02](../../docs/assets/handouts/zhangzhishi-20220525/20220525/02.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/02.webp)
+## 爱彼迎暂停中国大陆地区房源和体验服务
+
+[![2022-05-25 原课件 02 · 爱彼迎暂停中国大陆地区房源和体验服务](../../docs/assets/handouts/zhangzhishi-20220525/20220525/02.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/02.webp)
 
 *图 02 · [回看 01:23](https://www.bilibili.com/video/BV1LY4y1B7kY/?t=83)*
 
@@ -38,7 +42,9 @@
 
 只不过这个过程当中，我们怎么看这些问题，然后谁受益，这些是我们要考虑的事情，对不对？
 
-[![2022-05-25 原课件 03](../../docs/assets/handouts/zhangzhishi-20220525/20220525/03.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/03.webp)
+## 共享民宿等于散装酒店
+
+[![2022-05-25 原课件 03 · 共享民宿等于散装酒店](../../docs/assets/handouts/zhangzhishi-20220525/20220525/03.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/03.webp)
 
 *图 03 · [回看 06:08](https://www.bilibili.com/video/BV1LY4y1B7kY/?t=368)*
 
@@ -68,7 +74,9 @@
 
 这个Airbnb的话最先做，所以的话它利用互联网的这个传播速度，规模瞬间就做起来了。但是你说在，比如说我们国内这样的一个区域性的市场，有大把的这个巨头可以跟它竞争了，对吧？
 
-[![2022-05-25 原课件 04](../../docs/assets/handouts/zhangzhishi-20220525/20220525/04.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/04.webp)
+## 平均一个员工运营800套房屋
+
+[![2022-05-25 原课件 04 · 平均一个员工运营800套房屋](../../docs/assets/handouts/zhangzhishi-20220525/20220525/04.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/04.webp)
 
 *图 04 · [回看 11:59](https://www.bilibili.com/video/BV1LY4y1B7kY/?t=719)*
 
@@ -80,7 +88,9 @@
 
 那么这个爱彼迎的话，它的这个合作模式，众包和共享经济，这个就很容易去理解了。但是你如果要这个用户体验非常好，你是必须要有管理和直接介入过程管理的，最重要是介入过程管理。就是遇到什么问题的时候有专人去响应，而不是事后去投诉。
 
-[![2022-05-25 原课件 05](../../docs/assets/handouts/zhangzhishi-20220525/20220525/05.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/05.webp)
+## 民宿房东们何去何从？
+
+[![2022-05-25 原课件 05 · 民宿房东们何去何从？](../../docs/assets/handouts/zhangzhishi-20220525/20220525/05.webp)](../../docs/assets/handouts/zhangzhishi-20220525/20220525/05.webp)
 
 *图 05 · [回看 13:56](https://www.bilibili.com/video/BV1LY4y1B7kY/?t=836)*
 

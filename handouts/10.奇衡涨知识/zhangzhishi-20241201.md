@@ -1,8 +1,10 @@
 # 2024年12月1日 · <wbr>新零售的答案是什么？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1vvzsYeEHp/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1vvzsYeEHp/)</span>
 
-[![2024-12-01 原课件 01](../../docs/assets/handouts/zhangzhishi-20241201/20241201/01.webp)](../../docs/assets/handouts/zhangzhishi-20241201/20241201/01.webp)
+## 新零售的答案是什么？
+
+[![2024-12-01 原课件 01 · 新零售的答案是什么？](../../docs/assets/handouts/zhangzhishi-20241201/20241201/01.webp)](../../docs/assets/handouts/zhangzhishi-20241201/20241201/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1vvzsYeEHp/?t=0)*
 
@@ -16,7 +18,9 @@
 
 那么封面依然是这个U，U到了Prepare for the worst and hope for the best这个阶段。你只要心中念着这句话，你就不容易出错。如果你太乐观或者太悲观，你就会错，一错再错。好吧？话丢在这里了，我们开始。
 
-[![2024-12-01 原课件 02](../../docs/assets/handouts/zhangzhishi-20241201/20241201/02.webp)](../../docs/assets/handouts/zhangzhishi-20241201/20241201/02.webp)
+## 大润发的平价心智与比价系统
+
+[![2024-12-01 原课件 02 · 大润发的平价心智与比价系统](../../docs/assets/handouts/zhangzhishi-20241201/20241201/02.webp)](../../docs/assets/handouts/zhangzhishi-20241201/20241201/02.webp)
 
 *图 02 · [回看 02:00](https://www.bilibili.com/video/BV1vvzsYeEHp/?t=120)*
 
@@ -46,7 +50,9 @@
 
 那么特色货源它的重要性体现在哪里呢？
 
-[![2024-12-01 原课件 03](../../docs/assets/handouts/zhangzhishi-20241201/20241201/03.webp)](../../docs/assets/handouts/zhangzhishi-20241201/20241201/03.webp)
+## 希腊酸奶，先有货，后有客
+
+[![2024-12-01 原课件 03 · 希腊酸奶，先有货，后有客](../../docs/assets/handouts/zhangzhishi-20241201/20241201/03.webp)](../../docs/assets/handouts/zhangzhishi-20241201/20241201/03.webp)
 
 *图 03 · [回看 08:26](https://www.bilibili.com/video/BV1vvzsYeEHp/?t=506)*
 
@@ -68,6 +74,10 @@
 
 但后来出现了这个新的品牌，在美国自己的品牌，它的创始人是一个土耳其人，他本身的家族就有一座小型的奶牛场。哎，这告诉我们人家本身有这个基础，知道这个生意怎么做的。
 
+### 70万美元买下了卡夫出售的牛奶厂
+
+*[回看 12:30](https://www.bilibili.com/video/BV1vvzsYeEHp/?t=750)*
+
 然后05年的时候，注意这个时间点，05年，后面会讲。那70万美元买下了卡夫出售的牛奶厂，经营不善嘛，就出售。然后把资格最老的四位老员工作为初期员工留下来了，制定了配方。所以老员工才是一个公司的宝。
 
 你像现在那些公司，是吧？所谓的优化是先拿老员工来开刀，这个是行业里面，各行各业里面，不对的。这老板没有意识到这一点，他只看到降低成本，他没有意识到经过多年沉淀，这些老员工有很多想法可能是为这个公司、自己公司打开局面的一个切入点，但是老板不想这个事情。
@@ -77,6 +87,10 @@
 然后2007年启动生意，也就是说他搞了两年，恢复生产线，研究配方。然后他一启动生意就大卖，为什么？因为这个希腊最大的乳品公司Fage它已经培育了市场，用了将近十年的时间，七年，七到十年的时间培育了美国市场，让美国人觉得这个希腊酸奶当时就是一个很高端的东西。
 
 然后这家新的品牌把一个很高端的东西，它的定价只比普通酸奶高一点点，然后又远低于Fage的定价。然后它不像Fage那样，Fage是放在这个特产店、小众的渠道，但是这个新的品牌，它会放在主流超市的乳制品区。
+
+### 主流超市的进场费
+
+*[回看 14:47](https://www.bilibili.com/video/BV1vvzsYeEHp/?t=887)*
 
 然后你说主流超市的进场费很贵哦。没错了，这个就是零售商为什么没落的原因。国内零售商它进场费越来越贵，为什么？它会说这货架就只有这个位置了，你们各个品牌来竞争吧，价高者得。价高者得，最后他会把这个成本转嫁给消费者，偷工减料咯，对吧？不注重研发咯，就以为占据渠道就OK咯。
 

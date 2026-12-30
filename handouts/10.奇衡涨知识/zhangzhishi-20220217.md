@@ -1,8 +1,10 @@
 # 2022年2月17日 · <wbr>二师兄的伙食还是有讲究的
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1w44y1p7S8/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1w44y1p7S8/)</span>
 
-[![2022-02-17 原课件 01](../../docs/assets/handouts/zhangzhishi-20220217/20220217/01.webp)](../../docs/assets/handouts/zhangzhishi-20220217/20220217/01.webp)
+## 二师兄的低蛋白日粮
+
+[![2022-02-17 原课件 01 · 二师兄的低蛋白日粮](../../docs/assets/handouts/zhangzhishi-20220217/20220217/01.webp)](../../docs/assets/handouts/zhangzhishi-20220217/20220217/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1w44y1p7S8/?t=0)*
 
@@ -10,7 +12,9 @@
 
 今天晚上我都是主要关注一些豆子、豆粕、二师兄这些新闻，然后发现这个概念可能很多小伙伴不是很清楚，所以的话给大家讲一讲。那么我们的吉祥物依然是白鹭，我们的理念是白鹭飞处，吾等驻足。然后这个常规填空题大家就自觉地打在屏幕上就可以了。
 
-[![2022-02-17 原课件 02](../../docs/assets/handouts/zhangzhishi-20220217/20220217/02.webp)](../../docs/assets/handouts/zhangzhishi-20220217/20220217/02.webp)
+## 低蛋白日粮与饲用氨基酸
+
+[![2022-02-17 原课件 02 · 低蛋白日粮与饲用氨基酸](../../docs/assets/handouts/zhangzhishi-20220217/20220217/02.webp)](../../docs/assets/handouts/zhangzhishi-20220217/20220217/02.webp)
 
 *图 02 · [回看 01:00](https://www.bilibili.com/video/BV1w44y1p7S8/?t=60)*
 

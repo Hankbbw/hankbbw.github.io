@@ -1,8 +1,10 @@
 # 2022年4月26日 · <wbr>242亿补贴
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1pR4y1P7Mh/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1pR4y1P7Mh/)</span>
 
-[![2022-04-26 原课件 01](../../docs/assets/handouts/zhangzhishi-20220426/20220426/01.webp)](../../docs/assets/handouts/zhangzhishi-20220426/20220426/01.webp)
+## 242亿补贴
+
+[![2022-04-26 原课件 01 · 242亿补贴](../../docs/assets/handouts/zhangzhishi-20220426/20220426/01.webp)](../../docs/assets/handouts/zhangzhishi-20220426/20220426/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1pR4y1P7Mh/?t=0)*
 
@@ -16,7 +18,9 @@
 
 那么副标题是什么？如果载我到目的地的交通工具只有过山车，那么我也会毫不犹豫地上车。你有没有这样的这个胸怀啊？有没有这样的一个激情啊，是吧？有没有这样的韧性，对不对？你千万不要说遇到困难了就半途而废，如果你遇到困难就半途而废，还不如一开始就啥都别干了，对不对？
 
-[![2022-04-26 原课件 02](../../docs/assets/handouts/zhangzhishi-20220426/20220426/02.webp)](../../docs/assets/handouts/zhangzhishi-20220426/20220426/02.webp)
+## 公共领域车辆全面电动化试点
+
+[![2022-04-26 原课件 02 · 公共领域车辆全面电动化试点](../../docs/assets/handouts/zhangzhishi-20220426/20220426/02.webp)](../../docs/assets/handouts/zhangzhishi-20220426/20220426/02.webp)
 
 *图 02 · [回看 02:14](https://www.bilibili.com/video/BV1pR4y1P7Mh/?t=134)*
 

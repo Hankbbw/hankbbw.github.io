@@ -1,8 +1,10 @@
 # 2026年10月2日 · <wbr>做生意没赚到钱往往是没占据生态位
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Cgam6XEtv/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Cgam6XEtv/)</span>
 
-[![2026-10-02 原课件 01](../../docs/assets/handouts/zhangzhishi-20261002/20261002/01.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/01.webp)
+## 财富在四个环节的生态位
+
+[![2026-10-02 原课件 01 · 财富在四个环节的生态位](../../docs/assets/handouts/zhangzhishi-20261002/20261002/01.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=0)*
 
@@ -20,7 +22,9 @@
 
 然后看到封面，封面是这个，有一个很出名的美国小哥，专门去采访那些富人是怎么样赚到第一桶金，怎么样致富的，还有一些什么话要留给这个年轻人们，是吧？我觉得这个节目也挺不错的。然后最近偶尔看到他一期跑到中国香港，里面有一些采访的内容，我觉得挺有这个价值给大家分享一下的。然后结合什么？结合《千刀千法》，结合这个奇衡DK商流链来给大家讲一些实际的例子。
 
-[![2026-10-02 原课件 02](../../docs/assets/handouts/zhangzhishi-20261002/20261002/02.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/02.webp)
+## 您赚到第一个百万时多大年纪？
+
+[![2026-10-02 原课件 02 · 您赚到第一个百万时多大年纪？](../../docs/assets/handouts/zhangzhishi-20261002/20261002/02.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/02.webp)
 
 *图 02 · [回看 03:14](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=194)*
 
@@ -30,7 +34,9 @@
 
 但是你如果单纯看这些采访的话，可能你缺乏提炼，你根本看不懂它背后的一些干货。尤其是这些人的回答，是吧？这些人回答有一些是忽悠，但有一些又很真诚，很有这个借鉴和学习的价值。好，在学习之前，请把“坚持学习”打在屏幕上，好吧？
 
-[![2026-10-02 原课件 03](../../docs/assets/handouts/zhangzhishi-20261002/20261002/03.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/03.webp)
+## 囤货、市场供求与消费者的需求
+
+[![2026-10-02 原课件 03 · 囤货、市场供求与消费者的需求](../../docs/assets/handouts/zhangzhishi-20261002/20261002/03.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/03.webp)
 
 *图 03 · [回看 04:19](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=259)*
 
@@ -44,7 +50,9 @@
 
 如果你不慢慢囤货，或者也不看这个市场的供求，也不看消费者的这个需求，以及最近的消费者在追捧什么，是吧？那么你就怎么样？那么你就呵呵，是吧？就成为我餐桌上的菜了，是吧？但是相比之下我比较喜欢吃这个滑蛋，这个滑蛋拌饭可好吃了。
 
-[![2026-10-02 原课件 04](../../docs/assets/handouts/zhangzhishi-20261002/20261002/04.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/04.webp)
+## 坚持学习究竟是要学什么？
+
+[![2026-10-02 原课件 04 · 坚持学习究竟是要学什么？](../../docs/assets/handouts/zhangzhishi-20261002/20261002/04.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/04.webp)
 
 *图 04 · [回看 06:21](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=381)*
 
@@ -66,13 +74,17 @@
 
 但是很多小伙伴觉得太基础了。
 
-[![2026-10-02 原课件 05](../../docs/assets/handouts/zhangzhishi-20261002/20261002/05.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/05.webp)
+## 玉米老师与奇衡DK的健康社交大本营
+
+[![2026-10-02 原课件 05 · 玉米老师与奇衡DK的健康社交大本营](../../docs/assets/handouts/zhangzhishi-20261002/20261002/05.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/05.webp)
 
 *图 05 · [回看 09:46](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=586)*
 
 然后这个是吃好睡好的玉米，玉米老师，在B站这里和我一起建这个健康社交大本营。欢迎大家去关注。后续等她五千粉以后的话，我会再更新一个这个《医疗后市场与老龄化社会大健康消费》这个系列的第二部分，就是我的一些调研的笔记就全部放在那边了，就大健康的放那边。
 
-[![2026-10-02 原课件 06](../../docs/assets/handouts/zhangzhishi-20261002/20261002/06.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/06.webp)
+## 生产、分配、交换和消费的生态位
+
+[![2026-10-02 原课件 06 · 生产、分配、交换和消费的生态位](../../docs/assets/handouts/zhangzhishi-20261002/20261002/06.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/06.webp)
 
 *图 06 · [回看 10:12](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=612)*
 
@@ -89,6 +101,10 @@
 好，这里货币资本、生产资本、商品资本。很多人只是知道，我需要资本，但是不知道资本还可以这样分。很多人就觉得资本就是钱咯，对吧？那你知不知道资本跟钱的区别是什么呢？你比如说你十块钱，那叫什么？钱咯，现金咯。但是你够不够资本的门槛呢？不够。有一些生意一开始要验资，五十万、一百万、三百万，你没达到，那你做不了这些生意。所以你手上那个钱就不是资本了，理解吗？
 
 所以你现金、收入、储蓄，要形成资本，你需要有一个积累的过程。但很多人没有这个积累的过程，而是消费去了。当然适当的消费我认为是OK的，因为你人生的意义不在于攒钱，财富变多，对吧？你看巴菲特，因为他人生的意义还有很多的，不仅仅是为了这个财富积累的。所以你们要知道，消费是，适度的消费是OK的，鼓励的。
+
+### 资本和资料之间怎么样去转换？
+
+*[回看 13:04](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=784)*
 
 那么这两者之间的一个，还有就是生产资料和消费资料，资本和资料之间怎么样去转换，然后在过程当中怎么产生生态位呢？这个应该是你们在其他的书上应该是没看到过的。来，给你们看一看，这些也是我个人的经验总结。
 
@@ -116,6 +132,10 @@
 
 所以什么打品牌啊，什么什么做品牌营销啊，最直观的你就是做了包装这个环节。你还有仓储、物流，你还要发货、交付，对不对？你要囤货啊。所以你不要觉得包装、仓储、物流这个不重要。很多的老板他轻资产，他发家就是设计一个漂亮的Logo，写文案，设计各种包装，是吧？所以为什么你发现很多专利，它有外观专利呢？所以不要小看这个生态位，好吧？
 
+### 销售是最轻资产的生态位
+
+*[回看 19:31](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=1171)*
+
 好，然后就销售了。销售是最轻资产的这样的一个生态位，所以为什么我要讲《千刀千法》？我一直认为就业问题最核心的是什么？缺乏创业者，而不是缺乏岗位，工作岗位。你创业者源源不断地产生，你在一个城市，在一个产业集群里面源源不断地产生创业者，你就有源源不断的工作岗位提供，你就有这种组织去结合劳动力的需求。你没有创业者，没有企业家，那你怎么会创造岗位呢？岗位是收缩的嘛，大家都想打工，对不对？
 
 那么这个销售就是轻资产的这样一个生态位，所以很多很多的老板、创业者都是从这个销售开始的。但是我们可以看到，很多很多的人他对营销、销售、推销，他有很深的成见，甚至不屑于做这个事情。但是你如果看过那个小哥采访美国的那些百万富翁、千万富翁、亿万富翁，你就知道他们很骄傲于自己的营销能力。
@@ -138,7 +158,9 @@
 
 所以你没有定价权的话，你没有卡住生态位，那就不行了，对吧？就是你销售那个环节你高度依赖于一个大甲方，这个大甲方说了算。理解了吧？所以你财富在这种供需博弈当中你积累不了，就是因为你没有卡住生态位，你生态位被别人卡住了。
 
-[![2026-10-02 原课件 07](../../docs/assets/handouts/zhangzhishi-20261002/20261002/07.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/07.webp)
+## 中国各行业的蛋糕究竟有多大？
+
+[![2026-10-02 原课件 07 · 中国各行业的蛋糕究竟有多大？](../../docs/assets/handouts/zhangzhishi-20261002/20261002/07.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/07.webp)
 
 *图 07 · [回看 25:01](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=1501)*
 
@@ -154,7 +176,9 @@
 
 所以你们要这样子去思考，来审慎地，对吧？去谋划自己的人生路。不要闷头发呆，或者说也不要自暴自弃，对吧？日子要好好过，但你不能纯过日子，你必须要振作有为啊。
 
-[![2026-10-02 原课件 08](../../docs/assets/handouts/zhangzhishi-20261002/20261002/08.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/08.webp)
+## 自成一市，成为直连供需的关键节点
+
+[![2026-10-02 原课件 08 · 自成一市，成为直连供需的关键节点](../../docs/assets/handouts/zhangzhishi-20261002/20261002/08.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/08.webp)
 
 *图 08 · [回看 27:46](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=1666)*
 
@@ -182,7 +206,9 @@ Niche，niche。也有人读“尼取”，但是这个它原来发音是“尼�
 
 我举这个例子是为了说明你作为一个销售，你要自己成为一个直连供需的关键节点。简单来说你就是自己做市，做市商，market making，然后，是吧？把非标准化的东西标准化，连接供需，就是这样。这个才是《千刀千法》的精髓，它不是教你怎么把一个东西忽悠人家卖出去。不是，好吧？
 
-[![2026-10-02 原课件 09](../../docs/assets/handouts/zhangzhishi-20261002/20261002/09.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/09.webp)
+## 圣诞节饰品一站式供应商
+
+[![2026-10-02 原课件 09 · 圣诞节饰品一站式供应商](../../docs/assets/handouts/zhangzhishi-20261002/20261002/09.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/09.webp)
 
 *图 09 · [回看 32:45](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=1965)*
 
@@ -212,7 +238,9 @@ Niche，niche。也有人读“尼取”，但是这个它原来发音是“尼�
 
 那么我问你一个问题，来考考大家。自货场向上游充分延伸之后，掌握了货场跟货源之后，他会不会向下游的渠道、客场、客源延伸，会不会？把你们想法打在屏幕上，如果你们还看到现在的话。会不会？
 
-[![2026-10-02 原课件 10](../../docs/assets/handouts/zhangzhishi-20261002/20261002/10.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/10.webp)
+## 从货源和货场向下游延伸
+
+[![2026-10-02 原课件 10 · 从货源和货场向下游延伸](../../docs/assets/handouts/zhangzhishi-20261002/20261002/10.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/10.webp)
 
 *图 10 · [回看 39:16](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=2356)*
 
@@ -222,7 +250,9 @@ Niche，niche。也有人读“尼取”，但是这个它原来发音是“尼�
 
 是这样的，他现在做的这样。然后他的未来是什么？他未来会向下游去延伸，争取去形成贴牌商业。这个也会对他会更有利。因为你如果有终端零售店的话，你掌握零售价，你能够消化什么？关税啊。你能够有这个终端的零售店，你可以自己定价，稍微提价或者怎么样子去消化关税。
 
-[![2026-10-02 原课件 11](../../docs/assets/handouts/zhangzhishi-20261002/20261002/11.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/11.webp)
+## 零售商的过去与现在
+
+[![2026-10-02 原课件 11 · 零售商的过去与现在](../../docs/assets/handouts/zhangzhishi-20261002/20261002/11.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/11.webp)
 
 *图 11 · [回看 40:43](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=2443)*
 
@@ -238,7 +268,9 @@ Niche，niche。也有人读“尼取”，但是这个它原来发音是“尼�
 
 所以他的客户本身就在做延伸，他不能装作看不见，所以他自己也要延伸。为什么我把这个奇衡DK商流链列出来？其实就为了帮助大家去更好地理解一门生意，然后能够看到它过去、现在和未来，就放在一个模型里面。
 
-[![2026-10-02 原课件 12](../../docs/assets/handouts/zhangzhishi-20261002/20261002/12.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/12.webp)
+## 先验证真实痛点，再去需求发生地扫单
+
+[![2026-10-02 原课件 12 · 先验证真实痛点，再去需求发生地扫单](../../docs/assets/handouts/zhangzhishi-20261002/20261002/12.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/12.webp)
 
 *图 12 · [回看 43:26](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=2606)*
 
@@ -254,7 +286,9 @@ Niche，niche。也有人读“尼取”，但是这个它原来发音是“尼�
 
 然后最后就是实践检验真实需求，可复现、小成本，先验证是否有人愿意付费，而不要拼命地砸钱进去把产品做出来。你先把一个最小可行性产品，用最低的成本试探一下有没有这个需求。没有这个需求你就不要浪费时间了。
 
-[![2026-10-02 原课件 13](../../docs/assets/handouts/zhangzhishi-20261002/20261002/13.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/13.webp)
+## 推销就是让别人愿意对你说“可以”
+
+[![2026-10-02 原课件 13 · 推销就是让别人愿意对你说“可以”](../../docs/assets/handouts/zhangzhishi-20261002/20261002/13.webp)](../../docs/assets/handouts/zhangzhishi-20261002/20261002/13.webp)
 
 *图 13 · [回看 46:03](https://www.bilibili.com/video/BV1Cgam6XEtv/?t=2763)*
 
@@ -268,4 +302,4 @@ Niche，niche。也有人读“尼取”，但是这个它原来发音是“尼�
 
 ---
 
-[← 上一篇](zhangzhishi-20261115.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20260927.md)
+[← 上一篇](zhangzhishi-20261108.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20260927.md)

@@ -38,6 +38,7 @@ function loadPassages() {
       const slug = lesson.source.split('/').at(-2)
       let heading = ''
       for (const [id, text] of window.qhPassages[slug] || []) {
+        if (id.startsWith('replay-section-')) continue
         const section = id.startsWith('section-')
         if (section) heading = text
         lesson.passages.push({id, text, key:fold(text), heading:section ? '小节标题' : heading})
@@ -171,12 +172,31 @@ function clearSearch() {
   find.focus()
 }
 
+const yearLinks = [...document.querySelectorAll('.year-index a')]
+const yearGroups = yearLinks.map(link => document.getElementById(link.hash.slice(1)))
+function markYear() {
+  if (!yearGroups[0]?.offsetWidth) return
+  const at = yearGroups.findLastIndex(group => group.getBoundingClientRect().top <= innerHeight / 4)
+  const active = yearLinks[Math.max(0, at)]
+  if (active.hasAttribute('aria-current')) return
+  for (const link of yearLinks) link.removeAttribute('aria-current')
+  active.setAttribute('aria-current', 'location')
+}
+
 function navigate() {
-  const current = document.getElementById(location.hash.slice(1))?.closest('.directory')
+  const target = document.getElementById(location.hash.slice(1))
+  const current = target?.closest('.directory')
   document.title = current ? current.dataset.name + ' · ' + pageTitle : pageTitle
   if (current) {
+    if (target.matches('.lesson-year')) {
+      target.querySelector('h2').focus({preventScroll:true})
+      target.scrollIntoView()
+      markYear()
+      return
+    }
     current.querySelector('h1').focus({preventScroll:true})
     scrollTo(0, 0)
+    markYear()
     return
   }
   const query = new URLSearchParams(location.hash.slice(1)).get('q')
@@ -213,7 +233,7 @@ document.querySelector('footer a[href="#top"]').addEventListener('click', event 
 })
 document.querySelector('.skip').addEventListener('click', event => {
   event.preventDefault()
-  const heading = document.querySelector('.directory:target h1') || document.querySelector('.opening h1')
+  const heading = document.querySelector('.directory:target h1, .lesson-year:target h2') || document.querySelector('.opening h1')
   heading.tabIndex = -1
   heading.focus({preventScroll:true})
   heading.scrollIntoView()
@@ -223,6 +243,9 @@ find.addEventListener('input', event => { if (!event.isComposing) input() })
 find.addEventListener('compositionend', input)
 document.querySelector('#clear').addEventListener('click', clearSearch)
 addEventListener('hashchange', navigate)
+addEventListener('pageshow', markYear)
+addEventListener('scroll', markYear, {passive:true})
+addEventListener('resize', markYear)
 addEventListener('keydown', event => {
   if (event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return
   if (event.key === '/' && document.activeElement !== find && find.offsetWidth) {

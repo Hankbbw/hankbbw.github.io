@@ -1,8 +1,10 @@
 # 2021年7月5日 · <wbr>信贷会去哪儿？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1FK4y1u7gD/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1FK4y1u7gD/)</span>
 
-[![2021-07-05 原课件 01](../../docs/assets/handouts/zhangzhishi-20210705/20210705/01.webp)](../../docs/assets/handouts/zhangzhishi-20210705/20210705/01.webp)
+## 信贷去哪儿好？
+
+[![2021-07-05 原课件 01 · 信贷去哪儿好？](../../docs/assets/handouts/zhangzhishi-20210705/20210705/01.webp)](../../docs/assets/handouts/zhangzhishi-20210705/20210705/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1FK4y1u7gD/?t=0)*
 
@@ -10,7 +12,9 @@
 
 我才不看这些呢。我在研究这个信贷会投放到哪里去，信贷去哪儿好？这是这节课的一个题目。那么你看到这个配图，这个是我讲的《涨知识》，这些视频，不知不觉也讲了那么多了，大家爬楼辛苦了。
 
-[![2021-07-05 原课件 02](../../docs/assets/handouts/zhangzhishi-20210705/20210705/02.webp)](../../docs/assets/handouts/zhangzhishi-20210705/20210705/02.webp)
+## “房”不胜防？房住不炒！
+
+[![2021-07-05 原课件 02 · “房”不胜防？房住不炒！](../../docs/assets/handouts/zhangzhishi-20210705/20210705/02.webp)](../../docs/assets/handouts/zhangzhishi-20210705/20210705/02.webp)
 
 *图 02 · [回看 00:58](https://www.bilibili.com/video/BV1FK4y1u7gD/?t=58)*
 
@@ -32,7 +36,9 @@
 
 然后房子会在这样的一个机制之下会重估，会重估。然后尽管这个核心地段的一些住宅或者说商业物业，它基本上供不应求的。然后非核心地段的，它要回归到住宅，回归到居住的功能，对吧？所以信贷是不会流向这里的，信贷是不会流向这里的。
 
-[![2021-07-05 原课件 03](../../docs/assets/handouts/zhangzhishi-20210705/20210705/03.webp)](../../docs/assets/handouts/zhangzhishi-20210705/20210705/03.webp)
+## 降低中小微企业融资成本
+
+[![2021-07-05 原课件 03 · 降低中小微企业融资成本](../../docs/assets/handouts/zhangzhishi-20210705/20210705/03.webp)](../../docs/assets/handouts/zhangzhishi-20210705/20210705/03.webp)
 
 *图 03 · [回看 05:41](https://www.bilibili.com/video/BV1FK4y1u7gD/?t=341)*
 
@@ -58,7 +64,9 @@
 
 所以实际上在美国口口声声说要缩表，然后某一些国家，它的央行已经顶不住了，某些国家啊，其他国家要加息。但是我们还没有收紧我们的货币，我们保持稳健中性，水来土掩，我们要有这个信心。
 
-[![2021-07-05 原课件 04](../../docs/assets/handouts/zhangzhishi-20210705/20210705/04.webp)](../../docs/assets/handouts/zhangzhishi-20210705/20210705/04.webp)
+## 自行搜索“消金三恶”，远离负债消费
+
+[![2021-07-05 原课件 04 · 自行搜索“消金三恶”，远离负债消费](../../docs/assets/handouts/zhangzhishi-20210705/20210705/04.webp)](../../docs/assets/handouts/zhangzhishi-20210705/20210705/04.webp)
 
 *图 04 · [回看 11:01](https://www.bilibili.com/video/BV1FK4y1u7gD/?t=661)*
 
@@ -88,4 +96,4 @@
 
 ---
 
-[← 上一篇](zhangzhishi-20210706.md) · [全部讲义](README.md)
+[← 上一篇](zhangzhishi-20210706.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20210402.md)

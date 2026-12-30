@@ -1,8 +1,10 @@
 # 2022年2月11日 · <wbr>It's about time
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1DF411779A/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1DF411779A/)</span>
 
-[![2022-02-11 原课件 01](../../docs/assets/handouts/zhangzhishi-20220211/20220211/01.webp)](../../docs/assets/handouts/zhangzhishi-20220211/20220211/01.webp)
+## It’s about time
+
+[![2022-02-11 原课件 01 · It’s about time](../../docs/assets/handouts/zhangzhishi-20220211/20220211/01.webp)](../../docs/assets/handouts/zhangzhishi-20220211/20220211/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1DF411779A/?t=0)*
 
@@ -16,7 +18,9 @@
 
 那么这个It's about time，放在怎么样的语境里面呢，它才会变成一句金融英语呢？
 
-[![2022-02-11 原课件 02](../../docs/assets/handouts/zhangzhishi-20220211/20220211/02.webp)](../../docs/assets/handouts/zhangzhishi-20220211/20220211/02.webp)
+## 别人恐慌我贪婪，是时候了
+
+[![2022-02-11 原课件 02 · 别人恐慌我贪婪，是时候了](../../docs/assets/handouts/zhangzhishi-20220211/20220211/02.webp)](../../docs/assets/handouts/zhangzhishi-20220211/20220211/02.webp)
 
 *图 02 · [回看 01:51](https://www.bilibili.com/video/BV1DF411779A/?t=111)*
 

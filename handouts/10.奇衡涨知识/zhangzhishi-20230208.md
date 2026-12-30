@@ -1,8 +1,10 @@
 # 2023年2月8日 · <wbr>关于如何打败ChatGPT这件事
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Us4y1Y73L/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Us4y1Y73L/)</span>
 
-[![2023-02-08 原课件 01](../../docs/assets/handouts/zhangzhishi-20230208/20230208/01.webp)](../../docs/assets/handouts/zhangzhishi-20230208/20230208/01.webp)
+## AI在有限范围内寻找最优解
+
+[![2023-02-08 原课件 01 · AI在有限范围内寻找最优解](../../docs/assets/handouts/zhangzhishi-20230208/20230208/01.webp)](../../docs/assets/handouts/zhangzhishi-20230208/20230208/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Us4y1Y73L/?t=0)*
 
@@ -26,7 +28,9 @@
 
 我们的吉祥物依然是白鹭，白鹭飞处，胜券在握。我们来看一下如何打败ChatGPT的两个方案。
 
-[![2023-02-08 原课件 02](../../docs/assets/handouts/zhangzhishi-20230208/20230208/02.webp)](../../docs/assets/handouts/zhangzhishi-20230208/20230208/02.webp)
+## 拔电源，算力背后的本质就是电力
+
+[![2023-02-08 原课件 02 · 拔电源，算力背后的本质就是电力](../../docs/assets/handouts/zhangzhishi-20230208/20230208/02.webp)](../../docs/assets/handouts/zhangzhishi-20230208/20230208/02.webp)
 
 *图 02 · [回看 04:53](https://www.bilibili.com/video/BV1Us4y1Y73L/?t=293)*
 
@@ -54,7 +58,9 @@ OpenAI，OpenAI是这个ChatGPT的发明的公司，它自己统计了自己的�
 
 所以我们是有天然的优势。我们发展人工智能，发展这个下一代的IT技术，我是非常乐观的。
 
-[![2023-02-08 原课件 03](../../docs/assets/handouts/zhangzhishi-20230208/20230208/03.webp)](../../docs/assets/handouts/zhangzhishi-20230208/20230208/03.webp)
+## ChatGPT与Bard相爱相杀
+
+[![2023-02-08 原课件 03 · ChatGPT与Bard相爱相杀](../../docs/assets/handouts/zhangzhishi-20230208/20230208/03.webp)](../../docs/assets/handouts/zhangzhishi-20230208/20230208/03.webp)
 
 *图 03 · [回看 10:03](https://www.bilibili.com/video/BV1Us4y1Y73L/?t=603)*
 
@@ -72,7 +78,9 @@ OpenAI，OpenAI是这个ChatGPT的发明的公司，它自己统计了自己的�
 
 必应就是微软，一直想夺取谷歌的搜索引擎的市场份额。那可能会利用这个ChatGPT的一个流量的效应，去分走谷歌的搜索引擎市场。这个才是现在你们看到的关于ChatGPT国外新闻的本质。
 
-[![2023-02-08 原课件 04](../../docs/assets/handouts/zhangzhishi-20230208/20230208/04.webp)](../../docs/assets/handouts/zhangzhishi-20230208/20230208/04.webp)
+## 有一定逻辑的复制粘贴
+
+[![2023-02-08 原课件 04 · 有一定逻辑的复制粘贴](../../docs/assets/handouts/zhangzhishi-20230208/20230208/04.webp)](../../docs/assets/handouts/zhangzhishi-20230208/20230208/04.webp)
 
 *图 04 · [回看 12:47](https://www.bilibili.com/video/BV1Us4y1Y73L/?t=767)*
 

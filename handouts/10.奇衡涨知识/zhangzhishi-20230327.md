@@ -1,8 +1,10 @@
 # 2023年3月27日 · <wbr>“帮主，着火了！”一起重温《大话西游》低调灭火名场面
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1UY4y1S72S/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1UY4y1S72S/)</span>
 
-[![2023-03-27 原课件 01](../../docs/assets/handouts/zhangzhishi-20230327/20230327/01.webp)](../../docs/assets/handouts/zhangzhishi-20230327/20230327/01.webp)
+## 《大话西游》里的“帮主，着火了！”
+
+[![2023-03-27 原课件 01 · 《大话西游》里的“帮主，着火了！”](../../docs/assets/handouts/zhangzhishi-20230327/20230327/01.webp)](../../docs/assets/handouts/zhangzhishi-20230327/20230327/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1UY4y1S72S/?t=0)*
 
@@ -14,7 +16,9 @@
 
 人年纪大了你就会知道，哎，经历的事情多了，什么场面没见过呢？但是你不要掉以轻心哦。就好像你不要以为一身都是这个隐身符，你就可以去偷袭蜘蛛精了哦。
 
-[![2023-03-27 原课件 02](../../docs/assets/handouts/zhangzhishi-20230327/20230327/02.webp)](../../docs/assets/handouts/zhangzhishi-20230327/20230327/02.webp)
+## 至尊宝团队的低调灭火
+
+[![2023-03-27 原课件 02 · 至尊宝团队的低调灭火](../../docs/assets/handouts/zhangzhishi-20230327/20230327/02.webp)](../../docs/assets/handouts/zhangzhishi-20230327/20230327/02.webp)
 
 *图 02 · [回看 01:25](https://www.bilibili.com/video/BV1UY4y1S72S/?t=85)*
 
@@ -28,7 +32,9 @@
 
 所以的话，我们要珍惜我们所在的一个相对稳健的一个环境，可以适合大家去成长。你像这个鲍威尔那边的那个状况，会怎么样？
 
-[![2023-03-27 原课件 03](../../docs/assets/handouts/zhangzhishi-20230327/20230327/03.webp)](../../docs/assets/handouts/zhangzhishi-20230327/20230327/03.webp)
+## 割了吧，都烧焦了！
+
+[![2023-03-27 原课件 03 · 割了吧，都烧焦了！](../../docs/assets/handouts/zhangzhishi-20230327/20230327/03.webp)](../../docs/assets/handouts/zhangzhishi-20230327/20230327/03.webp)
 
 *图 03 · [回看 03:42](https://www.bilibili.com/video/BV1UY4y1S72S/?t=222)*
 
@@ -36,7 +42,9 @@
 
 当然这已经是万般无奈了，但是也是大家的心声。大家到最后，不要搞到最后才无奈地说一句，“留着吧，脆是脆了点”，是吧？那黄子华是怎么说呢？黄子华说“输少当赢咯”，再输的话就输剩少一点点就当赢咯，输剩少少当赢咯，是吧？
 
-[![2023-03-27 原课件 04](../../docs/assets/handouts/zhangzhishi-20230327/20230327/04.webp)](../../docs/assets/handouts/zhangzhishi-20230327/20230327/04.webp)
+## 戴上金刚圈，做你的斗战胜佛
+
+[![2023-03-27 原课件 04 · 戴上金刚圈，做你的斗战胜佛](../../docs/assets/handouts/zhangzhishi-20230327/20230327/04.webp)](../../docs/assets/handouts/zhangzhishi-20230327/20230327/04.webp)
 
 *图 04 · [回看 04:45](https://www.bilibili.com/video/BV1UY4y1S72S/?t=285)*
 

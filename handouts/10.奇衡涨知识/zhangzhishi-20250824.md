@@ -1,8 +1,10 @@
 # 2025年8月24日 · <wbr>去结婚吧！市场会自己照顾自己，你先照顾好你自己！
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1t7eLzdEse/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1t7eLzdEse/)</span>
 
-[![2025-08-24 原课件 01](../../docs/assets/handouts/zhangzhishi-20250824/20250824/01.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/01.webp)
+## 去结婚吧！你先照顾好你自己
+
+[![2025-08-24 原课件 01 · 去结婚吧！你先照顾好你自己](../../docs/assets/handouts/zhangzhishi-20250824/20250824/01.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1t7eLzdEse/?t=0)*
 
@@ -24,7 +26,9 @@
 
 所以小伙伴们在力所能及的前提之下，要助我一臂之力。具体的攻略你可以看动态，动态置顶，给了一个攻略，是吧？好，我们开始了。
 
-[![2025-08-24 原课件 02](../../docs/assets/handouts/zhangzhishi-20250824/20250824/02.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/02.webp)
+## 年货、年馅与年糕
+
+[![2025-08-24 原课件 02 · 年货、年馅与年糕](../../docs/assets/handouts/zhangzhishi-20250824/20250824/02.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/02.webp)
 
 *图 02 · [回看 03:31](https://www.bilibili.com/video/BV1t7eLzdEse/?t=211)*
 
@@ -48,7 +52,9 @@
 
 所以其实我们是做很长期的这种社会观察的，研究社会，研究需求，最后才研究市场，不要老盯着市场。
 
-[![2025-08-24 原课件 03](../../docs/assets/handouts/zhangzhishi-20250824/20250824/03.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/03.webp)
+## 跟谁学，有没有学以致用？
+
+[![2025-08-24 原课件 03 · 跟谁学，有没有学以致用？](../../docs/assets/handouts/zhangzhishi-20250824/20250824/03.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/03.webp)
 
 *图 03 · [回看 07:39](https://www.bilibili.com/video/BV1t7eLzdEse/?t=459)*
 
@@ -58,7 +64,9 @@
 
 那么至于他说什么时候开始学习，或者说还有一些小伙伴说，哎，早点认识老师就好了。跟大家说一下，关于跟我学习你有两个最佳的时间，一个是2020年我刚开始在更新这些免费公开课的时候，最好的时间，另一个最好的时间就是现在了。
 
-[![2025-08-24 原课件 04](../../docs/assets/handouts/zhangzhishi-20250824/20250824/04.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/04.webp)
+## 结婚成本、安家成本与生养成本
+
+[![2025-08-24 原课件 04 · 结婚成本、安家成本与生养成本](../../docs/assets/handouts/zhangzhishi-20250824/20250824/04.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/04.webp)
 
 *图 04 · [回看 08:58](https://www.bilibili.com/video/BV1t7eLzdEse/?t=538)*
 
@@ -78,7 +86,9 @@
 
 因为现在就是这个三项成本来说，整体都是比较低的。但是你也不要有投机的心态，说未来会不会更低呢？你不要等，遇到对的人，遇到合适的人，就要赶紧抓住机会。
 
-[![2025-08-24 原课件 05](../../docs/assets/handouts/zhangzhishi-20250824/20250824/05.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/05.webp)
+## 人口和收入是影响消费的两个关键因素
+
+[![2025-08-24 原课件 05 · 人口和收入是影响消费的两个关键因素](../../docs/assets/handouts/zhangzhishi-20250824/20250824/05.webp)](../../docs/assets/handouts/zhangzhishi-20250824/20250824/05.webp)
 
 *图 05 · [回看 12:14](https://www.bilibili.com/video/BV1t7eLzdEse/?t=734)*
 

@@ -1,8 +1,10 @@
 # 2022年6月22日 · <wbr>血法师可以不用，但血制品不得不用
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV19t4y1h7w4/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV19t4y1h7w4/)</span>
 
-[![2022-06-22 原课件 01](../../docs/assets/handouts/zhangzhishi-20220622/20220622/01.webp)](../../docs/assets/handouts/zhangzhishi-20220622/20220622/01.webp)
+## 血法镇楼，聊聊血制品
+
+[![2022-06-22 原课件 01 · 血法镇楼，聊聊血制品](../../docs/assets/handouts/zhangzhishi-20220622/20220622/01.webp)](../../docs/assets/handouts/zhangzhishi-20220622/20220622/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV19t4y1h7w4/?t=0)*
 
@@ -26,7 +28,9 @@
 
 反正这些技能以前觉得没什么用的，但现在如果是玩人族的话，还是会首发这个火法。毕竟什么山丘、大法师那些已经用到想吐了。然后火法的话，因为它难，所以就更有乐趣，是吧？所以人生就变得越来越有追求。血法镇楼。
 
-[![2022-06-22 原课件 02](../../docs/assets/handouts/zhangzhishi-20220622/20220622/02.webp)](../../docs/assets/handouts/zhangzhishi-20220622/20220622/02.webp)
+## 血浆中的蛋白质与血液制品
+
+[![2022-06-22 原课件 02 · 血浆中的蛋白质与血液制品](../../docs/assets/handouts/zhangzhishi-20220622/20220622/02.webp)](../../docs/assets/handouts/zhangzhishi-20220622/20220622/02.webp)
 
 *图 02 · [回看 04:06](https://www.bilibili.com/video/BV19t4y1h7w4/?t=246)*
 
@@ -34,7 +38,9 @@
 
 然后血制品的这个行业发展了那么多年了，现在是不足30家。那么头部的几家占到全国的血浆采集量60%左右，就是这个行业集中度还是蛮高的。
 
-[![2022-06-22 原课件 03](../../docs/assets/handouts/zhangzhishi-20220622/20220622/03.webp)](../../docs/assets/handouts/zhangzhishi-20220622/20220622/03.webp)
+## 血液制品为什么长期供不应求？
+
+[![2022-06-22 原课件 03 · 血液制品为什么长期供不应求？](../../docs/assets/handouts/zhangzhishi-20220622/20220622/03.webp)](../../docs/assets/handouts/zhangzhishi-20220622/20220622/03.webp)
 
 *图 03 · [回看 04:51](https://www.bilibili.com/video/BV19t4y1h7w4/?t=291)*
 
@@ -44,7 +50,9 @@
 
 然后第二个就是滥用。很多健康的人以为这个血液制品有什么神奇功效，所以就主动地去注射这些东西。这个应该是科幻片看多了，科幻片看多了。
 
-[![2022-06-22 原课件 04](../../docs/assets/handouts/zhangzhishi-20220622/20220622/04.webp)](../../docs/assets/handouts/zhangzhishi-20220622/20220622/04.webp)
+## 采集血浆、入库与生产、销售
+
+[![2022-06-22 原课件 04 · 采集血浆、入库与生产、销售](../../docs/assets/handouts/zhangzhishi-20220622/20220622/04.webp)](../../docs/assets/handouts/zhangzhishi-20220622/20220622/04.webp)
 
 *图 04 · [回看 06:02](https://www.bilibili.com/video/BV19t4y1h7w4/?t=362)*
 

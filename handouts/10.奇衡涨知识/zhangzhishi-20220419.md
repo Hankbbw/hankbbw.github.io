@@ -1,8 +1,10 @@
 # 2022年4月19日 · <wbr>我再问你一次，今年你买不买家电？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1qu411y7TB/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1qu411y7TB/)</span>
 
-[![2022-04-19 原课件 01](../../docs/assets/handouts/zhangzhishi-20220419/20220419/01.webp)](../../docs/assets/handouts/zhangzhishi-20220419/20220419/01.webp)
+## 家电的报废高峰
+
+[![2022-04-19 原课件 01 · 家电的报废高峰](../../docs/assets/handouts/zhangzhishi-20220419/20220419/01.webp)](../../docs/assets/handouts/zhangzhishi-20220419/20220419/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1qu411y7TB/?t=0)*
 
@@ -14,7 +16,9 @@
 
 当然了，我们这节课讲的不是人生，整天谈人生也没有意义。我们讲一些实实在在的东西，我们讲的是家电的报废高峰。好，我们的吉祥物依然是白鹭，白鹭飞处，吾等驻足。
 
-[![2022-04-19 原课件 02](../../docs/assets/handouts/zhangzhishi-20220419/20220419/02.webp)](../../docs/assets/handouts/zhangzhishi-20220419/20220419/02.webp)
+## 家电的更新换代周期
+
+[![2022-04-19 原课件 02 · 家电的更新换代周期](../../docs/assets/handouts/zhangzhishi-20220419/20220419/02.webp)](../../docs/assets/handouts/zhangzhishi-20220419/20220419/02.webp)
 
 *图 02 · [回看 01:46](https://www.bilibili.com/video/BV1qu411y7TB/?t=106)*
 
@@ -36,7 +40,9 @@
 
 那么今年的话有超过2亿台的家电或者会报废，以旧换新的销售占比在持续地提升。那么现在国家就组织这个主要的家电企业，主要的家电龙头企业。先把“龙头”打在屏幕上，这个就在这个屏幕上了，然后去进行一个责任制的行动。
 
-[![2022-04-19 原课件 03](../../docs/assets/handouts/zhangzhishi-20220419/20220419/03.webp)](../../docs/assets/handouts/zhangzhishi-20220419/20220419/03.webp)
+## 回收一套空调亏50元
+
+[![2022-04-19 原课件 03 · 回收一套空调亏50元](../../docs/assets/handouts/zhangzhishi-20220419/20220419/03.webp)](../../docs/assets/handouts/zhangzhishi-20220419/20220419/03.webp)
 
 *图 03 · [回看 05:53](https://www.bilibili.com/video/BV1qu411y7TB/?t=353)*
 

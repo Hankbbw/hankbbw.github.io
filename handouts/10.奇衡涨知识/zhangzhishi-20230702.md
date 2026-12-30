@@ -1,8 +1,10 @@
 # 2023年7月2日 · <wbr>如果我玩拳王会怎么选人组队？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1RX4y1v7pU/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1RX4y1v7pU/)</span>
 
-[![2023-07-02 原课件 01](../../docs/assets/handouts/zhangzhishi-20230702/20230702/01.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/01.webp)
+## 玩《拳王98》会怎么选人组队？
+
+[![2023-07-02 原课件 01 · 玩《拳王98》会怎么选人组队？](../../docs/assets/handouts/zhangzhishi-20230702/20230702/01.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1RX4y1v7pU/?t=0)*
 
@@ -18,7 +20,9 @@
 
 在这个群体里面，女性的投资家是偏少的，所以我也专门以这个女性投资家为专题，也寻找了一些人物，确实是有的，来补充进去，这样才平衡。不然你满屏幕都看到的是男性，这个也是不合理的。所以这也是我的一个习惯，追求一个平衡。
 
-[![2023-07-02 原课件 02](../../docs/assets/handouts/zhangzhishi-20230702/20230702/02.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/02.webp)
+## 聂夫、林奇和格雷厄姆
+
+[![2023-07-02 原课件 02 · 聂夫、林奇和格雷厄姆](../../docs/assets/handouts/zhangzhishi-20230702/20230702/02.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/02.webp)
 
 *图 02 · [回看 03:22](https://www.bilibili.com/video/BV1RX4y1v7pU/?t=202)*
 
@@ -32,7 +36,9 @@
 
 然后林奇和聂夫，林奇哈，彼得·林奇和约翰·聂夫，有的译为约翰·内夫。你们去搜索的时候，内在的内，有些是聂夫，内夫，一样的，同一个人。林奇被称为灵活的兔子，是吧？然后聂夫被称为坚忍的乌龟，龟波气功啊，龟波气功。
 
-[![2023-07-02 原课件 03](../../docs/assets/handouts/zhangzhishi-20230702/20230702/03.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/03.webp)
+## 聂夫从和路标辩论到和市场争辩
+
+[![2023-07-02 原课件 03 · 聂夫从和路标辩论到和市场争辩](../../docs/assets/handouts/zhangzhishi-20230702/20230702/03.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/03.webp)
 
 *图 03 · [回看 05:43](https://www.bilibili.com/video/BV1RX4y1v7pU/?t=343)*
 
@@ -60,7 +66,9 @@
 
 选专业根本不是说看当前就业怎么样，而是你需要有一个中长期的一个市场发展趋势的一个看法。这就是什么？这就是对投资者的基本要求。所以生活跟这些常识是分不开的。所以你要怎么样？一天在涨知识，一辈子都要涨知识，是吧？
 
-[![2023-07-02 原课件 04](../../docs/assets/handouts/zhangzhishi-20230702/20230702/04.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/04.webp)
+## 2023投知日历与兔年的布局
+
+[![2023-07-02 原课件 04 · 2023投知日历与兔年的布局](../../docs/assets/handouts/zhangzhishi-20230702/20230702/04.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/04.webp)
 
 *图 04 · [回看 11:49](https://www.bilibili.com/video/BV1RX4y1v7pU/?t=709)*
 
@@ -86,13 +94,17 @@
 
 我在文中说了，就是要怎么样，原文是怎么样？你打在屏幕上。你要知道那些歌手或者明星去演唱会，他自己不用唱的，把那个麦对着观众席扫一圈，歌唱完了，对吧？所以我认为老粉应该能够接得上。就是如果你怎么样放手，关于放不放手的问题，你看一下怎么弄，好不好？打在屏幕上。
 
-[![2023-07-02 原课件 05](../../docs/assets/handouts/zhangzhishi-20230702/20230702/05.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/05.webp)
+## 《林奇十三年》更完了
+
+[![2023-07-02 原课件 05 · 《林奇十三年》更完了](../../docs/assets/handouts/zhangzhishi-20230702/20230702/05.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/05.webp)
 
 *图 05 · [回看 17:49](https://www.bilibili.com/video/BV1RX4y1v7pU/?t=1069)*
 
 上半年忙什么呢？就把这个《林奇与聂夫》上，《林奇十三年》给更完了。哇，这个要有掌声啊！不容易，是吧？然后就是什么？准备要更下部分，下部分。
 
-[![2023-07-02 原课件 06](../../docs/assets/handouts/zhangzhishi-20230702/20230702/06.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/06.webp)
+## 《聂夫三十年》仅在B站独家更新
+
+[![2023-07-02 原课件 06 · 《聂夫三十年》仅在B站独家更新](../../docs/assets/handouts/zhangzhishi-20230702/20230702/06.webp)](../../docs/assets/handouts/zhangzhishi-20230702/20230702/06.webp)
 
 *图 06 · [回看 18:19](https://www.bilibili.com/video/BV1RX4y1v7pU/?t=1099)*
 

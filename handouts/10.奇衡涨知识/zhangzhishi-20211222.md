@@ -1,8 +1,10 @@
 # 2021年12月22日 · <wbr>虚拟世界与现实世界的交互
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1km4y197Bm/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1km4y197Bm/)</span>
 
-[![2021-12-22 原课件 01](../../docs/assets/handouts/zhangzhishi-20211222/20211222/01.webp)](../../docs/assets/handouts/zhangzhishi-20211222/20211222/01.webp)
+## 虚拟世界与现实社会的交互
+
+[![2021-12-22 原课件 01 · 虚拟世界与现实社会的交互](../../docs/assets/handouts/zhangzhishi-20211222/20211222/01.webp)](../../docs/assets/handouts/zhangzhishi-20211222/20211222/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1km4y197Bm/?t=0)*
 
@@ -20,7 +22,9 @@
 
 那么我们现在讨论的东西当然不是那么肤浅的，我们是在很高技术含量的这个硬件和软件的这个环境下面支持下实现的。
 
-[![2021-12-22 原课件 02](../../docs/assets/handouts/zhangzhishi-20211222/20211222/02.webp)](../../docs/assets/handouts/zhangzhishi-20211222/20211222/02.webp)
+## 智能硬件、数字孪生与人工智能
+
+[![2021-12-22 原课件 02 · 智能硬件、数字孪生与人工智能](../../docs/assets/handouts/zhangzhishi-20211222/20211222/02.webp)](../../docs/assets/handouts/zhangzhishi-20211222/20211222/02.webp)
 
 *图 02 · [回看 03:25](https://www.bilibili.com/video/BV1km4y197Bm/?t=205)*
 

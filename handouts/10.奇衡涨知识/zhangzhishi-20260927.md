@@ -1,8 +1,10 @@
 # 2026年9月27日 · <wbr>继续0619讲的馒头和花卷的故事
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1XJhd6RE7j/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1XJhd6RE7j/)</span>
 
-[![2026-09-27 原课件 01](../../docs/assets/handouts/zhangzhishi-20260927/20260927/01.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/01.webp)
+## 五彩斑斓的黑色馒头
+
+[![2026-09-27 原课件 01 · 五彩斑斓的黑色馒头](../../docs/assets/handouts/zhangzhishi-20260927/20260927/01.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1XJhd6RE7j/?t=0)*
 
@@ -20,7 +22,9 @@
 
 封面依然是周而复始的刚刚发生。学以致用专用章，要听到最后。
 
-[![2026-09-27 原课件 02](../../docs/assets/handouts/zhangzhishi-20260927/20260927/02.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/02.webp)
+## 回顾《奇衡DK日历2026》
+
+[![2026-09-27 原课件 02 · 回顾《奇衡DK日历2026》](../../docs/assets/handouts/zhangzhishi-20260927/20260927/02.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/02.webp)
 
 *图 02 · [回看 02:10](https://www.bilibili.com/video/BV1XJhd6RE7j/?t=130)*
 
@@ -32,7 +36,9 @@
 
 你看到这个“坚持学习”覆盖了6月19号那一课，是吧？你就知道小伙伴们内心是有多么的澎湃和汹涌。我也是能理解的，不过我比较淡定，比较淡定。
 
-[![2026-09-27 原课件 03](../../docs/assets/handouts/zhangzhishi-20260927/20260927/03.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/03.webp)
+## 四加一加三是什么？
+
+[![2026-09-27 原课件 03 · 四加一加三是什么？](../../docs/assets/handouts/zhangzhishi-20260927/20260927/03.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/03.webp)
 
 *图 03 · [回看 03:25](https://www.bilibili.com/video/BV1XJhd6RE7j/?t=205)*
 
@@ -58,13 +64,17 @@
 
 但是很多小伙伴要么数学基础不够扎实，要么懂数学，但是对于这个现实博弈理解还有很大的差异。所以我这《AM》，我本来打算更新更多的，但是我发现小伙伴们看不懂。没关系，等你们成长到一定年纪就能看得懂了，maybe。
 
-[![2026-09-27 原课件 04](../../docs/assets/handouts/zhangzhishi-20260927/20260927/04.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/04.webp)
+## 与奇衡DK健康社交大本营
+
+[![2026-09-27 原课件 04 · 与奇衡DK健康社交大本营](../../docs/assets/handouts/zhangzhishi-20260927/20260927/04.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/04.webp)
 
 *图 04 · [回看 06:56](https://www.bilibili.com/video/BV1XJhd6RE7j/?t=416)*
 
 还有就是我在B站建立了另外一个大本营，健康社交大本营，派出了我亲爱的吃好睡好的玉米老师在更新内容，是吧？对这个领域感兴趣的，想跟奇衡DK老师健康社交的，一起关注这个生命，是吧？不单只关注生活，关注生命，那么可以去关注这个号，好吧？
 
-[![2026-09-27 原课件 05](../../docs/assets/handouts/zhangzhishi-20260927/20260927/05.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/05.webp)
+## 馒头和花卷是相互替代的
+
+[![2026-09-27 原课件 05 · 馒头和花卷是相互替代的](../../docs/assets/handouts/zhangzhishi-20260927/20260927/05.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/05.webp)
 
 *图 05 · [回看 07:30](https://www.bilibili.com/video/BV1XJhd6RE7j/?t=450)*
 
@@ -96,6 +106,10 @@
 
 但是一旦这个消费者认为你这个食品有毒，那么这个食品这个品类它就会消失，对吧？
 
+### 重新想卖花卷的时候，你怎么办？
+
+*[回看 12:18](https://www.bilibili.com/video/BV1XJhd6RE7j/?t=738)*
+
 所以当时我提出来，如果这个花卷，这个消费者对它的一个质疑很深了，怀疑很深了，但是你重新想卖花卷的时候，你怎么办？对吧？当时就提了这个问题，提了这个问题。
 
 那么后来，你们肯定会看到这个黑色的馒头卖得差不多了，第一阶段，对吧？然后黑色馒头跟白色馒头，它的价格一起什么？回归到相对理性的水平。
@@ -109,6 +123,10 @@
 那么实际上你在现实生活当中，你会大量地看到馒头跟花卷的价格之间，它是有一个比价效应在那里变化的，然后此消彼长，此消彼长，这样子。
 
 现在问题是这样的，实际上这个花卷，按照我们6月19号讲的那个假设的商业情景的时候，那个花卷质量其实是没有问题的。只不过是这个中央厨房它想卖馒头，而策划出来的一个整体的一个营销方案，对吧？
+
+### 花卷卖不动的时候去哪里了？
+
+*[回看 14:37](https://www.bilibili.com/video/BV1XJhd6RE7j/?t=877)*
 
 那么这些花卷卖不动的时候去哪里了？打在屏幕上，看你们会不会思考，是吧？花卷卖不动的时候，但它质量没问题，那么那些花卷去哪里了？
 
@@ -132,7 +150,9 @@
 
 然后你不理解这个营销，你不学习具体的、很细致的东西的话，你根本没有办法理解什么“旱则资舟，涝则资车”，对不对？没办法理解。
 
-[![2026-09-27 原课件 06](../../docs/assets/handouts/zhangzhishi-20260927/20260927/06.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/06.webp)
+## 馒头涨价是为了卖更贵的馒头
+
+[![2026-09-27 原课件 06 · 馒头涨价是为了卖更贵的馒头](../../docs/assets/handouts/zhangzhishi-20260927/20260927/06.webp)](../../docs/assets/handouts/zhangzhishi-20260927/20260927/06.webp)
 
 *图 06 · [回看 19:24](https://www.bilibili.com/video/BV1XJhd6RE7j/?t=1164)*
 
@@ -142,4 +162,4 @@
 
 ---
 
-[← 上一篇](zhangzhishi-20261002.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20260815.md)
+[← 上一篇](zhangzhishi-20261002.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20260920.md)

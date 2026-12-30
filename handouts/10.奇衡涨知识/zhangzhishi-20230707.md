@@ -1,8 +1,10 @@
 # 2023年7月7日 · <wbr>2016年的厄尔尼诺
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1nz4y1E7iG/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1nz4y1E7iG/)</span>
 
-[![2023-07-07 原课件 01](../../docs/assets/handouts/zhangzhishi-20230707/20230707/01.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/01.webp)
+## 厄尔尼诺平均每两年到七年发生一次
+
+[![2023-07-07 原课件 01 · 厄尔尼诺平均每两年到七年发生一次](../../docs/assets/handouts/zhangzhishi-20230707/20230707/01.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1nz4y1E7iG/?t=0)*
 
@@ -20,7 +22,9 @@
 
 然后这个U，封面这个U第一层含义就是这个东西与你有关。你就是you，英文的you，Y-O-U，you，与你有关，密切相关。你研究其他的东西还不如认真研究这个东西，知道吧？然后U的第二层含义更加重要。U的第二层含义就是全年的一个流动性的一个变化，可能上半年流动性是U形的左边，下半年流动性U形的右边。重要吧？非常重要。
 
-[![2023-07-07 原课件 02](../../docs/assets/handouts/zhangzhishi-20230707/20230707/02.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/02.webp)
+## 世界气象组织确认厄尔尼诺出现
+
+[![2023-07-07 原课件 02 · 世界气象组织确认厄尔尼诺出现](../../docs/assets/handouts/zhangzhishi-20230707/20230707/02.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/02.webp)
 
 *图 02 · [回看 03:01](https://www.bilibili.com/video/BV1nz4y1E7iG/?t=181)*
 
@@ -30,7 +34,9 @@
 
 那我跟你说，你看公开信息的时候，第一时间你看到这些数据，然后觉得很激动的时候，第一时间你看一看是谁发布的，先去考察发布者的权威性。不要说某一些自媒体发布的，然后你就哇哇哇这样子开始激动了，是吧？你先确认一下世界气象组织是什么组织，是不是权威机构，可不可靠，它的研究。
 
-[![2023-07-07 原课件 03](../../docs/assets/handouts/zhangzhishi-20230707/20230707/03.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/03.webp)
+## 拉马德雷现象与太平洋十年涛动
+
+[![2023-07-07 原课件 03 · 拉马德雷现象与太平洋十年涛动](../../docs/assets/handouts/zhangzhishi-20230707/20230707/03.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/03.webp)
 
 *图 03 · [回看 04:14](https://www.bilibili.com/video/BV1nz4y1E7iG/?t=254)*
 
@@ -40,7 +46,9 @@
 
 整体来说，全球温度在升高的，由观测数据所得。那前几年，我曾经发表一个观点，就是我在全球变暖的环境之下冷得瑟瑟发抖。为什么呢？因为拉尼娜短期之内扰动了这个全球的气温的变化。这个是全球变暖，同时它也有具体的变暖、变冷的一个交错的周期。这个是我们要懂的一个知识。
 
-[![2023-07-07 原课件 04](../../docs/assets/handouts/zhangzhishi-20230707/20230707/04.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/04.webp)
+## 厄尔尼诺的常见影响
+
+[![2023-07-07 原课件 04 · 厄尔尼诺的常见影响](../../docs/assets/handouts/zhangzhishi-20230707/20230707/04.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/04.webp)
 
 *图 04 · [回看 05:42](https://www.bilibili.com/video/BV1nz4y1E7iG/?t=342)*
 
@@ -50,7 +58,9 @@
 
 然后第二段，第二段的话你们就要去了解一下，与厄尔尼诺这种有关的病毒性的疾病传播，相关的一些疫苗、抗病毒的药这些，你们自己要去做做功课。
 
-[![2023-07-07 原课件 05](../../docs/assets/handouts/zhangzhishi-20230707/20230707/05.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/05.webp)
+## 长江流域降水增多与暖冬的可能性
+
+[![2023-07-07 原课件 05 · 长江流域降水增多与暖冬的可能性](../../docs/assets/handouts/zhangzhishi-20230707/20230707/05.webp)](../../docs/assets/handouts/zhangzhishi-20230707/20230707/05.webp)
 
 *图 05 · [回看 06:56](https://www.bilibili.com/video/BV1nz4y1E7iG/?t=416)*
 

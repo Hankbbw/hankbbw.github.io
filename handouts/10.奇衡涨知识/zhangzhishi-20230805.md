@@ -1,8 +1,10 @@
 # 2023年8月5日 · <wbr>超导是指特定温度下电阻为零，悬浮则……
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1QV411G7hh/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1QV411G7hh/)</span>
 
-[![2023-08-05 原课件 01](../../docs/assets/handouts/zhangzhishi-20230805/20230805/01.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/01.webp)
+## 悬浮不等于超导
+
+[![2023-08-05 原课件 01 · 悬浮不等于超导](../../docs/assets/handouts/zhangzhishi-20230805/20230805/01.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1QV411G7hh/?t=0)*
 
@@ -18,7 +20,9 @@
 
 不要整天看国外的新闻，好不好？听一下国内的，比如说中科院相关的一些比较权威的一些论文。不要看，不要看这个自媒体，不要看一些新闻，要看中科院的一些论文，对吧？起码也要是相关的权威专家的访谈，他们的研究结果，这才是比较科学的一种精神，一种态度。
 
-[![2023-08-05 原课件 02](../../docs/assets/handouts/zhangzhishi-20230805/20230805/02.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/02.webp)
+## 人类探索永动机的历史
+
+[![2023-08-05 原课件 02 · 人类探索永动机的历史](../../docs/assets/handouts/zhangzhishi-20230805/20230805/02.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/02.webp)
 
 *图 02 · [回看 02:49](https://www.bilibili.com/video/BV1QV411G7hh/?t=169)*
 
@@ -34,7 +38,9 @@
 
 那你看到，我们看到的超导是一坨有点重量的东西整个悬浮起来，而不是一个薄片掀起了一角，这个是我们要关注的一些细节。当然你说它是不是一个恶搞，或者是不是一个骗局呢？我认为不一定，因为有一些学校，有一些高校可以复现。那他可能是发现了某一种新材料，但至于你说室温超导，这个言之过早了，言之过早。我们应该继续再关注一下，好不好？关注一下公开信息。
 
-[![2023-08-05 原课件 03](../../docs/assets/handouts/zhangzhishi-20230805/20230805/03.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/03.webp)
+## 两类永动机与热力学定律
+
+[![2023-08-05 原课件 03 · 两类永动机与热力学定律](../../docs/assets/handouts/zhangzhishi-20230805/20230805/03.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/03.webp)
 
 *图 03 · [回看 06:01](https://www.bilibili.com/video/BV1QV411G7hh/?t=361)*
 
@@ -54,7 +60,9 @@
 
 前人的失败也会写在论文里面，让后人知道，哎，要往哪些方向继续去花时间去探索。然后这次这个新闻的事件也体现出科研界现在也很卷啊。就内卷不单只是大家的职场，科研也很卷。大家生怕自己晚了一步，被别人声称是自己先发明的，所以赶紧先抢先公布一下。这个就有点着急了，是吧？有点不严谨了。
 
-[![2023-08-05 原课件 04](../../docs/assets/handouts/zhangzhishi-20230805/20230805/04.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/04.webp)
+## 液氮温区镍氧化物超导体
+
+[![2023-08-05 原课件 04 · 液氮温区镍氧化物超导体](../../docs/assets/handouts/zhangzhishi-20230805/20230805/04.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/04.webp)
 
 *图 04 · [回看 09:42](https://www.bilibili.com/video/BV1QV411G7hh/?t=582)*
 
@@ -70,7 +78,9 @@
 
 你以后看到一个新闻，说什么什么什么超导，一定要谈到它在什么温度之下，电阻是否达到为零的状态。请把懂打在屏幕上。要看新闻，看这种科学的新闻，这个领域你要这样看，你不能够看一个短视频，然后就开始起哄。要理性，要冷静，知道吧？
 
-[![2023-08-05 原课件 05](../../docs/assets/handouts/zhangzhishi-20230805/20230805/05.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/05.webp)
+## Ⅰ型超导体与Ⅱ型超导体
+
+[![2023-08-05 原课件 05 · Ⅰ型超导体与Ⅱ型超导体](../../docs/assets/handouts/zhangzhishi-20230805/20230805/05.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/05.webp)
 
 *图 05 · [回看 12:29](https://www.bilibili.com/video/BV1QV411G7hh/?t=749)*
 
@@ -82,7 +92,9 @@
 
 所以大家要知道这个领域的一些现有的、大家已经明确的一些研究成果、一些定义和它的一些讨论范围。不然的话，就像前几年出现一个什么概念，叫返老还童药。返老还童药，这个是离谱啊，离离原上谱，是吧？那如果你不懂的话，你看了这些名词，你就，哇，是不是啊？科技的进步是不是真的那么神奇啊，对吧？如果你懂的话你就知道，哎呀，这些概念可能是哗众取宠。
 
-[![2023-08-05 原课件 06](../../docs/assets/handouts/zhangzhishi-20230805/20230805/06.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/06.webp)
+## 寻找高温超导材料
+
+[![2023-08-05 原课件 06 · 寻找高温超导材料](../../docs/assets/handouts/zhangzhishi-20230805/20230805/06.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/06.webp)
 
 *图 06 · [回看 14:20](https://www.bilibili.com/video/BV1QV411G7hh/?t=860)*
 
@@ -92,7 +104,9 @@
 
 所以我们看一下最初这个发现超导现象，是要把这个汞，这水银，冷却到接近绝对零度。然后在80年代，我国的中科院的团队，到2008年，看来持续了近30年的一个研发和进步，在这种高温超导的领域，我们都是世界领先的，我们的技术。到了今年，首次发现了这个镍氧化物的超导体。在应用层面，我们中国是领先的，小伙伴们一定要知道。
 
-[![2023-08-05 原课件 07](../../docs/assets/handouts/zhangzhishi-20230805/20230805/07.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/07.webp)
+## 室温超导与迈斯纳效应
+
+[![2023-08-05 原课件 07 · 室温超导与迈斯纳效应](../../docs/assets/handouts/zhangzhishi-20230805/20230805/07.webp)](../../docs/assets/handouts/zhangzhishi-20230805/20230805/07.webp)
 
 *图 07 · [回看 16:05](https://www.bilibili.com/video/BV1QV411G7hh/?t=965)*
 

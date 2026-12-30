@@ -1,8 +1,10 @@
 # 2021年11月26日 · <wbr>元宇宙，从看懂到看开
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1R3411t7B5/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1R3411t7B5/)</span>
 
-[![2021-11-26 原课件 01](../../docs/assets/handouts/zhangzhishi-20211126/20211126/01.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/01.webp)
+## 元宇宙，从看通到看开
+
+[![2021-11-26 原课件 01 · 元宇宙，从看通到看开](../../docs/assets/handouts/zhangzhishi-20211126/20211126/01.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1R3411t7B5/?t=0)*
 
@@ -14,7 +16,9 @@
 
 就是认识一个事情的话，一定要把它的各种各样的现象看一看，然后透过现象看本质。我们来看第一页的这个PPT。
 
-[![2021-11-26 原课件 02](../../docs/assets/handouts/zhangzhishi-20211126/20211126/02.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/02.webp)
+## 一块数字土地卖出243万美元
+
+[![2021-11-26 原课件 02 · 一块数字土地卖出243万美元](../../docs/assets/handouts/zhangzhishi-20211126/20211126/02.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/02.webp)
 
 *图 02 · [回看 01:32](https://www.bilibili.com/video/BV1R3411t7B5/?t=92)*
 
@@ -28,7 +32,9 @@
 
 那么可不可以这样认为呢？你看成交量，对倒，这个我熟啊。就自买自卖，是吧？制造一些价格的标杆，来让局外人产生想法。但是我们一定要保持冷静，保持冷静，千万不要看到价格高就产生了价值的感觉，一定要切断这种感觉。
 
-[![2021-11-26 原课件 03](../../docs/assets/handouts/zhangzhishi-20211126/20211126/03.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/03.webp)
+## 有钱买房了，没钱买椅子
+
+[![2021-11-26 原课件 03 · 有钱买房了，没钱买椅子](../../docs/assets/handouts/zhangzhishi-20211126/20211126/03.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/03.webp)
 
 *图 03 · [回看 03:25](https://www.bilibili.com/video/BV1R3411t7B5/?t=205)*
 
@@ -36,7 +42,9 @@
 
 那么这个发图的那位玩家说的，这个××宇宙分了他一套数字房产，但是进去之后是家徒四壁的，花了60个钻石买了张桌子，然后就没钱了，椅子都没钱买。我们小时候玩过一个游戏叫做《模拟人生》，只不过换了一个视角。
 
-[![2021-11-26 原课件 04](../../docs/assets/handouts/zhangzhishi-20211126/20211126/04.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/04.webp)
+## 卖课，贩卖焦虑，这个我熟
+
+[![2021-11-26 原课件 04 · 卖课，贩卖焦虑，这个我熟](../../docs/assets/handouts/zhangzhishi-20211126/20211126/04.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/04.webp)
 
 *图 04 · [回看 04:30](https://www.bilibili.com/video/BV1R3411t7B5/?t=270)*
 
@@ -48,7 +56,9 @@
 
 所以很多东西大家其实只是把它作为一个新的游戏场景，所以归类的话会把它归类到多媒体，而不是说归类到一个信息技术那边。
 
-[![2021-11-26 原课件 05](../../docs/assets/handouts/zhangzhishi-20211126/20211126/05.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/05.webp)
+## 先把硬件做好再说吧
+
+[![2021-11-26 原课件 05 · 先把硬件做好再说吧](../../docs/assets/handouts/zhangzhishi-20211126/20211126/05.webp)](../../docs/assets/handouts/zhangzhishi-20211126/20211126/05.webp)
 
 *图 05 · [回看 06:30](https://www.bilibili.com/video/BV1R3411t7B5/?t=390)*
 

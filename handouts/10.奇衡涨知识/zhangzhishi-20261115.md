@@ -1,8 +1,10 @@
 # 2026年11月15日 · <wbr>零售的尽头是餐饮，餐饮的尽头是零售
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1aysJ63EZV/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1aysJ63EZV/)</span>
 
-[![2026-11-15 原课件 01](../../docs/assets/handouts/zhangzhishi-20261115/20261115/01.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/01.webp)
+## 关于M记的两道面试题
+
+[![2026-11-15 原课件 01 · 关于M记的两道面试题](../../docs/assets/handouts/zhangzhishi-20261115/20261115/01.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1aysJ63EZV/?t=0)*
 
@@ -34,7 +36,9 @@
 
 M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它的优势，对吧？它形成这个优势过程当中的副作用。你在商业世界里面，你就要知道这些东西，是吧？
 
-[![2026-11-15 原课件 02](../../docs/assets/handouts/zhangzhishi-20261115/20261115/02.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/02.webp)
+## 零售的尽头是餐饮，餐饮的尽头是零售
+
+[![2026-11-15 原课件 02 · 零售的尽头是餐饮，餐饮的尽头是零售](../../docs/assets/handouts/zhangzhishi-20261115/20261115/02.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/02.webp)
 
 *图 02 · [回看 04:30](https://www.bilibili.com/video/BV1aysJ63EZV/?t=270)*
 
@@ -68,7 +72,9 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 那左下角呢，这个是周而复始的，刚刚发生，依然是这样，依然是这样，只不过模式跟过去一年不一样，好吧？大家千万不要灰心。然后“学以致用”，奇衡DK干货专用章，是你要看到最后，因为两个问题我在里面都会回答，是吧？你一定要看到最后，才能够听得懂我对这两个问题是怎么回答的。
 
-[![2026-11-15 原课件 03](../../docs/assets/handouts/zhangzhishi-20261115/20261115/03.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/03.webp)
+## M记是不是包租公？
+
+[![2026-11-15 原课件 03 · M记是不是包租公？](../../docs/assets/handouts/zhangzhishi-20261115/20261115/03.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/03.webp)
 
 *图 03 · [回看 10:04](https://www.bilibili.com/video/BV1aysJ63EZV/?t=604)*
 
@@ -100,7 +106,9 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 好，所以你对于是不是包租公，你能够这样来答，那就体现出你的能力了，你的认知，好吧？
 
-[![2026-11-15 原课件 04](../../docs/assets/handouts/zhangzhishi-20261115/20261115/04.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/04.webp)
+## 股东与加盟商如何共赢？
+
+[![2026-11-15 原课件 04 · 股东与加盟商如何共赢？](../../docs/assets/handouts/zhangzhishi-20261115/20261115/04.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/04.webp)
 
 *图 04 · [回看 15:50](https://www.bilibili.com/video/BV1aysJ63EZV/?t=950)*
 
@@ -122,6 +130,10 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 那注意这个销售额抽成，销售额是它基数，但是对应的主要收入那边，加盟商是什么？是利润。哎，是不是？想一想，给你们一定的时间，几秒钟时间，大脑反应过来先，好不好？
 
+### M记为什么能轻资产？
+
+*[回看 19:38](https://www.bilibili.com/video/BV1aysJ63EZV/?t=1178)*
+
 好，它这个M记，它的资产属性是什么？轻资产。为什么它能轻资产？因为它加盟商是重资产。然后你看过《林奇拾贝》里面，我其中一课是，你开餐饮店最佳策略就是把这餐饮店做大之后卖掉，大概是这个意思。里面就讲到了，已经是否定了餐饮店的轻资产扩张的，否定了，好吧？你们感兴趣可以回去看那一课。
 
 好，来，M记的总部，在这个简易展示一下商流链。它是没有控原材料的，但是它控供应链，控店铺的产权，就是你渠道里面每个店的产权，它控了这一块。然后在这个客场里面，品牌广告矩阵、全域流量入口都有，然后有会员体系。
@@ -138,7 +150,9 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 好，但是这种高性价比套餐，它廉价就是廉价，但是没钱赚啊。加盟商他需要什么？需要每个套餐里面的单价要有利润，门店经营要有利润。它提升了销售额，没有提升利润，这个是加盟商不爽的地方。首先你要搞清楚，这些生意发展到一定程度就是这样的。
 
-[![2026-11-15 原课件 05](../../docs/assets/handouts/zhangzhishi-20261115/20261115/05.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/05.webp)
+## 竞争趋向垄断，竞争又瓦解垄断
+
+[![2026-11-15 原课件 05 · 竞争趋向垄断，竞争又瓦解垄断](../../docs/assets/handouts/zhangzhishi-20261115/20261115/05.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/05.webp)
 
 *图 05 · [回看 22:56](https://www.bilibili.com/video/BV1aysJ63EZV/?t=1376)*
 
@@ -164,7 +178,9 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 好，然后老客户选择多了，加盟商选择也多了，不一定加盟M记啊，可以有很多东西可以加盟的。
 
-[![2026-11-15 原课件 06](../../docs/assets/handouts/zhangzhishi-20261115/20261115/06.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/06.webp)
+## EOTF“未来餐厅”
+
+[![2026-11-15 原课件 06 · EOTF“未来餐厅”](../../docs/assets/handouts/zhangzhishi-20261115/20261115/06.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/06.webp)
 
 *图 06 · [回看 27:47](https://www.bilibili.com/video/BV1aysJ63EZV/?t=1667)*
 
@@ -182,7 +198,9 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 然后有意见的话，它这个食品卫生问题就会出了。这个大家可能可以理解吧？加盟，然后它的管理没有直营那么强。加盟是有利于扩张，快速扩张，但是它管理没有直营那么到位。那么加盟店有相当多的自主权，那伴随着食品卫生问题就会出来。但这个不展开，你们自己去查。当你们以后是餐饮连锁店老板的时候，你搞加盟你就小心点，你的食品卫生问题你小心点，好吧？
 
-[![2026-11-15 原课件 07](../../docs/assets/handouts/zhangzhishi-20261115/20261115/07.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/07.webp)
+## 加盟商面对什么情况？
+
+[![2026-11-15 原课件 07 · 加盟商面对什么情况？](../../docs/assets/handouts/zhangzhishi-20261115/20261115/07.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/07.webp)
 
 *图 07 · [回看 31:25](https://www.bilibili.com/video/BV1aysJ63EZV/?t=1885)*
 
@@ -206,7 +224,9 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 所以以后你们创业，你们管一个大生意的时候，当你遇到，哇，这个利益相关方在不断冲突的时候，你要回想到今天这一课，好不好？不要害怕冲突，要去慢慢地去理解。
 
-[![2026-11-15 原课件 08](../../docs/assets/handouts/zhangzhishi-20261115/20261115/08.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/08.webp)
+## 总部对加盟商让出哪个点？
+
+[![2026-11-15 原课件 08 · 总部对加盟商让出哪个点？](../../docs/assets/handouts/zhangzhishi-20261115/20261115/08.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/08.webp)
 
 *图 08 · [回看 36:13](https://www.bilibili.com/video/BV1aysJ63EZV/?t=2173)*
 
@@ -220,7 +240,9 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 但是这个东西能持续吗？不可持续，对不对？所以只是费用上面的这些分摊怎么弄，不可持续，这种，它矛盾还是还会再存在的。
 
-[![2026-11-15 原课件 09](../../docs/assets/handouts/zhangzhishi-20261115/20261115/09.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/09.webp)
+## 扩张门店要轻，建供应链要重
+
+[![2026-11-15 原课件 09 · 扩张门店要轻，建供应链要重](../../docs/assets/handouts/zhangzhishi-20261115/20261115/09.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/09.webp)
 
 *图 09 · [回看 37:53](https://www.bilibili.com/video/BV1aysJ63EZV/?t=2273)*
 
@@ -234,13 +256,17 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 这个已经在几年前我讲的这个《林奇拾贝》这个课里面已经讲了。这是一种规律，这是一种规律，好吧？还有就是，四，要明确落实品控的根本方法。你要品控，不然这个食品安全问题就会出事了。你要在倒闭前尽快跑通整个闭环，跑通闭环之后把它卖掉。当时的这一课是讲这个的。
 
-[![2026-11-15 原课件 10](../../docs/assets/handouts/zhangzhishi-20261115/20261115/10.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/10.webp)
+## 奇衡DK商流链的五个环节
+
+[![2026-11-15 原课件 10 · 奇衡DK商流链的五个环节](../../docs/assets/handouts/zhangzhishi-20261115/20261115/10.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/10.webp)
 
 *图 10 · [回看 40:01](https://www.bilibili.com/video/BV1aysJ63EZV/?t=2401)*
 
 好，你有这些知识基础之后，你还要有奇衡DK商流链的基础，才能够最后在下一页PPT里面解决问题，好不好？这个商流链的意思就是货源、货场、中间商、客场、客源，五个环节，简化成五个环节。你加的话有十几个环节都可以加，但是没意义，我简化成五个环节就OK了，好吧？
 
-[![2026-11-15 原课件 11](../../docs/assets/handouts/zhangzhishi-20261115/20261115/11.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/11.webp)
+## 为什么说M记没有拿下客源？
+
+[![2026-11-15 原课件 11 · 为什么说M记没有拿下客源？](../../docs/assets/handouts/zhangzhishi-20261115/20261115/11.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/11.webp)
 
 *图 11 · [回看 40:24](https://www.bilibili.com/video/BV1aysJ63EZV/?t=2424)*
 
@@ -250,7 +276,9 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 你看这个忠诚度体系试图将1.5亿低频会员重新拉回消费循环，它整天要把这个成本投进这里，那M记总部要解决这个问题，好吧？
 
-[![2026-11-15 原课件 12](../../docs/assets/handouts/zhangzhishi-20261115/20261115/12.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/12.webp)
+## 总部与加盟商共同承担风险
+
+[![2026-11-15 原课件 12 · 总部与加盟商共同承担风险](../../docs/assets/handouts/zhangzhishi-20261115/20261115/12.webp)](../../docs/assets/handouts/zhangzhishi-20261115/20261115/12.webp)
 
 *图 12 · [回看 41:37](https://www.bilibili.com/video/BV1aysJ63EZV/?t=2497)*
 
@@ -280,4 +308,4 @@ M记的问题，冰冻三尺，非一日之寒。后面我慢慢跟你讲，它�
 
 ---
 
-[← 上一篇](newton-1720.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20261002.md)
+[← 上一篇](newton-1720.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20261108.md)

@@ -1,16 +1,18 @@
 # 2026年12月26日 · <wbr>假如你穿越成为<wbr>1720年的牛顿
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>涨知识</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1ebSLzGEQd/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1ebSLzGEQd/)</span>
 
 ## 留在“圣诞树”上的男人
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/01.webp" aria-label="查看课件 1 原图"><img src="../../docs/assets/handouts/newton-1720/01.webp" width="852" height="480" loading="eager" alt="课件 1　留在“圣诞树”上的男人"></a></figure>
+[![2026-12-26 原课件 01 · 留在“圣诞树”上的男人](../../docs/assets/handouts/newton-1720/01.webp)](../../docs/assets/handouts/newton-1720/01.webp)
+
+*图 01 · [回看 00:00](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=0)*
 
 小伙伴们大家好！我是收盘之后最才华横溢的奇衡DK-CAPITAL，DK跟CAPITAL之间有一小横的。一天在涨知识，一辈子都在涨知识。
 
 请把“坚持学习”打在屏幕上。你们一边打的时候一边讲。2026年最后一节涨知识了。那么，紧接着就是什么？日历。
 
-那么你要看懂2027年的这个日历，你就要必看这一课。这一课来回顾一段不可忽视的历史。所以题目叫做《假如你穿越成为1720年的牛顿》。有没有小伙伴知道1720年是怎么回事？没有？大多数人都不知道？
+那么你要看懂2027年的这个日历，你就要必看这一课。这一课来回顾一段不可忽视的历史。所以题目叫做《假如你穿越成为1720年的牛顿》。有没有小伙伴知道1720年是怎么回事？没有吧？大多数人都不知道吧？
 
 牛顿，英国物理学家、数学家、哲学家，毕业于剑桥大学，曾任卢卡斯数学教授、英国皇家学会会长，被誉为“近代物理学之父”，百科全书式的全才，除了预测人类的疯狂。
 
@@ -18,7 +20,7 @@
 
 圣诞树在我的这个圈子里面，它是一个非常重要的意象，甚至是一个专有名词，只不过你们不知道而已。你们可以自己去查一下“圣诞树形态”。圣诞树。所以我把圣诞树放在了左下角。
 
-然后我给牛顿配了一个对白，叫做“少年，就算你管不住数学考试的结果，至少你也要管住自己的手！”是不是经过2026年很有共鸣？
+然后我给牛顿配了一个对白，叫做“少年，就算你管不住数学考试的结果，至少你也要管住自己的手啊！”是不是经过2026年很有共鸣嘞？是不是啊？
 
 但你也要学习。你不学习的话，你怎么应对2027年？
 
@@ -32,7 +34,9 @@
 
 ## 顿，你为什么关注起国库的事？
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/02.webp" aria-label="查看课件 2 原图"><img src="../../docs/assets/handouts/newton-1720/02.webp" width="852" height="480" loading="lazy" alt="课件 2　顿，你为什么关注起国库的事？"></a></figure>
+[![2026-12-26 原课件 02 · 顿，你为什么关注起国库的事？](../../docs/assets/handouts/newton-1720/02.webp)](../../docs/assets/handouts/newton-1720/02.webp)
+
+*图 02 · [回看 03:04](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=184)*
 
 顿，你是搞物理的，算天体的，为什么关注起国库的事？你心里面念叨着，以前人们简称我为“牛”，那件事以后就改称为“顿”了。
 
@@ -60,7 +64,9 @@
 
 ## 海对岸的另一个天才
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/03.webp" aria-label="查看课件 3 原图"><img src="../../docs/assets/handouts/newton-1720/03.webp" width="852" height="480" loading="lazy" alt="课件 3　海对岸的另一个天才"></a></figure>
+[![2026-12-26 原课件 03 · 海对岸的另一个天才](../../docs/assets/handouts/newton-1720/03.webp)](../../docs/assets/handouts/newton-1720/03.webp)
+
+*图 03 · [回看 06:23](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=383)*
 
 问题就在于，为什么人家会聘请你做这个皇家铸币局的局长？为什么？因为在法国，在海洋的对岸，敌在海对岸。你看过《巨人》就知道了，敌在海对岸。
 
@@ -80,7 +86,9 @@
 
 ## 西班牙王位继承战争
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/04.webp" aria-label="查看课件 4 原图"><img src="../../docs/assets/handouts/newton-1720/04.webp" width="852" height="480" loading="lazy" alt="课件 4　西班牙王位继承战争"></a></figure>
+[![2026-12-26 原课件 04 · 西班牙王位继承战争](../../docs/assets/handouts/newton-1720/04.webp)](../../docs/assets/handouts/newton-1720/04.webp)
+
+*图 04 · [回看 08:14](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=494)*
 
 那么为什么，为什么约翰罗要做这个，约翰·劳要做这个实验，要做这番操作，密西西比泡沫？
 
@@ -88,7 +96,7 @@
 
 这个战争荒谬之处就在于，法国、奥地利和英国三个国家，两个阵容，去争夺西班牙的王位继承权，以及西班牙的什么财产，遗产，海外殖民地，海上霸权。荒谬至极。
 
-但实际上这是这样的。这个是西班牙这个老国王，在临终的时候，给这个路易十四递了一块刀片。这块刀片是怎么样？就说，人家都想要西班牙的势力，那么我就指定了，还让你这个法国的那一系去、去继承这个王位了。然后你就这个，法国就充当这个西班牙未来的一个保护国。
+但实际上这是这样的。这个是西班牙这个老国王，在临终的时候，给这个路易十四递了一块刀片。这块刀片是怎么样？就说，哎呀，人家都想要西班牙的势力，那么我就指定了，还让你这个法国的那一系去、去继承这个王位了。然后你就这个，法国就充当这个西班牙未来的一个保护国吧。
 
 这个时候为什么说这个是，这个遗嘱是一块刀片？
 
@@ -102,11 +110,13 @@
 
 ## 1714年，英国和法国开始部署化债
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/05.webp" aria-label="查看课件 5 原图"><img src="../../docs/assets/handouts/newton-1720/05.webp" width="852" height="480" loading="lazy" alt="课件 5　1714年，英国和法国开始部署化债"></a></figure>
+[![2026-12-26 原课件 05 · 1714年，英国和法国开始部署化债](../../docs/assets/handouts/newton-1720/05.webp)](../../docs/assets/handouts/newton-1720/05.webp)
+
+*图 05 · [回看 10:44](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=644)*
 
 那，这个西班牙王位继承战争结束之后，英国和法国在1714年就开始部署什么？化债，开始部署化债。把“化债”打在屏幕上。
 
-我们来看一下英国，看一下历史数据。英国大约是当时的4900到5400万英镑。这个是，按英格兰银行的数据和亚当·斯密的《国富论》的数据，两个匹一匹，大概是这个数，大概是这个规模。就5000多万英镑。
+我们来看一下英国，看一下历史数据。英国大约是当时的4900到5400万英镑。这个是，按英格兰银行的数据和亚当·斯密的《国富论》的数据，两个匹一匹，大概是这个数吧，大概是这个规模吧。就5000多万英镑。
 
 那么，大约是占到英国当时GDP的65%，然后年利息会吃掉英国财政收入55%，大概是这样的规模。
 
@@ -118,7 +128,9 @@
 
 ## 造一个泡沫来偷你家的矿
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/06.webp" aria-label="查看课件 6 原图"><img src="../../docs/assets/handouts/newton-1720/06.webp" width="852" height="480" loading="lazy" alt="课件 6　造一个泡沫来偷你家的矿"></a></figure>
+[![2026-12-26 原课件 06 · 造一个泡沫来偷你家的矿](../../docs/assets/handouts/newton-1720/06.webp)](../../docs/assets/handouts/newton-1720/06.webp)
+
+*图 06 · [回看 12:08](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=728)*
 
 然后，牛、牛厂长，你发现约翰罗化债的策略是什么？造一个泡沫来偷你家的矿。这个就是密西西比泡沫的一个总结了。
 
@@ -138,17 +150,19 @@
 
 所以这个时候你不免，你去猜。你猜，牛厂长，你猜，北美贸易，被法国控制，并且在那里画饼，它的潜力被吹上天了。
 
-那南美贸易？西班牙已经被削弱了，法国无力争夺南美的海上霸权，那英国是不是，它可以趁虚而入？
+那南美贸易呢？西班牙已经被削弱了，法国无力争夺南美的海上霸权，那英国是不是，它可以趁虚而入呢？
 
-你当时在想，大脑里面，你现在穿越回去，你大脑就在想这些东西。为什么一个南美，一个北美，一边那么好，一边那么差？
+你当时在想，大脑里面，你现在穿越回去，你大脑就在想这些东西。为什么一个南美，一个北美，一边那么好，一边那么差呢？
 
 ## 1720年，你决定……
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/07.webp" aria-label="查看课件 7 原图"><img src="../../docs/assets/handouts/newton-1720/07.webp" width="852" height="480" loading="lazy" alt="课件 7　1720年，你决定……"></a></figure>
+[![2026-12-26 原课件 07 · 1720年，你决定……](../../docs/assets/handouts/newton-1720/07.webp)](../../docs/assets/handouts/newton-1720/07.webp)
+
+*图 07 · [回看 14:57](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=897)*
 
 所以你心里面就有一个想法，他们偷我们家的矿，我们也偷回他们家的矿。你密西西比泡沫，我南海泡沫。
 
-你发现，就在密西西比公司的故事快讲不下去的时候，人们开始讲南海公司的故事。你发现英国冒险家们开始把钱从巴黎抽走。为什么？
+你发现，就在密西西比公司的故事快讲不下去的时候，人们开始讲南海公司的故事。你发现英国冒险家们开始把钱从巴黎抽走。为什么呢？
 
 历史上你有记载，当时这个南海公司有一个董事，他被约翰罗驱逐出巴黎。为什么？这个罪名是什么？把这个两、两百万里弗尔，livre，livre，汇回到这个伦敦去砸法国的这个汇率。从这个密西西比泡沫里面抽资，就有南海公司的人。
 
@@ -160,20 +174,30 @@
 
 ## 两个泡沫同年破灭
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/08.webp" aria-label="查看课件 8 原图"><img src="../../docs/assets/handouts/newton-1720/08.webp" width="852" height="480" loading="lazy" alt="课件 8　两个泡沫同年破灭"></a></figure>
+[![2026-12-26 原课件 08 · 两个泡沫同年破灭](../../docs/assets/handouts/newton-1720/08.webp)](../../docs/assets/handouts/newton-1720/08.webp)
 
-我留给你们一个问题，就是密西西比泡沫和南海泡沫同样在1720年破灭，那为什么法国进一步变得衰弱，而英国变得强盛？
+*图 08 · [回看 16:33](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=993)*
+
+我留给你们一个问题，就是密西西比泡沫和南海泡沫同样在1720年破灭，那为什么法国进一步变得衰弱，而英国变得强盛呢？
 
 你们心中有你们的答案，带着答案告别2026年，迎接2027年。这个是2026年的最后一个星期，你们要去思考的问题。
 
 ## 此时此刻，正如彼时彼刻
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/09.webp" aria-label="查看课件 9 原图"><img src="../../docs/assets/handouts/newton-1720/09.webp" width="852" height="480" loading="lazy" alt="课件 9　此时此刻，正如彼时彼刻"></a></figure>
+[![2026-12-26 原课件 09 · 此时此刻，正如彼时彼刻](../../docs/assets/handouts/newton-1720/09.webp)](../../docs/assets/handouts/newton-1720/09.webp)
+
+*图 09 · [回看 17:03](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=1023)*
 
 此时此刻，正如彼时彼刻。1716年5月，约翰罗获得授权成立通用银行。1720年2月，英国南海公司提交的计划经议会通过。2025年7月……
 
 ## 日历2027
 
-去预约《日历2027》。今天讲到这里。
+[![2026-12-26 原课件 10 · 日历2027](../../docs/assets/handouts/newton-1720/10.webp)](../../docs/assets/handouts/newton-1720/10.webp)
 
-<figure class="slide"><a href="../../docs/assets/handouts/newton-1720/10.webp" aria-label="查看课件 10 原图"><img src="../../docs/assets/handouts/newton-1720/10.webp" width="852" height="480" loading="lazy" alt="课件 10　日历2027"></a></figure>
+*图 10 · [回看 17:25](https://www.bilibili.com/video/BV1ebSLzGEQd/?t=1045)*
+
+去预约《日历2027》吧。今天讲到这里。
+
+---
+
+[全部讲义](README.md) · [下一篇 →](zhangzhishi-20261115.md)

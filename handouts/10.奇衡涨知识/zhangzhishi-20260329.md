@@ -1,8 +1,10 @@
 # 2026年3月29日 · <wbr>把握住one shot机会的人有怎样的特征？
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV11yXmBGER6/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV11yXmBGER6/)</span>
 
-[![2026-03-29 原课件 01](../../docs/assets/handouts/zhangzhishi-20260329/20260329/01.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/01.webp)
+## 把握住one shot机会的人
+
+[![2026-03-29 原课件 01 · 把握住one shot机会的人](../../docs/assets/handouts/zhangzhishi-20260329/20260329/01.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV11yXmBGER6/?t=0)*
 
@@ -32,7 +34,9 @@
 
 好，然后左下角这个Logo出现过，在4+1+3的收藏夹里面，这个《聂夫三十年》，周而复始地刚刚发生，对吧？然后Everything comes around again，柏拉图说的，不是我说的。
 
-[![2026-03-29 原课件 02](../../docs/assets/handouts/zhangzhishi-20260329/20260329/02.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/02.webp)
+## 手握屠龙之技，还是立于不败之地？
+
+[![2026-03-29 原课件 02 · 手握屠龙之技，还是立于不败之地？](../../docs/assets/handouts/zhangzhishi-20260329/20260329/02.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/02.webp)
 
 *图 02 · [回看 04:49](https://www.bilibili.com/video/BV11yXmBGER6/?t=289)*
 
@@ -60,7 +64,9 @@
 
 这个是你在人生当中，无论是创业、职场，还是处理这个人际关系，都是一样的。它是一种通用的理念，通用的理念，不是一种特定场景的理念。
 
-[![2026-03-29 原课件 03](../../docs/assets/handouts/zhangzhishi-20260329/20260329/03.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/03.webp)
+## 如何从玩家转换角色成为庄家？
+
+[![2026-03-29 原课件 03 · 如何从玩家转换角色成为庄家？](../../docs/assets/handouts/zhangzhishi-20260329/20260329/03.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/03.webp)
 
 *图 03 · [回看 09:45](https://www.bilibili.com/video/BV11yXmBGER6/?t=585)*
 
@@ -96,7 +102,9 @@
 
 第三是不凭借自己的技术和经验行事，不迷信屠龙之技。管理风险就是管理运气，你可以去AM那里复习一下。管理风险，管理运气、管理风险是同一件事。
 
-[![2026-03-29 原课件 04](../../docs/assets/handouts/zhangzhishi-20260329/20260329/04.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/04.webp)
+## 一季度，区分“打猎”和“种田”
+
+[![2026-03-29 原课件 04 · 一季度，区分“打猎”和“种田”](../../docs/assets/handouts/zhangzhishi-20260329/20260329/04.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/04.webp)
 
 *图 04 · [回看 15:42](https://www.bilibili.com/video/BV11yXmBGER6/?t=942)*
 
@@ -108,13 +116,17 @@
 
 然后还有就是，你看，要看文字，对吧？五谷丰收跟五谷丰登是两个表述，是吧？还有就是3月份，3月份学一句粤语叫“回水”，回水，是吧？了解这个天穿节，你们可能之前都没有听说过有这样的天穿节。已经理解什么叫奋不顾身了，这个不用说了。了解这个中和，中和节。
 
-[![2026-03-29 原课件 05](../../docs/assets/handouts/zhangzhishi-20260329/20260329/05.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/05.webp)
+## 二季度日历，化悲愤为力量
+
+[![2026-03-29 原课件 05 · 二季度日历，化悲愤为力量](../../docs/assets/handouts/zhangzhishi-20260329/20260329/05.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/05.webp)
 
 *图 05 · [回看 17:21](https://www.bilibili.com/video/BV11yXmBGER6/?t=1041)*
 
 然后26年的二季度这样开始了。二季度这个日历是大家要共聚一堂，彼此鼓励，加油打气，化悲愤为力量。悲不悲愤啊你们？悲愤了。要消除你们形单影只的落寞感，是吧？哎，这个日历。
 
-[![2026-03-29 原课件 06](../../docs/assets/handouts/zhangzhishi-20260329/20260329/06.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/06.webp)
+## 收入来源与净现金流入的确定性
+
+[![2026-03-29 原课件 06 · 收入来源与净现金流入的确定性](../../docs/assets/handouts/zhangzhishi-20260329/20260329/06.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/06.webp)
 
 *图 06 · [回看 17:44](https://www.bilibili.com/video/BV11yXmBGER6/?t=1064)*
 
@@ -132,6 +144,10 @@
 
 最近就有人问我了，问我你了不了解龙虾，我说澳龙还是波龙啊？是吧？然后我还跟他讲，我不太喜欢吃这个钳子，龙虾钳子不好吃，还吃肉，身子的肉，对吧？然后人家其实是想跟我聊这个OpenClaw，有没有些什么Skill跟他分享一下。但是我没有搞这个。为什么呢？
 
+### OpenClaw与“词元经济”
+
+*[回看 20:25](https://www.bilibili.com/video/BV11yXmBGER6/?t=1225)*
+
 你这个数据这一块，数据这一块现在很流行一个词叫“词元经济”嘛。你还没有产生这个数据去参与社会分配，你先被分配了。首先给你装一个OpenClaw要钱，对不对？作为个人，我现在聊各位小伙伴，小伙伴是个人，我不是说企业，企业的话还是有点必要的，你自己去探索。
 
 个人，我说的是个人。个人你参与这个数据，你先没有说自己有什么上中下游的资源，然后来利用这个新技术来降低成本。个人如果去搞一个这个OpenClaw，那就是被分配，对吧？你每个月先烧钱，你先设备要，自己的电费要吧？还要付数据中心的电费，Token，是吧？还要付这个费。
@@ -147,6 +163,10 @@
 最简单的，你想玩一个游戏你自己都不会装，对吧？你这个技术还没有跟这个新的工具相匹配，你就要先去学，考虑清楚、了解清楚再去弄。
 
 好，你有了这些分配要素之后，参与进去还不行的，不代表说你就能参与分配了。你要使自身成为不可或缺的环节，自身成为不可或缺的环节，才能够参与分配的。
+
+### 协作方案、验收标准和分成规则
+
+*[回看 23:38](https://www.bilibili.com/video/BV11yXmBGER6/?t=1418)*
 
 那么你如果拥有这些分配要素，并且使自身成为不可或缺的环节的话，你怎么样去分配呢？就是你首先要制定协作方案，你不要靠自己一个人搞定。你不要靠自己一个人去搞定。
 
@@ -166,7 +186,9 @@
 
 你自己掂量一下，你有没有这个能力？有没有在某一块有特别强大的风险承受能力？没有的话你不要轻易跟别人合作，好吧？先了解自己。然后是否合作，必须谈判，谈判基于契约精神。什么东西都形成一份合同，要有契约。
 
-[![2026-03-29 原课件 07](../../docs/assets/handouts/zhangzhishi-20260329/20260329/07.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/07.webp)
+## 《千刀千法》与分配要素
+
+[![2026-03-29 原课件 07 · 《千刀千法》与分配要素](../../docs/assets/handouts/zhangzhishi-20260329/20260329/07.webp)](../../docs/assets/handouts/zhangzhishi-20260329/20260329/07.webp)
 
 *图 07 · [回看 27:13](https://www.bilibili.com/video/BV11yXmBGER6/?t=1633)*
 
@@ -176,4 +198,4 @@
 
 ---
 
-[← 上一篇](zhangzhishi-20260704.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20250920.md)
+[← 上一篇](zhangzhishi-20260505.md) · [全部讲义](README.md) · [下一篇 →](zhangzhishi-20250920.md)

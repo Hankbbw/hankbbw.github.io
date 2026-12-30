@@ -1,8 +1,10 @@
 # 2023年7月22日 · <wbr>整顿职场行动指南
 
-[奇衡DK-CAPITAL](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Rc411c7vX/)</span>
+[奇衡](https://space.bilibili.com/473168952) · <span>[涨知识](/handouts/#course-10)</span> · <span>图文讲义 · [B 站原视频 ↗](https://www.bilibili.com/video/BV1Rc411c7vX/)</span>
 
-[![2023-07-22 原课件 01](../../docs/assets/handouts/zhangzhishi-20230722/20230722/01.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/01.webp)
+## 老板和上司的区别是什么？
+
+[![2023-07-22 原课件 01 · 老板和上司的区别是什么？](../../docs/assets/handouts/zhangzhishi-20230722/20230722/01.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/01.webp)
 
 *图 01 · [回看 00:00](https://www.bilibili.com/video/BV1Rc411c7vX/?t=0)*
 
@@ -28,7 +30,9 @@
 
 就是说我们讲这个话题，如果你们对右手边红色字的这六个问题很感兴趣的，那么你们可以在留言区里面继续要求我讲后续的内容，对吧？如果你没有要求，我就不继续讲了，因为这些事情，知道的也没有必要去分享。但是你如果是小伙伴们想听的话，我可以分享一下。
 
-[![2023-07-22 原课件 02](../../docs/assets/handouts/zhangzhishi-20230722/20230722/02.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/02.webp)
+## 整顿职场与非暴力不合作
+
+[![2023-07-22 原课件 02 · 整顿职场与非暴力不合作](../../docs/assets/handouts/zhangzhishi-20230722/20230722/02.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/02.webp)
 
 *图 02 · [回看 04:37](https://www.bilibili.com/video/BV1Rc411c7vX/?t=277)*
 
@@ -38,7 +42,9 @@
 
 所以整个现象最重要的就是伪管理者这个概念，你必须要搞清楚。你不要恶狠狠地在职场上面针对你的上司，针对你的老板，你要识别谁是好老板、好上司，谁是伪管理者。不要被伪管理者摆布，这个是打工人一定要掌握的一个知识。
 
-[![2023-07-22 原课件 03](../../docs/assets/handouts/zhangzhishi-20230722/20230722/03.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/03.webp)
+## 朱雀方案和鲁鲁修方案
+
+[![2023-07-22 原课件 03 · 朱雀方案和鲁鲁修方案](../../docs/assets/handouts/zhangzhishi-20230722/20230722/03.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/03.webp)
 
 *图 03 · [回看 06:03](https://www.bilibili.com/video/BV1Rc411c7vX/?t=363)*
 
@@ -54,7 +60,9 @@
 
 打工人，你是选择鲁鲁修方案还是朱雀方案呢？这是你们选啊，你打在屏幕，朱雀啊、鲁鲁修啊，你都可以选。你给我选，你要我选什么？因为我不是打工人，我是老板，所以我选C.C.，是不是？我肯定选C.C.啦，是不是？
 
-[![2023-07-22 原课件 04](../../docs/assets/handouts/zhangzhishi-20230722/20230722/04.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/04.webp)
+## 打工人必看的影视作品
+
+[![2023-07-22 原课件 04 · 打工人必看的影视作品](../../docs/assets/handouts/zhangzhishi-20230722/20230722/04.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/04.webp)
 
 *图 04 · [回看 08:30](https://www.bilibili.com/video/BV1Rc411c7vX/?t=510)*
 
@@ -68,7 +76,9 @@
 
 但是就是鸣人整天就说“我要做火影”。火影是什么？就是他一个村村长。他是一个前村长破落家族的小孩，通过合理使用他爸给他的人脉关系，以及留给他的一笔财产，这个财产叫查克拉，它的计价单位叫查克拉，以及最后联姻了火影村里面一个大家族，日向家族，而最后成为了火影的故事。这是《我要做村长》，打工人必看的影视作品。
 
-[![2023-07-22 原课件 05](../../docs/assets/handouts/zhangzhishi-20230722/20230722/05.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/05.webp)
+## 从分工说起，打工人为什么被雇佣？
+
+[![2023-07-22 原课件 05 · 从分工说起，打工人为什么被雇佣？](../../docs/assets/handouts/zhangzhishi-20230722/20230722/05.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/05.webp)
 
 *图 05 · [回看 11:00](https://www.bilibili.com/video/BV1Rc411c7vX/?t=660)*
 
@@ -92,7 +102,9 @@
 
 但是这群人你不要小看他，这群人完全可以在各行各业利用互联网把传统的赛道重新做一次，然后活跃这个经济。我是对他们很有信心的，尽管这个群体现在正在经历一个很痛苦的转型的过程当中，但是里面很多人都转向了自雇，或者说在原产业链里面做了外包的环节。这个是社会的目前的一个实际状况。大家不要太悲观，大家要有信心，给时间这群很优秀的人去转型。
 
-[![2023-07-22 原课件 06](../../docs/assets/handouts/zhangzhishi-20230722/20230722/06.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/06.webp)
+## 就业机会与公司的业务内包
+
+[![2023-07-22 原课件 06 · 就业机会与公司的业务内包](../../docs/assets/handouts/zhangzhishi-20230722/20230722/06.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/06.webp)
 
 *图 06 · [回看 15:47](https://www.bilibili.com/video/BV1Rc411c7vX/?t=947)*
 
@@ -124,7 +136,9 @@
 
 那么这群伪管理者的话，伪管理者，他会榨取这个结果并向老板汇报。当然不是说像我这里写的，每一个职业经理人、每一个管理层都这样，而是说里面充斥着大量的这种人。这是一种职场的现象。我刚才讲的导师型、精神领袖型、教练型的，那是凤毛麟角，我可以这么跟你说。所以为什么你在职场上面压力那么大，然后那么痛苦，在那里挣扎，是吧？上班如上坟，是吧？
 
-[![2023-07-22 原课件 07](../../docs/assets/handouts/zhangzhishi-20230722/20230722/07.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/07.webp)
+## 向研发要效率，向管理要效率
+
+[![2023-07-22 原课件 07 · 向研发要效率，向管理要效率](../../docs/assets/handouts/zhangzhishi-20230722/20230722/07.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/07.webp)
 
 *图 07 · [回看 22:00](https://www.bilibili.com/video/BV1Rc411c7vX/?t=1320)*
 
@@ -142,7 +156,9 @@
 
 那么这些人掩饰无效管理的方法是多开会、多洗牌、多画饼、多忽悠。这是你们在职场上面面对的困惑，但是你们不理解为什么会这样，因为你们没有当过中层，没有当过高层，你不理解他们的圈子是怎么样的。
 
-[![2023-07-22 原课件 08](../../docs/assets/handouts/zhangzhishi-20230722/20230722/08.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/08.webp)
+## 伪管理者的惯用手段，画饼和忽悠
+
+[![2023-07-22 原课件 08 · 伪管理者的惯用手段，画饼和忽悠](../../docs/assets/handouts/zhangzhishi-20230722/20230722/08.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/08.webp)
 
 *图 08 · [回看 24:33](https://www.bilibili.com/video/BV1Rc411c7vX/?t=1473)*
 
@@ -160,7 +176,9 @@
 
 但是伪管理者的话，会在里面钻了空子。他为了攫取这个打工人积极性，他常用的手段是开空头支票。那么画饼跟忽悠是几乎是同时一起应用的。与画饼不同的话，画饼是有饼的，忽悠是连饼都没有的，理解吗？请把理解打在屏幕上。
 
-[![2023-07-22 原课件 09](../../docs/assets/handouts/zhangzhishi-20230722/20230722/09.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/09.webp)
+## 彼得效应与伪管理者
+
+[![2023-07-22 原课件 09 · 彼得效应与伪管理者](../../docs/assets/handouts/zhangzhishi-20230722/20230722/09.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/09.webp)
 
 *图 09 · [回看 27:12](https://www.bilibili.com/video/BV1Rc411c7vX/?t=1632)*
 
@@ -174,7 +192,9 @@
 
 你不要以为我整顿职场，我把老板给炒了，是吧？“你画的饼太大，我消化不了。”写了份东西，然后你只要换一个公司，你以为可以改变，不可能。这种是没办法改变的，就是这种很低层次的整顿职场是没有办法改变你的人生的。
 
-[![2023-07-22 原课件 10](../../docs/assets/handouts/zhangzhishi-20230722/20230722/10.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/10.webp)
+## 打工人需要的是工作和创收
+
+[![2023-07-22 原课件 10 · 打工人需要的是工作和创收](../../docs/assets/handouts/zhangzhishi-20230722/20230722/10.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/10.webp)
 
 *图 10 · [回看 29:27](https://www.bilibili.com/video/BV1Rc411c7vX/?t=1767)*
 
@@ -186,7 +206,9 @@
 
 因为这个伪管理者不论是否合理，他都是盲目地迎合上层的喜好，他不会反馈上层的某一些指令的一个不合理性。他不会，因为他目标是升迁，而不是把这个事情做好，更不是把大家的收入提上去。很多伪管理者就是这样。你面对的这个职场里面，你觉得内心很痛苦，打工人的内心很痛苦，就是因为你面对这样的人，在过程当中用无效的忙碌来掩盖自己管理的失败。
 
-[![2023-07-22 原课件 11](../../docs/assets/handouts/zhangzhishi-20230722/20230722/11.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/11.webp)
+## 分配和晋升的公平性
+
+[![2023-07-22 原课件 11 · 分配和晋升的公平性](../../docs/assets/handouts/zhangzhishi-20230722/20230722/11.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/11.webp)
 
 *图 11 · [回看 31:07](https://www.bilibili.com/video/BV1Rc411c7vX/?t=1867)*
 
@@ -202,7 +224,9 @@
 
 所以为什么很多青年人其实本来很有能力，很有希望，很有创意，但是在这种目前普遍的，在公司都是各个层级的一种管理，垂直各个层级管理的一种机制之下，career ladder机制之下，被一些伪管理者当成了干电池，所以才会有一些整顿职场的一些现象。
 
-[![2023-07-22 原课件 12](../../docs/assets/handouts/zhangzhishi-20230722/20230722/12.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/12.webp)
+## 出租时间，不出租生命
+
+[![2023-07-22 原课件 12 · 出租时间，不出租生命](../../docs/assets/handouts/zhangzhishi-20230722/20230722/12.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/12.webp)
 
 *图 12 · [回看 33:33](https://www.bilibili.com/video/BV1Rc411c7vX/?t=2013)*
 
@@ -216,7 +240,9 @@
 
 这是富国银行这个过去十年、二十年，它的一个成功，以及后面出现业绩造假的丑闻所给我们的一个反思。现在其实这个成熟市场里面已经放弃了这种盲目的只看结果的交叉销售，更加在乎于品牌和更加在乎于客户的体验。但是目前来说，各位打工人面对的这个职场还没到这一步。
 
-[![2023-07-22 原课件 13](../../docs/assets/handouts/zhangzhishi-20230722/20230722/13.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/13.webp)
+## 整顿职场的积极方式与三条出路
+
+[![2023-07-22 原课件 13 · 整顿职场的积极方式与三条出路](../../docs/assets/handouts/zhangzhishi-20230722/20230722/13.webp)](../../docs/assets/handouts/zhangzhishi-20230722/20230722/13.webp)
 
 *图 13 · [回看 36:07](https://www.bilibili.com/video/BV1Rc411c7vX/?t=2167)*
 
