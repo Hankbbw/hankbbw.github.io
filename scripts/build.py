@@ -73,7 +73,7 @@ def page(route, title, description, content, active='', cover='', assets='', ver
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="{NAME}">
 <meta property="og:title" content="{title}">
-<meta property="og:type" content="{'article' if route.startswith(('/posts/', '/handouts/', '/luming/')) and route.count('/') > 2 else 'website'}">
+<meta property="og:type" content="{'article' if route.startswith(('/posts/', '/handouts/')) and route.count('/') > 2 else 'website'}">
 <meta property="og:description" content="{escape(description)}">
 <meta property="og:url" content="{BASE}{route}">
 {image}
@@ -147,7 +147,7 @@ def article(p, search_assets):
         kind = '讲义'
         header = f'<div class="source">{p["source"]}</div>'
         author, *guests = p['contributors'] or ['奇衡DK-CAPITAL']
-        credit = ('主讲人：' if section == '陆铭' or 'toutiao.com/' in p['video'] else 'B 站 UP 主：') + escape(author)
+        credit = ('主讲人：' if 'toutiao.com/' in p['video'] else 'B 站 UP 主：') + escape(author)
         if guests:
             credit += f' · 参演：{escape("、".join(guests))}'
         back = p['back']
@@ -175,8 +175,8 @@ def article(p, search_assets):
     </div>
   </article>
 </main>''', active=section,
-         cover='/assets/luming.webp' if section == '陆铭' else ('' if section else cover_for(p)),
-         assets=search_assets if section else '', version_journal=p.get('number') == '10' or section == '陆铭')
+         cover='' if section else cover_for(p),
+         assets=search_assets if section else '', version_journal=p.get('number') == '10')
 
 
 def catalogue_assets(lessons, filename, search_assets):
@@ -186,16 +186,23 @@ def catalogue_assets(lessons, filename, search_assets):
     return search_assets + asset_pair('qiheng', data)
 
 
-def course_indexes(q_courses, lu_courses, search_assets):
+def course_indexes(q_courses, search_assets):
     description = f'奇衡投资体系，收录投资日历、涨知识、{catalogue.layout} 系列课程和《国债的历史》，支持按标题和正文搜索讲义。'
     page('/handouts/', '奇衡', description, catalogue.qiheng(QIHENG, q_courses),
          '奇衡', assets=catalogue_assets(q_courses, 'passages.js', search_assets))
 
-    css = sha256((OUT/'assets/luming.css').read_bytes()).hexdigest()[:12]
-    assets = catalogue_assets(lu_courses, 'luming-passages.js', search_assets)
-    page('/luming/', '陆铭 · ' + catalogue.LUMING_TITLE, catalogue.LUMING_DESCRIPTION,
-         catalogue.luming(lu_courses), '陆铭', '/assets/luming.webp',
-         assets + f'<link rel="stylesheet" href="/assets/luming.css?v={css}">\n')
+    # The public site only links to the private repository. GitHub checks access.
+    login = f'https://github.com/login?return_to=%2F{GITHUB_USER}%2Fluming-private'
+    page('/luming/', '陆铭', '仅限本人阅读。', f'''<main class="wrap" id="main">
+  <section class="feature">
+    <div class="lead">
+      <h1>陆铭</h1>
+      <p>这里是我的私人学习笔记，仅限本人阅读。</p>
+      <a class="read" href="{login}" rel="noreferrer">使用 GitHub 登录 {RIGHT}</a>
+    </div>
+    <img class="engraving" src="/assets/luming.webp" width="2172" height="724" alt="">
+  </section>
+</main>''', '陆铭')
 
 
 def archive(posts):
@@ -220,25 +227,31 @@ def feed(posts, articles):
 <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
 {''.join(items)}
 </channel></rss>''')
-    paths = ['/', '/handouts/', '/luming/', '/archive/'] + [p['url'] for p in articles]
+    paths = ['/', '/handouts/', '/archive/'] + [p['url'] for p in articles]
     (OUT/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         ''.join(f'<url><loc>{BASE}{path}</loc></url>' for path in paths) + '</urlset>')
 
 
 def main():
+    # Refuse a build over an old checkout with unprotected course files.
+    for pattern in ('handouts/陆铭教授', 'handouts/luming', 'luming', 'docs/luming/*',
+                    'docs/assets/luming-passages.js', 'docs/assets/handouts/luming-*'):
+        for path in ROOT.glob(pattern):
+            if path != OUT/'luming/index.html' and path.name != '.DS_Store':
+                raise ValueError(f'公开目录中存在陆铭私有资料，请先移出仓库：{path}')
     posts = [read_post(path) for path in POSTS]
-    with read_courses(posts) as (q_courses, lu_courses):
-        articles = posts + q_courses + lu_courses
+    with read_courses(posts) as q_courses:
+        articles = posts + q_courses
         if len({p['url'] for p in articles}) != len(articles):
             raise ValueError('文章或讲义网址重复')
         search_assets = asset_pair('search')
         home(posts)
-        course_indexes(q_courses, lu_courses, search_assets)
+        course_indexes(q_courses, search_assets)
         archive(posts)
         for item in articles:
             article(item, search_assets)
         feed(posts, articles)
-    print(f'构建完成。文章 {len(posts)} 篇，奇衡 {len(q_courses)} 篇，陆铭 {len(lu_courses)} 篇。')
+    print(f'构建完成。文章 {len(posts)} 篇，奇衡 {len(q_courses)} 篇。')
 
 
 if __name__ == '__main__':

@@ -1,4 +1,4 @@
-"""奇衡和陆铭的课程目录，共用检索控件、图标和视频与讲义链接。"""
+"""奇衡课程目录、检索控件和视频与讲义链接。"""
 from html import escape
 import json
 
@@ -19,12 +19,6 @@ QIHENG_DESCRIPTIONS = {
     '10': '一天在涨知识，一辈子都在涨知识。',
     '11': '奇衡 DK 读书会，每课学点金融史。',
 }
-
-LUMING_SPEAKER = '陆铭教授'
-LUMING_TITLE = '穿越周期：中国经济的治理、结构与增长'
-LUMING_DESCRIPTION = f'陆铭《{LUMING_TITLE}》，按宏观经济与治理、结构转型、城市与就业三个主题收录导语和 20 讲。'
-LUMING_GROUPS = [('宏观经济与治理', 1, 5), ('结构转型', 6, 15), ('城市与就业', 16, 20)]
-
 
 def svg(path, cls=''):
     return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true">{path}</svg>'
@@ -66,7 +60,7 @@ def _finder(prompt):
             'enterkeyhint="search"><kbd>/</kbd></label>')
 
 
-def _lesson(number, name, handout, video, *, grouped=False, duration=None):
+def _lesson(number, name, handout, video, *, grouped=False):
     name = escape(name)
     source = f'href="{escape(video)}" target="_blank" rel="noopener"'
     title = f'href="{escape(handout)}"' if handout else source
@@ -74,15 +68,6 @@ def _lesson(number, name, handout, video, *, grouped=False, duration=None):
     watch = f'<a class="video" {source} aria-label="{platform} · {name}">{play}{platform}</a>'
     read = f'<a class="handout" {title} aria-label="图文讲义 · {name}">{book}图文讲义</a>' if handout else ''
     label = escape(number)
-    if duration is not None:
-        minutes, seconds = divmod(duration, 60)
-        label = '导语' if number == '00' else label
-        return f'''<div class="lesson" id="lesson-{number}">
-      <i>{label}</i><a class="lesson-title" {title}>{name}</a>
-      <div class="lesson-links"><time datetime="PT{minutes}M{seconds}S">{minutes:02}:{seconds:02}</time>
-        {watch}
-        {read}
-      </div></div>'''
     if grouped:
         year, day = label.split('年', 1)
         label = f'<span class="date-year">{year}年</span>{day}'
@@ -214,41 +199,4 @@ def qiheng(folder, handouts):
 {search_results}
   </div>
   {detail('00', '年度专题')}{detail('10', '专题讲义')}{directories}{detail('11', '金融史')}
-</main>'''
-
-
-def luming(rows):
-    def lesson(row):
-        return _lesson(row['number'], row['name'], row['url'], row['video'], duration=row['duration'])
-
-    minutes = sum(r['duration'] for r in rows) // 60
-    menu, chapters = [], []
-    for part, first, last in LUMING_GROUPS:
-        key = f'part-{first:02}'
-        menu.append(f'<a href="#{key}">{part}<span>{first:02} – {last:02}</span></a>')
-        items = ''.join(lesson(r) for r in rows[first:last+1])
-        chapters.append(f'<section id="{key}" class="lm-group"><h2>{part}</h2>{items}</section>')
-    return f'''<main class="wrap qh lm" id="main">
-  <header class="front">
-    <div class="opening">
-      <h1>穿越周期</h1>
-      <p>中国经济的治理、结构与增长</p>
-      {_finder('搜索标题或讲义正文')}
-    </div>
-    <img src="/assets/luming.webp" width="2172" height="724" alt="摊开的书页上，高铁从江南水乡驶向上海" fetchpriority="high">
-  </header>
-  <div class="shelves lm-body" data-index="luming-passages.js" data-name="穿越周期" data-part="陆铭">
-    <section class="intro">
-      <h2>课程目录</h2>
-      <p>{LUMING_SPEAKER} 主讲　·　导语及 {len(rows)-1} 讲</p>
-      <p class="lm-time">{minutes//60} 小时 {minutes%60} 分</p>
-      <nav class="year-index" aria-label="课程分组">{''.join(menu)}</nav>
-    </section>
-    <div class="lm-list">
-      {lesson(rows[0])}
-      {''.join(chapters)}
-    </div>
-  </div>
-  <template id="result-icon">{arrow}</template>
-  {search_results}
 </main>'''

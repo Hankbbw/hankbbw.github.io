@@ -1,4 +1,4 @@
-"""Shared Markdown, slide import, and passage indexing for both course catalogues."""
+"""Shared Markdown, slide import, and passage indexing for public course notes."""
 from contextlib import contextmanager
 from datetime import datetime
 from hashlib import sha256
@@ -7,7 +7,6 @@ from os.path import relpath
 from pathlib import Path
 from subprocess import PIPE, run
 from tempfile import NamedTemporaryFile
-import json
 import re
 
 import catalogue
@@ -16,7 +15,6 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs'
 ASSETS = OUT / 'assets/handouts'
 QIHENG = ROOT / 'handouts' / '奇衡DK-Capital'
-LUMING = ROOT / 'handouts' / '陆铭教授' / catalogue.LUMING_TITLE
 
 
 def slide_prefix(path):
@@ -55,8 +53,7 @@ def prepare(texts):
                         src, '-o', '-'], stdout=PIPE, check=True).stdout
             digest = sha256(data).digest()
             if digest not in known:
-                slug = 'luming-' + path.stem if path.parent == LUMING else path.stem
-                dest = ASSETS/slug/rel.with_suffix('.webp')
+                dest = ASSETS/path.stem/rel.with_suffix('.webp')
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 with dest.open('xb') as f:
                     f.write(data)
@@ -239,56 +236,14 @@ def read_qiheng(path, markdown, posts):
                 body=body, headings=headings, url=f'/handouts/{path.stem}/')
 
 
-def read_luming(texts):
-    rows = json.loads((LUMING/'lessons.json').read_text())
-    if ([r['number'] for r in rows] != [f'{i:02}' for i in range(catalogue.LUMING_GROUPS[-1][2]+1)]
-            or len({r['url'] for r in rows}) != len(rows)
-            or not all(re.fullmatch(r'https://www\.bilibili\.com/cheese/play/ep\d+', r['url']) for r in rows)):
-        raise ValueError('陆铭课程编号或原课地址有误')
-    for i, row in enumerate(rows):
-        n = row['number']
-        path = LUMING/f'{n}.md'
-        heading, source, markdown = texts[path].strip().split('\n\n', 2)
-        name = ('导语' if n == '00' else n) + ' · ' + row['title']
-        if heading != '# ' + name or row['url'] not in source:
-            raise ValueError(f'{path} 的标题或来源与目录不一致')
-        body, headings = handout_body(path, markdown)
-        body = re.sub(r'<p><a href="(https://www\.bilibili\.com/cheese/play/ep\d+\?t=\d+)">(\d+:\d+)</a>',
-                      r'<p><a class="lm-clock" href="\1">\2</a>', body)
-        links = re.findall(r'href="(https?://[^"]+)"', body)
-        if not all(url.startswith(row['url']+'?t=') and 0 <= int(url.split('=')[-1]) < row['duration']
-                   for url in links) or len(links) != body.count('<p>') + body.count('<figure'):
-            raise ValueError(f'{path} 的段落或课件缺少正确的回看链接')
-        body = body.replace('<a ', '<a target="_blank" rel="noopener" ')
-        body, passages = index_body(body)
-        back = [f'<a href="/luming/#lesson-{n}">课程目录</a>']
-        if i:
-            previous = '导语' if i == 1 else '上一讲'
-            back.insert(0, f'<a href="/luming/{i-1:02}/">← {previous}</a>')
-        if i+1 < len(rows):
-            back.append(f'<a href="/luming/{i+1:02}/">下一讲 →</a>')
-        m, s = divmod(row['duration'], 60)
-        credit = (f'<p>陆铭 · <a href="/luming/">穿越周期</a> · '
-                  f'<a href="{row["url"]}" target="_blank" rel="noopener">B 站原课 {m:02}:{s:02}</a></p>')
-        row.update(slug=n, url=f'/luming/{n}/', video=row['url'], name=row['title'], title=name,
-                   parts=re.split(r'(?<=，)', name), contributors=[catalogue.LUMING_SPEAKER], section='陆铭',
-                   intro=f'陆铭《{catalogue.LUMING_TITLE}》图文讲义，{name}', body=body, headings=headings,
-                   passages=passages, back=''.join(back), source=credit)
-    return rows
-
-
 @contextmanager
 def read_courses(posts):
     """Only finalize staged images after every page has been rendered."""
-    if not QIHENG.is_dir() or not LUMING.is_dir():
+    if not QIHENG.is_dir():
         raise FileNotFoundError('讲义目录缺失，请检查 handouts 下的讲者和课程名称')
     q_files = [p for p in sorted(QIHENG.glob('[0-9][0-9].*/*.md')) if p.name != 'README.md']
-    lu_files = sorted(LUMING.glob('[0-9][0-9].md'))
-    texts = {p: p.read_text() for p in q_files + lu_files}
+    texts = {p: p.read_text() for p in q_files}
     edits, sources = prepare(texts)
     q_courses = [read_qiheng(path, texts[path], posts) for path in q_files]
-    lu_courses = read_luming(texts)
-    if len(lu_files) != len(lu_courses):
-        raise ValueError('陆铭讲义数量与课程清单不一致')
-    yield q_courses, lu_courses
+    yield q_courses
     finish(edits, sources)

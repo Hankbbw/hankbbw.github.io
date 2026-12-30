@@ -8,11 +8,11 @@ Hank 的个人投资博客，写金融史、货币政策和企业估值。
 
 ## 构建站点
 
-在仓库根目录运行 `python3 scripts/build.py`。构建入口统一生成文章、课程目录、讲义、搜索索引、RSS 和站点地图。需要 Python 3 和 Pandoc，导入新课件时另需 cwebp。
+在仓库根目录运行 `python3 scripts/build.py`。构建入口统一生成文章、课程目录、公开讲义、搜索索引、RSS 和站点地图。需要 Python 3 和 Pandoc，导入新课件时另需 cwebp。
 
-- `handouts/` 按讲者、课程存放源稿。移动课程时请同步调整 Markdown 里的课件相对路径。
-- `scripts/handouts.py` 读取两位讲者的源稿，处理课件和段落索引。`scripts/catalogue.py` 渲染两个栏目。
-- `docs/` 是 GitHub Pages 的发布目录。奇衡和陆铭分别使用 `/handouts/` 和 `/luming/`，浏览器加载的资源保留在 `docs/assets/`。
+- `handouts/` 存放奇衡公开讲义。移动课程时请同步调整 Markdown 里的课件相对路径。
+- `scripts/handouts.py` 读取奇衡源稿，处理课件和段落索引。`scripts/catalogue.py` 渲染奇衡目录。
+- `docs/` 是 GitHub Pages 的发布目录。奇衡使用 `/handouts/`，陆铭仅保留登录入口 `/luming/`。
 
 ## 写一篇文章
 
@@ -29,11 +29,11 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 文章中出现的 `<!-- reserves -->` 会嵌入稳定币储备算例，模板位于 `scripts/reserves.html`。其他文章不需要这个标记。
 
-## 陆铭《穿越周期》
+## 陆铭私人笔记
 
-`/luming/` 按导语和 01 至 20 讲排列。课程目录、讲题、时长与 B 站地址在 `handouts/陆铭教授/穿越周期：中国经济的治理、结构与增长/lessons.json`，正文在同目录的两位编号 Markdown 中。正文和课件图注的时间戳指向各讲的 B 站原视频。站点只收录图文讲义，视频播放权限由 B 站管理。
+`/luming/` 只显示登录入口，访问权限由 GitHub 私有仓库控制。只有博主账号可以在私有仓库阅读。不要给该仓库添加协作者或开启公开 Pages。
 
-课件图存放在 `docs/assets/handouts/luming-编号/`。更新后运行 `python3 scripts/build.py`，一并提交原稿、课件、生成页、站点地图和独立的全文索引 `docs/assets/luming-passages.js`。奇衡和陆铭共用阅读与搜索界面，各自按需加载本栏索引。
+讲义原稿、课程清单、课件图片、阅读页和全文索引都在独立的私有仓库中。不要复制回这里。更新陆铭资料无需重建公开博客。公开站构建会检查旧的私有文件路径，避免意外重新发布。
 
 ## 添加奇衡讲义
 

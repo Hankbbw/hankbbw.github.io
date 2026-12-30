@@ -1,2 +1,11 @@
 .DS_Store
 __pycache__/
+
+# Owner-only material lives outside this public repository.
+/luming/
+/handouts/陆铭教授/
+/handouts/luming/
+/docs/assets/handouts/luming-*/
+/docs/assets/luming-passages.js
+/docs/luming/*
+!/docs/luming/index.html
