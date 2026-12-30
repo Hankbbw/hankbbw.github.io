@@ -20,6 +20,7 @@ QIHENG_DESCRIPTIONS = {
     '11': '奇衡 DK 读书会，每课学点金融史。',
 }
 
+LUMING_SPEAKER = '陆铭教授'
 LUMING_TITLE = '穿越周期：中国经济的治理、结构与增长'
 LUMING_DESCRIPTION = f'陆铭《{LUMING_TITLE}》，按宏观经济与治理、结构转型、城市与就业三个主题收录导语和 20 讲。'
 LUMING_GROUPS = [('宏观经济与治理', 1, 5), ('结构转型', 6, 15), ('城市与就业', 16, 20)]
@@ -239,7 +240,7 @@ def luming(rows):
   <div class="shelves lm-body" data-index="luming-passages.js" data-name="穿越周期" data-part="陆铭">
     <section class="intro">
       <h2>课程目录</h2>
-      <p>陆铭 主讲　·　导语及 {len(rows)-1} 讲</p>
+      <p>{LUMING_SPEAKER} 主讲　·　导语及 {len(rows)-1} 讲</p>
       <p class="lm-time">{minutes//60} 小时 {minutes%60} 分</p>
       <nav class="year-index" aria-label="课程分组">{''.join(menu)}</nav>
     </section>

@@ -271,7 +271,7 @@ def read_luming(texts):
         credit = (f'<p>陆铭 · <a href="/luming/">穿越周期</a> · '
                   f'<a href="{row["url"]}" target="_blank" rel="noopener">B 站原课 {m:02}:{s:02}</a></p>')
         row.update(slug=n, url=f'/luming/{n}/', video=row['url'], name=row['title'], title=name,
-                   parts=re.split(r'(?<=，)', name), contributors=['陆铭'], section='陆铭',
+                   parts=re.split(r'(?<=，)', name), contributors=[catalogue.LUMING_SPEAKER], section='陆铭',
                    intro=f'陆铭《{catalogue.LUMING_TITLE}》图文讲义，{name}', body=body, headings=headings,
                    passages=passages, back=''.join(back), source=credit)
     return rows
