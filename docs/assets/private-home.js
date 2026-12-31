@@ -46,6 +46,8 @@ export function studyHeader({onSearch, query, section, owner, series = []}) {
   if (available(series).length < sections.length) field.placeholder = '搜索已授权资料'
   field.value = query || ''
   field.oninput = event => { if (!event.isComposing) onSearch(field.value) }
+  // Some IMEs send their final input while still composing.
+  field.addEventListener('compositionend', () => onSearch(field.value))
   const menu = head.querySelector('details')
   // Safari does not focus a clicked button automatically.
   menu.onpointerdown = event => event.target.closest('button')?.focus()

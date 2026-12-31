@@ -183,11 +183,14 @@ export function mountStudy(root, {rpc, profile, onError}) {
   }
 
   function search(value) {
-    if (value.trim() && location.hash !== '#results') {
+    const next = value.trim()
+    // A composition commit may also dispatch a regular input event.
+    if (next === query && (!next || location.hash === '#results')) return
+    if (next && location.hash !== '#results') {
       from = location.hash || '#study'
       history.pushState(null,'','#results')
     }
-    query = value.trim()
+    query = next
     if (!query) history.replaceState(null,'',from)
     lastResultsY = 0
     searchDepth = {}
@@ -334,11 +337,13 @@ export function mountStudy(root, {rpc, profile, onError}) {
   }
   window.addEventListener('hashchange',render,{signal})
   window.addEventListener('keydown',event=>{
+    if (event.isComposing || event.keyCode === 229) return
     if (event.key==='/' && !event.metaKey && !event.ctrlKey && !event.altKey &&
         !event.target.closest('input,textarea,select,dialog') && !event.target.isContentEditable) {
       event.preventDefault()
       input.focus()
     }
+    if (event.target===input && event.key==='Enter') search(input.value)
     if (event.target===input && event.key==='Escape' && input.value) {
       event.preventDefault()
       input.value=''
