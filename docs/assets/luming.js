@@ -10,6 +10,34 @@ const gate = main.firstElementChild.cloneNode(true)
 const account = byId('account')
 let active
 
+// Persist only a rotating refresh token, never the password, profile or reading data.
+const sessionKey = 'hank.private.session.v1'
+const week = 7 * 24 * 60 * 60 * 1000
+
+function savedSession() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(sessionKey))
+    if (saved && typeof saved.id === 'string' && typeof saved.token === 'string' &&
+        saved.token && Number.isFinite(saved.until) && saved.until > Date.now() &&
+        saved.until <= Date.now() + week) return saved
+    if (saved) localStorage.removeItem(sessionKey)
+  } catch { /* Storage can be unavailable in a restricted browser. */ }
+  return null
+}
+
+function saveSession(saved) {
+  try {
+    localStorage.setItem(sessionKey, JSON.stringify(saved))
+    return true
+  } catch { return false }
+}
+
+function forgetSession(saved) {
+  if (saved && savedSession()?.id === saved.id) {
+    try { localStorage.removeItem(sessionKey) } catch { /* Server logout still runs. */ }
+  }
+}
+
 function notice(message = '') {
   const box = byId('notice')
   box.textContent = message
@@ -43,6 +71,7 @@ function showLogin(message) {
   notice(message)
   const form = byId('login')
   const submit = form.querySelector('button')
+  form.elements.remember.checked = false
   submit.disabled = false
   form.onsubmit = async event => {
     event.preventDefault()
@@ -56,7 +85,15 @@ function showLogin(message) {
       })
       if (!form.isConnected) return signOut(auth)
       form.reset()
-      await start(auth)
+      const remember = data.has('remember')
+      const saved = remember && navigator.locks && crypto.randomUUID
+        ? {id:crypto.randomUUID(), token:auth.refresh_token, until:Date.now() + week}
+        : null
+      const persisted = saved && saveSession(saved)
+      // A manual login can follow an interrupted restore. Respect the new choice.
+      if (!persisted) forgetSession(savedSession())
+      await start(auth, persisted ? saved : null)
+      if (active && remember && !persisted) notice('此浏览器无法记住登录，本次登录仅在当前页面有效。')
     } catch (e) {
       if (!form.isConnected) return
       submit.disabled = false
@@ -72,33 +109,65 @@ function signOut(auth) {
   })
 }
 
-// Credentials live only in this page. A late response must never restore a closed view.
-async function start(auth) {
+async function start(auth, saved) {
   const lifetime = new AbortController()
   const {signal} = lifetime
-  let profile, dispose, renewal, timer, view, refreshing
-  function close(message = '已退出登录。') {
+  let profile, dispose, renewal, timer, expiryTimer, view, refreshing
+  function close(message = '已退出登录。', keep = false) {
     if (signal.aborted) return
     lifetime.abort()
     clearTimeout(timer)
+    clearTimeout(expiryTimer)
     dispose?.()
     active = null
-    history.replaceState(null, '', location.pathname)
+    if (!keep) {
+      forgetSession(saved)
+      history.replaceState(null, '', location.pathname)
+      if (auth) signOut(auth)
+    }
     showLogin(message)
-    signOut(auth)
   }
-  active = {close}
+  active = {leave:() => close('', !!saved)}
+
+  function currentSession() {
+    signal.throwIfAborted()
+    const current = savedSession()
+    if (current?.id !== saved.id) {
+      close('登录已结束，请重新登录。')
+      signal.throwIfAborted()
+    }
+    return current
+  }
+
+  // Other tabs may have rotated this token or signed out while we waited.
+  async function renew() {
+    const current = saved ? currentSession() : null
+    const next = await request('/auth/v1/token?grant_type=refresh_token',
+      {refresh_token:current ? current.token : auth.refresh_token}, null, signal)
+    signal.throwIfAborted()
+    if (saved) {
+      const latest = currentSession()
+      if (!saveSession({...latest, token:next.refresh_token})) {
+        forgetSession(saved)
+        saved = null
+        notice('此浏览器无法继续记住登录。')
+      }
+    }
+    auth = next
+  }
   function onError(e) {
     if (signal.aborted || e.name === 'AbortError') return
     if (e.status === 401 || e.status === 403) return close('登录或阅读权限已失效，请重新登录。')
     notice(e.status ? e.message : '操作未完成，请检查网络并重试。')
   }
   async function token() {
-    if (auth.expires_at * 1000 < Date.now() + 60000) {
-      renewal ??= request('/auth/v1/token?grant_type=refresh_token',
-        {refresh_token:auth.refresh_token}, null, signal)
-        .then(next => { auth = next })
-        .catch(e => { close('登录已过期，请重新登录。'); throw e })
+    if (saved) currentSession()
+    if (!auth || auth.expires_at * 1000 < Date.now() + 60000) {
+      renewal ??= (saved ? navigator.locks.request(sessionKey, renew) : renew())
+        .catch(e => {
+          if ([400, 401, 403].includes(e.status)) close('登录已过期，请重新登录。')
+          throw e
+        })
         .finally(() => { renewal = null })
       await renewal
     }
@@ -109,6 +178,7 @@ async function start(auth) {
     const jwt = await token()
     const result = await request('/rest/v1/rpc/reading', {op, params}, jwt, routeSignal || signal)
     signal.throwIfAborted()
+    if (saved) currentSession()
     return result
   }
   function display(next) {
@@ -168,13 +238,24 @@ async function start(auth) {
       const delay = profile.can_read && expiry ? Math.min(60000, Math.max(1000, expiry - Date.now())) : 60000
       timer = setTimeout(check, delay)
     } catch (e) {
-      if (!profile || !profile.owner || e.status === 401 || e.status === 403) {
-        close('无法验证阅读权限，请重新登录。')
+      if (signal.aborted) return
+      if (e.status === 401 || e.status === 403) {
+        close('登录或阅读权限已失效，请重新登录。')
+      } else if (!profile || !profile.owner) {
+        close('暂时无法验证阅读权限，请检查网络并刷新页面。', !!saved)
       } else {
         onError(e)
         timer = setTimeout(check, 60000)
       }
     } finally { refreshing = null }
+  }
+  if (saved) {
+    expiryTimer = setTimeout(() => close('记住登录已到期，请重新登录。'), saved.until - Date.now())
+    window.addEventListener('storage', event => {
+      if (saved && (!event.key || event.key === sessionKey) && savedSession()?.id !== saved.id) {
+        close('此浏览器的登录已结束。', true)
+      }
+    }, {signal})
   }
   byId('logout').addEventListener('click', () => close(), {signal})
   byId('library').addEventListener('click', back, {signal})
@@ -184,8 +265,19 @@ async function start(auth) {
   await check()
 }
 
+function restore() {
+  const saved = savedSession()
+  if (!saved || !navigator.locks) return showLogin()
+  main.replaceChildren()
+  notice('正在恢复登录…')
+  start(null, saved)
+}
+
 window.addEventListener('pagehide', () => {
-  if (active) active.close()
+  if (active) active.leave()
   else showLogin()
 })
-showLogin()
+window.addEventListener('pageshow', event => {
+  if (event.persisted) restore()
+})
+restore()

@@ -4,7 +4,9 @@
 #notice { margin-block:20px 0; line-height:1.7; color:var(--accent); overflow-wrap:anywhere }
 .lm-auth { display:grid; gap:20px; width:min(92%,22rem) }
 .lm-auth label { display:grid; gap:8px; font-size:.94rem; color:var(--copy) }
-.lm-auth input { min-width:0; width:100%; padding:10px 12px; min-height:44px; font:1rem var(--sans); color:var(--ink); background:#fffef9; border:1px solid #a3aaac; border-radius:3px }
+.lm-auth input:not([type="checkbox"]) { min-width:0; width:100%; padding:10px 12px; min-height:44px; font:1rem var(--sans); color:var(--ink); background:#fffef9; border:1px solid #a3aaac; border-radius:3px }
+.lm-auth .remember { display:flex; align-items:center; gap:9px; min-height:36px; margin-block:-6px; cursor:pointer }
+.remember input { width:17px; height:17px; margin:0; accent-color:var(--accent) }
 .lm-auth input:focus-visible { outline-offset:2px }
 .lm-auth :disabled, #account :disabled { cursor:not-allowed; opacity:.55 }
 #change { margin:clamp(36px,6vw,80px) auto }

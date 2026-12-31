@@ -23,8 +23,8 @@
 <link rel="stylesheet" href="/assets/search.css">
 <link rel="stylesheet" href="/assets/luming-reader.css">
 <link rel="stylesheet" href="/assets/luming-access.css">
-<link rel="stylesheet" href="/assets/luming-auth.css">
-<script type="module" src="/assets/luming.js"></script>
+<link rel="stylesheet" href="/assets/luming-auth.css?v=d3bbb11b5c15">
+<script type="module" src="/assets/luming.js?v=d3bbb11b5c15"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
@@ -49,6 +49,7 @@
       <form class="lm-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label>密码<input type="password" name="password" autocomplete="current-password" required></label>
+        <label class="remember"><input type="checkbox" name="remember" autocomplete="off">在此浏览器记住登录 7 天</label>
         <button class="read" type="submit" disabled>登录阅读 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
         <noscript>请启用 JavaScript 后登录。</noscript>
       </form>

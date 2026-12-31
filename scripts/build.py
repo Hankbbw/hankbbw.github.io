@@ -192,15 +192,17 @@ def course_indexes(q_courses, search_assets):
          '奇衡', assets=catalogue_assets(q_courses, 'passages.js', search_assets))
 
     # Keep credentials off Pages even if the login module fails to load.
-    assets = """<meta name="robots" content="noindex">
+    auth = OUT/'assets'
+    version = sha256((auth/'luming.js').read_bytes() + (auth/'luming-auth.css').read_bytes()).hexdigest()[:12]
+    assets = f"""<meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://mscglxihnbwirvwhrcxn.supabase.co; img-src 'self' blob:; style-src 'self' 'unsafe-inline'">
 <link rel="stylesheet" href="/assets/qiheng.css">
 <link rel="stylesheet" href="/assets/search.css">
 <link rel="stylesheet" href="/assets/luming-reader.css">
 <link rel="stylesheet" href="/assets/luming-access.css">
-<link rel="stylesheet" href="/assets/luming-auth.css">
-<script type="module" src="/assets/luming.js"></script>
+<link rel="stylesheet" href="/assets/luming-auth.css?v={version}">
+<script type="module" src="/assets/luming.js?v={version}"></script>
 """
     page('/private/', '私有', '私人学习笔记，仅限获授权的账号阅读。', f'''
 <section class="wrap" id="account" aria-label="阅读账号" hidden>
@@ -219,6 +221,7 @@ def course_indexes(q_courses, search_assets):
       <form class="lm-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label>密码<input type="password" name="password" autocomplete="current-password" required></label>
+        <label class="remember"><input type="checkbox" name="remember" autocomplete="off">在此浏览器记住登录 7 天</label>
         <button class="read" type="submit" disabled>登录阅读 {RIGHT}</button>
         <noscript>请启用 JavaScript 后登录。</noscript>
       </form>
