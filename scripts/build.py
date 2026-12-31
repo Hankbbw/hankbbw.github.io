@@ -55,7 +55,7 @@ def page(route, title, description, content, active='', cover='', assets='', ver
     target.mkdir(exist_ok=True, parents=True)
     title = escape(title) + ' · ' + NAME if title else NAME
     nav = ''.join(f'<a href="{url}"' + (' aria-current="page"' if label == active else '') +
-                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),('陆铭','/luming/'),
+                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),('私有','/private/'),
                                                    ('归档','/archive/'),('关于','/#about')])
     image = f'<meta property="og:image" content="{BASE}{cover}">' if cover else ''
     journal = '/assets/journal.js'
@@ -202,7 +202,7 @@ def course_indexes(q_courses, search_assets):
 <link rel="stylesheet" href="/assets/luming-auth.css">
 <script type="module" src="/assets/luming.js"></script>
 """
-    page('/luming/', '陆铭', '私人学习笔记，仅限获授权的账号阅读。', f'''
+    page('/private/', '私有', '私人学习笔记，仅限获授权的账号阅读。', f'''
 <section class="wrap" id="account" aria-label="阅读账号" hidden>
   <span id="identity"></span>
   <button type="button" id="library">课程目录</button>
@@ -214,7 +214,7 @@ def course_indexes(q_courses, search_assets):
 <main class="wrap" id="main">
   <section class="feature">
     <div class="lead">
-      <h1>陆铭</h1>
+      <h1>私有</h1>
       <p>私人学习笔记，仅限获授权的账号阅读。</p>
       <form class="lm-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
@@ -236,7 +236,7 @@ def course_indexes(q_courses, search_assets):
       <button type="button" id="cancel">取消</button>
     </div>
   </form>
-</template>''', '陆铭', assets=assets)
+</template>''', '私有', assets=assets)
 
 
 def archive(posts):
@@ -268,10 +268,10 @@ def feed(posts, articles):
 
 def main():
     # Refuse a build over an old checkout with unprotected course files.
-    for pattern in ('handouts/陆铭教授', 'handouts/luming', 'luming', 'docs/luming/*',
+    for pattern in ('handouts/陆铭教授', 'handouts/luming', 'luming', 'docs/luming/*', 'docs/private/*',
                     'docs/assets/luming-passages.js', 'docs/assets/handouts/luming-*'):
         for path in ROOT.glob(pattern):
-            if path != OUT/'luming/index.html' and path.name != '.DS_Store':
+            if path != OUT/'private/index.html' and path.name != '.DS_Store':
                 raise ValueError(f'公开目录中存在陆铭私有资料，请先移出仓库：{path}')
     posts = [read_post(path) for path in POSTS]
     with read_courses(posts) as q_courses:

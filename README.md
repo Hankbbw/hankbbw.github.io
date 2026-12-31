@@ -2,7 +2,7 @@
 
 Hank 的个人投资博客，写金融史、货币政策和企业估值。
 
-[博客首页](https://hankbbw.github.io/) · [奇衡](https://hankbbw.github.io/handouts/) · [陆铭](https://hankbbw.github.io/luming/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
+[博客首页](https://hankbbw.github.io/) · [奇衡](https://hankbbw.github.io/handouts/) · [私有](https://hankbbw.github.io/private/) · [归档](https://hankbbw.github.io/archive/) · [RSS](https://hankbbw.github.io/feed.xml)
 
 文章原稿在 `posts/`，GitHub Pages 从 `main` 的 `/docs` 发布静态页面。
 
@@ -12,7 +12,7 @@ Hank 的个人投资博客，写金融史、货币政策和企业估值。
 
 - `handouts/` 存放奇衡公开讲义。移动课程时请同步调整 Markdown 里的课件相对路径。
 - `scripts/handouts.py` 读取奇衡源稿，处理课件和段落索引。`scripts/catalogue.py` 渲染奇衡目录。
-- `docs/` 是 GitHub Pages 的发布目录。奇衡使用 `/handouts/`，陆铭入口为 `/luming/`。
+- `docs/` 是 GitHub Pages 的发布目录。奇衡使用 `/handouts/`，私有栏目（陆铭）入口为 `/private/`。
 
 ## 写一篇文章
 
@@ -29,9 +29,9 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
 
 文章中出现的 `<!-- reserves -->` 会嵌入稳定币储备算例，模板位于 `scripts/reserves.html`。其他文章不需要这个标记。
 
-## 陆铭私人笔记
+## 私有 · 陆铭笔记
 
-`/luming/` 提供站内邮箱登录，Supabase 按账号验证每次阅读、搜索和课件请求。默认只有站主可读。仅公开项目地址与 publishable key，禁止上传数据库密码、登录密码或服务端密钥。
+`/private/` 提供站内邮箱登录，Supabase 按账号验证每次阅读、搜索和课件请求。默认只有站主可读。仅公开项目地址与 publishable key，禁止上传数据库密码、登录密码或服务端密钥。
 
 讲义和课件在私有仓库维护，受限内容与检索数据单独同步到受保护的数据库。不要复制回这里。更新陆铭资料无需重建公开博客。公开站构建会检查旧的私有文件路径，避免意外重新发布。
 
