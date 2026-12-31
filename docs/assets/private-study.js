@@ -11,7 +11,7 @@ const displayDate = date => date.replace('-Q2',' 年二季度').replaceAll('-','
 const sortDate = row => row.meta.date.replace('-Q2','-04-01')
 const sortMeetings = (a,b) => sortDate(a).localeCompare(sortDate(b)) || a.id.localeCompare(b.id)
 const message = text => el('p','private-notice',text)
-const blank = text => el('div','study-empty',message(text),link('#study','返回书房 →','text-link'))
+const blank = text => el('div','study-empty',message(text),link('#study','返回私藏 →','text-link'))
 
 function makeRow(data, course, history) {
   const row = {...data, course, history:history || {}, meta:data.meta || {}}
@@ -282,7 +282,7 @@ export function mountStudy(root, {rpc, profile, onError}) {
     if (section!=='results' || !input.matches(':focus')) window.scrollTo(0,0)
     try {
       if (!catalogue) {
-        panel.replaceChildren(message('正在打开书房…'))
+        panel.replaceChildren(message('正在打开私藏…'))
         catalogue = load().catch(err=>{catalogue=null;throw err})
       }
       await catalogue
@@ -328,7 +328,7 @@ export function mountStudy(root, {rpc, profile, onError}) {
       }
     } catch (error) {
       if (routeSignal.aborted) return
-      panel.replaceChildren(el('div','private-notice','无法读取资料。',link('#study','返回书房','text-link'),'　',button('重试',render)))
+      panel.replaceChildren(el('div','private-notice','无法读取资料。',link('#study','返回私藏','text-link'),'　',button('重试',render)))
       onError(error)
     }
   }

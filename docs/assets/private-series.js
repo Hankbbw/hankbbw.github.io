@@ -20,7 +20,7 @@ export function mountSeries(root, {rpc, onError, back}) {
   status.setAttribute('role', 'status')
   const list = el('div')
   page.append(
-    el('header', el('h1', '系列授权'), button('返回书房 →', back, 'link')),
+    el('header', el('h1', '系列授权'), button('返回私藏 →', back, 'link')),
     el('p', '站主始终可读。其他账号默认无权阅读原文，需按系列单独授权。'),
     el('p', '授权包含该系列全部原文和配图，后续更新也会开放。撤销后立即停止新的访问。读者稿权限独立管理。'),
     el('header', el('h2', '读者账号'), refresh), status, list

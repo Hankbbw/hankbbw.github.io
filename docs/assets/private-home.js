@@ -24,7 +24,7 @@ export function studyHeader({onSearch, query, section, owner, series = []}) {
   head.classList.toggle('compact', section !== 'study')
   head.innerHTML = `
     <div class="opening">
-      <h1>私人书房</h1>
+      <h1>我的私藏</h1>
       <div class="study-account">
         <a href="#saved" aria-label="我的收藏"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-5-7 5z"/></svg><span>我的收藏</span></a>
         <details>
@@ -38,7 +38,7 @@ export function studyHeader({onSearch, query, section, owner, series = []}) {
         </details>
       </div>
       <label class="finder"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
-        <input type="search" aria-label="搜索书房" placeholder="搜索纪要、行研和宏观" maxlength="96" autocomplete="off" spellcheck="false" enterkeyhint="search"><kbd>/</kbd>
+        <input type="search" aria-label="搜索私藏" placeholder="搜索纪要、行研和宏观" maxlength="96" autocomplete="off" spellcheck="false" enterkeyhint="search"><kbd>/</kbd>
       </label>
     </div>
     <img src="/assets/private.webp" width="2172" height="724" alt="">`
@@ -70,8 +70,8 @@ export function studyHeader({onSearch, query, section, owner, series = []}) {
 export function studyNav(section, series = []) {
   const nav = document.createElement('nav')
   nav.className = 'study-nav'
-  nav.setAttribute('aria-label', '书房导航')
-  for (const [id, name] of [['study', '书房首页'], ...available(series)]) {
+  nav.setAttribute('aria-label', '私藏导航')
+  for (const [id, name] of [['study', '私藏首页'], ...available(series)]) {
     const link = document.createElement('a')
     link.href = '#' + id
     link.textContent = name

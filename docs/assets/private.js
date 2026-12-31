@@ -210,7 +210,7 @@ async function start(auth, saved) {
     const bookcase = profile.series?.length > 0
     byId('manage').textContent = profile.owner ? '读者稿管理' : '我的权限'
     byId('series-access').hidden = !profile.owner
-    byId('library').textContent = bookcase ? '私人书房' : '课程目录'
+    byId('library').textContent = bookcase ? '我的私藏' : '课程目录'
     byId('library').hidden = !profile.can_read
     account.hidden = view === 'read' && bookcase
     if (view === 'read') {

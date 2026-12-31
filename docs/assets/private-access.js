@@ -72,7 +72,7 @@ export function mountAccess(root, {rpc, profile, onError, refresh, back}) {
   const page = el('section')
   page.className = 'private-access'
   const title = el('header', el('h1',profile.owner ? '读者稿管理' : '我的阅读权限'))
-  if (profile.can_read || profile.owner) title.append(button(profile.series?.length ? '返回书房 →' : '返回课程目录 →',back,'link'))
+  if (profile.can_read || profile.owner) title.append(button(profile.series?.length ? '返回私藏 →' : '返回课程目录 →',back,'link'))
   page.append(title, hint(profile.email))
   if (profile.owner || profile.mode !== 'private') page.append(hint('陆铭 ·《穿越周期》读者稿　｜　时间均为新加坡时间（UTC+8）'))
   root.replaceChildren(page)

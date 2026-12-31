@@ -13,6 +13,7 @@ POSTS = sorted((ROOT/'posts').glob('*.md'), reverse=True)
 GITHUB_USER = 'Hankbbw'
 BASE = f'https://{GITHUB_USER.lower()}.github.io'
 NAME = 'Hank 的投资笔记'
+PRIVATE_LABEL = '私藏'
 ABOUT = (
     '我是 Hank，一位金融、商业领域的学生和业余投资人。',
     '这里记录我对金融、商业和投资的思考，仅代表个人观点，不构成投资建议。',
@@ -55,7 +56,7 @@ def page(route, title, description, content, active='', cover='', assets='', ver
     target.mkdir(exist_ok=True, parents=True)
     title = escape(title) + ' · ' + NAME if title else NAME
     nav = ''.join(f'<a href="{url}"' + (' aria-current="page"' if label == active else '') +
-                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),('私有','/private/'),
+                  f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),(PRIVATE_LABEL,'/private/'),
                                                    ('归档','/archive/'),('关于','/#about')])
     image = f'<meta property="og:image" content="{BASE}{cover}">' if cover else ''
     journal = '/assets/journal.js'
@@ -207,7 +208,7 @@ def course_indexes(q_courses, search_assets):
 <link rel="stylesheet" href="/assets/private-series.css?v={version}">
 <script type="module" src="/assets/private.js?v={version}"></script>
 """
-    page('/private/', '私有', '私人学习笔记，仅限获授权的账号阅读。', f'''
+    page('/private/', PRIVATE_LABEL, '私人学习笔记，仅限获授权的账号阅读。', f'''
 <section class="wrap" id="account" aria-label="阅读账号" hidden>
   <span id="identity"></span>
   <button type="button" id="library">课程目录</button>
@@ -220,7 +221,7 @@ def course_indexes(q_courses, search_assets):
 <main class="wrap" id="main">
   <section class="feature">
     <div class="lead">
-      <h1>私有</h1>
+      <h1>{PRIVATE_LABEL}</h1>
       <p>私人学习笔记，仅限获授权的账号阅读。</p>
       <div id="restore-options" hidden>
         <button type="button" id="retry-login">重试自动登录</button>
@@ -247,7 +248,7 @@ def course_indexes(q_courses, search_assets):
       <button type="button" id="cancel">取消</button>
     </div>
   </form>
-</template>''', '私有', assets=assets)
+</template>''', PRIVATE_LABEL, assets=assets)
 
 
 def archive(posts):
