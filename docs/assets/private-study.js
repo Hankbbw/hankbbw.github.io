@@ -1,5 +1,8 @@
-import {studyHeader, studyHome, studyNav} from './private-home.js'
-import {element as el, link, button, reading, fold, highlight} from './private-reader.js'
+const version = new URL(import.meta.url).search
+const [{studyHeader, studyHome, studyNav}, {element:el, link, button, reading, fold, highlight}] = await Promise.all([
+  import('./private-home.js' + version),
+  import('./private-reader.js' + version)
+])
 
 const groups = ['宏观经济与治理','结构转型','城市与就业']
 const group = n => !n ? '导语' : groups[n <= 5 ? 0 : n <= 15 ? 1 : 2]

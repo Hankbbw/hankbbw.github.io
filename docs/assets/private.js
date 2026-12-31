@@ -1,7 +1,11 @@
-import {mountReader} from './private-reader.js'
-import {mountAccess} from './private-access.js'
-import {mountStudy} from './private-study.js'
-import {mountSeries} from './private-series.js'
+// Relative module imports do not inherit the entry script's build version.
+const version = new URL(import.meta.url).search
+const [{mountReader}, {mountAccess}, {mountStudy}, {mountSeries}] = await Promise.all([
+  import('./private-reader.js' + version),
+  import('./private-access.js' + version),
+  import('./private-study.js' + version),
+  import('./private-series.js' + version)
+])
 
 const host = 'https://mscglxihnbwirvwhrcxn.supabase.co'
 // Public client identifier. The server checks each session and course grant.
