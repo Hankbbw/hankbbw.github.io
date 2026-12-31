@@ -1,11 +1,20 @@
-// Relative module imports do not inherit the entry script's build version.
-const version = new URL(import.meta.url).search
-const [{mountReader}, {mountAccess}, {mountStudy}, {mountSeries}] = await Promise.all([
-  import('./private-reader.js' + version),
-  import('./private-access.js' + version),
-  import('./private-study.js' + version),
-  import('./private-series.js' + version)
-])
+// Only the reviewed module whose digest is pinned here may run on this origin.
+const clientVersion = 'c3068284704341e3b0d7ceafe8133b2f5a87c9c7eb1995b40a794eac5fd3408c'
+const registrationPath = '/functions/v1/registration'
+const adminViews = ['registrations', 'approvals', 'users', 'series-access']
+
+async function loadClient(rpc, signal) {
+  const build = await rpc('ui', {version:clientVersion})
+  if (typeof build?.code !== 'string') throw Error('Missing client')
+  const bytes = new TextEncoder().encode(build.code)
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))
+  if (Array.from(digest, b => b.toString(16).padStart(2,'0')).join('') !== clientVersion) {
+    throw Error('Client integrity check failed')
+  }
+  signal.throwIfAborted()
+  const url = URL.createObjectURL(new Blob([bytes], {type:'text/javascript'}))
+  try { return await import(url) } finally { URL.revokeObjectURL(url) }
+}
 
 const host = 'https://mscglxihnbwirvwhrcxn.supabase.co'
 // Public client identifier. The server checks each session and course grant.
@@ -64,10 +73,43 @@ async function request(path, body, token, signal) {
   if (response.ok) return data
   let message = '暂时无法连接阅读服务，请稍后重试。'
   if (response.status === 429) message = '操作过于频繁，请稍后再试。'
+  else if (path === registrationPath && response.status === 400) message = '请检查邮箱、密码和申请理由。密码至少 12 个字符，最多 72 字节。'
+  else if (path === registrationPath && response.status === 409) message = '该邮箱已有账号，请在用户管理中核对。'
   else if (path.endsWith('grant_type=password')) message = '邮箱或密码不正确，请重试。'
   else if (data.code === 'P0001') message = data.message
   else if (path.endsWith('/user')) message = '未能修改密码，请重新登录后换一个新密码。'
   throw Object.assign(Error(message), {status:response.status})
+}
+
+function showSignup() {
+  notice()
+  main.querySelector('.lead').replaceChildren(byId('registration-form').content.cloneNode(true))
+  const form = byId('signup')
+  const fields = form.elements
+  fields.email.focus()
+  byId('back-login').onclick = () => showLogin()
+  form.onsubmit = async event => {
+    event.preventDefault()
+    if (form.inert) return
+    const email = fields.email.value.trim()
+    const password = fields.password.value
+    const reason = fields.reason.value.trim()
+    if (password !== fields.confirm.value) return notice('两次输入的密码不一致。')
+    if (new TextEncoder().encode(password).length > 72) return notice('密码过长，请缩短至 72 字节以内。')
+    if (!reason) return notice('请填写申请理由。')
+    form.inert = true
+    notice('正在提交…')
+    try {
+      const result = await request(registrationPath, {email,password,reason})
+      if (!form.isConnected) return
+      if (!result?.ok) throw Error('Unknown result')
+      form.reset()
+      showLogin('注册申请已提交，登录可查看审核进度。已有账号请使用原密码登录。')
+      byId('login').elements.email.value = email
+    } catch (e) {
+      if (form.isConnected) notice(e.status ? e.message : '未能确认提交结果，请尝试登录查看状态。')
+    } finally { form.inert = false }
+  }
 }
 
 function showLogin(message, interrupted) {
@@ -87,12 +129,15 @@ function showLogin(message, interrupted) {
     }
   }
   const submit = form.querySelector('button')
+  const signup = byId('open-signup')
+  signup.disabled = false
+  signup.onclick = showSignup
   form.elements.remember.checked = false
   submit.disabled = false
   form.onsubmit = async event => {
     event.preventDefault()
     if (submit.disabled) return
-    submit.disabled = true
+    signup.disabled = submit.disabled = true
     options.inert = true
     notice('正在登录…')
     const data = new FormData(form)
@@ -113,7 +158,7 @@ function showLogin(message, interrupted) {
       if (active && remember && !persisted) notice('此浏览器无法记住登录，本次登录仅在当前页面有效。')
     } catch (e) {
       if (!form.isConnected) return
-      submit.disabled = false
+      signup.disabled = submit.disabled = false
       options.inert = false
       form.elements.password.value = ''
       notice(e.status ? e.message : '无法连接阅读服务，请检查网络后重试。')
@@ -131,10 +176,12 @@ async function start(auth, saved) {
   const lifetime = new AbortController()
   const {signal} = lifetime
   let profile, dispose, renewal, timer, expiryTimer, restoreTimer, view, refreshing
+  let client, selected
   function close(message = '已退出登录。', keep = false) {
     if (signal.aborted) return
     // Flush the last position while the reader and session are still available.
     dispose?.()
+    client = null
     lifetime.abort()
     clearTimeout(timer)
     clearTimeout(expiryTimer)
@@ -204,26 +251,44 @@ async function start(auth, saved) {
     if (saved) currentSession()
     return result
   }
-  function display(next) {
+  async function createAccount(email, password) {
+    const result = await request(registrationPath, {email,password,manual:true}, await token(), signal)
+    if (!result?.ok || !result.user_id) throw Error('Missing account')
+    return rpc('registration_review', {user_id:result.user_id, email, status:'approved'})
+  }
+  function display(next, course) {
     if (signal.aborted) return
     dispose?.()
     dispose = null
     notice()
-    view = next === 'read' && !profile.can_read ? 'manage' : next
+    const approved = profile.registration === 'approved'
+    view = !approved ? 'status' : next === 'status' ? 'read' : next
+    selected = view === 'manage' ? course : undefined
     byId('identity').textContent = profile.email
-    const bookcase = profile.series?.length > 0
     byId('manage').textContent = profile.owner ? '读者稿管理' : '我的权限'
-    byId('series-access').hidden = !profile.owner
-    byId('library').textContent = bookcase ? '我的私藏' : '课程目录'
-    byId('library').hidden = !profile.can_read
-    account.hidden = view === 'read' && bookcase
-    if (view === 'read') {
-      dispose = bookcase ? mountStudy(main, {rpc, profile, onError}) :
-        mountReader(main, {rpc, owner:profile.owner, onError})
-    } else if (view === 'series' && profile.owner) {
-      dispose = mountSeries(main, {rpc, onError, back})
+    for (const id of adminViews) byId(id).hidden = !profile.owner
+    for (const id of ['library','manage','password']) byId(id).hidden = !approved
+    account.hidden = view === 'read'
+    if (!approved) {
+      const state = {
+        pending:['注册审核中', '站主通过申请后即可进入。你可以稍后登录查看进度。'],
+        denied:['注册申请未通过', '如需了解详情，请联系站主。'],
+        disabled:['账号已停用', '如需恢复使用，请联系站主。']
+      }[profile.registration] || ['暂时无法进入', '请联系站主。']
+      main.replaceChildren(byId('registration-state').content.cloneNode(true))
+      main.querySelector('h1').textContent = state[0]
+      main.querySelector('p').textContent = state[1]
+      const note = main.querySelector('.review-note')
+      note.hidden = !profile.note
+      if (profile.note) note.textContent = '审核意见 · ' + profile.note
+      byId('refresh-registration').onclick = () => check(true)
+    } else if (view === 'read') {
+      dispose = client.mountStudy(main, {rpc, profile, onError, apply:id => display('manage', id)})
+    } else if (adminViews.includes(view) && profile.owner) {
+      dispose = client.mountSeries(main, {rpc, profile, onError, back, createAccount,
+        section:view === 'series-access' ? 'series' : view})
     } else if (view === 'manage') {
-      dispose = mountAccess(main, {rpc, profile, onError, back, refresh:() => check(true)})
+      dispose = client.mountAccess(main, {rpc, profile, onError, back, course:selected, refresh:() => check(true)})
     } else {
       main.replaceChildren(byId('change-password').content.cloneNode(true))
       byId('cancel').onclick = back
@@ -257,15 +322,25 @@ async function start(auth, saved) {
     }
     clearTimeout(timer)
     try {
-      refreshing = rpc('profile')
+      refreshing = (async () => {
+        const result = await rpc('profile')
+        if (result.registration === 'approved') client ??= await loadClient(rpc,signal)
+        else client = null
+        signal.throwIfAborted()
+        return result
+      })()
       const next = await refreshing
-      const changed = !profile || next.version !== profile.version || next.can_read_draft !== profile.can_read_draft ||
+      const changed = !profile || next.registration !== profile.registration || next.note !== profile.note ||
+        JSON.stringify(next.series_requests) !== JSON.stringify(profile.series_requests) ||
+        JSON.stringify(next.request) !== JSON.stringify(profile.request) ||
+        next.version !== profile.version || next.can_read_draft !== profile.can_read_draft ||
         next.can_read !== profile.can_read || next.owner !== profile.owner
       profile = next
-      if (force || changed) display(view || 'read')
-      const expiry = Date.parse(profile.grant?.expires_at)
+      if (force || changed) display(view || 'read', selected)
+      const expires = (profile.access || []).map(item => Date.parse(item.expires_at))
+      if (profile.can_read_draft) expires.push(Date.parse(profile.grant?.expires_at))
       const interval = profile.owner ? 60000 : 15000
-      const delay = profile.can_read_draft && expiry ? Math.min(interval, Math.max(1000, expiry - Date.now())) : interval
+      const delay = Math.min(interval, ...expires.filter(t => t > Date.now()).map(t => Math.max(500, t - Date.now())))
       timer = setTimeout(check, delay)
     } catch (e) {
       if (signal.aborted) return
@@ -290,7 +365,7 @@ async function start(auth, saved) {
   byId('logout').addEventListener('click', () => close(), {signal})
   byId('library').addEventListener('click', back, {signal})
   byId('manage').addEventListener('click', () => display('manage'), {signal})
-  byId('series-access').addEventListener('click', () => { if (profile.owner) display('series') }, {signal})
+  for (const id of adminViews) byId(id).addEventListener('click', () => { if (profile.owner) display(id) }, {signal})
   byId('password').addEventListener('click', () => display('password'), {signal})
   document.addEventListener('visibilitychange', () => { if (!document.hidden) check() }, {signal})
   // Cover both the cross-tab lock and the two requests needed to restore access.

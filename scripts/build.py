@@ -198,7 +198,7 @@ def course_indexes(q_courses, search_assets):
         if path.suffix in ('.js', '.css') and path.name.startswith('private'))).hexdigest()[:12]
     assets = f"""<meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://mscglxihnbwirvwhrcxn.supabase.co; img-src 'self' blob:; style-src 'self' 'unsafe-inline'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://mscglxihnbwirvwhrcxn.supabase.co; img-src 'self' blob:; style-src 'self' 'unsafe-inline'">
 <link rel="stylesheet" href="/assets/qiheng.css">
 <link rel="stylesheet" href="/assets/search.css">
 <link rel="stylesheet" href="/assets/private-reader.css?v={version}">
@@ -211,7 +211,10 @@ def course_indexes(q_courses, search_assets):
     page('/private/', PRIVATE_LABEL, '私人学习笔记，仅限获授权的账号阅读。', f'''
 <section class="wrap" id="account" aria-label="阅读账号" hidden>
   <span id="identity"></span>
-  <button type="button" id="library">课程目录</button>
+  <button type="button" id="library">我的私藏</button>
+  <button type="button" id="registrations" hidden>注册审批</button>
+  <button type="button" id="approvals" hidden>阅读审批</button>
+  <button type="button" id="users" hidden>用户管理</button>
   <button type="button" id="series-access" hidden>系列授权</button>
   <button type="button" id="manage">我的权限</button>
   <button type="button" id="password">修改密码</button>
@@ -234,10 +237,31 @@ def course_indexes(q_courses, search_assets):
         <button class="read" type="submit" disabled>登录阅读 {RIGHT}</button>
         <noscript>请启用 JavaScript 后登录。</noscript>
       </form>
+      <div id="signup-link">还没有账号？<button type="button" id="open-signup" disabled>申请注册</button></div>
     </div>
     <img class="engraving" src="/assets/private.webp" width="2172" height="724" alt="">
   </section>
 </main>
+<template id="registration-form">
+  <h1>申请注册</h1>
+  <p>由站主审核。提交后可用邮箱和密码登录查看进度。</p>
+  <form class="private-auth" id="signup" method="post">
+    <label>邮箱<input type="email" name="email" autocomplete="username" maxlength="254" autocapitalize="none" spellcheck="false" required></label>
+    <label>设置密码<input type="password" name="password" placeholder="至少 12 个字符" autocomplete="new-password" minlength="12" maxlength="72" required></label>
+    <label>确认密码<input type="password" name="confirm" autocomplete="new-password" minlength="12" maxlength="72" required></label>
+    <label>申请理由<textarea name="reason" rows="3" maxlength="300" placeholder="简要说明来意，勿填写密码等敏感信息" required></textarea></label>
+    <div class="gate-actions"><button class="read" type="submit">提交申请 {RIGHT}</button><button type="button" id="back-login">返回登录</button></div>
+  </form>
+</template>
+<template id="registration-state">
+  <section class="feature">
+    <div class="lead">
+      <h1></h1><p></p><p class="review-note" hidden></p>
+      <button type="button" class="read" id="refresh-registration">刷新状态 {RIGHT}</button>
+    </div>
+    <img class="engraving" src="/assets/private.webp" width="2172" height="724" alt="">
+  </section>
+</template>
 <template id="change-password">
   <form class="private-auth" id="change" method="post">
     <h1>修改密码</h1>
@@ -279,17 +303,25 @@ def feed(posts, articles):
 
 
 def main():
-    # Never publish private source files, search data or illustrations with the shell.
-    for pattern in ('handouts/陆铭教授', 'handouts/luming', 'luming', 'docs/luming/*', 'docs/private/*',
-                    'handouts/奇衡DK-Capital/会议纪要', 'docs/assets/luming-passages.js',
-                    'docs/assets/meetings-passages.js', 'docs/assets/private-passages.js',
-                    'docs/assets/handouts/luming-*', 'docs/assets/handouts/meetings-*'):
-        for path in ROOT.glob(pattern):
+    # Validate public sources by their layout. Never list private collections here.
+    for root, allowed in [(ROOT, {'scripts','docs','handouts','posts','tests','__pycache__'}),
+                          (OUT, {'assets','archive','handouts','posts','private'}),
+                          (QIHENG.parent, {QIHENG.name}),
+                          (QIHENG, {p.name for p in QIHENG.glob('[0-9][0-9].*')})]:
+        for path in root.iterdir():
+            if path.is_dir() and not path.name.startswith('.') and path.name not in allowed:
+                raise ValueError(f'公开目录中存在未登记的目录：{path}')
+    for pattern in ('private/*', 'assets/*-passages.js', 'assets/private-*.js'):
+        for path in OUT.glob(pattern):
             if path != OUT/'private/index.html' and path.name != '.DS_Store':
-                raise ValueError(f'公开目录中存在私有资料，请先移出仓库：{path}')
+                raise ValueError(f'公开目录中存在非公开资源：{path}')
     posts = [read_post(path) for path in POSTS]
     with read_courses(posts) as q_courses:
         articles = posts + q_courses
+        public_slugs = {item['slug'] for item in q_courses}
+        for folder in (OUT/'assets/handouts').iterdir():
+            if folder.is_dir() and folder.name not in public_slugs:
+                raise ValueError(f'发现没有对应公开讲义的附件：{folder}')
         if len({p['url'] for p in articles}) != len(articles):
             raise ValueError('文章或讲义网址重复')
         search_assets = asset_pair('search')

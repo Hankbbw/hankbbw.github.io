@@ -2,15 +2,11 @@
 __pycache__/
 
 # Private material lives outside this public repository.
-/luming/
-/handouts/陆铭教授/
-/handouts/luming/
-/handouts/奇衡DK-Capital/会议纪要/
-/docs/assets/handouts/luming-*/
-/docs/assets/handouts/meetings-*/
-/docs/assets/luming-passages.js
-/docs/assets/meetings-passages.js
-/docs/assets/private-passages.js
-/docs/luming/*
+/handouts/*/
+!/handouts/奇衡DK-Capital/
+/handouts/奇衡DK-Capital/*/
+!/handouts/奇衡DK-Capital/[0-9][0-9].*/
+/docs/assets/*-passages.js
+/docs/assets/private-*.js
 /docs/private/*
 !/docs/private/index.html

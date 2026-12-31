@@ -67,18 +67,20 @@
 .study-account a, .study-account summary { gap:5px; min-height:34px; cursor:pointer }
 .study-account a { color:var(--accent) }
 .study-account a:hover { text-decoration:underline; text-underline-offset:4px }
-.study-account::before { content:""; order:1; width:3px; height:3px; border-radius:50%; background:var(--accent) }
+.study-account:has(a)::before { content:""; order:1; width:3px; height:3px; border-radius:50%; background:var(--accent) }
+.study-head.compact .study-account:only-of-type { margin-left:auto }
 .study-account details { position:relative; order:2 }
 .study-account summary { list-style:none }
 .study-account summary:hover { color:var(--accent) }
 .study-account summary::-webkit-details-marker { display:none }
 .study-account summary svg { width:1em; height:1em }
 .study-account details[open] summary svg { transform:rotate(180deg) }
-.study-account details div { position:absolute; top:100%; right:0; z-index:4; min-width:152px; padding:5px 0; color:var(--ink); background:var(--paper); border:1px solid var(--rule); box-shadow:0 6px 18px #142d4617 }
+.study-account details div { position:absolute; top:100%; right:0; z-index:4; min-width:152px; max-height:58vh; overflow:auto; padding:5px 0; color:var(--ink); background:var(--paper); border:1px solid var(--rule); box-shadow:0 6px 18px #142d4617 }
+.study-head:not(.compact) .study-account:not(:has(a)) details div { left:0; right:auto }
 .study-account button { display:block; width:100%; min-height:44px; padding:0 19px; text-align:left }
 .study-account button:hover { background:#142d4607 }
 .study-account button:last-child { border-top:1px solid var(--rule) }
-.study-nav { gap:24px; font-size:.93rem; color:var(--muted); border-bottom:1px solid var(--rule) }
+.study-nav { flex-wrap:wrap; gap:0 24px; font-size:.93rem; color:var(--muted); border-bottom:1px solid var(--rule) }
 .study-nav a { display:flex; align-items:center; min-height:48px; padding-inline:2px }
 .study-nav [aria-current] { color:var(--ink); font-weight:600; box-shadow:inset 0 -2px var(--accent) }
 
@@ -91,6 +93,11 @@
 .study-shelf h2 { display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:9px; font-size:clamp(1.12rem,2.35vw,1.56rem); letter-spacing:.035em; line-height:1.38 }
 .study-shelf h2 .arrow { width:.85em; stroke-width:1.45 }
 .study-shelf small { display:block; margin-top:4px; color:var(--muted); font:400 clamp(.75rem,1.34vw,.88rem)/1.55 Georgia,var(--sans) }
+.study-locked p { font-size:.89rem; margin:6px 0; color:var(--muted); line-height:1.7 }
+.study-shelf .study-locked small { color:var(--accent); font:500 .92rem/1.7 var(--sans) }
+.study-locked:hover small { text-decoration:underline; text-underline-offset:4px }
+.study-drafts { display:flex; align-items:center; gap:12px; border-top:1px solid var(--rule); padding:20px 0; color:var(--accent) }
+.study-list .study-drafts { margin-top:24px }
 
 .study-home .below { grid-template-columns:minmax(0,41fr) minmax(0,52fr); gap:7%; padding:32px 0 43px }
 .study-home .below h2 { font-size:clamp(1.31rem,2.4vw,1.62rem); letter-spacing:.02em }
@@ -114,6 +121,7 @@
   .study-home .study-row { gap:8px; font-size:.88rem }
 }
 @media(max-width:700px) {
+  .study-head:not(.compact) .study-account:not(:has(a)) details div { left:auto; right:0 }
   .study-head.front { display:flex; flex-direction:column; align-items:stretch; padding:22px 0 20px; gap:15px }
   .study-head .opening { display:grid; grid-template-columns:1fr auto; align-items:center }
   .study-head .opening h1 { align-self:center; font-size:clamp(1.5rem,7.4vw,2rem) }
@@ -130,6 +138,14 @@
   .study-shelf .symbol { width:37px; margin-top:0 }
   .study-shelf h2 .arrow { display:none }
   .study-shelf small { margin-top:3px }
+  .study-shelf.study-intro { display:block; padding:0 }
+  .study-shelf.study-intro a { flex-direction:row; text-align:left; align-items:flex-start; padding:18px 0; border-left:0; gap:17px }
+  .study-shelf.study-intro a+a { border-top:1px solid var(--rule) }
+  .study-shelf.study-intro h2 { justify-content:space-between; font-size:1.15rem }
+  .study-shelf.study-intro h2 .arrow { display:block }
+  .study-shelf.study-intro a>div { font-size:.9rem }
+  .study-shelf.study-intro small { display:block; font-size:.88rem }
+  .study-shelf.study-intro span { display:inline }
   .study-home .below { display:block; padding:0 }
   .study-home .below section { padding:21px 0 24px }
   .study-home .below section+section { border-top:1px solid var(--ink) }
