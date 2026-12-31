@@ -218,6 +218,10 @@ def course_indexes(q_courses, search_assets):
     <div class="lead">
       <h1>私有</h1>
       <p>私人学习笔记，仅限获授权的账号阅读。</p>
+      <div id="restore-options" hidden>
+        <button type="button" id="retry-login">重试自动登录</button>
+        <button type="button" id="forget-login">清除此浏览器的登录记录</button>
+      </div>
       <form class="lm-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label>密码<input type="password" name="password" autocomplete="current-password" required></label>

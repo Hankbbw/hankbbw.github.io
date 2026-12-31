@@ -64,12 +64,22 @@ async function request(path, body, token, signal) {
   throw Object.assign(Error(message), {status:response.status})
 }
 
-function showLogin(message) {
+function showLogin(message, interrupted) {
   account.hidden = true
   byId('identity').textContent = ''
   main.replaceChildren(gate.cloneNode(true))
   notice(message)
   const form = byId('login')
+  const options = byId('restore-options')
+  if (interrupted && savedSession()?.id === interrupted.id) {
+    options.hidden = false
+    byId('retry-login').onclick = restore
+    byId('forget-login').onclick = () => {
+      forgetSession(interrupted)
+      if (savedSession()?.id === interrupted.id) return notice('未能清除记录，请检查浏览器的存储权限。')
+      showLogin('已清除此浏览器的登录记录。')
+    }
+  }
   const submit = form.querySelector('button')
   form.elements.remember.checked = false
   submit.disabled = false
@@ -77,6 +87,7 @@ function showLogin(message) {
     event.preventDefault()
     if (submit.disabled) return
     submit.disabled = true
+    options.inert = true
     notice('正在登录…')
     const data = new FormData(form)
     try {
@@ -97,6 +108,7 @@ function showLogin(message) {
     } catch (e) {
       if (!form.isConnected) return
       submit.disabled = false
+      options.inert = false
       form.elements.password.value = ''
       notice(e.status ? e.message : '无法连接阅读服务，请检查网络后重试。')
     }
@@ -112,12 +124,13 @@ function signOut(auth) {
 async function start(auth, saved) {
   const lifetime = new AbortController()
   const {signal} = lifetime
-  let profile, dispose, renewal, timer, expiryTimer, view, refreshing
+  let profile, dispose, renewal, timer, expiryTimer, restoreTimer, view, refreshing
   function close(message = '已退出登录。', keep = false) {
     if (signal.aborted) return
     lifetime.abort()
     clearTimeout(timer)
     clearTimeout(expiryTimer)
+    clearTimeout(restoreTimer)
     dispose?.()
     active = null
     if (!keep) {
@@ -125,7 +138,7 @@ async function start(auth, saved) {
       history.replaceState(null, '', location.pathname)
       if (auth) signOut(auth)
     }
-    showLogin(message)
+    showLogin(message, keep && message && saved)
   }
   active = {leave:() => close('', !!saved)}
 
@@ -242,7 +255,7 @@ async function start(auth, saved) {
       if (e.status === 401 || e.status === 403) {
         close('登录或阅读权限已失效，请重新登录。')
       } else if (!profile || !profile.owner) {
-        close('暂时无法验证阅读权限，请检查网络并刷新页面。', !!saved)
+        close('暂时无法验证阅读权限，请检查网络后重试。', !!saved)
       } else {
         onError(e)
         timer = setTimeout(check, 60000)
@@ -262,7 +275,10 @@ async function start(auth, saved) {
   byId('manage').addEventListener('click', () => display('manage'), {signal})
   byId('password').addEventListener('click', () => display('password'), {signal})
   document.addEventListener('visibilitychange', () => { if (!document.hidden) check() }, {signal})
+  // Cover both the cross-tab lock and the two requests needed to restore access.
+  if (!auth) restoreTimer = setTimeout(() => close('自动登录超时，请重试或使用密码登录。', true), 15000)
   await check()
+  clearTimeout(restoreTimer)
 }
 
 function restore() {
