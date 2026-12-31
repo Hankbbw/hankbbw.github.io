@@ -233,7 +233,7 @@ def course_indexes(q_courses, search_assets):
       <form class="private-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label>密码<input type="password" name="password" autocomplete="current-password" required></label>
-        <label class="remember"><input type="checkbox" name="remember" autocomplete="off">在此浏览器记住登录 7 天</label>
+        <label class="remember"><input type="checkbox" name="remember" autocomplete="off" checked>记住登录状态</label>
         <button class="read" type="submit" disabled>登录阅读 {RIGHT}</button>
         <noscript>请启用 JavaScript 后登录。</noscript>
       </form>

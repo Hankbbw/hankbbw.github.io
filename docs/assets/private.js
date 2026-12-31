@@ -132,7 +132,6 @@ function showLogin(message, interrupted) {
   const signup = byId('open-signup')
   signup.disabled = false
   signup.onclick = showSignup
-  form.elements.remember.checked = false
   submit.disabled = false
   form.onsubmit = async event => {
     event.preventDefault()
