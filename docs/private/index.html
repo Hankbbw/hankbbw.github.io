@@ -21,10 +21,12 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://mscglxihnbwirvwhrcxn.supabase.co; img-src 'self' blob:; style-src 'self' 'unsafe-inline'">
 <link rel="stylesheet" href="/assets/qiheng.css">
 <link rel="stylesheet" href="/assets/search.css">
-<link rel="stylesheet" href="/assets/luming-reader.css">
-<link rel="stylesheet" href="/assets/luming-access.css">
-<link rel="stylesheet" href="/assets/luming-auth.css?v=956b0d6f52db">
-<script type="module" src="/assets/luming.js?v=956b0d6f52db"></script>
+<link rel="stylesheet" href="/assets/private-reader.css?v=742618ec0e86">
+<link rel="stylesheet" href="/assets/private-access.css?v=742618ec0e86">
+<link rel="stylesheet" href="/assets/private-auth.css?v=742618ec0e86">
+<link rel="stylesheet" href="/assets/private-study.css?v=742618ec0e86">
+<link rel="stylesheet" href="/assets/private-series.css?v=742618ec0e86">
+<script type="module" src="/assets/private.js?v=742618ec0e86"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
@@ -36,6 +38,7 @@
 <section class="wrap" id="account" aria-label="阅读账号" hidden>
   <span id="identity"></span>
   <button type="button" id="library">课程目录</button>
+  <button type="button" id="series-access" hidden>系列授权</button>
   <button type="button" id="manage">我的权限</button>
   <button type="button" id="password">修改密码</button>
   <button type="button" id="logout">退出登录</button>
@@ -50,7 +53,7 @@
         <button type="button" id="retry-login">重试自动登录</button>
         <button type="button" id="forget-login">清除此浏览器的登录记录</button>
       </div>
-      <form class="lm-auth" id="login" method="post">
+      <form class="private-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label>密码<input type="password" name="password" autocomplete="current-password" required></label>
         <label class="remember"><input type="checkbox" name="remember" autocomplete="off">在此浏览器记住登录 7 天</label>
@@ -58,11 +61,11 @@
         <noscript>请启用 JavaScript 后登录。</noscript>
       </form>
     </div>
-    <img class="engraving" src="/assets/luming.webp" width="2172" height="724" alt="">
+    <img class="engraving" src="/assets/private.webp" width="2172" height="724" alt="">
   </section>
 </main>
 <template id="change-password">
-  <form class="lm-auth" id="change" method="post">
+  <form class="private-auth" id="change" method="post">
     <h1>修改密码</h1>
     <label>新密码（至少 12 个字符）<input type="password" name="password" autocomplete="new-password" minlength="12" required></label>
     <label>再次输入新密码<input type="password" name="confirm" autocomplete="new-password" minlength="12" required></label>

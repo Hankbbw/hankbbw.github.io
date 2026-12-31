@@ -15,7 +15,7 @@ function el(tag, ...content) {
   node.append(...content)
   return node
 }
-const row = (...items) => Object.assign(el('div', ...items), {className:'lm-actions'})
+const row = (...items) => Object.assign(el('div', ...items), {className:'private-actions'})
 const hint = text => el('p', text)
 const input = (type, props) => Object.assign(el('input'), {type, autocomplete:'off'}, props)
 const button = (text, onclick, cls='') => Object.assign(el('button', text), {type:'button', onclick, className:cls})
@@ -70,10 +70,11 @@ async function prepareProof(file) {
 
 export function mountAccess(root, {rpc, profile, onError, refresh, back}) {
   const page = el('section')
-  page.className = 'lm-access'
-  const title = el('header', el('h1',profile.owner ? '阅读管理' : '我的阅读权限'))
-  if (profile.can_read || profile.owner) title.append(button('返回课程目录 →',back,'link'))
-  page.append(title, hint('陆铭 ·《穿越周期》　｜　' + profile.email), hint('时间均为新加坡时间（UTC+8）'))
+  page.className = 'private-access'
+  const title = el('header', el('h1',profile.owner ? '读者稿管理' : '我的阅读权限'))
+  if (profile.can_read || profile.owner) title.append(button(profile.series?.length ? '返回书房 →' : '返回课程目录 →',back,'link'))
+  page.append(title, hint(profile.email))
+  if (profile.owner || profile.mode !== 'private') page.append(hint('陆铭 ·《穿越周期》读者稿　｜　时间均为新加坡时间（UTC+8）'))
   root.replaceChildren(page)
   let disposed = false
   let busy = false
@@ -113,8 +114,12 @@ export function mountAccess(root, {rpc, profile, onError, refresh, back}) {
 
   function reader() {
     const {request, grant, mode, can_apply, can_read} = profile
+    if (profile.series?.length) {
+      const names = {meetings:'奇衡会议纪要', luming:'陆铭教授《穿越周期》'}
+      section('已授权系列').append(...profile.series.map(course => hint(names[course])))
+    }
     if (mode === 'private') {
-      section('仅限本人阅读').append(hint('本课程尚未对外开放。'))
+      if (!can_read) section('暂无阅读权限').append(hint('请联系站主开通相应系列。'))
       return
     }
     if (grant) section('课程资格').append(hint(grantText(grant)))
@@ -131,7 +136,7 @@ export function mountAccess(root, {rpc, profile, onError, refresh, back}) {
       if (!can_read) page.append(hint(mode === 'paused' ? '本课程暂停接受申请。' : '当前账号暂不能申请。'))
       return
     }
-    if (can_read && grant && !grant.expires_at) return
+    if (profile.can_read_draft && grant && !grant.expires_at) return
     const action = request?.status === 'more' ? '补交凭证' : grant ? '申请续期' : '申请阅读'
     const area = section(action)
     const file = input('file',{accept:'image/jpeg,image/png,image/webp',required:true})
@@ -252,7 +257,7 @@ export function mountAccess(root, {rpc, profile, onError, refresh, back}) {
     queue.append(hint('当前模式 · ' + modes[profile.mode] + '。通过申请只授予本课读者版资格。'))
     queue.append(...pending.map(review))
     const published = section('读者版资料 · 已开放 ' + available.length + ' 篇')
-    if (!materials.length) published.append(hint('还未导入独立的读者版笔记。私人讲义和原课件始终仅本人可读。'))
+    if (!materials.length) published.append(hint('尚未导入独立读者稿。原文和配图权限请在「系列授权」中单独管理。'))
     published.append(...materials.map(publication))
     const settings = section('阅读与申请')
     const picker = el('select')
@@ -264,12 +269,12 @@ export function mountAccess(root, {rpc, profile, onError, refresh, back}) {
     const save = button('确认切换', () => {
       const mode = picker.value
       if (mode !== profile.mode) change('mode',{mode},'切换为「' + modes[mode] + '」？' +
-        (mode === 'private' ? '所有读者将暂停阅读。' : '仍在有效期内的读者可以阅读已上架资料。'))
+        (mode === 'private' ? '所有读者将暂停阅读读者稿，原文授权不变。' : '仍在有效期内的读者可以阅读已上架读者稿。'))
     })
     save.disabled = true
     picker.onchange = () => { save.disabled = picker.value === profile.mode || picker.selectedOptions[0].disabled }
-    settings.append(row(el('label','本课模式',picker),save),
-      hint('「仅本人」关闭申请和读者阅读。「暂停申请」保留现有资格。开放申请前需上架有分享许可的读者版笔记。'))
+    settings.append(row(el('label','读者稿模式',picker),save),
+      hint('「仅本人」关闭申请和读者稿阅读。「暂停申请」保留已有资格。原文授权请在「系列授权」中单独管理。'))
     const invite = section('邀请名单')
     invite.append(hint('只影响受邀模式下的申请资格。请先为读者开户，移出名单不会撤销已授予的阅读权限。'))
     const email = input('email',{required:true,maxLength:254})

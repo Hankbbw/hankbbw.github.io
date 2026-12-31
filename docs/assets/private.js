@@ -1,5 +1,7 @@
-import {mountReader} from './luming-reader.js'
-import {mountAccess} from './luming-access.js'
+import {mountReader} from './private-reader.js'
+import {mountAccess} from './private-access.js'
+import {mountStudy} from './private-study.js'
+import {mountSeries} from './private-series.js'
 
 const host = 'https://mscglxihnbwirvwhrcxn.supabase.co'
 // Public client identifier. The server checks each session and course grant.
@@ -50,7 +52,7 @@ async function request(path, body, token, signal) {
   const response = await fetch(host + path, {
     method:path === '/auth/v1/user' ? 'PUT' : 'POST', headers, signal,
     credentials:'omit', cache:'no-store', referrerPolicy:'no-referrer',
-    redirect:'error', keepalive:path.startsWith('/auth/v1/logout'),
+    redirect:'error', keepalive:path.startsWith('/auth/v1/logout') || body.op === 'record',
     body:JSON.stringify(body)
   })
   if (response.status === 204) return
@@ -127,11 +129,12 @@ async function start(auth, saved) {
   let profile, dispose, renewal, timer, expiryTimer, restoreTimer, view, refreshing
   function close(message = '已退出登录。', keep = false) {
     if (signal.aborted) return
+    // Flush the last position while the reader and session are still available.
+    dispose?.()
     lifetime.abort()
     clearTimeout(timer)
     clearTimeout(expiryTimer)
     clearTimeout(restoreTimer)
-    dispose?.()
     active = null
     if (!keep) {
       forgetSession(saved)
@@ -188,8 +191,11 @@ async function start(auth, saved) {
     return auth.access_token
   }
   async function rpc(op, params = {}, routeSignal) {
-    const jwt = await token()
-    const result = await request('/rest/v1/rpc/reading', {op, params}, jwt, routeSignal || signal)
+    // During pagehide dispatch the small keepalive write before the first await.
+    const write = op === 'record'
+    if (write && saved && savedSession()?.id !== saved.id) throw new DOMException('Session ended', 'AbortError')
+    const jwt = write && auth?.expires_at * 1000 > Date.now() + 60000 ? auth.access_token : await token()
+    const result = await request('/rest/v1/rpc/reading', {op, params}, jwt, write ? undefined : routeSignal || signal)
     signal.throwIfAborted()
     if (saved) currentSession()
     return result
@@ -201,11 +207,17 @@ async function start(auth, saved) {
     notice()
     view = next === 'read' && !profile.can_read ? 'manage' : next
     byId('identity').textContent = profile.email
-    byId('manage').textContent = profile.owner ? '阅读管理' : '我的权限'
+    const bookcase = profile.series?.length > 0
+    byId('manage').textContent = profile.owner ? '读者稿管理' : '我的权限'
+    byId('series-access').hidden = !profile.owner
+    byId('library').textContent = bookcase ? '私人书房' : '课程目录'
     byId('library').hidden = !profile.can_read
-    account.hidden = false
+    account.hidden = view === 'read' && bookcase
     if (view === 'read') {
-      dispose = mountReader(main, {rpc, owner:profile.owner, onError})
+      dispose = bookcase ? mountStudy(main, {rpc, profile, onError}) :
+        mountReader(main, {rpc, owner:profile.owner, onError})
+    } else if (view === 'series' && profile.owner) {
+      dispose = mountSeries(main, {rpc, onError, back})
     } else if (view === 'manage') {
       dispose = mountAccess(main, {rpc, profile, onError, back, refresh:() => check(true)})
     } else {
@@ -243,12 +255,13 @@ async function start(auth, saved) {
     try {
       refreshing = rpc('profile')
       const next = await refreshing
-      const changed = !profile || next.version !== profile.version ||
+      const changed = !profile || next.version !== profile.version || next.can_read_draft !== profile.can_read_draft ||
         next.can_read !== profile.can_read || next.owner !== profile.owner
       profile = next
       if (force || changed) display(view || 'read')
       const expiry = Date.parse(profile.grant?.expires_at)
-      const delay = profile.can_read && expiry ? Math.min(60000, Math.max(1000, expiry - Date.now())) : 60000
+      const interval = profile.owner ? 60000 : 15000
+      const delay = profile.can_read_draft && expiry ? Math.min(interval, Math.max(1000, expiry - Date.now())) : interval
       timer = setTimeout(check, delay)
     } catch (e) {
       if (signal.aborted) return
@@ -273,6 +286,7 @@ async function start(auth, saved) {
   byId('logout').addEventListener('click', () => close(), {signal})
   byId('library').addEventListener('click', back, {signal})
   byId('manage').addEventListener('click', () => display('manage'), {signal})
+  byId('series-access').addEventListener('click', () => { if (profile.owner) display('series') }, {signal})
   byId('password').addEventListener('click', () => display('password'), {signal})
   document.addEventListener('visibilitychange', () => { if (!document.hidden) check() }, {signal})
   // Cover both the cross-tab lock and the two requests needed to restore access.

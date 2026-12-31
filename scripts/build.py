@@ -193,21 +193,25 @@ def course_indexes(q_courses, search_assets):
 
     # Keep credentials off Pages even if the login module fails to load.
     auth = OUT/'assets'
-    version = sha256((auth/'luming.js').read_bytes() + (auth/'luming-auth.css').read_bytes()).hexdigest()[:12]
+    version = sha256(b''.join(path.read_bytes() for path in sorted(auth.iterdir())
+        if path.suffix in ('.js', '.css') and path.name.startswith('private'))).hexdigest()[:12]
     assets = f"""<meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://mscglxihnbwirvwhrcxn.supabase.co; img-src 'self' blob:; style-src 'self' 'unsafe-inline'">
 <link rel="stylesheet" href="/assets/qiheng.css">
 <link rel="stylesheet" href="/assets/search.css">
-<link rel="stylesheet" href="/assets/luming-reader.css">
-<link rel="stylesheet" href="/assets/luming-access.css">
-<link rel="stylesheet" href="/assets/luming-auth.css?v={version}">
-<script type="module" src="/assets/luming.js?v={version}"></script>
+<link rel="stylesheet" href="/assets/private-reader.css?v={version}">
+<link rel="stylesheet" href="/assets/private-access.css?v={version}">
+<link rel="stylesheet" href="/assets/private-auth.css?v={version}">
+<link rel="stylesheet" href="/assets/private-study.css?v={version}">
+<link rel="stylesheet" href="/assets/private-series.css?v={version}">
+<script type="module" src="/assets/private.js?v={version}"></script>
 """
     page('/private/', '私有', '私人学习笔记，仅限获授权的账号阅读。', f'''
 <section class="wrap" id="account" aria-label="阅读账号" hidden>
   <span id="identity"></span>
   <button type="button" id="library">课程目录</button>
+  <button type="button" id="series-access" hidden>系列授权</button>
   <button type="button" id="manage">我的权限</button>
   <button type="button" id="password">修改密码</button>
   <button type="button" id="logout">退出登录</button>
@@ -222,7 +226,7 @@ def course_indexes(q_courses, search_assets):
         <button type="button" id="retry-login">重试自动登录</button>
         <button type="button" id="forget-login">清除此浏览器的登录记录</button>
       </div>
-      <form class="lm-auth" id="login" method="post">
+      <form class="private-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label>密码<input type="password" name="password" autocomplete="current-password" required></label>
         <label class="remember"><input type="checkbox" name="remember" autocomplete="off">在此浏览器记住登录 7 天</label>
@@ -230,11 +234,11 @@ def course_indexes(q_courses, search_assets):
         <noscript>请启用 JavaScript 后登录。</noscript>
       </form>
     </div>
-    <img class="engraving" src="/assets/luming.webp" width="2172" height="724" alt="">
+    <img class="engraving" src="/assets/private.webp" width="2172" height="724" alt="">
   </section>
 </main>
 <template id="change-password">
-  <form class="lm-auth" id="change" method="post">
+  <form class="private-auth" id="change" method="post">
     <h1>修改密码</h1>
     <label>新密码（至少 12 个字符）<input type="password" name="password" autocomplete="new-password" minlength="12" required></label>
     <label>再次输入新密码<input type="password" name="confirm" autocomplete="new-password" minlength="12" required></label>
@@ -274,12 +278,14 @@ def feed(posts, articles):
 
 
 def main():
-    # Refuse a build over an old checkout with unprotected course files.
+    # Never publish private source files, search data or illustrations with the shell.
     for pattern in ('handouts/陆铭教授', 'handouts/luming', 'luming', 'docs/luming/*', 'docs/private/*',
-                    'docs/assets/luming-passages.js', 'docs/assets/handouts/luming-*'):
+                    'handouts/奇衡DK-Capital/会议纪要', 'docs/assets/luming-passages.js',
+                    'docs/assets/meetings-passages.js', 'docs/assets/private-passages.js',
+                    'docs/assets/handouts/luming-*', 'docs/assets/handouts/meetings-*'):
         for path in ROOT.glob(pattern):
             if path != OUT/'private/index.html' and path.name != '.DS_Store':
-                raise ValueError(f'公开目录中存在陆铭私有资料，请先移出仓库：{path}')
+                raise ValueError(f'公开目录中存在私有资料，请先移出仓库：{path}')
     posts = [read_post(path) for path in POSTS]
     with read_courses(posts) as q_courses:
         articles = posts + q_courses

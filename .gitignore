@@ -1,11 +1,16 @@
 .DS_Store
 __pycache__/
 
-# Owner-only material lives outside this public repository.
+# Private material lives outside this public repository.
 /luming/
 /handouts/陆铭教授/
 /handouts/luming/
+/handouts/奇衡DK-Capital/会议纪要/
 /docs/assets/handouts/luming-*/
+/docs/assets/handouts/meetings-*/
 /docs/assets/luming-passages.js
+/docs/assets/meetings-passages.js
+/docs/assets/private-passages.js
 /docs/luming/*
-!/docs/luming/index.html
+/docs/private/*
+!/docs/private/index.html

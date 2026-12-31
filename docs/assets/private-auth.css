@@ -5,20 +5,20 @@
 #restore-options:not([hidden]) { display:flex; flex-wrap:wrap; gap:0 20px; margin-block:-12px 18px }
 #restore-options button { min-height:44px; font-size:.9rem; text-decoration:underline; text-underline-offset:4px }
 #retry-login { color:var(--accent) }
-.lm-auth { display:grid; gap:20px; width:min(92%,22rem) }
-.lm-auth label { display:grid; gap:8px; font-size:.94rem; color:var(--copy) }
-.lm-auth input:not([type="checkbox"]) { min-width:0; width:100%; padding:10px 12px; min-height:44px; font:1rem var(--sans); color:var(--ink); background:#fffef9; border:1px solid #a3aaac; border-radius:3px }
-.lm-auth .remember { display:flex; align-items:center; gap:9px; min-height:36px; margin-block:-6px; cursor:pointer }
+.private-auth { display:grid; gap:20px; width:min(92%,22rem) }
+.private-auth label { display:grid; gap:8px; font-size:.94rem; color:var(--copy) }
+.private-auth input:not([type="checkbox"]) { min-width:0; width:100%; padding:10px 12px; min-height:44px; font:1rem var(--sans); color:var(--ink); background:#fffef9; border:1px solid #a3aaac; border-radius:3px }
+.private-auth .remember { display:flex; align-items:center; gap:9px; min-height:36px; margin-block:-6px; cursor:pointer }
 .remember input { width:17px; height:17px; margin:0; accent-color:var(--accent) }
-.lm-auth input:focus-visible { outline-offset:2px }
-.lm-auth :disabled, #account :disabled { cursor:not-allowed; opacity:.55 }
+.private-auth input:focus-visible { outline-offset:2px }
+.private-auth :disabled, #account :disabled { cursor:not-allowed; opacity:.55 }
 #change { margin:clamp(36px,6vw,80px) auto }
 #change h1 { font-size:2rem }
 #change div { display:flex; align-items:center; gap:26px }
 @media(max-width:700px) {
   #account:not([hidden]) { gap:0 14px; font-size:.86rem; padding-top:12px }
   #identity { width:100% }
-  .lm-auth { width:100%; gap:16px }
+  .private-auth { width:100%; gap:16px }
   #login .read { width:100%; justify-content:center; min-height:46px }
 }
-@media print { #account:not([hidden]), .lm-auth, #notice { display:none } }
+@media print { #account:not([hidden]), .private-auth, #notice { display:none } }
