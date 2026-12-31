@@ -1,0 +1,19 @@
+#account:not([hidden]) { display:flex; align-items:center; flex-wrap:wrap; gap:0 24px; border-bottom:1px solid var(--rule); padding-block:6px; font-size:.91rem }
+#identity { margin-right:auto; color:var(--muted); overflow-wrap:anywhere }
+#account button, #cancel { min-height:44px }
+#notice { margin-block:20px 0; line-height:1.7; color:var(--accent); overflow-wrap:anywhere }
+.lm-auth { display:grid; gap:20px; width:min(92%,22rem) }
+.lm-auth label { display:grid; gap:8px; font-size:.94rem; color:var(--copy) }
+.lm-auth input { min-width:0; width:100%; padding:10px 12px; min-height:44px; font:1rem var(--sans); color:var(--ink); background:#fffef9; border:1px solid #a3aaac; border-radius:3px }
+.lm-auth input:focus-visible { outline-offset:2px }
+.lm-auth :disabled, #account :disabled { cursor:not-allowed; opacity:.55 }
+#change { margin:clamp(36px,6vw,80px) auto }
+#change h1 { font-size:2rem }
+#change div { display:flex; align-items:center; gap:26px }
+@media(max-width:700px) {
+  #account:not([hidden]) { gap:0 14px; font-size:.86rem; padding-top:12px }
+  #identity { width:100% }
+  .lm-auth { width:100%; gap:16px }
+  #login .read { width:100%; justify-content:center; min-height:46px }
+}
+@media print { #account:not([hidden]), .lm-auth, #notice { display:none } }

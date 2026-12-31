@@ -191,18 +191,52 @@ def course_indexes(q_courses, search_assets):
     page('/handouts/', '奇衡', description, catalogue.qiheng(QIHENG, q_courses),
          '奇衡', assets=catalogue_assets(q_courses, 'passages.js', search_assets))
 
-    # The public site only links to the private repository. GitHub checks access.
-    login = f'https://github.com/login?return_to=%2F{GITHUB_USER}%2Fluming-private'
-    page('/luming/', '陆铭', '仅限本人阅读。', f'''<main class="wrap" id="main">
+    # Keep credentials off Pages even if the login module fails to load.
+    assets = """<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://mscglxihnbwirvwhrcxn.supabase.co; img-src 'self' blob:; style-src 'self' 'unsafe-inline'">
+<link rel="stylesheet" href="/assets/qiheng.css">
+<link rel="stylesheet" href="/assets/search.css">
+<link rel="stylesheet" href="/assets/luming-reader.css">
+<link rel="stylesheet" href="/assets/luming-access.css">
+<link rel="stylesheet" href="/assets/luming-auth.css">
+<script type="module" src="/assets/luming.js"></script>
+"""
+    page('/luming/', '陆铭', '私人学习笔记，仅限获授权的账号阅读。', f'''
+<section class="wrap" id="account" aria-label="阅读账号" hidden>
+  <span id="identity"></span>
+  <button type="button" id="library">课程目录</button>
+  <button type="button" id="manage">我的权限</button>
+  <button type="button" id="password">修改密码</button>
+  <button type="button" id="logout">退出登录</button>
+</section>
+<p class="wrap" id="notice" role="status" hidden></p>
+<main class="wrap" id="main">
   <section class="feature">
     <div class="lead">
       <h1>陆铭</h1>
-      <p>这里是我的私人学习笔记，仅限本人阅读。</p>
-      <a class="read" href="{login}" rel="noreferrer">使用 GitHub 登录 {RIGHT}</a>
+      <p>私人学习笔记，仅限获授权的账号阅读。</p>
+      <form class="lm-auth" id="login" method="post">
+        <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+        <label>密码<input type="password" name="password" autocomplete="current-password" required></label>
+        <button class="read" type="submit" disabled>登录阅读 {RIGHT}</button>
+        <noscript>请启用 JavaScript 后登录。</noscript>
+      </form>
     </div>
     <img class="engraving" src="/assets/luming.webp" width="2172" height="724" alt="">
   </section>
-</main>''', '陆铭')
+</main>
+<template id="change-password">
+  <form class="lm-auth" id="change" method="post">
+    <h1>修改密码</h1>
+    <label>新密码（至少 12 个字符）<input type="password" name="password" autocomplete="new-password" minlength="12" required></label>
+    <label>再次输入新密码<input type="password" name="confirm" autocomplete="new-password" minlength="12" required></label>
+    <div>
+      <button class="read" type="submit">保存密码</button>
+      <button type="button" id="cancel">取消</button>
+    </div>
+  </form>
+</template>''', '陆铭', assets=assets)
 
 
 def archive(posts):
