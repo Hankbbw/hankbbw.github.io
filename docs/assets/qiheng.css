@@ -60,9 +60,9 @@
 .supplement .arrow { height:16px; margin-left:calc(var(--space) - 6px) }
 .supplement:has(.handout:hover) h2, .supplement a:hover .arrow { color:var(--accent) }
 .years, .newest { display:flex; flex-wrap:wrap; align-items:baseline; margin-top:10px; line-height:1.6 }
-.years a { font:normal 1.05rem/1.55 Georgia,serif; padding:0 clamp(9px,1.1vw,18px); position:relative }
-.years a:first-child { padding-left:0; color:var(--accent) }
-.years a:last-child { padding-right:0 }
+.years a { font:normal 1.05rem/1.55 Georgia,serif; flex:1 0 auto; text-align:center; position:relative }
+.years a:first-child { flex-grow:.5; text-align:left; color:var(--accent) }
+.years a:last-child { flex-grow:.5; text-align:right }
 .years a+a::before { content:""; height:.76em; border-left:1px solid var(--rule); position:absolute; left:0; top:.43em }
 .years a:hover { text-decoration:underline; text-underline-offset:4px }
 .newest { font-size:.98rem; gap:2px 16px }
@@ -128,7 +128,6 @@
   .length { gap:5px; font-size:.82rem }
   #part-05 strong { font-size:1.12rem }
   .extras .symbol { width:39px; height:39px }
-  .years a { padding-inline:.95vw }
   .newest { font-size:.93rem; gap:3px 11px }
   .front { padding-block:31px }
 }
@@ -142,8 +141,7 @@
   .part em { font-size:2.65rem }
   #part-05 strong { font-size:1rem }
   #part-05 i { margin-right:6px }
-  .years a { padding-inline:.83vw; font-size:1rem }
-  .years a:last-child { padding-right:0 }
+  .years a { font-size:1rem }
   .opening p { font-size:.89rem }
   .finder { margin-top:18px; width:90% }
   .lesson { column-gap:13px }
@@ -173,7 +171,6 @@
   .extras { grid-template-columns:1fr; padding:0 }
   .extras section, .extras section+section { border-left:none; padding:24px 0; gap:22px }
   .extras section+section { border-top:1px solid var(--rule) }
-  .years a { padding-inline:2vw }
   .directory:target, .directory:has(.lesson-year:target) { display:block; padding-top:22px }
   .intro { position:static; margin-bottom:25px }
   .intro p { max-width:none; margin:12px 0 }
@@ -240,7 +237,7 @@
   .supplement .trail { --space:8px }
   .supplement .arrow { width:16px }
   .supplement .length { font-size:.86rem }
-  .years { justify-content:space-between; margin-top:3px }
+  .years { margin-top:3px }
   .years a { padding:9px 0; font-size:clamp(.86rem,3.9vw,1.02rem) }
   .years a+a::before { display:none }
   .newest { display:grid; gap:2px; margin-top:6px }
