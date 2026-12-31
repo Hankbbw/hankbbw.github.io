@@ -3,12 +3,16 @@ const clientVersion = '9d23aaf81cdaef67ad84aeab289ca66d94c11f1a53a917ab02fb08467
 const registrationPath = '/functions/v1/registration'
 const adminViews = ['registrations', 'approvals', 'users', 'series-access']
 
+async function digestHex(bytes) {
+  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))
+  return Array.from(digest, b => b.toString(16).padStart(2,'0')).join('')
+}
+
 async function loadClient(rpc, signal) {
   const build = await rpc('ui', {version:clientVersion})
   if (typeof build?.code !== 'string') throw Error('Missing client')
   const bytes = new TextEncoder().encode(build.code)
-  const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))
-  if (Array.from(digest, b => b.toString(16).padStart(2,'0')).join('') !== clientVersion) {
+  if (await digestHex(bytes) !== clientVersion) {
     throw Error('Client integrity check failed')
   }
   signal.throwIfAborted()
@@ -79,6 +83,29 @@ async function request(path, body, token, signal) {
   else if (data.code === 'P0001') message = data.message
   else if (path.endsWith('/user')) message = '未能修改密码，请重新登录后换一个新密码。'
   throw Object.assign(Error(message), {status:response.status})
+}
+
+// Accept only a content-addressed file on the authenticated project origin.
+async function loadImageFile(file, jwt, signal) {
+  const path = file.object_path
+  if (file.mime !== 'image/webp' || typeof path !== 'string' || !/^[a-f0-9]{64}[.]webp$/.test(path)) {
+    throw Error('图片路径无效')
+  }
+  const response = await fetch(host + '/storage/v1/object/authenticated/journal-slides/' + path, {
+    headers:{apikey, Authorization:'Bearer ' + jwt}, signal, credentials:'omit',
+    redirect:'error', cache:'no-store', referrerPolicy:'no-referrer'
+  })
+  if (!response.ok || response.headers.get('Content-Type')?.split(';')[0] !== 'image/webp') {
+    throw Error('课件暂时不可用')
+  }
+  const bytes = new Uint8Array(await response.arrayBuffer())
+  if (await digestHex(bytes) + '.webp' !== path) throw Error('图片内容校验失败')
+  // Older, still-pinned readers expect the original RPC response format.
+  let binary = ''
+  for (let i = 0; i < bytes.length; i += 16384) {
+    binary += String.fromCharCode(...bytes.subarray(i, i + 16384))
+  }
+  return {mime:file.mime, base64:btoa(binary)}
 }
 
 function showSignup() {
@@ -245,7 +272,9 @@ async function start(auth, saved) {
     const write = op === 'record'
     if (write && saved && savedSession()?.id !== saved.id) throw new DOMException('Session ended', 'AbortError')
     const jwt = write && auth?.expires_at * 1000 > Date.now() + 60000 ? auth.access_token : await token()
-    const result = await request('/rest/v1/rpc/reading', {op, params}, jwt, write ? undefined : routeSignal || signal)
+    const reply = await request('/rest/v1/rpc/reading', {op, params}, jwt, write ? undefined : routeSignal || signal)
+    const result = op === 'image' && reply?.object_path
+      ? await loadImageFile(reply, jwt, routeSignal || signal) : reply
     signal.throwIfAborted()
     if (saved) currentSession()
     return result
