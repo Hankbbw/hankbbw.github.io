@@ -1,5 +1,5 @@
 // Only the reviewed module whose digest is pinned here may run on this origin.
-const clientVersion = '56c22b2bcff1972a6c52bae6be7a9b80a7c911c4bcf0e8c90823f69f751794d3'
+const clientVersion = '4bb8863629fde624f2ea31cc4be9fbea9025f662f68b07444056383e1c316c6a'
 const registrationPath = '/functions/v1/registration'
 const adminViews = ['registrations', 'approvals', 'users', 'series-access']
 
