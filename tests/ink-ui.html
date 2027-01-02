@@ -1,0 +1,171 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>笔记草稿、段评和通知回归</title>
+<link rel="stylesheet" href="../docs/assets/journal.css">
+<link rel="stylesheet" href="../docs/assets/ink.css">
+<output>测试中</output>
+<article class="wrap">
+  <header class="headline"><h1>测试笔记</h1></header>
+  <div class="reading"><aside></aside>
+    <div class="prose">
+      <p id="p-1">第一段原文。</p>
+      <p id="p-2">第二段原文。</p>
+    </div>
+  </div>
+</article>
+<script type="module">
+import {attach,holdDraft,discardDraft,editNote,recoverNote} from '../docs/assets/ink.js'
+const $ = sel => document.querySelector(sel)
+const output = $('output')
+function check(ok,why) { if (!ok) throw Error(why) }
+const next = () => new Promise(resolve=>requestAnimationFrame(resolve))
+async function ready(test) {
+  for (let i=0;i<60;i++) { if (test()) return; await next() }
+  throw Error('等待失败 '+test.toString())
+}
+const click = (selector,label) => {
+  const node = [...document.querySelectorAll(selector)].find(b=>b.textContent===label)
+  check(node && !node.disabled && !node.closest('[hidden]'),label)
+  node.click()
+}
+const doc='/posts/test/'
+const base = {name:'测试读者',created_at:'2026-01-01',body:'全文讨论'}
+const root = {...base,id:'a',body:'讨论第一段',anchor:'p-1',quote:'第一段原文。'}
+const reply = {...base,id:'b',body:'讨论回复',parent:'a',reply_name:root.name}
+const other = {...base,id:'c',body:'讨论第二段',anchor:'p-2',quote:'第二段原文。'}
+const batch = Array.from({length:99},(_,i)=>({...base,id:'d'+i}))
+const note = {id:'n',updated_at:'2026-01-01',doc,body:'原有想法',tags:['一个标签'],quote:root.quote,anchor:'p-1'}
+let ctrl, seen=0, paused=0, resumed=0, written=[], render, context
+function mount(target='') {
+  ctrl?.abort()
+  history.replaceState(null,'','#'+target)
+  ctrl = new AbortController()
+  context = {
+    article:$('article'), body:$('.prose'),doc,profile:{},signal:ctrl.signal,
+    position:{pause(){paused++},resume(){resumed++}},
+    async api(op,args) {
+      if (op==='notes') return {items:[note],total:1}
+      if (op==='discussion') {
+        const rows = args.paragraph==='p-2' ? [other] : args.paragraph==='p-1' ? [reply,root] : [...batch,reply,other,root]
+        return {items:rows.slice(args.offset,args.offset+100),total:rows.length,paragraphs:['p-1','p-2']}
+      }
+      if (op==='seen') {
+        const target=seen ? $('.ink-receipt')?.closest('.ink-entry') : $('.ink-entry.ink-focus')
+        check(target?.querySelector('.ink-text').textContent===reply.body && args.id==='b','确认已读前应当看到目标')
+        if (++seen===1) throw Error('模拟丢包')
+        return {}
+      }
+      if (op==='comment') {
+        written.push(args)
+        if (written.length===1) throw Error('模拟丢包')
+        return {id:'b'}
+      }
+      throw Error(op)
+    }
+  }
+  render=attach(context)
+}
+try {
+  mount()
+  await ready(()=>$('.ink-marker') && $('mark.ink-line'))
+  check(document.querySelectorAll('.ink-marker').length===2,'第 101 条以后的段评入口')
+  $('#p-1 .ink-marker').click()
+  await ready(()=>document.querySelectorAll('.ink-entry').length===2)
+  check($('p.ink-text').textContent===root.body && paused===1,'按段落找齐两页中的讨论和回复')
+  click('.ink-back button','回到原段')
+  check(resumed===1,'返回正文后恢复阅读记录')
+  click('.ink-back button','全部评论')
+  await ready(()=>document.querySelectorAll('.ink-entry').length===100)
+  click('button','加载更多评论')
+  await ready(()=>document.querySelectorAll('.ink-entry').length===102)
+  render.resume({kind:'note',position:{anchor:root.anchor,quote:root.quote}})
+  await ready(()=>$('dialog[open]'))
+  $('dialog textarea').value='暂存文字'
+  $('dialog input').value='第一，第二'
+  $('dialog').dispatchEvent(new Event('cancel',{cancelable:true}))
+  click('dialog button','继续写')
+  check($('dialog textarea').value==='暂存文字','误关不丢输入')
+  holdDraft()
+  mount()
+  await ready(()=>$('dialog[open]'))
+  check($('dialog textarea').value==='暂存文字' && $('dialog input').value==='第一，第二','在当前文章恢复文字和标签')
+  click('dialog button','关闭')
+  click('dialog button','放弃修改')
+  await ready(()=>!$('dialog'))
+  editNote(context,note,()=>{})
+  await ready(()=>$('dialog[open]'))
+  $('dialog textarea').value=''
+  holdDraft()
+  ctrl.abort()
+  ctrl=new AbortController()
+  context.signal=ctrl.signal
+  recoverNote(context,new Map([['n',{...note,updated_at:'2026-01-02'}]]),()=>{})
+  await ready(()=>$('dialog[open]'))
+  check($('dialog textarea').value==='' && $('dialog [type=submit]').disabled,'清空也算修改，不覆盖新版')
+  holdDraft()
+  ctrl.abort()
+  discardDraft()
+  mount()
+  await ready(()=>$('.ink-marker'))
+  check(!$('dialog'),'换号或撤权清除草稿')
+  render.resume({kind:'comment'})
+  await ready(()=>$('dialog[open]'))
+  $('dialog textarea').value='这是一条测试评论。'
+  click('dialog button','发布评论')
+  await ready(()=>!$('dialog form').inert)
+  check($('dialog .ink-feedback').textContent.includes('核对'),'提交不明时不自动重发')
+  holdDraft()
+  mount()
+  await ready(()=>$('dialog[open]'))
+  check(written.length===1 && $('dialog textarea').value===written[0].body,'恢复原草稿，不重发')
+  click('dialog button','发布评论')
+  await ready(()=>!$('dialog'))
+  check(written.length===2 && written[0].request_id && written[0].request_id===written[1].request_id,'手动重试用原请求编号')
+  mount('comment=missing&inbox=1')
+  await ready(()=>$('.ink-section .ink-feedback').textContent.includes('不可见'))
+  check(!seen,'不可见时不更新已读')
+  // Put the notification target on the second page of the refreshed article.
+  batch.push({...base,id:'more'})
+  mount('comment=b&inbox=1')
+  await ready(()=>$('.ink-entry .ink-feedback button'))
+  const old=$('.ink-entry .ink-feedback button')
+  click('.ink-section button','刷新')
+  await ready(()=>!old.isConnected && $('.ink-entry .ink-feedback button'))
+  check(seen===1,'刷新保持第二页目标和手动重试，不自动重发')
+  $('.ink-entry .ink-feedback button').scrollIntoView({block:'center'})
+  click('.ink-entry button','重试标为已读')
+  await ready(()=>!$('.ink-entry .ink-feedback'))
+  check(seen===2,'确认已读失败可独立重试')
+  const originalClipboard = Object.getOwnPropertyDescriptor(navigator,'clipboard')
+  let reject, prompted=false
+  const originalPrompt=window.prompt
+  try {
+    Object.defineProperty(navigator,'clipboard',{value:{writeText:()=>new Promise((_,fail)=>{reject=fail})},configurable:true})
+    window.prompt=()=>{prompted=true}
+    $('#p-2').scrollIntoView()
+    const selection=getSelection(), range=document.createRange()
+    range.selectNodeContents($('#p-2').firstChild)
+    selection.removeAllRanges()
+    selection.addRange(range)
+    await ready(()=>$('.ink-select:not([hidden])'))
+    click('.ink-select button','复制')
+    ctrl.abort()
+    reject(Error('拒绝剪贴板权限'))
+    await next()
+    check(!prompted,'退出后不得弹出摘录')
+  } finally {
+    window.prompt=originalPrompt
+    if (originalClipboard) Object.defineProperty(navigator,'clipboard',originalClipboard)
+    else delete navigator.clipboard
+  }
+  output.dataset.result='pass'
+  output.textContent='通过'
+} catch (e) {
+  output.dataset.result='fail'
+  output.textContent=e.message+' (seen='+seen+')'
+  throw e
+} finally {
+  ctrl?.abort()
+  discardDraft()
+}
+</script>

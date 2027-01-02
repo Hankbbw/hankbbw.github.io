@@ -7,6 +7,7 @@ from os.path import relpath
 from pathlib import Path
 from subprocess import PIPE, run
 from tempfile import NamedTemporaryFile
+import json
 import re
 
 import catalogue
@@ -15,6 +16,28 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs'
 ASSETS = OUT / 'assets/handouts'
 QIHENG = ROOT / 'handouts' / '奇衡DK-Capital'
+SLIDE_TITLES = {name: title for file in sorted(Path(__file__).with_name('slide-titles').glob('*.json'))
+                for name, title in json.loads(file.read_text()).items()}
+NUMBER_ONLY = re.compile(r'(?:第\s*\d+\s*课(?:（[上下]）)?图\s*\d+|\d{4}\s*年课件\s*\d+)(?:\s*原课件)?')
+
+
+def webp_size(image):
+    """Read the canvas from a WebP header without decoding the slide."""
+    with image.open('rb') as stream:
+        header = stream.read(30)
+    if header[:4] == b'RIFF' and header[8:12] == b'WEBP':
+        chunk = header[12:16]
+        if chunk == b'VP8 ' and len(header) >= 30 and header[23:26] == b'\x9d\x01\x2a':
+            width = int.from_bytes(header[26:28], 'little') & 0x3fff
+            height = int.from_bytes(header[28:30], 'little') & 0x3fff
+            if width and height:
+                return width, height
+        if chunk == b'VP8L' and len(header) >= 25 and header[20] == 0x2f:
+            bits = int.from_bytes(header[21:25], 'little')
+            return (bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1
+        if chunk == b'VP8X' and len(header) >= 30:
+            return int.from_bytes(header[24:27], 'little') + 1, int.from_bytes(header[27:30], 'little') + 1
+    raise ValueError(f'Invalid WebP header: {image}')
 
 
 def slide_prefix(path):
@@ -147,9 +170,17 @@ def handout_body(path, text):
             raise ValueError(f'Invalid or missing slide in {path}: {url}')
         loading = 'eager' if first else 'lazy'
         first = False
-        if ' loading=' in tag:
-            return tag
-        return tag.replace(f'src="{url}"', f'src="{url}" loading="{loading}"')
+        width, height = webp_size(image)
+        tag = re.sub(r' (?:width|height)="[^"]*"', '', tag)
+        attrs = f'width="{width}" height="{height}"'
+        if ' loading=' not in tag:
+            attrs += f' loading="{loading}"'
+        # Prefer the author's own caption whenever one is supplied.
+        alt = re.search(r' alt="([^"]*)"', tag)
+        title = SLIDE_TITLES.get(image.relative_to(ASSETS).as_posix())
+        if title and alt and NUMBER_ONLY.fullmatch(alt[1]):
+            tag = tag[:alt.start(1)] + escape(title) + tag[alt.end(1):]
+        return tag.replace(f'src="{url}"', f'src="{url}" {attrs}')
 
     body = re.sub(r'<img\b[^>]*?\bsrc="([^"]+)"[^>]*>', check_image, body)
 
@@ -178,7 +209,9 @@ def handout_body(path, text):
     elif not headings:
         def page_mark(match):
             ident = f'section-{len(headings) + 1}'
-            headings.append((ident, f'原课件　{match[1]}'))
+            alt = re.search(r' alt="([^"]+)"', match[0])
+            title = alt[1] if alt and not NUMBER_ONLY.fullmatch(alt[1]) else f'图 {len(headings) + 1:02}'
+            headings.append((ident, f'{title}　{match[1]}'))
             return match[0].replace('<figure class="slide">', f'<figure class="slide" id="{ident}">', 1)
 
         body = re.sub(r'<figure class="slide">[^\n]*?回看 (\d+:\d\d)</a></figcaption></figure>',

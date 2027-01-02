@@ -8,11 +8,26 @@
 .ink button:disabled { opacity:.6; cursor:default }
 .ink button:enabled:hover:not(.ink-solid), .ink a:hover { color:var(--accent); text-decoration:underline; text-underline-offset:.28em }
 .ink :is(button[aria-pressed=true],.ink-danger), .ink-status, .ink-reason { color:var(--accent) }
-.ink .ink-solid { min-height:42px; background:var(--ink); border-radius:3px; color:var(--paper); padding:7px 18px }
+.ink .ink-solid { min-height:44px; background:var(--ink); border-radius:3px; color:var(--paper); padding:7px 18px }
 .ink .ink-solid:hover { background:#264b65; color:white }
 .ink-tools { justify-content:center; gap:0 20px; font-size:.9rem; margin-top:14px; color:var(--muted) }
 .ink-tools .ink-row { gap:0 15px }
-.ink-tools button:first-child { color:var(--accent) }
+.ink-tools .ink-contents { display:none }
+.ink-tools .ink-row > button:first-of-type { color:var(--accent) }
+.ink-tools summary, .ink-options summary { cursor:pointer; line-height:44px; min-width:44px; text-align:center }
+.ink-account { position:relative }
+.ink-account > div {
+  position:absolute; top:100%; right:0; z-index:10; border:1px solid var(--rule); background:var(--paper);
+  box-shadow:0 8px 20px #142d4617; border-radius:4px; min-width:9rem; padding:4px 14px; color:var(--ink) }
+.ink-account > div :is(a,button) { width:100%; min-height:44px }
+.ink-account > div button { border-top:1px solid var(--rule); color:var(--muted) }
+.ink-options[open] { display:flex; align-items:center; gap:16px }
+.ink-options summary { float:left; margin-right:12px }
+.ink-warning { border-top:1px solid var(--rule); margin-top:12px }
+.ink-warning p { font-size:.94rem; margin:12px 0 }
+.ink-retry { display:flex; gap:4px 16px; align-items:center; flex-wrap:wrap; padding-block:24px }
+.ink-retry button, .ink-feedback button, .ink-section .ink-back button { min-height:44px; color:var(--accent) }
+.ink-inbox h2 { margin:20px 0 10px; font-size:1.28rem }
 .ink-hint { font-size:.85rem }
 .ink-section { width:min(70%,704px); margin:0 0 65px 30%; border-top:1px solid var(--ink); padding-top:15px }
 .cal-page .ink-section { margin-inline:auto }
@@ -42,10 +57,11 @@
 .ink-modal::backdrop { background:#0e223d69 }
 .ink-modal h2 { font-size:1.4rem }
 .ink-modal .ink-row { justify-content:space-between; color:var(--muted); font-size:.94rem }
-.ink-modal .ink-excerpt { max-height:18vh; overflow:auto }
+.ink-modal .ink-excerpt { max-height:18dvh; overflow:auto }
+.ink-modal form > .ink-row { position:sticky; bottom:0; background:var(--paper); padding-block:4px }
 .ink-modal .ink-feedback { color:var(--accent) }
 .ink-field { display:block; font-size:.92rem; color:var(--muted); margin-bottom:14px }
-.ink-field :is(input,textarea) { width:100%; background:#fffef9; color:var(--ink); border:1px solid #a3aaac; border-radius:3px;
+.ink-field :is(input,textarea) { width:100%; background:#fffef9; color:var(--ink); border:1px solid #77848e; border-radius:3px;
   font:1rem/1.65 var(--sans); padding:8px 12px; display:block; resize:vertical; margin-top:5px }
 .ink-field textarea:focus-visible { outline:2px solid var(--accent); outline-offset:3px }
 .ink-check { display:flex; align-items:center; gap:8px; font-size:.88rem; margin:14px 0; color:var(--muted) }
@@ -55,47 +71,37 @@
 .ink-toast { left:50%; transform:translateX(-50%); padding:10px 18px; width:max-content; max-width:90%;
   bottom:max(26px,env(safe-area-inset-bottom)); pointer-events:none }
 .ink-select { max-width:calc(100% - 16px); display:flex; flex-wrap:wrap; justify-content:center; user-select:none }
-.ink-select button { padding:7px 12px; min-height:39px; color:var(--paper); white-space:nowrap }
+.ink-extra { flex-basis:100%; border-top:1px solid #fff5; display:flex; justify-content:center; align-items:center; flex-wrap:wrap }
+.ink-extra small { padding:0 4px; font-size:.78rem }
+.ink-select button { padding:7px 12px; min-height:44px; min-width:44px; color:var(--paper); white-space:nowrap }
 .ink-select button:enabled:hover:not(.ink-solid), .ink-select button:focus { color:#ffd195 }
 .prose mark.ink-line, .private-article .prose mark.ink-line:not(.private-hit) {
   color:inherit; background:linear-gradient(transparent 58%,#f7de9f 58%); cursor:pointer }
 .prose mark.ink-line:hover, .private-article .prose mark.ink-line:not(.private-hit):hover { background:#ffedb2 }
 @keyframes ink-focus { 0%,45% { background-color:#f6da99 } }
 .ink-focus { animation:ink-focus 2.5s ease-out }
-.study-account [data-count] { font:600 .73rem/1.5 var(--sans); color:var(--paper); background:var(--accent);
-  border-radius:14px; padding:0 6px; margin-left:2px }
-.study-account details div a, .study-head.compact .study-account details div a {
-  width:100%; min-height:44px; padding:0 19px; color:var(--ink); font-size:inherit; justify-content:start }
 @media(max-width:1050px) { .ink-section { margin-left:28%; width:72% } }
 @media(max-width:850px) {
+  .ink-tools .ink-contents { display:inline-flex }
+  .ink .ink-row :where(a,button), .ink .ink-tabs button { min-height:44px; min-width:44px; justify-content:center }
+  .ink-tools .ink-account :is(a,button) { justify-content:start }
   .ink-section { margin:0 auto 42px; width:100%; max-width:680px }
-  .study-head .study-account { gap:9px }
-  .study-head .study-account > a span { display:none }
-  .study-head .study-account > a { position:relative; min-width:28px; justify-content:center; font-size:1rem }
-  .study-account [data-count=unread] { position:absolute; right:-8px; top:0 }
 }
 @media(max-width:600px) {
   .ink-entry { margin-left:calc(var(--level,0)*.87em) }
   .ink-modal { padding:16px 18px }
   .ink-tabs { gap:14px; font-size:1.06rem }
-  .ink-tools { margin-top:10px; gap:0 10px }
-  .ink-hint { font-size:.8rem }
-  .ink-tools .ink-row { font-size:.85rem; gap:0 12px }
+  .ink-tools { margin-top:8px; justify-content:start }
+  .ink-hint { display:none }
+  .ink-tools .ink-row { font-size:.9rem; gap:0 clamp(5px,3.1vw,15px) }
   .ink-select { padding:1px 4px; font-size:.9rem }
   .ink-select button { min-height:44px; padding-inline:9px }
   .ink-section > .ink-row { gap:4px 12px }
   .ink .ink-solid { padding:7px 12px }
-  .study-head .study-account { gap:5px }
-  .study-head:not(.compact) .opening { display:flex; flex-wrap:wrap; justify-content:space-between }
-  .study-head:not(.compact) .opening .finder { flex-basis:100% }
-  .study-head.compact .study-account > a { width:28px }
-  .study-head.compact .finder kbd { display:none }
 }
 @media(max-width:390px) {
-  .study-head.compact .opening { flex-wrap:wrap; gap:2px }
-  .study-head.compact .opening .study-account { margin-left:auto }
-  .study-head.compact .finder { min-width:118px }
   .ink-select button { padding-inline:7px }
+  .ink-tabs { gap:9px; font-size:1rem }
 }
 @media(prefers-reduced-motion:reduce) { .ink-focus { animation:none; outline:2px solid var(--accent) } }
 @media print { .ink, .ink-status, .ink-toast { display:none!important } }
@@ -105,8 +111,8 @@
   position:absolute; right:-2.3rem; top:0; width:2rem; height:2rem;
   color:var(--accent); font:600 .77rem/1 var(--sans); padding:0; cursor:pointer;
 }
-.prose button.ink-marker::before { content:attr(data-total); border:1px solid currentColor; min-width:1.45em; padding:3px; border-radius:5px 5px 5px 0 }
+.prose button.ink-marker::before { content:"评"; border:1px solid currentColor; min-width:1.45em; padding:3px; border-radius:5px 5px 5px 0 }
 .prose button.ink-marker:hover::before { background:var(--accent); color:var(--paper) }
 .cal-page .prose button.ink-marker, .prose :is(th,td,figcaption) button.ink-marker { position:static }
-@media(max-width:1050px) { .prose button.ink-marker { position:static; margin-left:5px } }
+@media(max-width:1050px) { .prose button.ink-marker { position:static; margin-left:5px; width:44px; height:44px } }
 @media print { .prose button.ink-marker { display:none } }

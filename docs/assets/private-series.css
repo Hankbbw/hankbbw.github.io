@@ -8,12 +8,23 @@
 .series-access form input { width:100% }
 .series-access label:has(textarea) { margin-block:12px; gap:4px; font-size:.91rem }
 .series-access img { max-height:72vh; object-fit:contain; object-position:left }
+.private-access .private-actions[hidden], .series-access [hidden] { display:none }
+.series-access .series-filter { margin:12px 0 18px; gap:5px 16px }
+.series-filter input { flex:1 1 16rem }
+.series-access details { margin:0; padding:0 }
+.series-access summary { min-height:48px; padding:11px 2px; font-size:.92rem; color:var(--muted) }
+.series-access summary strong { color:var(--copy); font-size:1rem }
+.series-access details[open] { padding-bottom:12px }
+.series-access details[open] summary { margin-bottom:6px }
+.private-access :is(summary,input,button):focus-visible { outline:2px solid var(--accent); outline-offset:3px }
+.series-access .private-actions label:has(input[type=checkbox]) { min-height:44px }
 .series-grant { display:grid; grid-template-columns:minmax(0,1fr) minmax(10em,auto) 11em; gap:8px 20px; align-items:center; padding:6px 0 }
 .series-grant span:first-child { font:600 1.08rem/1.55 var(--song) }
 .series-grant span + span { font-size:.9rem; color:var(--muted) }
 .series-grant .private-actions { justify-content:flex-end; margin:0 }
 .series-grant + div { border-left:2px solid var(--rule); padding-left:1em; margin:14px 0 22px }
 @media(max-width:690px) {
+  .series-access .series-filter input { flex-basis:12rem }
   .series-grant { grid-template-columns:minmax(0,1fr) auto; gap:0 12px; padding:12px 0 }
   .series-grant .private-actions { grid-column:2; grid-row:1 / span 2; gap:8px 12px }
   .series-grant span:first-child { font-size:1rem }

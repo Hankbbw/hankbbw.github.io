@@ -34,6 +34,7 @@ h2 { font-size:1.62rem; line-height:1.5 }
 .feature.plain { display:block }
 .feature.plain .lead { max-width:46rem }
 .feature:not(.plain) h1 { max-width:6.9em }
+.feature h1 a span { white-space:nowrap }
 .lead p, .headline p, #about p { color:var(--copy); line-height:1.95; text-align:justify }
 .lead p { font-size:1.07rem; margin:25px 0 28px; max-width:24em; text-wrap:pretty }
 .engraving { width:100%; height:auto; display:block; mix-blend-mode:multiply; filter:brightness(1.07) contrast(1.05) saturate(.96) }
@@ -50,6 +51,8 @@ h2 { font-size:1.62rem; line-height:1.5 }
 .outline li a { padding:15px 0; display:flex; align-items:baseline; font-size:1.04rem; gap:20px; border-bottom:1px solid var(--rule); line-height:1.6 }
 .outline li a::before, aside li a::before, details li a::before { content:counter(section, decimal-leading-zero); color:var(--accent); font:italic 1.04em Georgia,serif }
 .outline li a::after { content:"↗"; margin-left:auto; font-size:1.08rem }
+.find-courses { margin:18px 0 0; font-size:.96rem; color:var(--muted); line-height:1.7 }
+.find-courses a { display:inline-block; padding:10px 0 }
 #about { scroll-margin-top:3rem }
 #about p { margin:20px 0; font-size:1rem }
 .text-link, .prose p a, .prose li a:not(details a), .postnav a:hover { text-decoration:underline; text-decoration-color:#b6886e; text-underline-offset:.24em; text-decoration-thickness:1px }
@@ -93,6 +96,16 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
 .prose blockquote p { margin:.4em 0 }
 .prose blockquote p:first-child strong { color:var(--accent); font-size:1.04em }
 .prose blockquote p:last-child { margin-top:.7em }
+.post .headline { padding:44px 0 22px }
+.post .meta { margin-top:14px }
+.post .reading { padding-top:30px }
+.prose .post-credit { display:grid; grid-template-columns:1fr auto; align-items:center; gap:.3em .8em; font-size:.91em; line-height:1.65; margin-bottom:1.4em }
+.post-credit > button { color:var(--accent); min-height:44px; font-size:.92em }
+.post-credit > button::before { content:"▸"; display:inline-block; margin-right:.4em }
+.post-credit > button[aria-expanded=true]::before { transform:rotate(90deg) }
+.post-credit > button:not([hidden])[aria-expanded=false] ~ #post-books { display:none }
+.prose .post-credit > p { margin:0 }
+.post-credit > p:not(:first-child), #post-books { grid-column:1 / -1 }
 .prose > p { text-align:justify; margin:0 0 1.35em }
 .prose strong, .prose h2 { color:var(--ink) }
 .prose h2 { font-size:1.72em; line-height:1.5; margin:2.1em 0 .8em; scroll-margin-top:1rem }
@@ -129,6 +142,17 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
 .legend span:last-child { color:var(--accent); text-align:right }
 .experiment p { margin:1.2em 0 .4em; padding-top:1em; border-top:1px solid #c9c7bc }
 .experiment small { display:block }
+.journal-zoom { border:0; padding:0; max-width:96vw; max-height:96vh; max-height:96dvh; color:var(--paper); background:var(--ink) }
+.journal-zoom::backdrop { background:rgb(8 18 26 / 89%) }
+.journal-zoom div { display:flex; align-items:center; gap:6px; padding-inline:4px }
+.journal-zoom :is(a,button) { display:grid; place-items:center; min-height:44px; min-width:44px; padding:0 8px; font-size:.94rem }
+.journal-zoom a { margin-right:auto }
+.journal-zoom :is(a,button):hover { color:#ffd195 }
+.journal-zoom :focus-visible { outline:2px solid #ffd195; outline-offset:-3px }
+.journal-zoom section { overflow:auto; max-height:calc(96vh - 44px); max-height:calc(96dvh - 44px); overscroll-behavior:contain }
+.journal-zoom img { display:block; margin:auto; max-width:96vw; max-height:calc(96vh - 44px); max-height:calc(96dvh - 44px); cursor:zoom-in }
+.journal-zoom img.large { max-width:none; max-height:none; min-width:max(160vw,900px); cursor:zoom-out }
+html:has(.journal-zoom[open]) { overflow:hidden }
 @media (max-width:1050px) {
   .wrap { width:91% }
   .lead p { max-width:93%; font-size:1rem }
@@ -141,6 +165,14 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
   aside { display:none }
   .reading { display:block; max-width:680px; margin:auto; padding:26px 0 44px }
   .prose details { display:block; color:var(--muted); font-size:.9rem; margin:0 0 1.6rem; border-bottom:1px solid var(--rule); padding-bottom:1rem }
+  #reading-toc [aria-current] { color:var(--accent); font-weight:600 }
+  #reading-toc a { min-height:44px }
+  article:has(.headline [aria-controls="reading-toc"]) #reading-toc:not([open]),
+  article:has(.headline [aria-controls="reading-toc"]) #reading-toc summary { display:none }
+  .post .headline { padding:24px 0 14px }
+  .post .meta { margin-top:10px }
+  .post .reading { padding-top:18px }
+  .prose .post-credit { padding-left:12px; font-size:.9rem; margin-bottom:1.1em }
   summary { cursor:pointer }
   .headline { padding:42px 0 26px }
   .headline p { font-size:1.14rem }
@@ -177,6 +209,8 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
   .headline { text-align:left; padding-top:36px }
   .headline h1 { font-size:clamp(1.65rem,7.9vw,2.8rem) }
   .headline .meta { justify-content:start }
+  .post .meta { gap:4px 0 }
+  .post .meta span::before { margin-inline:.4em }
   .headline p { text-align:left; font-size:1.07rem; margin-top:18px; text-wrap:wrap }
   .prose { font-size:1.055rem; line-height:1.96 }
   .prose h2 { font-size:1.38em; margin-top:1.9em }
@@ -199,9 +233,13 @@ aside [aria-current] { color:var(--accent); font-weight:600 }
   .mast nav { gap:10px; font-size:.8rem }
   .meta { font-size:.745rem }
   .meta time { font-size:.85rem }
+  .post .meta { display:grid; grid-template-columns:max-content 1fr; justify-items:start }
+  .post .meta span:nth-last-child(2)::before { content:none }
 }
 @media (prefers-reduced-motion:reduce) { * { transition:none!important } }
 @media print {
+  .prose .post-credit > button, .journal-zoom { display:none }
+  .prose #post-books { display:block!important }
   .mast nav, .below, footer, .postnav, .progress, aside, .prose details, .ruler, .experiment input { display:none }
   .reading { display:block }
   .prose { font-size:11pt; line-height:1.7 }

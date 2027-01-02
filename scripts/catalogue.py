@@ -44,11 +44,14 @@ search_results = '''    <section class="results" hidden aria-label="搜索结果
         <div class="filters" role="group" aria-label="筛选搜索结果">
           <button type="button" data-scope="all" aria-pressed="true">全部</button>
           <button type="button" data-scope="titles" aria-pressed="false">标题 <span></span></button>
-          <button type="button" data-scope="body" aria-pressed="false">正文 <span></span></button>
+          <button type="button" data-scope="body" aria-pressed="false">正文<span></span></button>
         </div>
         <button type="button" id="clear">清除搜索</button>
       </div>
-      <p role="status"></p>
+      <div class="search-status">
+        <p role="status" aria-atomic="true"></p>
+        <button type="button" id="retry-search" hidden>重试正文检索</button>
+      </div>
       <div id="matches"></div>
       <button type="button" id="more" hidden>显示更多结果</button>
     </section>'''
@@ -57,7 +60,7 @@ search_results = '''    <section class="results" hidden aria-label="搜索结果
 def _finder(prompt):
     return (f'<label class="finder" hidden>{search}<input type="search" id="find" '
             f'aria-label="{prompt}" placeholder="{prompt}" autocomplete="off" '
-            'enterkeyhint="search"><kbd>/</kbd></label>')
+            'enterkeyhint="search" aria-controls="matches" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></label>')
 
 
 def _lesson(number, name, handout, video, *, grouped=False):
@@ -152,10 +155,11 @@ def qiheng(folder, handouts):
         else:
             rows = ''.join(_lesson(*row) for row in lessons[key])
         hint = f'<p class="note">{note}</p>' if note else ''
+        label = names[key] + (' · 原课' if key == '00' else '')
         return f'''<section class="directory" id="course-{key}" data-name="{names[key]}" data-part="{group_name}">
           <div class="breadcrumb"><a href="#top">{arrow}奇衡总览</a><span>{group_name}</span></div>
           <div class="intro">
-            <h1 tabindex="-1">{names[key]}</h1>
+            <h1 tabindex="-1">{label}</h1>
             <div class="format">{play if media else book}{count(key)} · {kind}</div>
             <p>{QIHENG_DESCRIPTIONS[key]}</p>{hint}{year_index}
           </div>
@@ -175,11 +179,12 @@ def qiheng(folder, handouts):
         <p>B 站 UP 主：<a href="https://space.bilibili.com/473168952" target="_blank" rel="noopener">奇衡DK-CAPITAL {external}</a></p>
         {_finder('搜索课程、标题或讲义正文')}
       </div>
-      <img src="/assets/qiheng.webp" width="2172" height="724" alt="" fetchpriority="high">
+      <img src="/assets/qiheng.webp" srcset="/assets/qiheng-840.webp 840w, /assets/qiheng.webp 2172w"
+           sizes="(max-width:700px) 89vw, 2172px" width="2172" height="724" alt="" fetchpriority="high">
     </header>
     <div class="shelves">
       <div class="extras">
-        <section>{calendar}<div><h2><a href="#course-00">投资日历{arrow}</a></h2><div class="years">{years}</div></div></section>
+        <section>{calendar}<div><h2><a href="#course-00">投资日历 · 原课{arrow}</a></h2><div class="years">{years}</div></div></section>
         <section>{light}<div><h2><a href="#course-10">涨知识{arrow}</a></h2><a class="newest" href="{url}"><time>{day}</time>{escape(title)}</a></div></section>
       </div>
       <nav class="jump" aria-label="{layout} 课程导航">{jumps}</nav>
@@ -198,5 +203,11 @@ def qiheng(folder, handouts):
     </div>
 {search_results}
   </div>
+  <form class="lesson-jump" hidden>
+    <div><input type="text" inputmode="numeric" enterkeyhint="go" autocomplete="off"
+                aria-label="跳到第几课" placeholder="跳到第几课" aria-describedby="jump-hint">
+      <button type="submit">直达</button></div>
+    <div id="jump-hint" role="status"></div>
+  </form>
   {detail('00', '年度专题')}{detail('10', '专题讲义')}{directories}{detail('11', '金融史')}
 </main>'''

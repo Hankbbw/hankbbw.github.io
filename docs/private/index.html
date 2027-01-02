@@ -14,21 +14,21 @@
 <meta property="og:description" content="私人学习笔记，仅限获授权的账号阅读。">
 <meta property="og:url" content="https://hankbbw.github.io/private/">
 
-<link rel="stylesheet" href="/assets/journal.css">
+<link rel="stylesheet" href="/assets/journal.css?v=a0dc7422083a">
 <script src="/assets/journal.js" defer></script>
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://mscglxihnbwirvwhrcxn.supabase.co; img-src 'self' blob:; style-src 'self' 'unsafe-inline'">
 <link rel="stylesheet" href="/assets/qiheng.css">
 <link rel="stylesheet" href="/assets/search.css">
-<link rel="stylesheet" href="/assets/private-reader.css?v=92fd41feefc3">
-<link rel="stylesheet" href="/assets/private-access.css?v=92fd41feefc3">
-<link rel="stylesheet" href="/assets/private-auth.css?v=92fd41feefc3">
-<link rel="stylesheet" href="/assets/private-study.css?v=92fd41feefc3">
-<link rel="stylesheet" href="/assets/private-series.css?v=92fd41feefc3">
-<link rel="stylesheet" href="/assets/notebook.css?v=92fd41feefc3">
-<link rel="stylesheet" href="/assets/ink.css?v=c71ba96dcf91">
-<script type="module" src="/assets/private.js?v=c71ba96dcf91"></script>
+<link rel="stylesheet" href="/assets/private-reader.css?v=09ceecc8e4b3">
+<link rel="stylesheet" href="/assets/private-access.css?v=09ceecc8e4b3">
+<link rel="stylesheet" href="/assets/private-auth.css?v=09ceecc8e4b3">
+<link rel="stylesheet" href="/assets/private-study.css?v=09ceecc8e4b3">
+<link rel="stylesheet" href="/assets/private-series.css?v=09ceecc8e4b3">
+<link rel="stylesheet" href="/assets/notebook.css?v=09ceecc8e4b3">
+<link rel="stylesheet" href="/assets/ink.css?v=89057e401ee8">
+<script type="module" src="/assets/private.js?v=89057e401ee8"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
@@ -61,18 +61,20 @@
       <form class="private-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label>密码<input type="password" name="password" autocomplete="current-password" required></label>
-        <label class="remember"><input type="checkbox" name="remember" autocomplete="off" checked>记住登录状态</label>
+        <label class="remember"><input type="checkbox" name="remember" autocomplete="off" checked>记住登录状态（此浏览器 7 天）</label>
+        <p hidden class="session-scope">仅当前页面有效，打开其他页面需重新登录。</p>
         <button class="read" type="submit" disabled>登录阅读 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
         <noscript>请启用 JavaScript 后登录。</noscript>
       </form>
       <div id="signup-link">还没有账号？<button type="button" id="open-signup" disabled>申请注册</button></div>
     </div>
-    <img class="engraving" src="/assets/private.webp" width="2172" height="724" alt="">
+    <img class="engraving" src="/assets/private.webp" srcset="/assets/private-840.webp 840w, /assets/private.webp 2172w"
+         sizes="(max-width:700px) min(89vw, 420px), 2172px" width="2172" height="724" alt="">
   </section>
 </main>
 <template id="registration-form">
   <h1>申请注册</h1>
-  <p>由站主审核。提交后可用邮箱和密码登录查看进度。</p>
+  <p>由站主审核。提交后可用邮箱和密码登录查看进度。注册通过后，私藏原文还需按系列申请阅读权限。</p>
   <form class="private-auth" id="signup" method="post">
     <label>邮箱<input type="email" name="email" autocomplete="username" maxlength="254" autocapitalize="none" spellcheck="false" required></label>
     <label>设置密码<input type="password" name="password" placeholder="至少 12 个字符" autocomplete="new-password" minlength="12" maxlength="72" required></label>
@@ -85,9 +87,17 @@
   <section class="feature">
     <div class="lead">
       <h1></h1><p></p><p class="review-note" hidden></p>
-      <button type="button" class="read" id="refresh-registration">刷新状态 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
+      <form class="private-auth" id="reapply" hidden>
+        <label>补充复核说明<textarea name="reason" rows="4" maxlength="300" required></textarea></label>
+        <button type="submit" class="read">提交复核 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
+      </form>
+      <div class="gate-actions">
+        <button type="button" class="read" id="refresh-registration">刷新状态 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></button>
+        <a href="/">返回首页</a>
+      </div>
     </div>
-    <img class="engraving" src="/assets/private.webp" width="2172" height="724" alt="">
+    <img class="engraving" src="/assets/private.webp" srcset="/assets/private-840.webp 840w, /assets/private.webp 2172w"
+         sizes="(max-width:700px) min(89vw, 420px), 2172px" width="2172" height="724" alt="">
   </section>
 </template>
 <template id="change-password">

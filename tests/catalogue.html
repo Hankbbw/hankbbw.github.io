@@ -1,0 +1,95 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>公开课程检索回归</title>
+<output>测试中</output>
+<!-- 从仓库根目录提供静态服务，打开 /tests/catalogue.html。只读生成的目录，模拟弱网及正文索引。 -->
+<script src="../docs/assets/search.js"></script>
+<script type="module">
+const $ = selector => document.querySelector(selector)
+const status = $('output')
+const check = (ok, why) => { if (!ok) throw Error(why) }
+const open = (hash, state = null) => {
+  history.replaceState(state, '', hash)
+  window.dispatchEvent(new Event('hashchange'))
+}
+try {
+  const template = document.createElement('template')
+  template.innerHTML = await (await fetch('../docs/handouts/index.html')).text()
+  for (const image of template.content.querySelectorAll('img')) image.remove()
+  document.body.append(...template.content.querySelectorAll('.skip,.brand,main,footer'))
+  history.replaceState(null, '', '#course-11')
+  const script = document.createElement('script')
+  script.src = '../docs/assets/qiheng.js'
+  await new Promise((resolve, reject) => {
+    script.onload = resolve
+    script.onerror = reject
+    document.head.append(script)
+  })
+  let pending, clicked
+  document.head.append = node => { pending = node }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a')
+    if (link) {
+      event.preventDefault()
+      clicked = link.getAttribute('href')
+    }
+  })
+  const jump = value => {
+    $('.lesson-jump input').value = value
+    $('.lesson-jump button').click()
+  }
+  jump('１１６')
+  check(clicked === '/handouts/bonds-116/' && history.state.number === '１１６', '按课号直达并保留输入')
+  const input = $('#find')
+  const type = value => {
+    input.value = value
+    input.dispatchEvent(new Event('input'))
+  }
+  input.dispatchEvent(new Event('compositionstart'))
+  type('zh')
+  check(!pending, '拼音合成时不改结果')
+  input.value = '主权债务'
+  input.dispatchEvent(new Event('compositionend'))
+  check($('#matches .lesson-title') && $('[data-scope=body]').textContent === '正文检索中', '标题先返回')
+  pending.onerror()
+  check(!$('#retry-search').hidden && $('#matches .lesson-title'), '失败可重试并保留标题')
+  $('#retry-search').click()
+  const link = $('#matches .handout')
+  link.focus()
+  window.qhPassages = {
+    'bonds-116': Array.from({length:22}, (_, i) => ['p-' + (i + 1), '主权债务']),
+    'lynch-01': [['p-1', '主权债务']]
+  }
+  await pending.onload()
+  check(document.activeElement === link && input.value === '主权债务', '异步响应保留焦点和关键词')
+  check($('[data-scope=body] span').textContent.trim() === '22', '课程内检索排除其他课程')
+  $('[data-scope=body]').click()
+  $('#more').click()
+  const last = $('#matches .passage:last-child')
+  check(last.hash === '#p-22' && last.search.includes('&course=11&scope=body'), '结果带上课程、分类和原锚点')
+  last.click()
+  const {hash} = location, {state} = history
+  open('#course-05')
+  jump('8')
+  check(document.querySelectorAll('#jump-hint a').length === 2, '重号提供两个视角')
+  open('#course-08')
+  jump('1-1')
+  check(clicked === '/handouts/am2025-01-1/', '补充课编号')
+  open('#course-09')
+  jump('2')
+  check($('.lesson-jump input').getAttribute('aria-invalid') === 'true', '缺号不跳错课')
+  open(hash, state)
+  check(document.activeElement.hash === '#p-22' && input.value === '主权债务', '返回原筛选、分页和焦点')
+  $('#clear').click()
+  check(!$('#course-11 .lessons').hidden && location.hash === '#course-11', '清空后仍在本课')
+  open('#find')
+  type('主权债务')
+  check($('[data-scope=body] span').textContent.trim() === '23', '总览检索覆盖全部课程')
+  status.dataset.result = 'pass'
+  status.textContent = '通过'
+} catch (error) {
+  status.dataset.result = 'fail'
+  status.textContent = error.message
+  throw error
+}
+</script>

@@ -11,11 +11,12 @@
 .opening p a { display:flex; gap:.32em; align-items:center; font:normal .97rem Georgia,serif; letter-spacing:.035em; color:var(--accent) }
 .opening p a:hover { text-decoration:underline; text-underline-offset:4px }
 .opening p .arrow { width:.91em; height:.91em }
-.finder { width:min(90%,29.2vw,390px); margin-top:25px; color:var(--muted); display:flex; align-items:center; gap:11px; padding:0 13px; border-radius:4px; border:1px solid #babeb5; background:#fffefa80; cursor:text }
-.finder:focus-within { border-color:var(--ink); outline:1px solid var(--ink); outline-offset:0 }
+.finder, .lesson-jump > div:first-child { color:var(--muted); display:flex; align-items:center; gap:11px; padding:0 13px; border-radius:4px; border:1px solid #73808a; background:#fffefa80; cursor:text }
+.finder { width:min(90%,29.2vw,390px); margin-top:25px }
+.finder:focus-within, .lesson-jump > div:focus-within { border-color:var(--ink); outline:1px solid var(--ink); outline-offset:0 }
 .finder svg { flex:none; width:18px; height:18px }
-.finder input { margin:0; padding:0; background:transparent; border:0; min-height:42px; flex:1 1 auto; min-width:0; font:normal .93rem var(--sans); outline:0; color:var(--ink) }
-.finder input::placeholder { color:#667686 }
+.finder input, .lesson-jump input { margin:0; padding:0; background:transparent; border:0; min-height:42px; flex:1 1 auto; min-width:0; font:normal .93rem var(--sans); outline:0; color:var(--ink) }
+.finder input::placeholder, .lesson-jump input::placeholder { color:var(--muted); opacity:1 }
 .finder kbd { font:normal .82rem/1.36 Georgia,serif; text-align:center; width:20px; border:1px solid var(--rule); border-radius:3px }
 .finder:focus-within kbd, .finder input:not(:placeholder-shown) + kbd, .jump { display:none }
 .series { --gutter:clamp(22px,3.05vw,42px); display:grid; grid-template-columns:1fr .97fr 1fr; gap:calc(var(--gutter)*2); border-top:1px solid var(--ink); padding:25px 0 24px }
@@ -71,8 +72,8 @@
 
 /* These are ordinary fragment links. Keep the directories readable without JS. */
 .directory { display:none; padding:36px 0 70px; scroll-margin-top:98px }
-.directory:target, .directory:has(.lesson-year:target) { display:grid; grid-template-columns:30% minmax(0,1fr); column-gap:6%; align-items:start }
-.qh:has(.directory:target, .lesson-year:target) .overview { display:none }
+.directory:is(:target,.is-open), .directory:has(.lesson-year:target) { display:grid; grid-template-columns:30% minmax(0,1fr); column-gap:6%; align-items:start }
+.qh:has(.directory:target, .directory.is-open, .lesson-year:target) .overview { display:none }
 .breadcrumb { grid-column:1/-1; gap:18px; margin-bottom:36px; font-size:.95rem; color:var(--muted) }
 .breadcrumb a { color:var(--accent); gap:9px; min-height:36px }
 .breadcrumb a .arrow { rotate:180deg; width:1.24em; height:1.24em }
@@ -82,6 +83,13 @@
 .intro p { line-height:1.95; color:var(--copy); max-width:19em; margin-top:21px; text-wrap:balance }
 .intro .note { font-size:.87rem; color:var(--muted) }
 .format { margin-top:16px; font-size:.92rem; color:var(--accent) }
+.directory .finder { width:100%; margin-top:18px }
+.directory .finder input, .lesson-jump input { font-size:1rem }
+.lesson-jump { margin-top:10px }
+.lesson-jump > div:first-child { padding-right:0; gap:0 }
+.lesson-jump button { min-height:44px; padding-inline:13px; border-left:1px solid var(--rule); color:var(--accent); flex:none }
+#jump-hint:not(:empty) { margin-top:10px; color:var(--muted); font-size:.92rem; line-height:1.65 }
+#jump-hint a { display:block; color:var(--accent); font-size:1rem }
 .lessons, .results { border-top:1px solid var(--ink) }
 .lesson { display:grid; grid-template-columns:auto minmax(0,1fr) auto; column-gap:20px; align-items:center; padding:12px 0; border-bottom:1px solid var(--rule) }
 .lesson i { min-width:1.6em; font-size:1.075rem }
@@ -95,23 +103,25 @@
 #course-05 i, #course-08 i { min-width:2.85em }
 #course-10 i { min-width:4.8em; font:normal .95rem Georgia,var(--song) }
 #course-10 .lesson-title { text-wrap:balance }
-#course-10 .date-year { display:none }
+#course-10 .lessons .date-year { display:none }
 .year-index { display:grid; width:min(13rem,100%); margin-top:26px; border-top:1px solid var(--rule) }
 .year-index a { display:flex; align-items:center; justify-content:space-between; min-height:44px; border-bottom:1px solid var(--rule); font:normal 1.12rem Georgia,serif }
 .year-index span, .lesson-year h2 span { color:var(--muted); font:normal .88rem var(--sans) }
 .year-index a[aria-current], .year-index a[aria-current] span, .year-index a:hover span { color:var(--accent) }
 .lesson-year + .lesson-year { margin-top:44px; border-top:1px solid var(--ink) }
 .lesson-year h2 { display:flex; align-items:baseline; gap:16px; padding:17px 0 14px; font:bold 1.65rem/1.38 Georgia,var(--song); border-bottom:1px solid var(--rule); outline:none }
-.result-summary, .filters { display:flex; align-items:center }
+.result-summary, .filters { display:flex; align-items:center; flex-wrap:wrap }
 .result-summary { justify-content:space-between; border-bottom:1px solid var(--rule) }
 .filters { gap:clamp(16px,3vw,36px) }
 .filters button { min-height:56px; border-bottom:2px solid transparent }
 .filters button[aria-pressed=true] { font-weight:600; color:var(--accent); border-color:currentColor }
 .filters span { font:normal 1em Georgia,serif }
-#clear, #more { font-size:.92rem; color:var(--accent); padding:12px 0 }
+#clear, #more, #retry-search { font-size:.92rem; min-height:44px; color:var(--accent); padding:12px 0 }
 #more { display:block; margin:18px auto 0 }
 .results [role=status]:empty { margin:0 }
 .results [role=status] { margin:30px 0; color:var(--muted) }
+.search-status { display:flex; flex-wrap:wrap; gap:0 16px; align-items:center; padding-block:8px }
+.search-status [role=status] { margin:0; font-size:.9rem; line-height:1.8 }
 .results { padding-bottom:50px }
 .results h3 { margin:16px 0 0; font-size:1rem }
 .results h3 a { font-weight:500; color:var(--accent); display:flex; align-items:center; gap:12px; width:fit-content }
@@ -171,9 +181,10 @@
   .extras { grid-template-columns:1fr; padding:0 }
   .extras section, .extras section+section { border-left:none; padding:24px 0; gap:22px }
   .extras section+section { border-top:1px solid var(--rule) }
-  .directory:target, .directory:has(.lesson-year:target) { display:block; padding-top:22px }
+  .directory:is(:target,.is-open), .directory:has(.lesson-year:target) { display:block; padding-top:22px }
   .intro { position:static; margin-bottom:25px }
   .intro p { max-width:none; margin:12px 0 }
+  .directory:has(.results:not([hidden])) .intro > p { display:none }
   .year-index { display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 8px; width:100%; margin-top:12px }
   .year-index a { font-size:1rem; border:0 }
   .year-index span { display:none }
@@ -203,7 +214,7 @@
   .part .volume:nth-child(2) { border-top:1px solid var(--rule) }
   .lesson { grid-template-columns:auto minmax(0,1fr); padding:15px 0 4px; column-gap:9px; align-items:baseline }
   .lesson-title { font-size:1.05rem; padding:0 }
-  .lesson-links { grid-column:2; justify-self:start }
+  .lesson-links { grid-column:2; justify-self:start; flex-wrap:wrap }
   #course-10 i { font-size:.88rem }
   .results .lesson:has(i.long) { grid-template-columns:1fr; row-gap:4px }
   .results .lesson:has(i.long) .lesson-links { grid-column:1 }

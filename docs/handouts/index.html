@@ -14,12 +14,12 @@
 <meta property="og:description" content="奇衡投资体系，收录投资日历、涨知识、4 + 1 + 4 系列课程和《国债的历史》，支持按标题和正文搜索讲义。">
 <meta property="og:url" content="https://hankbbw.github.io/handouts/">
 
-<link rel="stylesheet" href="/assets/journal.css">
+<link rel="stylesheet" href="/assets/journal.css?v=a0dc7422083a">
 <script src="/assets/journal.js" defer></script>
-<link rel="stylesheet" href="/assets/search.css?v=ca8fef058746">
-<script defer src="/assets/search.js?v=ca8fef058746"></script>
-<link rel="stylesheet" href="/assets/qiheng.css?v=0506d68bd45f">
-<script defer src="/assets/qiheng.js?v=0506d68bd45f"></script>
+<link rel="stylesheet" href="/assets/search.css?v=83da79843234">
+<script defer src="/assets/search.js?v=83da79843234"></script>
+<link rel="stylesheet" href="/assets/qiheng.css?v=64884490395e">
+<script defer src="/assets/qiheng.js?v=64884490395e"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
@@ -33,16 +33,17 @@
       <div class="opening">
         <h1>奇衡投资体系</h1>
         <p>B 站 UP 主：<a href="https://space.bilibili.com/473168952" target="_blank" rel="noopener">奇衡DK-CAPITAL <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></p>
-        <label class="finder" hidden><svg class="" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input type="search" id="find" aria-label="搜索课程、标题或讲义正文" placeholder="搜索课程、标题或讲义正文" autocomplete="off" enterkeyhint="search"><kbd>/</kbd></label>
+        <label class="finder" hidden><svg class="" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><input type="search" id="find" aria-label="搜索课程、标题或讲义正文" placeholder="搜索课程、标题或讲义正文" autocomplete="off" enterkeyhint="search" aria-controls="matches" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></label>
       </div>
-      <img src="/assets/qiheng.webp" width="2172" height="724" alt="" fetchpriority="high">
+      <img src="/assets/qiheng.webp" srcset="/assets/qiheng-840.webp 840w, /assets/qiheng.webp 2172w"
+           sizes="(max-width:700px) 89vw, 2172px" width="2172" height="724" alt="" fetchpriority="high">
     </header>
     <div class="shelves">
       <div class="extras">
         <section><svg viewBox="0 0 54 54" aria-hidden="true" class="symbol">
   <rect x="5" y="10" width="43" height="38" rx="4"/><path d="M5 21h43M15 5v10M38 5v10"/>
   <path class="tint" d="M13 29h3m9 0h3m9 0h3m-27 9h3m9 0h3m9 0h3" stroke-width="3.6"/>
-</svg><div><h2><a href="#course-00">投资日历<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a></h2><div class="years"><a href="/handouts/calendar-2027/" aria-label="2027 年投资日历">2027</a><a href="/handouts/calendar-2026/" aria-label="2026 年投资日历">2026</a><a href="/handouts/calendar-2025/" aria-label="2025 年投资日历">2025</a><a href="/handouts/calendar-2024/" aria-label="2024 年投资日历">2024</a><a href="/handouts/calendar-2023/" aria-label="2023 年投资日历">2023</a><a href="/handouts/calendar-2022/" aria-label="2022 年投资日历">2022</a><a href="/handouts/calendar-2021/" aria-label="2021 年投资日历">2021</a></div></div></section>
+</svg><div><h2><a href="#course-00">投资日历 · 原课<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a></h2><div class="years"><a href="/handouts/calendar-2027/" aria-label="2027 年投资日历">2027</a><a href="/handouts/calendar-2026/" aria-label="2026 年投资日历">2026</a><a href="/handouts/calendar-2025/" aria-label="2025 年投资日历">2025</a><a href="/handouts/calendar-2024/" aria-label="2024 年投资日历">2024</a><a href="/handouts/calendar-2023/" aria-label="2023 年投资日历">2023</a><a href="/handouts/calendar-2022/" aria-label="2022 年投资日历">2022</a><a href="/handouts/calendar-2021/" aria-label="2021 年投资日历">2021</a></div></div></section>
         <section><svg viewBox="0 0 54 54" aria-hidden="true" class="symbol">
   <path d="M21 40c0-7-7-8-7-17a13 13 0 0 1 26 0c0 9-7 10-7 17Zm0 5h12m-9 5h6M27 39V27m-5-5 5 5 5-5"/>
   <path class="tint" d="M27 1v4M11 7l3 3m-12 9 5 1m-3 14 5-2M43 7l-3 3m12 9-5 1m3 14-5-2" stroke-width="2.6"/>
@@ -85,19 +86,28 @@
         <div class="filters" role="group" aria-label="筛选搜索结果">
           <button type="button" data-scope="all" aria-pressed="true">全部</button>
           <button type="button" data-scope="titles" aria-pressed="false">标题 <span></span></button>
-          <button type="button" data-scope="body" aria-pressed="false">正文 <span></span></button>
+          <button type="button" data-scope="body" aria-pressed="false">正文<span></span></button>
         </div>
         <button type="button" id="clear">清除搜索</button>
       </div>
-      <p role="status"></p>
+      <div class="search-status">
+        <p role="status" aria-atomic="true"></p>
+        <button type="button" id="retry-search" hidden>重试正文检索</button>
+      </div>
       <div id="matches"></div>
       <button type="button" id="more" hidden>显示更多结果</button>
     </section>
   </div>
+  <form class="lesson-jump" hidden>
+    <div><input type="text" inputmode="numeric" enterkeyhint="go" autocomplete="off"
+                aria-label="跳到第几课" placeholder="跳到第几课" aria-describedby="jump-hint">
+      <button type="submit">直达</button></div>
+    <div id="jump-hint" role="status"></div>
+  </form>
   <section class="directory" id="course-00" data-name="投资日历" data-part="年度专题">
           <div class="breadcrumb"><a href="#top"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"/></svg>奇衡总览</a><span>年度专题</span></div>
           <div class="intro">
-            <h1 tabindex="-1">投资日历</h1>
+            <h1 tabindex="-1">投资日历 · 原课</h1>
             <div class="format"><svg class="" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1zM12 6v14"/></svg>7 期 · 图文讲义</div>
             <p>从元旦翻到年末，看看奇衡每年都在日历上圈出了哪些日子。</p>
           </div>

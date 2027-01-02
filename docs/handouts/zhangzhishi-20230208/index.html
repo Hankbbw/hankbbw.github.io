@@ -14,14 +14,14 @@
 <meta property="og:description" content="奇衡《2023年2月8日 · 关于如何打败ChatGPT这件事》图文讲义，按课程顺序整理口播与课件。">
 <meta property="og:url" content="https://hankbbw.github.io/handouts/zhangzhishi-20230208/">
 
-<link rel="stylesheet" href="/assets/journal.css">
-<script src="/assets/journal.js?v=4f787ec84409" defer></script>
-<link rel="stylesheet" href="/assets/search.css?v=ca8fef058746">
-<script defer src="/assets/search.js?v=ca8fef058746"></script>
+<link rel="stylesheet" href="/assets/journal.css?v=a0dc7422083a">
+<script src="/assets/journal.js?v=d03022d178e7" defer></script>
+<link rel="stylesheet" href="/assets/search.css?v=83da79843234">
+<script defer src="/assets/search.js?v=83da79843234"></script>
 <meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'none'; object-src 'none'; script-src 'self'">
 <meta name="referrer" content="no-referrer">
-<link rel="stylesheet" href="/assets/ink.css?v=c71ba96dcf91">
-<script type="module" src="/assets/private.js?v=c71ba96dcf91"></script>
+<link rel="stylesheet" href="/assets/ink.css?v=89057e401ee8">
+<script type="module" src="/assets/private.js?v=89057e401ee8"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">跳到正文</a>
@@ -31,7 +31,7 @@
 </header>
 <div class="progress" aria-hidden="true"></div>
 <main class="wrap" id="main">
-  <article>
+  <article class="handout">
     <header class="headline">
       <h1><span>2023年2月8日 · </span><span>关于如何打败ChatGPT这件事</span></h1>
       <div class="source"><p><a href="https://space.bilibili.com/473168952">奇衡</a> · <span><a href="/handouts/#course-10">涨知识</a></span> · <span>图文讲义 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/">B 站原视频 ↗</a></span></p></div>
@@ -39,9 +39,9 @@
     <div class="reading">
       <aside><nav aria-label="正文目录"><b>讲义目录</b><ol><li><a href="#section-1">AI在有限范围内寻找最优解</a></li><li><a href="#section-2">拔电源，算力背后的本质就是电力</a></li><li><a href="#section-3">ChatGPT与Bard相爱相杀</a></li><li><a href="#section-4">有一定逻辑的复制粘贴</a></li></ol><a href="#top">回到顶部 ↑</a></nav></aside>
       <div class="prose">
-        <details><summary>讲义目录</summary><ol><li><a href="#section-1">AI在有限范围内寻找最优解</a></li><li><a href="#section-2">拔电源，算力背后的本质就是电力</a></li><li><a href="#section-3">ChatGPT与Bard相爱相杀</a></li><li><a href="#section-4">有一定逻辑的复制粘贴</a></li></ol></details>
+        <details id="reading-toc"><summary>讲义目录</summary><ol><li><a href="#section-1">AI在有限范围内寻找最优解</a></li><li><a href="#section-2">拔电源，算力背后的本质就是电力</a></li><li><a href="#section-3">ChatGPT与Bard相爱相杀</a></li><li><a href="#section-4">有一定逻辑的复制粘贴</a></li></ol></details>
         <h2 id="section-1">AI在有限范围内寻找最优解</h2>
-<figure class="slide"><a href="/assets/handouts/zhangzhishi-20230208/20230208/01.webp"><img src="/assets/handouts/zhangzhishi-20230208/20230208/01.webp" loading="eager" alt="2023-02-08 原课件 01 · AI在有限范围内寻找最优解" /></a><figcaption>图 01 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/?t=0">回看 00:00</a></figcaption></figure>
+<figure class="slide"><a href="/assets/handouts/zhangzhishi-20230208/20230208/01.webp"><img src="/assets/handouts/zhangzhishi-20230208/20230208/01.webp" width="852" height="480" loading="eager" alt="2023-02-08 原课件 01 · AI在有限范围内寻找最优解" /></a><figcaption>图 01 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/?t=0">回看 00:00</a></figcaption></figure>
 <p id="p-1">好，小伙伴们大家好！我是收盘之后最才华横溢的奇衡DK-CAPITAL，DK跟CAPITAL之间是有一小横的。继续讲这个奇衡涨知识。今天的题目叫做“奇衡科普你”，关于如何打败ChatGPT这件事。</p>
 <p id="p-2">老粉都知道，虽然我讲各种各样的涨知识，但实际上我真正的主业是干嘛的呢？是运用计算机技术来进行这个波动结构分析和波动结构捕捉。所以我从2013年开始，就已经在研究这个人工智能，自己编程，自己开发算法和模型。所以一直以来对于AI的历史以及最近十年的一个发展，都算是，不是说半个，也算是0.75个、0.8个业内人了。</p>
 <p id="p-3">那么AI的话，最近最火爆的就是这个ChatGPT了。大家觉得，哇，这个人工智能发展到一定程度，好像真的像一个很聪明的人类，能够完成各种各样的工作哦，是吧？在AI发展的过程当中，这是一个正常的现象。</p>
@@ -53,7 +53,7 @@
 <p id="p-9">但是如果你问它，有十款游戏，未来哪一款游戏会火爆？它是回答不出来的，它是解决不了的。理解没有？请把“懂”打在屏幕上。如果你理解了，请把“懂”打在屏幕上。</p>
 <p id="p-10">我们的吉祥物依然是白鹭，白鹭飞处，胜券在握。我们来看一下如何打败ChatGPT的两个方案。</p>
 <h2 id="section-2">拔电源，算力背后的本质就是电力</h2>
-<figure class="slide"><a href="/assets/handouts/zhangzhishi-20230208/20230208/02.webp"><img src="/assets/handouts/zhangzhishi-20230208/20230208/02.webp" loading="lazy" alt="2023-02-08 原课件 02 · 拔电源，算力背后的本质就是电力" /></a><figcaption>图 02 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/?t=293">回看 04:53</a></figcaption></figure>
+<figure class="slide"><a href="/assets/handouts/zhangzhishi-20230208/20230208/02.webp"><img src="/assets/handouts/zhangzhishi-20230208/20230208/02.webp" width="852" height="480" loading="lazy" alt="2023-02-08 原课件 02 · 拔电源，算力背后的本质就是电力" /></a><figcaption>图 02 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/?t=293">回看 04:53</a></figcaption></figure>
 <p id="p-11">第一个方案，拔电源！请把“妙”打在屏幕上。再聪明的人，你聪明是吧？我一板砖把你拍晕了就搞定了。</p>
 <p id="p-12">这什么意思？你的AI聊天机器人有多强，取决于你背后所拥有的算力有多强。人工智能发展的动力有三个，算法创新、数据以及可以用于训练的算力。算力背后的本质是什么？就是电力，算力背后的本质就是电力。</p>
 <p id="p-13">OpenAI，OpenAI是这个ChatGPT的发明的公司，它自己统计了自己的报告，说这2012年以来，人工智能训练任务中使用的算力每3.5个月会翻一倍。发展AI对于这个硬件更新换代的需求更强，也使得这个IT的硬件生产商，它的风险比以前要大。</p>
@@ -67,7 +67,7 @@
 <p id="p-21">我们东部沿海地区商业发达，然后互联网发展位于全球的前列，我们有大量的数据需要运算。那我们西部，西部有充沛的电力资源，还有非常良好的这个温度控制、湿度控制这样的一个资源。</p>
 <p id="p-22">所以我们是有天然的优势。我们发展人工智能，发展这个下一代的IT技术，我是非常乐观的。</p>
 <h2 id="section-3">ChatGPT与Bard相爱相杀</h2>
-<figure class="slide"><a href="/assets/handouts/zhangzhishi-20230208/20230208/03.webp"><img src="/assets/handouts/zhangzhishi-20230208/20230208/03.webp" loading="lazy" alt="2023-02-08 原课件 03 · ChatGPT与Bard相爱相杀" /></a><figcaption>图 03 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/?t=603">回看 10:03</a></figcaption></figure>
+<figure class="slide"><a href="/assets/handouts/zhangzhishi-20230208/20230208/03.webp"><img src="/assets/handouts/zhangzhishi-20230208/20230208/03.webp" width="852" height="480" loading="lazy" alt="2023-02-08 原课件 03 · ChatGPT与Bard相爱相杀" /></a><figcaption>图 03 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/?t=603">回看 10:03</a></figcaption></figure>
 <p id="p-23">方案二，让这个ChatGPT和谷歌的Bard相爱相杀。谷歌当年的崛起，就是因为它的搜索引擎技术比雅虎的搜索引擎技术要强，所以谷歌崛起了。</p>
 <p id="p-24">那么现在它会不会坐视ChatGPT在它面前耀武扬威呢？不会的。它自己本身就储备了一个聊天机器人，而且这个聊天机器人比ChatGPT更牛的地方在于，这个Bard它的信息源是来源于互联网的。</p>
 <p id="p-25">你可能会疑惑了，那ChatGPT难道不是实时从互联网里面取数的吗？不是。ChatGPT它是相当于点对点，与使用者点对点进行一个互动。那ChatGPT它大脑，双引号“大脑”里面的信息，来源于OpenAI 2021年以前训练它所使用的数据。</p>
@@ -76,7 +76,7 @@
 <p id="p-28">它这个产品是有缺陷的，不是大家想象当中无敌的、全知全能的存在。然后必应能否弯道超车，夺取谷歌的搜索引擎市场份额，这个才是大家必须要关注的事情。</p>
 <p id="p-29">必应就是微软，一直想夺取谷歌的搜索引擎的市场份额。那可能会利用这个ChatGPT的一个流量的效应，去分走谷歌的搜索引擎市场。这个才是现在你们看到的关于ChatGPT国外新闻的本质。</p>
 <h2 id="section-4">有一定逻辑的复制粘贴</h2>
-<figure class="slide"><a href="/assets/handouts/zhangzhishi-20230208/20230208/04.webp"><img src="/assets/handouts/zhangzhishi-20230208/20230208/04.webp" loading="lazy" alt="2023-02-08 原课件 04 · 有一定逻辑的复制粘贴" /></a><figcaption>图 04 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/?t=767">回看 12:47</a></figcaption></figure>
+<figure class="slide"><a href="/assets/handouts/zhangzhishi-20230208/20230208/04.webp"><img src="/assets/handouts/zhangzhishi-20230208/20230208/04.webp" width="852" height="480" loading="lazy" alt="2023-02-08 原课件 04 · 有一定逻辑的复制粘贴" /></a><figcaption>图 04 · <a href="https://www.bilibili.com/video/BV1Us4y1Y73L/?t=767">回看 12:47</a></figcaption></figure>
 <p id="p-30">那么结论，ChatGPT的能力本质上是有一定逻辑的复制粘贴。那当然，复制粘贴是大家职场的第一技能了。ChatGPT替代的不是打工人，而是热衷摸鱼的躺平的人。只要你唯一的技能是复制粘贴，那你完蛋了，已经出现了比你更强大的复制粘贴替代者，而且人家24小时，7×24连续工作，而且效率非常高，只要有电。</p>
 <p id="p-31">所以你有这个东西出来的话，你不用担心它替代你的工作，但如果你是一直在摸鱼又躺平的，这个时候要起来了，知道吧？要坚持学习了。话说最近一课教你开工厂的，你还不去这个收藏夹里面找来看？今天讲到这里。</p>
 

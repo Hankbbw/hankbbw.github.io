@@ -22,6 +22,7 @@ ABOUT = (
 BIO = ''.join(ABOUT)
 GH = f'https://github.com/{GITHUB_USER}'
 RIGHT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>'
+COURSES = '<p class="find-courses">找课程讲义？<a class="text-link" href="/handouts/#find">去奇衡查标题或正文 →</a></p>'
 RSS = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.3" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>'
 
 
@@ -59,6 +60,7 @@ def page(route, title, description, content, active='', cover='', assets='', ver
                   f'>{label}</a>' for label, url in [('首页','/'),('奇衡','/handouts/'),(PRIVATE_LABEL,'/private/'),
                                                    ('归档','/archive/'),('关于','/#about')])
     image = f'<meta property="og:image" content="{BASE}{cover}">' if cover else ''
+    stylesheet = '/assets/journal.css?v=' + sha256((OUT/'assets/journal.css').read_bytes()).hexdigest()[:12]
     journal = '/assets/journal.js'
     if version_journal:
         journal += '?v=' + sha256((OUT/'assets/journal.js').read_bytes()).hexdigest()[:12]
@@ -78,7 +80,7 @@ def page(route, title, description, content, active='', cover='', assets='', ver
 <meta property="og:description" content="{escape(description)}">
 <meta property="og:url" content="{BASE}{route}">
 {image}
-<link rel="stylesheet" href="/assets/journal.css">
+<link rel="stylesheet" href="{stylesheet}">
 <script src="{journal}" defer></script>
 {assets}</head>
 <body id="top">
@@ -93,9 +95,10 @@ def page(route, title, description, content, active='', cover='', assets='', ver
 ''')
 
 
-def meta(p):
+def meta(p, author=False):
+    byline = '<span>Hank</span>' if author else ''
     return (f'<div class="meta"><time datetime="{p["day"]}">{p["day"]:%Y.%m.%d}</time>'
-            f'<span>{p["tags"].replace("、"," / ")}</span><span>约 {p["minutes"]} 分钟</span></div>')
+            f'{byline}<span>{p["tags"].replace("、"," / ")}</span><span>约 {p["minutes"]} 分钟</span></div>')
 
 
 def contents(p, base=''):
@@ -115,10 +118,14 @@ def cover_for(p):
 
 def home(posts):
     p = posts[0]
-    headline = escape(p['title'])
+    headline = re.sub(r'泡沫|国债', r'<span>\g<0></span>', escape(p['title']))
+    intro = re.sub(r'\.{6}$', '……', p['intro'])
     about = ''.join(f'<p>{escape(line)}</p>' for line in ABOUT)
     cover = cover_for(p)
-    art = f'<img class="engraving" src="{cover}" alt="" width="1536" height="1024" fetchpriority="high">' if cover else ''
+    small = f'/assets/{p["slug"]}-840.webp'
+    responsive = (f' srcset="{small} 840w, {cover} 1536w" sizes="(max-width:700px) min(89vw, 420px), 1536px"'
+                  if cover and (OUT / small[1:]).is_file() else '')
+    art = f'<img class="engraving" src="{cover}"{responsive} alt="" width="1536" height="1024" fetchpriority="high">' if cover else ''
     old = ('<section class="previous"><h2>往期文章</h2>' +
            ''.join(map(entry, posts[1:5])) + '</section>') if len(posts)>1 else ''
     page('/', '', BIO, f'''<main class="wrap" id="main">
@@ -126,14 +133,14 @@ def home(posts):
   <div class="lead">
     <h1><a href="{p['url']}">{headline}</a></h1>
     {meta(p)}
-    <p>{escape(p['intro'])}</p>
+    <p>{escape(intro)}</p>
     <a class="read" href="{p['url']}">阅读全文 {RIGHT}</a>
   </div>
   {art}
 </section>
 {old}
 <div class="below">
-  <section class="outline"><h2>本篇目录</h2>{contents(p,p['url'])}</section>
+  <section class="outline"><h2>本篇目录</h2>{contents(p,p['url'])}{COURSES}</section>
   <section id="about"><h2>关于我</h2>{about}
     <a class="text-link" href="{GH}">@{GITHUB_USER} ↗</a>
   </section>
@@ -148,10 +155,27 @@ def reading_assets():
             f'<script type="module" src="/assets/private.js?v={version}"></script>\n')
 
 
+def post_body(html):
+    # Keep every paragraph in place. A <details> would drop its contents from
+    # the annotation index and renumber existing ink-* links throughout the post.
+    def credit(match):
+        lines = match[1].splitlines()
+        if len(lines) < 4 or not all(line.startswith('<p>') and line.endswith('</p>') for line in lines):
+            return match[0]
+        books = '\n'.join(lines[2:-1])
+        return (f'<blockquote class="post-credit">\n{lines[0]}\n'
+                '<button hidden type="button" aria-controls="post-books" aria-expanded="false">参考书目</button>'
+                f'\n{lines[1]}\n<div id="post-books">{books}</div>\n{lines[-1]}\n</blockquote>')
+
+    return re.sub(r'<blockquote>\n(<p><strong>课程来源与致谢</strong></p>.*?)\n</blockquote>',
+                  credit, html, count=1, flags=re.S)
+
+
 def article(p, search_assets, tools):
     links = contents(p)
     section = p.get('section', '')
     if 'source' in p:
+        body = p['body']
         title = ''.join(f'<span>{escape(part)}</span>' for part in p['parts'])
         kind = '讲义'
         header = f'<div class="source">{p["source"]}</div>'
@@ -161,14 +185,15 @@ def article(p, search_assets, tools):
             credit += f' · 参演：{escape("、".join(guests))}'
         back = p['back']
     else:
+        body = post_body(p['body'])
         title = escape(p['title'])
         kind = '文章'
-        header = f'{meta(p)}\n      <p>{escape(p["intro"])}</p>'
+        header = meta(p, author=True)
         credit = f'Hank · {p["day"]:%Y.%m.%d}'
         back = '<a href="/archive/">← 文章归档</a>'
     page(p['url'],p['title'],p['intro'], f'''<div class="progress" aria-hidden="true"></div>
 <main class="wrap" id="main">
-  <article>
+  <article class="{'handout' if section else 'post'}">
     <header class="headline">
       <h1>{title}</h1>
       {header}
@@ -176,8 +201,8 @@ def article(p, search_assets, tools):
     <div class="reading">
       <aside><nav aria-label="正文目录"><b>{kind}目录</b>{links}<a href="#top">回到顶部 ↑</a></nav></aside>
       <div class="prose">
-        <details><summary>{kind}目录</summary>{links}</details>
-        {p['body']}
+        <details id="reading-toc"><summary>{kind}目录</summary>{links}</details>
+        {body}
         <div class="end"><img src="/assets/mark.svg" width="36" height="33" alt=""><span>{credit}</span></div>
         <div class="postnav">{back}<button type="button" id="copy" hidden aria-live="polite">复制{kind}链接</button></div>
       </div>
@@ -241,18 +266,20 @@ def course_indexes(q_courses, search_assets):
       <form class="private-auth" id="login" method="post">
         <label>邮箱<input type="email" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
         <label>密码<input type="password" name="password" autocomplete="current-password" required></label>
-        <label class="remember"><input type="checkbox" name="remember" autocomplete="off" checked>记住登录状态</label>
+        <label class="remember"><input type="checkbox" name="remember" autocomplete="off" checked>记住登录状态（此浏览器 7 天）</label>
+        <p hidden class="session-scope">仅当前页面有效，打开其他页面需重新登录。</p>
         <button class="read" type="submit" disabled>登录阅读 {RIGHT}</button>
         <noscript>请启用 JavaScript 后登录。</noscript>
       </form>
       <div id="signup-link">还没有账号？<button type="button" id="open-signup" disabled>申请注册</button></div>
     </div>
-    <img class="engraving" src="/assets/private.webp" width="2172" height="724" alt="">
+    <img class="engraving" src="/assets/private.webp" srcset="/assets/private-840.webp 840w, /assets/private.webp 2172w"
+         sizes="(max-width:700px) min(89vw, 420px), 2172px" width="2172" height="724" alt="">
   </section>
 </main>
 <template id="registration-form">
   <h1>申请注册</h1>
-  <p>由站主审核。提交后可用邮箱和密码登录查看进度。</p>
+  <p>由站主审核。提交后可用邮箱和密码登录查看进度。注册通过后，私藏原文还需按系列申请阅读权限。</p>
   <form class="private-auth" id="signup" method="post">
     <label>邮箱<input type="email" name="email" autocomplete="username" maxlength="254" autocapitalize="none" spellcheck="false" required></label>
     <label>设置密码<input type="password" name="password" placeholder="至少 12 个字符" autocomplete="new-password" minlength="12" maxlength="72" required></label>
@@ -265,9 +292,17 @@ def course_indexes(q_courses, search_assets):
   <section class="feature">
     <div class="lead">
       <h1></h1><p></p><p class="review-note" hidden></p>
-      <button type="button" class="read" id="refresh-registration">刷新状态 {RIGHT}</button>
+      <form class="private-auth" id="reapply" hidden>
+        <label>补充复核说明<textarea name="reason" rows="4" maxlength="300" required></textarea></label>
+        <button type="submit" class="read">提交复核 {RIGHT}</button>
+      </form>
+      <div class="gate-actions">
+        <button type="button" class="read" id="refresh-registration">刷新状态 {RIGHT}</button>
+        <a href="/">返回首页</a>
+      </div>
     </div>
-    <img class="engraving" src="/assets/private.webp" width="2172" height="724" alt="">
+    <img class="engraving" src="/assets/private.webp" srcset="/assets/private-840.webp 840w, /assets/private.webp 2172w"
+         sizes="(max-width:700px) min(89vw, 420px), 2172px" width="2172" height="724" alt="">
   </section>
 </template>
 <template id="change-password">
@@ -288,7 +323,7 @@ def archive(posts):
     archive = ''.join(f'<section><h2>{year}</h2>' +
                       ''.join(entry(p) for p in posts if p['day'].year == year) +
                       '</section>' for year in years)
-    page('/archive/', '文章归档', BIO, f'<main class="wrap archive" id="main"><h1>文章归档</h1>{archive}</main>', '归档')
+    page('/archive/', '原创文章归档', BIO, f'<main class="wrap archive" id="main"><h1>原创文章</h1>{archive}{COURSES}</main>', '归档')
 
 
 def feed(posts, articles):

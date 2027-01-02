@@ -1,6 +1,14 @@
 // Match the same way in the catalogue and the original, including full-width text.
 const fold = text => text.normalize('NFKC').toLowerCase().replace(/\s+/gu, '')
 
+// The directory fragment and the handout query carry the same search context.
+function searchParams(query, course, scope) {
+  let params = 'q=' + encodeURIComponent(query.trim())
+  if (/^\d{2}$/.test(course)) params += '&course=' + course
+  if (scope === 'titles' || scope === 'body') params += '&scope=' + scope
+  return params
+}
+
 // Keep the source offsets for highlighting, even across spaces or inline tags.
 function matchRanges(text, query) {
   const offsets = []
@@ -59,18 +67,22 @@ function highlightPassage(target, query) {
 
 // During deferred script execution the browser may not have applied :target yet.
 const passageTarget = document.getElementById(location.hash.slice(1))
-const keyword = new URLSearchParams(location.search).get('q')
-if (passageTarget?.closest('.prose') && keyword && /^(p|section)-\d+$/.test(passageTarget.id)) {
-  highlightPassage(passageTarget, fold(keyword))
+const params = new URLSearchParams(location.search)
+const keyword = params.get('q')
+const readingPage = document.querySelector('.reading')
+if (readingPage && keyword) {
+  if (passageTarget?.closest('.prose') && /^(p|section)-\d+$/.test(passageTarget.id)) {
+    highlightPassage(passageTarget, fold(keyword))
+  }
   const back = document.createElement('a')
   back.className = 'back-to-search'
-  back.href = document.querySelector('.mast nav [aria-current]').href + '#q=' + encodeURIComponent(keyword)
+  back.href = document.querySelector('.mast nav [aria-current]').href + '#' +
+    searchParams(keyword, params.get('course'), params.get('scope'))
   back.textContent = '← 返回搜索结果'
   document.querySelector('aside nav').prepend(back)
-  const reading = document.querySelector('.reading')
-  reading.append(back.cloneNode(true))
+  readingPage.append(back.cloneNode(true))
   // Return to the same filter, page and scroll position if we arrived from this search.
-  reading.addEventListener('click', event => {
+  readingPage.addEventListener('click', event => {
     if (!event.target.closest('.back-to-search') || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
     const nav = window.navigation
     const previous = nav?.canGoBack && nav.entries()[nav.currentEntry.index - 1]?.url

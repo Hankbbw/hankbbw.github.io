@@ -19,30 +19,89 @@ const status = () => {
   return node
 }
 
-function composer(ctx, title, submit, action) {
+// A draft is retained only in this page's memory while its existing login is
+// being rechecked. Never keep the editor DOM, the login form or a session key.
+let editor, held
+
+export function canLeave() {
+  if (!editor) return true
+  if (editor.busy()) return false
+  if (!editor.dirty()) return true
+  if (!confirm('还有未提交的内容。确定放弃修改并离开？')) return false
+  editor.close()
+  return true
+}
+export function holdDraft() {
+  if (editor?.dirty()) held = editor.snapshot()
+}
+export function discardDraft() { held = null }
+
+function takeDraft(doc) {
+  const draft = held
+  held = null
+  if (draft?.at === location.href && (!doc || draft.doc === doc)) return draft
+}
+
+export function recoverNote(ctx, notes, refresh) {
+  const draft = takeDraft()
+  if (draft?.kind !== 'note') return
+  const note = notes.get(draft.id)
+  if (note?.doc === draft.doc) editNote(ctx,note,refresh,draft)
+}
+
+function composer(ctx, title, submit, action, draft, restored) {
   const dialog = el('dialog','ink ink-modal')
-  const close = () => dialog.close()
-  const top = el('div','ink-row',el('h2','',title),button('关闭',close))
+  const top = el('div','ink-row',el('h2','',title),button('关闭',ask))
   const form = el('form','')
   form.method = 'dialog'
   const content = el('div','ink-inputs')
   const error = status()
   const send = Object.assign(el('button','ink-solid',submit),{type:'submit'})
   const bottom = el('div','ink-row',send)
+  const keep = button('继续写',()=>{ warning.hidden=true; form.inert=false; fieldFocus?.focus() },'ink-solid')
+  const warning = el('div','ink-warning',el('p','','还有未提交的内容。'),
+    el('div','ink-row',keep,button('放弃修改',close,'ink-danger')))
+  warning.hidden = true
   form.append(content,error,bottom)
-  dialog.append(top,form)
+  dialog.append(top,form,warning)
   dialog.setAttribute('aria-label',title)
   document.body.append(dialog)
+  let fields = [], initial = [], submitting = false, fieldFocus
+  const current = {
+    busy:()=>submitting,
+    dirty:()=>fields.some((node,i)=>node.value!==initial[i]),
+    snapshot:()=>({...draft,at:location.href,values:fields.map(node=>node.value),uncertain:submitting || !!draft.uncertain}),
+    close
+  }
+  function ask() {
+    if (submitting) return
+    if (!current.dirty()) return close()
+    if (warning.hidden) {
+      fieldFocus = fields.includes(document.activeElement) ? document.activeElement : fields[0]
+      form.inert = true
+      warning.hidden = false
+    }
+    keep.focus()
+  }
+  function close() {
+    if (editor===current) editor=null
+    dialog.close()
+  }
+  function guard(e) {
+    if (current.dirty()) { e.preventDefault(); e.returnValue = true }
+  }
   function dispose() {
+    if (editor===current) editor=null
     dialog.remove()
+    window.removeEventListener('beforeunload',guard)
     ctx.signal.removeEventListener('abort',dispose)
   }
   ctx.signal.addEventListener('abort',dispose,{once:true})
   dialog.onclose = dispose
-  dialog.oncancel = e => { if (form.inert) e.preventDefault() }
+  dialog.oncancel = e => { e.preventDefault(); ask() }
   async function run(job) {
     if (form.inert || ctx.signal.aborted) return
-    form.inert = true
+    submitting = form.inert = true
     top.lastChild.disabled = true
     error.textContent = '正在提交…'
     try {
@@ -50,23 +109,37 @@ function composer(ctx, title, submit, action) {
       close()
     } catch (e) {
       if (ctx.signal.aborted) return
-      error.textContent = e.status || e instanceof RangeError ? e.message : '未能确认提交结果，请刷新核对。'
+      if (draft && !e.status && !(e instanceof RangeError)) draft.uncertain=true
+      error.textContent = e.status || e instanceof RangeError ? e.message : '未能确认提交结果，请先核对原记录。'
       if (e.status===401 || e.status===403) ctx.onError?.(e)
     } finally {
-      form.inert = false
+      submitting = form.inert = false
       top.lastChild.disabled = false
     }
   }
   form.onsubmit = e => { e.preventDefault(); run(action) }
   queueMicrotask(() => {
     if (!dialog.isConnected) return
+    if (draft) {
+      editor = current
+      fields = [...content.querySelectorAll('textarea,input')]
+      initial = fields.map(node=>node.value)
+      if (restored) {
+        fields.forEach((node,i)=>{ node.value=restored.values[i] })
+        error.textContent = restored.uncertain ? '已恢复输入。上次提交结果未确认，请先核对原记录。' : '已恢复未提交的内容。'
+      }
+      window.addEventListener('beforeunload',guard)
+    }
     dialog.showModal()
     dialog.querySelector('textarea,input')?.focus()
   })
-  return {content,bottom,run,send,dialog}
+  return {content,bottom,run,send,dialog,error}
 }
 
-export function editNote(ctx, note, refresh) {
+export function editNote(ctx, note, refresh, restored) {
+  const {doc,id,updated_at,anchor,quote,prefix,suffix} = note
+  const draft = restored || {kind:'note',doc,id,updated_at,position:{anchor,quote,prefix,suffix},
+    request_id:id ? undefined : crypto.randomUUID()}
   const body = text(6000,note.body)
   const tags = Object.assign(el('input',''),{
     value:(note.tags || []).join('，'),placeholder:'用逗号分隔，最多 12 个',maxLength:420
@@ -74,12 +147,15 @@ export function editNote(ctx, note, refresh) {
   const modal = composer(ctx,note.id ? '编辑笔记' : '写想法','保存笔记',async () => {
     const labels = [...new Set(tags.value.split(/[,，、]/).map(s=>s.trim()).filter(Boolean))]
     if (labels.length>12 || labels.some(s=>s.length>32 || s.includes('#'))) throw new RangeError('最多 12 个标签，每个不超过 32 字，请去掉 #。')
-    const {doc,id,updated_at,anchor,quote,prefix,suffix} = note
-    await ctx.api('save',{doc,id,updated_at,anchor,quote,prefix,suffix,body:body.value.trim(),tags:labels})
+    await ctx.api('save',{doc,id,updated_at:draft.updated_at,anchor,quote,prefix,suffix,body:body.value.trim(),tags:labels,request_id:draft.request_id})
     refresh()
-  })
+  },draft,restored)
+  if (restored && id && draft.updated_at!==updated_at) {
+    modal.content.append(el('p','ink-reason','原笔记已有更新。可复制下面的草稿，关闭后查看最新版。'))
+    modal.send.disabled=true
+  }
   modal.content.append(summary(note.quote),field('我的想法 · 仅自己可见',body),field('标签',tags))
-  if (note.id) modal.bottom.append(button('删除划线和笔记',() => {
+  if (note.id && !modal.send.disabled) modal.bottom.append(button('删除划线和笔记',() => {
     if (confirm('确定删除这条划线、笔记及相关关联？')) modal.run(async () => {
       await ctx.api('erase',{id:note.id,updated_at:note.updated_at})
       refresh()
@@ -92,28 +168,32 @@ function signIn(ctx, intent) {
   const password = Object.assign(el('input',''),{type:'password',name:'password',required:true,autocomplete:'current-password'})
   const check = Object.assign(el('input',''),{type:'checkbox',name:'remember',checked:true})
   const modal = composer(ctx,'登录阅读账户','登录',form=>ctx.login(form,intent))
-  modal.content.append(field('邮箱',email),field('密码',password),el('label','ink-check',check,'记住登录状态'))
+  const scope = el('p','ink-context','仅当前页面有效，打开其他页面需重新登录。')
+  scope.hidden=true
+  check.onchange = () => { scope.hidden=check.checked }
+  modal.content.append(field('邮箱',email),field('密码',password),el('label','ink-check',check,'记住登录状态（此浏览器 7 天）'),scope)
   modal.bottom.append(link('/private/','申请注册'))
 }
 
-function write(ctx, intent, refresh) {
+function write(ctx, intent, refresh, restored) {
   const {position,reply} = intent
+  const draft = restored || {kind:'comment',doc:ctx.doc,position,id:reply?.id,request_id:crypto.randomUUID()}
   const box = text(2000)
   box.required = true
   const title = reply ? '回复 '+reply.name : position ? '评论这段话' : '写评论'
   const modal = composer(ctx,title,reply?'发布回复':'发布评论',async () => {
     if (!box.value.trim()) throw new RangeError('请输入评论。')
-    const result = await ctx.api('comment',{doc:ctx.doc,...position,body:box.value.trim(),parent:reply?.id})
-    refresh(result.id)
-  })
+    const result = await ctx.api('comment',{doc:ctx.doc,...position,body:box.value.trim(),parent:reply?.id,request_id:draft.request_id})
+    refresh(result.id,position)
+  },draft,restored)
   if (reply || position) modal.content.append(summary(reply?.body || position.quote))
   modal.content.append(field(ctx.doc.startsWith('/') ? '公开可见 · 请勿写入私人信息' : '仅本篇有阅读权限的用户可见',box))
 }
 
-function copy(value, url, tell) {
+function copy(value, url, tell, signal) {
   if (!navigator.clipboard) return prompt(url?'复制段落链接':'复制原文',value)
   navigator.clipboard.writeText(value).then(()=>tell(url?'段落链接已复制':'原文已复制'))
-    .catch(()=>prompt(url?'复制段落链接':'复制原文',value))
+    .catch(()=>{ if (!signal.aborted) prompt(url?'复制段落链接':'复制原文',value) })
 }
 
 // A link contains only the published path (or the existing private route)
@@ -127,7 +207,8 @@ function selectText(ctx, act, tell) {
   bar.setAttribute('aria-label','选中文字')
   document.body.append(bar)
   function hide(clear=false) {
-    bar.hidden = true
+    bar.hidden = extras.hidden = true
+    expand.setAttribute('aria-expanded','false')
     if (clear) window.getSelection()?.removeAllRanges()
     chosen = null
   }
@@ -135,45 +216,67 @@ function selectText(ctx, act, tell) {
     if (!chosen) return
     const position = chosen
     hide(true)
-    if (kind==='copy') return copy(position.quote,false,tell)
+    if (kind==='copy') return copy(position.quote,false,tell,signal)
     if (kind==='share') {
       const path = ctx.route ? location.pathname+ctx.route+'&p=' : ctx.doc+'#'
-      return copy(location.origin+path+position.anchor,true,tell)
+      return copy(location.origin+path+position.anchor,true,tell,signal)
     }
     act({kind,position})
   }
-  for (const [kind,label] of [['line','划线'],['note','写想法'],['comment','段落评论'],['copy','复制'],['share','分享']]) {
+  for (const [kind,label] of [['line','划线'],['note','私记'],['comment','评论'],['copy','复制']]) {
     bar.append(button(label,()=>action(kind)))
   }
+  const share = button('复制段落链接',()=>action('share'))
+  const extras = el('div','ink-extra',share)
+  if (ctx.route) extras.append(el('small','','仅获授权的读者可打开'))
+  extras.hidden=true
+  const expand = button('更多',()=>{
+    extras.hidden = !extras.hidden
+    expand.setAttribute('aria-expanded',String(!extras.hidden))
+    place()
+  })
+  expand.setAttribute('aria-expanded','false')
+  bar.append(expand,extras)
   bar.onmousedown = e => e.preventDefault()
+  let range
   function place() {
-    const selection = window.getSelection()
-    if (!chosen || !selection?.rangeCount || selection.isCollapsed) return hide()
-    const rect = selection.getRangeAt(0).getBoundingClientRect()
+    if (!chosen || !range) return hide()
+    const rect = range.getBoundingClientRect()
     if (rect.bottom<0 || rect.top>innerHeight) { bar.hidden=true; return }
     bar.hidden = false
     const width = bar.offsetWidth, height = bar.offsetHeight
     bar.style.left = Math.max(8, Math.min((rect.left+rect.right-width)/2, innerWidth-width-8))+'px'
     const y = rect.top > height+18 ? rect.top-height-10 : rect.bottom+12
-    bar.style.top = Math.min(y,innerHeight-height-12)+'px'
+    bar.style.top = Math.max(8,Math.min(y,innerHeight-height-12))+'px'
   }
   function change() {
     cancelAnimationFrame(frame)
     frame = requestAnimationFrame(()=>{
       const selection = window.getSelection()
+      if (bar.contains(document.activeElement) && selection?.isCollapsed) return
       if (!selection?.rangeCount || selection.isCollapsed || !body.contains(selection.anchorNode) ||
           !body.contains(selection.focusNode)) return hide()
       try { chosen = capture(body,selection) }
       catch (e) { hide(); tell(e.message); return }
-      if (chosen) place()
-      else hide()
+      if (chosen) {
+        range = selection.getRangeAt(0).cloneRange()
+        place()
+      } else hide()
     })
   }
   document.addEventListener('selectionchange',change,{signal})
   window.addEventListener('resize',place,{signal})
   window.addEventListener('scroll',()=>{ if (chosen) place() },{signal,passive:true})
   document.addEventListener('keydown',e=>{
-    if (e.key==='Escape' && !bar.hidden) hide(true)
+    if (e.key==='Escape' && !bar.hidden) {
+      if (!extras.hidden) { expand.click(); expand.focus() }
+      else hide(true)
+    }
+    if (e.key==='Tab' && bar.contains(e.target) &&
+        (e.shiftKey ? e.target===bar.firstChild : e.target===(extras.hidden ? expand : share))) {
+      hide()
+      return
+    }
     if (e.key==='Tab' && chosen && !bar.hidden && !bar.contains(e.target)) {
       e.preventDefault()
       bar.firstChild.focus({preventScroll:true})
@@ -221,21 +324,45 @@ export function attach(ctx) {
   const tools = el('div','ink-row',tabs,reload,writeButton)
   const more = button('加载更多评论',()=>loadDiscussion(true),'ink-more')
   more.hidden = true
-  const hint = el('div','ink-hint','选中文字可划线、写想法或评论')
-  const notesCount = button('本篇笔记',()=>jumpTab('notes'))
+  const hint = el('div','ink-hint','选中文字可划线、写私记或评论')
+  const notesCount = button('笔记',()=>jumpTab('notes'))
   const commentsCount = button('评论',()=>jumpTab('discussion'))
   const controls = el('div','ink-row',notesCount,commentsCount)
+  const toc = body.querySelector('#reading-toc')
+  if (toc?.querySelector('a')) {
+    const toggle = button('目录',()=>{
+      toc.open = !toc.open
+      if (toc.open) (toc.querySelector('a[aria-current]') || toc.querySelector('a')).focus()
+    },'ink-contents')
+    toggle.setAttribute('aria-controls',toc.id)
+    const update = () => toggle.setAttribute('aria-expanded',String(toc.open))
+    toc.addEventListener('toggle',update,{signal})
+    update()
+    controls.prepend(toggle)
+  }
   if (profile) {
     tabs.append(notesTab)
-    if (ctx.login) controls.append(link('/private/#notes','我的笔记'),link('/private/#inbox','通知'),button('退出',ctx.logout))
+    if (ctx.login) {
+      const trigger = el('summary','','账户')
+      const menu = el('details','ink-account',trigger,el('div','',link('/private/#notes','我的笔记'),
+        link('/private/#inbox','通知'),button('退出登录',ctx.logout)))
+      document.addEventListener('click',e=>{ if (!menu.contains(e.target)) menu.open=false },{signal})
+      menu.onkeydown = e => { if (e.key==='Escape') { menu.open=false; trigger.focus() } }
+      menu.onfocusout = e => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open=false }
+      controls.append(menu)
+    }
   } else controls.append(button('登录',()=>signIn(ctx)))
+  const returnToText = button('回到刚才读的位置',()=>returnTo())
+  const all = button('全部评论',()=>discussionAt())
+  const back = el('div','ink-row ink-back',returnToText,all)
   top.append(hint,controls)
   article.querySelector('.headline').append(top,message)
-  section.append(tools,info,list,more)
+  section.append(back,tools,info,list,more)
   article.querySelector('.reading').after(section)
   const publicPage = doc.startsWith('/')
   let mode='discussion', notes=[], posts=[], lines=new Map(), total=0, timer, notesRun=0, postsRun=0
-  let noteIssue='', postIssue='', started=false
+  let noteIssue='正在读取笔记…', postIssue='正在读取讨论…', started=false, paragraph, origin, known=[]
+  const failedReads=new Set(), pendingReads=new Set(), confirmed=new Set()
   const targets = new Map()
   function tell(value) {
     if (signal.aborted) return
@@ -267,17 +394,21 @@ export function attach(ctx) {
   function drawMarkers() {
     clearMarkers()
     const groups = new Map()
+    const missing = new Set(known)
     for (const post of posts) {
-      if (!post.quote) continue
+      if (!post.quote || !post.anchor) continue
+      missing.delete(post.anchor)
       const node = locate(body,post)
-      if (!node) continue
-      if (!groups.has(node)) groups.set(node,[])
-      groups.get(node).push(post.id)
+      if (node) groups.set(node,post.anchor)
     }
-    for (const [node,ids] of groups) {
-      const b = button('',()=>focusPost(ids[0]),'ink-marker')
-      b.dataset.total = ids.length
-      b.setAttribute('aria-label','查看这段的 '+ids.length+' 条评论')
+    // Large threads include a complete list of visible anchors on page one.
+    if (missing.size) for (const node of passages(body)) {
+      if (missing.has(anchorOf(node))) groups.set(node,anchorOf(node))
+    }
+    for (const [node,anchor] of groups) {
+      const b = button('',()=>discussionAt(anchor,node),'ink-marker')
+      b.title='查看本段讨论'
+      b.setAttribute('aria-label',b.title)
       node.classList.add('ink-annotated')
       node.append(b)
       markers.set(node,b)
@@ -288,34 +419,122 @@ export function attach(ctx) {
     lines = paint(body,notes)
     drawMarkers()
   }
-  function scroll(node) {
+  function scroll(node,block='center') {
     if (!node) return tell('原文已调整，暂时无法准确定位。')
+    node.dispatchEvent(new Event('ink-reveal',{bubbles:true}))
     ctx.reveal?.(node)
-    node.scrollIntoView({block:'center'})
+    node.scrollIntoView({block})
     node.classList.remove('ink-focus')
     void node.offsetWidth
     node.classList.add('ink-focus')
   }
+  function pause(node,arrival=false) {
+    ctx.position?.pause()
+    if (node) {
+      const rect=node.getBoundingClientRect()
+      origin = {node,top:rect.bottom>0 && rect.top<innerHeight ? rect.top : undefined}
+    }
+    else if (!origin) {
+      const resume = arrival && ctx.resumeAnchor && document.getElementById(ctx.resumeAnchor)
+      origin = resume && body.contains(resume) ? {node:resume} : {y:scrollY}
+    }
+  }
+  function returnTo(node) {
+    const where = origin
+    origin = null
+    ctx.position?.resume()
+    if (node) scroll(node)
+    else if (where?.node?.isConnected) {
+      scroll(where.node,'start')
+      if (Number.isFinite(where.top)) window.scrollBy(0,where.node.getBoundingClientRect().top-where.top)
+    }
+    else window.scrollTo({top:where?.y || 0,behavior:'instant'})
+  }
   function focusNote(id) {
     const note = notes.find(n=>n.id===id)
     if (!note) return tell('这条笔记已不可用。')
-    if (lines.has(id)) scroll(lines.get(id))
-    else { show('notes'); scroll(targets.get(id)) }
+    if (lines.has(id)) returnTo(lines.get(id))
+    else { pause(); show('notes'); scroll(targets.get(id)) }
+  }
+  function isArrival(id) {
+    const params = new URLSearchParams(location.hash.slice(1))
+    return profile && params.get('inbox')==='1' && params.get('comment')===id
+  }
+  // Refreshing or foregrounding the page can replace a row while the request
+  // is in flight. Keep the retry with the reply ID, independent of that DOM.
+  function renderReceipt(id) {
+    const row=targets.get(id)
+    if (!row || mode!=='discussion') return
+    row.querySelector('.ink-receipt')?.remove()
+    if (!failedReads.has(id)) return
+    const receipt=status()
+    receipt.classList.add('ink-receipt')
+    const retry=button('重试标为已读',()=>markRead(id))
+    retry.disabled=pendingReads.has(id)
+    receipt.append('未能更新已读状态。',retry)
+    row.append(receipt)
+  }
+  async function markRead(id) {
+    const target=targets.get(id)
+    if (signal.aborted || mode!=='discussion' || !target?.isConnected || document.hidden ||
+        pendingReads.has(id) || confirmed.has(id) || !isArrival(id)) return
+    const rect=target.getBoundingClientRect()
+    if (!rect.height || rect.bottom<=0 || rect.top>=innerHeight) return
+    pendingReads.add(id)
+    renderReceipt(id)
+    try {
+      await api('seen',{id})
+      if (signal.aborted) return
+      confirmed.add(id)
+      failedReads.delete(id)
+      ctx.badges?.()
+    } catch (e) {
+      if (e.status===401 || e.status===403) fail(e)
+      else failedReads.add(id)
+    } finally {
+      pendingReads.delete(id)
+      if (!signal.aborted) renderReceipt(id)
+    }
   }
   function focusPost(id) {
+    pause(null,isArrival(id))
     show('discussion')
-    if (!targets.has(id)) return tell('该评论已不可见。')
-    scroll(targets.get(id))
+    const target = targets.get(id)
+    if (!target) {
+      info.textContent='这条评论已不可见。'
+      section.scrollIntoView({block:'start'})
+      return
+    }
+    scroll(target)
+  }
+  function discussionAt(anchor,node) {
+    pause(node)
+    paragraph=anchor
+    posts=[]
+    total=0
+    postIssue='正在读取讨论…'
+    show('discussion')
+    section.scrollIntoView({block:'start'})
+    const initialY=scrollY
+    loadDiscussion().then(()=>{
+      if (!signal.aborted && mode==='discussion' && paragraph===anchor && Math.abs(scrollY-initialY)<2)
+        section.scrollIntoView({block:'start'})
+    })
+  }
+  function publish(id,position) {
+    if (position) pause(locate(body,position))
+    paragraph=undefined
+    loadDiscussion(false,id)
   }
   function act(intent) {
     if (signal.aborted) return
     if (!profile) return signIn(ctx,intent)
     const {kind,position} = intent
     if (kind==='open') return jumpTab('notes')
-    if (kind==='comment') return write(ctx,intent,id=>loadDiscussion(false,id))
+    if (kind==='comment') return write(ctx,intent,publish)
     const note = {doc,...position}
     if (kind==='note') return editNote(ctx,note,()=>loadNotes(true))
-    if (kind==='line') api('save',note).then(()=>loadNotes(true)).catch(fail)
+    if (kind==='line') api('save',{...note,request_id:crypto.randomUUID()}).then(()=>loadNotes(true)).catch(fail)
     if (kind==='like') like(intent.target)
     if (kind==='report') report(intent.target)
   }
@@ -334,15 +553,15 @@ export function attach(ctx) {
     b.textContent = (entry.liked?'已赞':'赞')+(entry.likes?' '+entry.likes:'')
     b.setAttribute('aria-pressed',String(entry.liked))
   }
-  function report(entry) {
+  function report(entry,restored) {
     const box = text(300)
     box.required = true
     const modal = composer(ctx,'举报评论','提交举报',async()=>{
       await api('report',{id:entry.id,body:box.value.trim()})
       tell('已交由站主处理')
       loadDiscussion()
-    })
-    modal.content.append(summary(entry.body),field('举报原因 · 仅站主处理',box))
+    },{kind:'report',doc,id:entry.id},restored)
+    modal.content.append(summary(entry.body),field('举报原因 · 仅站主处理',box),el('p','ink-context','交给站主判断，举报不会自动隐藏评论。'))
   }
   function card(post,level) {
     const row = el('div','ink-entry')
@@ -351,7 +570,7 @@ export function attach(ctx) {
     row.append(el('div','ink-by',el('strong','',post.name),post.mine?' · 我':'',el('time','',stamp(post.created_at))))
     if (post.parent) row.append(el('div','ink-context',post.reply_name ? '回复 '+post.reply_name : '原评论已不可见'))
     if (post.quote) {
-      const source = button(post.quote,()=>scroll(locate(body,post)),'ink-excerpt')
+      const source = button(post.quote,()=>returnTo(locate(body,post)),'ink-excerpt')
       if (!locate(body,post)) {
         source.disabled=true
         row.append(el('div','ink-context','这段摘录与当前原文不匹配'))
@@ -368,17 +587,22 @@ export function attach(ctx) {
     }
     function change(action,label) {
       const b = button(label,()=> {
-        if (!confirm('确定'+label+'这条评论？'+(action==='delete'?'删除后无法恢复。':''))) return
+        const excerpt = post.body.slice(0,48)+(post.body.length>48?'…':'')
+        const consequence = action==='delete' ? '永久删除后无法恢复。' : '读者将看不到这条评论，站主可恢复。'
+        if (!confirm('确定'+label+'「'+excerpt+'」？'+consequence)) return
         safe(b,async()=>{
           await api(profile.owner?'moderate':'remove',{id:post.id,action})
           loadDiscussion()
           ctx.badges?.()
         })
       })
-      links.append(b)
+      if (action==='delete') {
+        b.className='ink-danger'
+        links.append(el('details','ink-options',el('summary','','更多'),b))
+      } else links.append(b)
     }
     if (profile?.owner) change('hide','隐藏')
-    if (post.mine || profile?.owner) change('delete','删除')
+    if (post.mine || profile?.owner) change('delete','永久删除')
     row.append(el('p','ink-text',post.body),links)
     return row
   }
@@ -402,14 +626,26 @@ export function attach(ctx) {
     targets.clear()
     notesTab.setAttribute('aria-pressed',String(personal))
     commentsTab.setAttribute('aria-pressed',String(!personal))
-    writeButton.hidden = personal
+    writeButton.hidden = personal || !!paragraph
+    all.hidden = personal || !paragraph
+    returnToText.textContent = paragraph ? '回到原段' : '回到刚才读的位置'
+    returnToText.hidden = !origin
+    back.hidden = all.hidden && returnToText.hidden
     more.hidden = personal || total<=posts.length || !!postIssue
     info.textContent = personal ? noteIssue || (notes.length ? '仅自己可见' : '选中原文，划线或写下想法。笔记仅自己可见。') :
       postIssue || (publicPage ? '公开讨论' : '仅本篇有阅读权限的用户可见') + (posts.length ? '' : ' · 暂无评论')
     list.replaceChildren(...(personal ? notes.map(noteCard) : threads(posts).map(([post,level])=>card(post,level))))
+    const arrival = new URLSearchParams(location.hash.slice(1)).get('comment')
+    if (!personal && arrival && targets.has(arrival) && isArrival(arrival)) {
+      if (failedReads.has(arrival)) renderReceipt(arrival)
+      else requestAnimationFrame(()=>markRead(arrival))
+    }
   }
   function jumpTab(next) {
     if (!profile && next==='notes') return act({kind:'open'})
+    origin={y:scrollY}
+    pause()
+    if (next==='discussion' && paragraph) return discussionAt()
     show(next)
     section.scrollIntoView({block:'start'})
   }
@@ -427,52 +663,83 @@ export function attach(ctx) {
       notes = [...new Map(rows.map(x=>[x.id,x])).values()]
       noteIssue=''
       paintNotes()
-      notesCount.textContent = notesTab.textContent = '本篇笔记 '+notes.length
+      notesCount.textContent = '笔记 '+notes.length
+      notesTab.textContent = '本篇笔记 '+notes.length
       if (saved) tell('已同步到我的笔记')
     } catch(e) { noteIssue='笔记同步失败，请刷新。'; fail(e) }
     if (!signal.aborted && mode==='notes') show()
   }
-  async function loadDiscussion(append=false,target) {
+  async function loadDiscussion(append=false,target,depth=0) {
     const run = ++postsRun
+    const scope = paragraph
     more.disabled=true
     try {
       const rows = append ? posts.slice() : []
       let page
       do {
-        page = await api('discussion',{doc,offset:rows.length})
+        page = await api('discussion',{doc,offset:rows.length,paragraph:scope})
         if (signal.aborted || run!==postsRun) return
+        if (rows.length===0 && !scope) known = page.paragraphs || page.items.filter(x=>x.quote).map(x=>x.anchor)
         rows.push(...page.items)
-      } while (page.items.length && rows.length<page.total && target && !rows.some(c=>c.id===target))
+      } while (page.items.length && rows.length<page.total && (rows.length<depth || (target && !rows.some(c=>c.id===target))))
       total = page.total
       posts = [...new Map(rows.map(x=>[x.id,x])).values()]
       postIssue=''
+      if (scope) {
+        if (!total) known=known.filter(id=>id!==scope)
+        if (Number.isInteger(page.document_total)) commentsCount.textContent='评论 '+page.document_total
+        commentsTab.textContent='本段讨论 '+total
+      } else commentsCount.textContent = commentsTab.textContent = '评论 '+total
       drawMarkers()
-      commentsCount.textContent = commentsTab.textContent = '评论 '+total
       if (target) return focusPost(target)
-    } catch(e) { postIssue='评论加载失败，请刷新。'; fail(e) }
-    finally { if (run===postsRun) more.disabled=false }
+    } catch(e) {
+      if (run!==postsRun || signal.aborted) return
+      postIssue='评论加载失败，请刷新。'
+      fail(e)
+    } finally { if (run===postsRun) more.disabled=false }
     if (!signal.aborted && mode==='discussion') show()
+  }
+  function restoreEditor() {
+    if (!profile || noteIssue || postIssue || !held || editor) return
+    const draft = takeDraft(doc)
+    if (!draft) return
+    if (draft.kind==='note') {
+      const note = draft.id ? notes.find(n=>n.id===draft.id) : {doc,...draft.position}
+      if (note) editNote(ctx,note,()=>loadNotes(true),draft)
+      else tell('原笔记已不可用。')
+    } else {
+      const reply = posts.find(c=>c.id===draft.id)
+      if (draft.id && !reply) return tell('原评论已不可用。')
+      if (draft.kind==='comment') write(ctx,{position:draft.position,reply},publish,draft)
+      else if (draft.kind==='report') report(reply,draft)
+    }
   }
   async function sync() {
     const params = new URLSearchParams(location.hash.slice(1))
     const target = !started && params.get('comment')
     const note = !started && params.get('note')
-    started=true
+    const parent = held?.at===location.href && held.doc===doc && held.kind!=='note' && held.id
     reload.disabled=true
-    await Promise.all([loadNotes(),loadDiscussion(false,target)])
+    await Promise.all([loadNotes(),loadDiscussion(false,parent || target,posts.length)])
+    if (signal.aborted) return
+    started=!postIssue && !noteIssue
     reload.disabled=false
-    if (!signal.aborted && note) {
+    if (note && !noteIssue) {
       if (profile) focusNote(note)
       else tell('请登录后查看自己的笔记。')
     }
+    restoreEditor()
   }
   function navigate() {
     const params = new URLSearchParams(location.hash.slice(1))
     if (params.has('note')) focusNote(params.get('note'))
-    else if (params.has('comment')) loadDiscussion(false,params.get('comment'))
+    else if (params.has('comment')) {
+      paragraph=undefined
+      loadDiscussion(false,params.get('comment'))
+    }
     else {
       const id = publicPage ? location.hash.slice(1) : params.get('p')
-      if (/^ink-\d+$/.test(id || '')) scroll(passages(body).find(p=>anchorOf(p)===id))
+      if (/^ink-\d+$/.test(id || '')) returnTo(passages(body).find(p=>anchorOf(p)===id))
     }
   }
   if (profile) body.addEventListener('click',e=>{
@@ -483,7 +750,7 @@ export function attach(ctx) {
     const note = notes.find(n=>ids.includes(n.id))
     if (!note) return
     if (ids.length===1) editNote(ctx,note,()=>loadNotes(true))
-    else { show('notes'); scroll(targets.get(note.id)) }
+    else { pause(mark); show('notes'); scroll(targets.get(note.id)) }
   },{signal})
   selectText(ctx,act,tell)
   signal.addEventListener('abort',()=>{

@@ -1,5 +1,5 @@
 // Only the reviewed module whose digest is pinned here may run on this origin.
-const clientVersion = 'acf12850ade4d9fb541e9e78f75d3738f206e377e32bbd1f0a37120ad5a89ceb'
+const clientVersion = '3afe5c55e0ae35d9a9ab12a732b86f0b4aa0fd1b22c8070a0f33e4bdebe56ac7'
 const registrationPath = '/functions/v1/registration'
 const adminViews = ['registrations', 'approvals', 'users', 'series-access']
 
@@ -38,6 +38,8 @@ function publicPage(options) {
   const doc = new URL(document.querySelector('link[rel="canonical"]').href).pathname
   const api = async (op, args) => {
     if (op !== 'discussion') throw Error('请先登录')
+    if (args.paragraph) return request('/rest/v1/rpc/public_paragraph',
+      {page:doc,paragraph:args.paragraph,skip_rows:args.offset || 0},null,signal)
     return request('/rest/v1/rpc/public_discussion',{page:doc,skip_rows:args.offset || 0},null,signal)
   }
   const login = async (form, intent) => {
@@ -57,6 +59,13 @@ let active
 // Persist only a rotating refresh token, never the password, profile or reading data.
 const sessionKey = 'hank.private.session.v1'
 const week = 7 * 24 * 60 * 60 * 1000
+
+function clearViews() {
+  try {
+    sessionStorage.removeItem('hank.private.notebook.v1')
+    sessionStorage.removeItem('hank.private.inbox.v1')
+  } catch { /* Storage may be disabled. */ }
+}
 
 function savedSession() {
   try {
@@ -176,6 +185,9 @@ function showLogin(message, interrupted) {
   main.replaceChildren(gate.cloneNode(true))
   notice(message)
   const form = byId('login')
+  const remember = form.elements.remember
+  remember.onchange = () => { form.querySelector('.session-scope').hidden=remember.checked }
+  remember.onchange()
   const options = byId('restore-options')
   if (interrupted && savedSession()?.id === interrupted.id) {
     options.hidden = false
@@ -223,6 +235,7 @@ async function authenticate(form, intent) {
   const persisted = saved && saveSession(saved)
   // A manual login can follow an interrupted restore. Respect the new choice.
   if (!persisted) forgetSession(savedSession())
+  clearViews()
   await start(auth, persisted ? saved : null, intent)
   if (active && remember && !persisted) notice('此浏览器无法记住登录，本次登录仅在当前页面有效。')
 }
@@ -237,11 +250,14 @@ async function start(auth, saved, intent) {
   const lifetime = new AbortController()
   const {signal} = lifetime
   let profile, dispose, renewal, timer, expiryTimer, restoreTimer, view, refreshing
-  let client, selected
+  let client, selected, paused=false
   function close(message = '已退出登录。', keep = false) {
     if (signal.aborted) return
     // Flush the last position while the reader and session are still available.
     dispose?.()
+    ink?.discardDraft()
+    article?.querySelector('.ink-retry')?.remove()
+    if (!keep || message) clearViews()
     client = null
     lifetime.abort()
     clearTimeout(timer)
@@ -325,6 +341,51 @@ async function start(auth, saved, intent) {
     if (!result?.ok || !result.user_id) throw Error('Missing account')
     return rpc('registration_review', {user_id:result.user_id, email, status:'approved'})
   }
+  function pause() {
+    if (signal.aborted || paused || !profile) return
+    paused=true
+    clearTimeout(timer)
+    ink?.holdDraft()
+    dispose?.()
+    dispose=null
+    const panel = document.createElement('div')
+    panel.className='ink ink-retry'
+    panel.setAttribute('role','status')
+    panel.append('暂时无法验证阅读权限，已暂停显示私人内容。联网后可重试。')
+    const retry=document.createElement('button')
+    retry.type='button'
+    retry.textContent='重新验证'
+    retry.onclick=async()=>{ retry.disabled=true; await check(true); retry.disabled=false }
+    const logout=document.createElement('button')
+    logout.type='button'
+    logout.textContent='退出登录'
+    logout.onclick=()=>close()
+    panel.append(retry,logout)
+    if (article) article.querySelector('.headline').append(panel)
+    else {
+      account.hidden=true
+      byId('identity').textContent=''
+      main.replaceChildren(panel)
+    }
+    notice()
+    timer=setTimeout(check,15000)
+  }
+
+  async function reapply(event) {
+    event.preventDefault()
+    const form=event.target
+    if (form.inert) return
+    const reason=form.elements.reason.value.trim()
+    if (!reason) return notice('请填写复核说明。')
+    form.inert=true
+    notice('正在提交…')
+    try {
+      await rpc('registration_reapply',{reason})
+      if (form.isConnected) await check(true)
+    } catch (e) {
+      if (form.isConnected) onError(e)
+    } finally { form.inert=false }
+  }
   function display(next, course) {
     if (signal.aborted) return
     dispose?.()
@@ -345,8 +406,8 @@ async function start(auth, saved, intent) {
     account.hidden = view === 'read'
     if (!approved) {
       const state = {
-        pending:['注册审核中', '站主通过申请后即可进入。你可以稍后登录查看进度。'],
-        denied:['注册申请未通过', '如需了解详情，请联系站主。'],
+        pending:['注册审核中', '请稍后刷新查看进度。账号通过后，私藏原文还需按系列申请。'],
+        denied:['注册申请未通过', '可补充说明申请复核。首次可直接提交，之后每 24 小时可提交一次。'],
         disabled:['账号已停用', '如需恢复使用，请联系站主。']
       }[profile.registration] || ['暂时无法进入', '请联系站主。']
       main.replaceChildren(byId('registration-state').content.cloneNode(true))
@@ -355,9 +416,15 @@ async function start(auth, saved, intent) {
       const note = main.querySelector('.review-note')
       note.hidden = !profile.note
       if (profile.note) note.textContent = '审核意见 · ' + profile.note
+      if (profile.registration==='denied') {
+        const form=byId('reapply')
+        form.hidden=false
+        form.onsubmit=reapply
+      }
       byId('refresh-registration').onclick = () => check(true)
     } else if (view === 'read') {
-      dispose = client.mountStudy(main, {rpc, profile, onError, ink, margins, apply:id => display('manage', id)})
+      dispose = client.mountStudy(main, {rpc, profile:{...profile,notebookSession:saved?.id},
+        onError, ink, margins, apply:id => display('manage', id)})
     } else if (adminViews.includes(view) && profile.owner) {
       dispose = client.mountSeries(main, {rpc, profile, onError, back, createAccount,
         section:view === 'series-access' ? 'series' : view})
@@ -410,8 +477,26 @@ async function start(auth, saved, intent) {
         JSON.stringify(next.request) !== JSON.stringify(profile.request) ||
         next.version !== profile.version || next.can_read_draft !== profile.can_read_draft ||
         next.can_read !== profile.can_read || next.owner !== profile.owner
-      profile = next
-      if (force || changed) display(view || 'read', selected)
+      if (paused && !navigator.onLine) {
+        timer=setTimeout(check,15000)
+        return
+      }
+      const lostAccess = profile && (profile.owner!==next.owner || profile.registration!==next.registration ||
+        (profile.can_read_draft && !next.can_read_draft) ||
+        (profile.series || []).some(course=>!next.series?.includes(course)))
+      if (force || changed || paused) {
+        if (!lostAccess) ink?.holdDraft()
+        profile=next
+        paused=false
+        article?.querySelector('.ink-retry')?.remove()
+        if (lostAccess) {
+          ink?.discardDraft()
+          dispose?.()
+          dispose=null
+          clearViews()
+        }
+        display(view || 'read', selected)
+      } else profile=next
       const expires = (profile.access || []).map(item => Date.parse(item.expires_at))
       if (profile.can_read_draft) expires.push(Date.parse(profile.grant?.expires_at))
       const interval = article || profile.owner ? 60000 : 15000
@@ -423,12 +508,10 @@ async function start(auth, saved, intent) {
         close('该账号暂不可参与讨论，请前往私藏查看审核状态。', !!saved)
       } else if (e.status === 401 || e.status === 403) {
         close('登录或阅读权限已失效，请重新登录。')
-      } else if (!profile || !profile.owner) {
+      } else if (!profile) {
         close('暂时无法验证阅读权限，请检查网络后重试。', !!saved)
-      } else {
-        onError(e)
-        timer = setTimeout(check, 60000)
-      }
+      } else if (paused) timer = setTimeout(check, 15000)
+      else pause()
     } finally { refreshing = null }
   }
   if (saved) {
@@ -446,6 +529,17 @@ async function start(auth, saved, intent) {
     for (const id of adminViews) byId(id).addEventListener('click', () => { if (profile.owner) display(id) }, {signal})
     byId('password').addEventListener('click', () => display('password'), {signal})
   }
+  window.addEventListener('offline',pause,{signal})
+  window.addEventListener('online',()=>{ if (paused) check(true) },{signal})
+  document.addEventListener('click',e=>{
+    if (saved || e.defaultPrevented || !profile) return
+    const a = e.target.closest('a[href]')
+    if (!a || a.origin!==location.origin || (a.pathname===location.pathname && a.search===location.search)) return
+    if (!confirm('本次登录仅在当前页面有效。前往其他页面后，查看笔记或参与讨论需重新登录。继续前往？')) {
+      e.preventDefault()
+      e.stopImmediatePropagation()
+    }
+  },{signal,capture:true})
   document.addEventListener('visibilitychange', () => { if (!document.hidden) check() }, {signal})
   // Cover both the cross-tab lock and the two requests needed to restore access.
   if (!auth) restoreTimer = setTimeout(() => close('自动登录超时，请重试或使用密码登录。', true), 15000)
@@ -455,7 +549,10 @@ async function start(auth, saved, intent) {
 
 function restore() {
   const saved = savedSession()
-  if (!saved || !navigator.locks) return showLogin()
+  if (!saved || !navigator.locks) {
+    clearViews()
+    return showLogin()
+  }
   if (!article) main.replaceChildren()
   notice('正在恢复登录…')
   start(null, saved)
