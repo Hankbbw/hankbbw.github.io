@@ -140,7 +140,15 @@ def home(posts):
 </div></main>''', '首页', cover)
 
 
-def article(p, search_assets):
+def reading_assets():
+    files = OUT/'assets'
+    code = ['private.js', 'ink.js', 'ink-range.js', 'ink.css']
+    version = sha256(b''.join((files/name).read_bytes() for name in code)).hexdigest()[:12]
+    return (f'<link rel="stylesheet" href="/assets/ink.css?v={version}">\n'
+            f'<script type="module" src="/assets/private.js?v={version}"></script>\n')
+
+
+def article(p, search_assets, tools):
     links = contents(p)
     section = p.get('section', '')
     if 'source' in p:
@@ -177,7 +185,7 @@ def article(p, search_assets):
   </article>
 </main>''', active=section,
          cover='' if section else cover_for(p),
-         assets=search_assets if section else '', version_journal=p.get('number') == '10')
+         assets=(search_assets if section else '') + tools, version_journal=True)
 
 
 def catalogue_assets(lessons, filename, search_assets):
@@ -195,7 +203,7 @@ def course_indexes(q_courses, search_assets):
     # Keep credentials off Pages even if the login module fails to load.
     auth = OUT/'assets'
     version = sha256(b''.join(path.read_bytes() for path in sorted(auth.iterdir())
-        if path.suffix in ('.js', '.css') and path.name.startswith('private'))).hexdigest()[:12]
+        if path.suffix in ('.js', '.css') and (path.name.startswith('private') or path.name == 'notebook.css'))).hexdigest()[:12]
     assets = f"""<meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://mscglxihnbwirvwhrcxn.supabase.co; img-src 'self' blob:; style-src 'self' 'unsafe-inline'">
@@ -206,8 +214,8 @@ def course_indexes(q_courses, search_assets):
 <link rel="stylesheet" href="/assets/private-auth.css?v={version}">
 <link rel="stylesheet" href="/assets/private-study.css?v={version}">
 <link rel="stylesheet" href="/assets/private-series.css?v={version}">
-<script type="module" src="/assets/private.js?v={version}"></script>
-"""
+<link rel="stylesheet" href="/assets/notebook.css?v={version}">
+{reading_assets()}"""
     page('/private/', PRIVATE_LABEL, '私人学习笔记，仅限获授权的账号阅读。', f'''
 <section class="wrap" id="account" aria-label="阅读账号" hidden>
   <span id="identity"></span>
@@ -328,8 +336,13 @@ def main():
         home(posts)
         course_indexes(q_courses, search_assets)
         archive(posts)
+        tools = ('<meta http-equiv="Content-Security-Policy" content="form-action \'none\'; base-uri \'none\'; object-src \'none\'; script-src \'self\'">\n'
+                 '<meta name="referrer" content="no-referrer">\n' + reading_assets())
         for item in articles:
-            article(item, search_assets)
+            article(item, search_assets, tools)
+        # Only these public routes may have a guest-readable discussion.
+        (OUT/'assets/documents.json').write_text(json.dumps(
+            {p['url']:[p['title'],p.get('course')] for p in articles}, ensure_ascii=False, indent=2, sort_keys=True)+'\n')
         feed(posts, articles)
     print(f'构建完成。文章 {len(posts)} 篇，奇衡 {len(q_courses)} 篇。')
 

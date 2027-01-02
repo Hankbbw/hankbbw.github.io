@@ -33,11 +33,12 @@ if (copy) {
 
 const progress = document.querySelector('.progress')
 if (progress) {
+  const reading = document.querySelector('.reading')
   const headings = Array.from(document.querySelectorAll('.prose h2, .prose figure.slide[id]'))
   const links = document.querySelectorAll('aside li a')
   const outline = document.querySelector('.source a[href="/handouts/#course-10"]') && document.querySelector('aside')
   function updateReading() {
-    const distance = document.documentElement.scrollHeight - innerHeight
+    const distance = reading.getBoundingClientRect().bottom + scrollY - innerHeight
     const fraction = Math.min(1, Math.max(0, scrollY / Math.max(distance, 1)))
     progress.style.transform = 'scaleX(' + fraction + ')'
     // Search centres the match. Use that line while it is centred, then follow scrolling.

@@ -1,5 +1,5 @@
 // Only the reviewed module whose digest is pinned here may run on this origin.
-const clientVersion = '4bb8863629fde624f2ea31cc4be9fbea9025f662f68b07444056383e1c316c6a'
+const clientVersion = 'acf12850ade4d9fb541e9e78f75d3738f206e377e32bbd1f0a37120ad5a89ceb'
 const registrationPath = '/functions/v1/registration'
 const adminViews = ['registrations', 'approvals', 'users', 'series-access']
 
@@ -25,7 +25,32 @@ const host = 'https://mscglxihnbwirvwhrcxn.supabase.co'
 const apikey = 'sb_publishable_82tTEiq9jP6zcfQYhjitcQ_YZR4z4EC'
 const byId = id => document.getElementById(id)
 const main = byId('main')
-const gate = main.firstElementChild.cloneNode(true)
+const article = main.querySelector('article')
+const gate = !article && main.firstElementChild.cloneNode(true)
+const ink = await import('./ink.js' + new URL(import.meta.url).search).catch(() => null)
+let guest, signingIn = false
+// Public articles share sign-in and token rotation. They never load the study
+// client, lesson catalogue, private text, account email or course grants.
+function publicPage(options) {
+  guest?.abort()
+  guest = new AbortController()
+  const {signal} = guest
+  const doc = new URL(document.querySelector('link[rel="canonical"]').href).pathname
+  const api = async (op, args) => {
+    if (op !== 'discussion') throw Error('请先登录')
+    return request('/rest/v1/rpc/public_discussion',{page:doc,skip_rows:args.offset || 0},null,signal)
+  }
+  const login = async (form, intent) => {
+    signingIn = true
+    try { await authenticate(form, intent) } finally { signingIn = false }
+  }
+  const view = ink?.attach({article,body:article.querySelector('.prose'),doc,signal,login,
+    api:options ? (op,args)=>options.margins(op,args,signal) : api,
+    profile:options?.profile,onError:options?.onError,logout:options?.logout})
+  if (options?.profile && options.intent) view?.resume(options.intent)
+  const controller = guest
+  return () => controller.abort()
+}
 const account = byId('account')
 let active
 
@@ -58,7 +83,8 @@ function forgetSession(saved) {
 }
 
 function notice(message = '') {
-  const box = byId('notice')
+  const box = article ? article.querySelector('.ink-status') : byId('notice')
+  if (!box) return
   box.textContent = message
   box.hidden = !message
 }
@@ -140,6 +166,11 @@ function showSignup() {
 }
 
 function showLogin(message, interrupted) {
+  if (article) {
+    publicPage()
+    notice(message)
+    return
+  }
   account.hidden = true
   byId('identity').textContent = ''
   main.replaceChildren(gate.cloneNode(true))
@@ -166,22 +197,8 @@ function showLogin(message, interrupted) {
     signup.disabled = submit.disabled = true
     options.inert = true
     notice('正在登录…')
-    const data = new FormData(form)
     try {
-      const auth = await request('/auth/v1/token?grant_type=password', {
-        email:data.get('email').trim(), password:data.get('password')
-      })
-      if (!form.isConnected) return signOut(auth)
-      form.reset()
-      const remember = data.has('remember')
-      const saved = remember && navigator.locks && crypto.randomUUID
-        ? {id:crypto.randomUUID(), token:auth.refresh_token, until:Date.now() + week}
-        : null
-      const persisted = saved && saveSession(saved)
-      // A manual login can follow an interrupted restore. Respect the new choice.
-      if (!persisted) forgetSession(savedSession())
-      await start(auth, persisted ? saved : null)
-      if (active && remember && !persisted) notice('此浏览器无法记住登录，本次登录仅在当前页面有效。')
+      await authenticate(form)
     } catch (e) {
       if (!form.isConnected) return
       signup.disabled = submit.disabled = false
@@ -192,13 +209,31 @@ function showLogin(message, interrupted) {
   }
 }
 
+async function authenticate(form, intent) {
+  const data = new FormData(form)
+  const auth = await request('/auth/v1/token?grant_type=password', {
+    email:data.get('email').trim(), password:data.get('password')
+  })
+  if (!form.isConnected) return signOut(auth)
+  form.reset()
+  const remember = data.has('remember')
+  const saved = remember && navigator.locks && crypto.randomUUID
+    ? {id:crypto.randomUUID(), token:auth.refresh_token, until:Date.now() + week}
+    : null
+  const persisted = saved && saveSession(saved)
+  // A manual login can follow an interrupted restore. Respect the new choice.
+  if (!persisted) forgetSession(savedSession())
+  await start(auth, persisted ? saved : null, intent)
+  if (active && remember && !persisted) notice('此浏览器无法记住登录，本次登录仅在当前页面有效。')
+}
+
 function signOut(auth) {
   return request('/auth/v1/logout?scope=local', {}, auth.access_token).catch(() => {
     if (!active) notice('本页已退出，服务器暂时无法确认注销。')
   })
 }
 
-async function start(auth, saved) {
+async function start(auth, saved, intent) {
   const lifetime = new AbortController()
   const {signal} = lifetime
   let profile, dispose, renewal, timer, expiryTimer, restoreTimer, view, refreshing
@@ -215,10 +250,10 @@ async function start(auth, saved) {
     active = null
     if (!keep) {
       forgetSession(saved)
-      history.replaceState(null, '', location.pathname)
+      if (!article) history.replaceState(null, '', location.pathname)
       if (auth) signOut(auth)
     }
-    showLogin(message, keep && message && saved)
+    if (!article || message) showLogin(message, keep && message && saved)
   }
   active = {leave:() => close('', !!saved)}
 
@@ -279,6 +314,12 @@ async function start(auth, saved) {
     if (saved) currentSession()
     return result
   }
+  async function margins(op, params = {}, routeSignal) {
+    const reply = await request('/rest/v1/rpc/margins', {op,params}, await token(), routeSignal || signal)
+    signal.throwIfAborted()
+    if (saved) currentSession()
+    return reply
+  }
   async function createAccount(email, password) {
     const result = await request(registrationPath, {email,password,manual:true}, await token(), signal)
     if (!result?.ok || !result.user_id) throw Error('Missing account')
@@ -289,6 +330,11 @@ async function start(auth, saved) {
     dispose?.()
     dispose = null
     notice()
+    if (article) {
+      dispose = publicPage({profile,onError,logout:() => close(),margins,intent})
+      intent = null
+      return
+    }
     const approved = profile.registration === 'approved'
     view = !approved ? 'status' : next === 'status' ? 'read' : next
     selected = view === 'manage' ? course : undefined
@@ -311,7 +357,7 @@ async function start(auth, saved) {
       if (profile.note) note.textContent = '审核意见 · ' + profile.note
       byId('refresh-registration').onclick = () => check(true)
     } else if (view === 'read') {
-      dispose = client.mountStudy(main, {rpc, profile, onError, apply:id => display('manage', id)})
+      dispose = client.mountStudy(main, {rpc, profile, onError, ink, margins, apply:id => display('manage', id)})
     } else if (adminViews.includes(view) && profile.owner) {
       dispose = client.mountSeries(main, {rpc, profile, onError, back, createAccount,
         section:view === 'series-access' ? 'series' : view})
@@ -351,6 +397,7 @@ async function start(auth, saved) {
     clearTimeout(timer)
     try {
       refreshing = (async () => {
+        if (article) return margins('account')
         const result = await rpc('profile')
         if (result.registration === 'approved') client ??= await loadClient(rpc,signal)
         else client = null
@@ -367,12 +414,14 @@ async function start(auth, saved) {
       if (force || changed) display(view || 'read', selected)
       const expires = (profile.access || []).map(item => Date.parse(item.expires_at))
       if (profile.can_read_draft) expires.push(Date.parse(profile.grant?.expires_at))
-      const interval = profile.owner ? 60000 : 15000
+      const interval = article || profile.owner ? 60000 : 15000
       const delay = Math.min(interval, ...expires.filter(t => t > Date.now()).map(t => Math.max(500, t - Date.now())))
       timer = setTimeout(check, delay)
     } catch (e) {
       if (signal.aborted) return
-      if (e.status === 401 || e.status === 403) {
+      if (article && e.status === 403) {
+        close('该账号暂不可参与讨论，请前往私藏查看审核状态。', !!saved)
+      } else if (e.status === 401 || e.status === 403) {
         close('登录或阅读权限已失效，请重新登录。')
       } else if (!profile || !profile.owner) {
         close('暂时无法验证阅读权限，请检查网络后重试。', !!saved)
@@ -390,11 +439,13 @@ async function start(auth, saved) {
       }
     }, {signal})
   }
-  byId('logout').addEventListener('click', () => close(), {signal})
-  byId('library').addEventListener('click', back, {signal})
-  byId('manage').addEventListener('click', () => display('manage'), {signal})
-  for (const id of adminViews) byId(id).addEventListener('click', () => { if (profile.owner) display(id) }, {signal})
-  byId('password').addEventListener('click', () => display('password'), {signal})
+  if (!article) {
+    byId('logout').addEventListener('click', () => close(), {signal})
+    byId('library').addEventListener('click', back, {signal})
+    byId('manage').addEventListener('click', () => display('manage'), {signal})
+    for (const id of adminViews) byId(id).addEventListener('click', () => { if (profile.owner) display(id) }, {signal})
+    byId('password').addEventListener('click', () => display('password'), {signal})
+  }
   document.addEventListener('visibilitychange', () => { if (!document.hidden) check() }, {signal})
   // Cover both the cross-tab lock and the two requests needed to restore access.
   if (!auth) restoreTimer = setTimeout(() => close('自动登录超时，请重试或使用密码登录。', true), 15000)
@@ -405,16 +456,26 @@ async function start(auth, saved) {
 function restore() {
   const saved = savedSession()
   if (!saved || !navigator.locks) return showLogin()
-  main.replaceChildren()
+  if (!article) main.replaceChildren()
   notice('正在恢复登录…')
   start(null, saved)
 }
 
 window.addEventListener('pagehide', () => {
   if (active) active.leave()
-  else showLogin()
+  else if (!article) showLogin()
+  guest?.abort()
 })
 window.addEventListener('pageshow', event => {
   if (event.persisted) restore()
+})
+window.addEventListener('storage', event => {
+  if (!article || active || signingIn || event.key !== sessionKey) return
+  const saved = savedSession()
+  if (!saved) return
+  // The same remembered session rotates its token on refresh. React only
+  // to a new login, even when several pages show an unapproved account.
+  try { if (JSON.parse(event.oldValue)?.id === saved.id) return } catch { /* replace invalid record */ }
+  restore()
 })
 restore()

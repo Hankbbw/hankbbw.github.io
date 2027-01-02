@@ -230,7 +230,7 @@ def read_qiheng(path, markdown, posts):
     contributors = re.findall(r'\[([^\]]+)\]\(https://space\.bilibili\.com/\d+\)', source) if course == '奇衡涨知识' else []
     speakers = '、'.join(contributors) or '奇衡DK-CAPITAL'
     return dict(title=title, parts=parts, section='奇衡', source=render_text(source)[0].strip(),
-                number=number, slug=path.stem, order=order, passages=passages,
+                number=number, course=course, slug=path.stem, order=order, passages=passages,
                 video=video[1], back=back, contributors=contributors,
                 intro=f'{speakers}《{title}》图文讲义，按课程顺序整理口播与课件。',
                 body=body, headings=headings, url=f'/handouts/{path.stem}/')

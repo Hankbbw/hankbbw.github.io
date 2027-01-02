@@ -1,0 +1,68 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>划线与原文定位回归</title>
+<main>
+  <details><summary>目录</summary><ul><li>不要记录目录</li></ul></details>
+  <h3 id="旧标题">标题</h3>
+  <p id="p-1">先看<strong>复<mark class="private-hit">利</mark></strong>，再看<a href="#p-1">时间</a>。</p>
+  <p>长线<br>投资</p>
+  <p class="ink">忽略评论区</p>
+  <table><tr><td>年份</td><td>2027</td></tr></table>
+  <ul><li><p>列表</p></li></ul>
+  <div class="end">署名</div>
+  <p>相关文章</p>
+</main>
+<output>测试中</output>
+<script type="module">
+import {anchorOf, capture, locate, paint, passages} from '../docs/assets/ink-range.js'
+
+const body = document.querySelector('main'), status = document.querySelector('output')
+const check = (ok, why) => { if (!ok) throw Error(why) }
+const text = body.textContent
+const range = document.createRange()
+const selected = () => capture(body,{rangeCount:1, getRangeAt:() => range})
+try {
+  const rows = passages(body)
+  check(rows.length === 6 && new Set(rows.map(anchorOf)).size === 6, '忽略目录、列表外壳、评论区及文章导航')
+  check(rows[0].id === '旧标题' && anchorOf(rows[0]) === 'ink-1', '保留原有中文标题链接')
+  check(rows[1].id === 'p-1' && rows[2].id === 'ink-2', '新增编号不覆盖既有段落')
+  check(rows[3].localName === 'td' && rows[5].localName === 'p', '表格和列表')
+  range.selectNodeContents(body.querySelector('details li'))
+  check(!selected(), '目录选区不触发')
+  range.selectNodeContents(rows[2])
+  check(selected().quote === '长线\n投资', '段内换行和元素边界')
+  const link = body.querySelector('a'), hit = body.querySelector('.private-hit')
+  range.setStart(rows[1].firstChild, 1)
+  range.setEnd(link.firstChild, 2)
+  const a = {id:'a', ...selected()}
+  range.setStart(hit.firstChild, 0)
+  range.setEnd(rows[2].firstChild, 2)
+  const b = {id:'b', ...selected()}
+  check(a.quote === '看复利，再看时间' && b.quote === '利，再看时间。\n长线', '跨内联、链接和段落选区')
+  const marks = paint(body, [a,b])
+  check(marks.size === 2 && marks.get('a').textContent === '看', '首个标记')
+  check(marks.get('b').dataset.ids === 'a b' && marks.get('b').parentNode === hit, '重叠高亮和搜索命中')
+  check(link.querySelector('.ink-line')?.textContent === '时间', '链接保留')
+  check(body.textContent === text && !body.querySelector('.ink-line .ink-line'), '不篡改原文或嵌套高亮')
+  range.selectNodeContents(rows[1])
+  check(selected().quote === rows[1].textContent, '已划线文本可以再次选择')
+  paint(body,[b])
+  check(!body.querySelector('[data-ids~="a"]') && body.querySelector('[data-ids="b"]'), '删除相交笔记不影响保留项')
+  paint(body, [])
+  check(!body.querySelector('.ink-line') && body.textContent === text && hit.isConnected && link.isConnected,
+    '还原原文且保留链接和搜索标记')
+  check(locate(body,a) === rows[1], '按原文返回段落')
+  const added = document.createElement('p')
+  added.textContent = '新增段落'
+  rows[1].before(added)
+  check(passages(body).length === 7 && locate(body,a) === rows[1], '同一轮 DOM 更新后重新定位')
+  rows[1].remove()
+  check(locate(body,a) === null, '原文删除后不误定位')
+  status.dataset.result = 'pass'
+  status.textContent = '通过'
+} catch (error) {
+  status.dataset.result = 'fail'
+  status.textContent = error.message
+  throw error
+}
+</script>
