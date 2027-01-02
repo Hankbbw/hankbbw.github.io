@@ -58,7 +58,7 @@ function composer(ctx, title, submit, action, draft, restored) {
   const error = status()
   const send = Object.assign(el('button','ink-solid',submit),{type:'submit'})
   const bottom = el('div','ink-row',send)
-  const keep = button('继续写',()=>{ warning.hidden=true; form.inert=false; fieldFocus?.focus() },'ink-solid')
+  const keep = button('继续写',()=>{ warning.hidden=true; form.hidden=form.inert=false; fieldFocus?.focus() },'ink-solid')
   const warning = el('div','ink-warning',el('p','','还有未提交的内容。'),
     el('div','ink-row',keep,button('放弃修改',close,'ink-danger')))
   warning.hidden = true
@@ -66,6 +66,21 @@ function composer(ctx, title, submit, action, draft, restored) {
   dialog.append(top,form,warning)
   dialog.setAttribute('aria-label',title)
   document.body.append(dialog)
+  // A software keyboard can shrink the visual viewport without a layout resize.
+  const viewport = window.visualViewport
+  const resizeSource = viewport || window
+  function fit() {
+    const visual = viewport && Math.abs(viewport.scale-1)<.01
+    const height = visual ? viewport.height : innerHeight
+    const top = visual ? Math.max(0,viewport.offsetTop) : 0
+    dialog.style.setProperty('--ink-view',height+'px')
+    dialog.style.top = top+'px'
+    dialog.style.bottom = Math.max(0,innerHeight-top-height)+'px'
+  }
+  const observer = new ResizeObserver(() => {
+    const field = document.activeElement
+    if (content.contains(field)) field.scrollIntoView({block:'nearest',behavior:'instant'})
+  })
   let fields = [], initial = [], submitting = false, fieldFocus
   const current = {
     busy:()=>submitting,
@@ -78,7 +93,7 @@ function composer(ctx, title, submit, action, draft, restored) {
     if (!current.dirty()) return close()
     if (warning.hidden) {
       fieldFocus = fields.includes(document.activeElement) ? document.activeElement : fields[0]
-      form.inert = true
+      form.hidden = form.inert = true
       warning.hidden = false
     }
     keep.focus()
@@ -92,12 +107,27 @@ function composer(ctx, title, submit, action, draft, restored) {
   }
   function dispose() {
     if (editor===current) editor=null
+    observer.disconnect()
+    resizeSource.removeEventListener('resize',fit)
+    viewport?.removeEventListener('scroll',fit)
     dialog.remove()
     window.removeEventListener('beforeunload',guard)
     ctx.signal.removeEventListener('abort',dispose)
   }
   ctx.signal.addEventListener('abort',dispose,{once:true})
-  dialog.onclose = dispose
+  // Consecutive platform close requests are not always cancelable. Only an
+  // explicit close clears editor, and an aborted session must never reopen.
+  dialog.onclose = () => {
+    if (editor!==current || ctx.signal.aborted || !dialog.isConnected || (!submitting && !current.dirty())) return dispose()
+    dialog.showModal()
+    ask()
+  }
+  dialog.onkeydown = e => {
+    if (e.key!=='Escape' || e.defaultPrevented || e.isComposing) return
+    e.preventDefault()
+    e.stopPropagation()
+    if (!e.repeat) ask()
+  }
   dialog.oncancel = e => { e.preventDefault(); ask() }
   async function run(job) {
     if (form.inert || ctx.signal.aborted) return
@@ -130,6 +160,10 @@ function composer(ctx, title, submit, action, draft, restored) {
       }
       window.addEventListener('beforeunload',guard)
     }
+    fit()
+    resizeSource.addEventListener('resize',fit)
+    viewport?.addEventListener('scroll',fit)
+    observer.observe(content)
     dialog.showModal()
     dialog.querySelector('textarea,input')?.focus()
   })

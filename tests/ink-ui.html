@@ -80,11 +80,34 @@ try {
   await ready(()=>document.querySelectorAll('.ink-entry').length===102)
   render.resume({kind:'note',position:{anchor:root.anchor,quote:root.quote}})
   await ready(()=>$('dialog[open]'))
+  // Shrinking the viewport after focus must not put Save on top of the caret.
+  const dialog=$('dialog[open]')
+  const input=$('dialog textarea')
+  dialog.style.maxHeight='302px'
+  input.value='长文本的最后一行。'.repeat(25)
+  input.focus()
+  await next()
+  await next()
+  const buttonBox=$('dialog button[type=submit]').getBoundingClientRect()
+  const fieldBox=input.getBoundingClientRect()
+  check(fieldBox.bottom<=buttonBox.top && fieldBox.top>=dialog.getBoundingClientRect().top &&
+    buttonBox.bottom<=dialog.getBoundingClientRect().bottom,'小屏输入与保存不能互相遮挡')
+  dialog.style.removeProperty('max-height')
   $('dialog textarea').value='暂存文字'
   $('dialog input').value='第一，第二'
   $('dialog').dispatchEvent(new Event('cancel',{cancelable:true}))
   click('dialog button','继续写')
   check($('dialog textarea').value==='暂存文字','误关不丢输入')
+  for (let i=0; i<3; i++) {
+    const key=new KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true})
+    input.dispatchEvent(key)
+    check(key.defaultPrevented && document.activeElement.textContent==='继续写','反复按 Esc 默认保留输入')
+    document.activeElement.click()
+  }
+  dialog.close()
+  await ready(()=>dialog.open && !dialog.querySelector('.ink-warning').hidden)
+  click('dialog button','继续写')
+  check(input.value==='暂存文字','系统关闭弹窗后保留改动')
   holdDraft()
   mount()
   await ready(()=>$('dialog[open]'))

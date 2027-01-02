@@ -52,14 +52,19 @@
 .ink-context, .ink-reason { font-size:.9rem; padding-block:4px }
 .ink-context { color:var(--muted) }
 .ink-more { margin-top:18px; min-height:44px; color:var(--accent) }
-.ink-modal { width:min(92vw,520px); max-height:90dvh; padding:24px 28px; border:1px solid var(--rule);
+.ink-modal { width:min(92vw,520px); max-height:calc(var(--ink-view,100dvh)*.9);
+  padding:24px 28px; border:1px solid var(--rule); overscroll-behavior:contain;
   background:var(--paper); border-radius:5px; box-shadow:0 10px 48px #142d4629 }
+.ink-modal[open], .ink-modal form:not([hidden]) { display:flex; flex-direction:column }
+.ink-modal form { min-height:0 }
+.ink-modal .ink-inputs { overflow:auto; min-height:5rem; padding:6px; margin:-6px; scroll-padding:6px }
 .ink-modal::backdrop { background:#0e223d69 }
 .ink-modal h2 { font-size:1.4rem }
-.ink-modal .ink-row { justify-content:space-between; color:var(--muted); font-size:.94rem }
+.ink-modal .ink-row { flex:none; justify-content:space-between; color:var(--muted); font-size:.94rem }
 .ink-modal .ink-excerpt { max-height:18dvh; overflow:auto }
-.ink-modal form > .ink-row { position:sticky; bottom:0; background:var(--paper); padding-block:4px }
-.ink-modal .ink-feedback { color:var(--accent) }
+.ink-modal form > .ink-row { padding-block:8px 4px }
+.ink-modal .ink-feedback { flex:none; color:var(--accent) }
+.ink-modal textarea { max-height:max(5rem,calc(var(--ink-view,100dvh)*.4)) }
 .ink-field { display:block; font-size:.92rem; color:var(--muted); margin-bottom:14px }
 .ink-field :is(input,textarea) { width:100%; background:#fffef9; color:var(--ink); border:1px solid #77848e; border-radius:3px;
   font:1rem/1.65 var(--sans); padding:8px 12px; display:block; resize:vertical; margin-top:5px }
