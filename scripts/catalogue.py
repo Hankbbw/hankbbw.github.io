@@ -79,14 +79,33 @@ def _lesson(number, name, handout, video, *, grouped=False):
               <div class="lesson-links">{watch}{read}</div></div>'''
 
 
+def _wechat(key, articles):
+    series = escape(articles[0]['series'])
+    anchor = f'course-{key}-wechat'
+    rows = []
+    for i, item in enumerate(articles, 1):
+        title = escape(item['title'].partition('、')[2])
+        date = item['date']
+        link = f'href="{escape(item["origin"])}" target="_blank" rel="noopener noreferrer"'
+        rows.append(f'''<div class="lesson wechat-article" data-series="{series}">
+              <i>增补 {i:02d}</i><a class="lesson-title handout" href="{item["url"]}">{title}</a>
+              <div class="lesson-links"><time datetime="{date}">{date.replace('-', '.')}</time>
+                <a class="origin" {link} aria-label="微信原文 · {title}">微信原文{external}</a></div></div>''')
+    return f'''<section class="lesson-year wechat" id="{anchor}" aria-labelledby="{anchor}-title">
+              <h2 id="{anchor}-title" tabindex="-1">《{series}》公众号增补<span>{len(rows)} 篇</span></h2>
+              {''.join(rows)}</section>'''
+
+
 def qiheng(folder, handouts):
     names = {d.name[:2]: d.name[3:] for d in folder.glob('[0-9][0-9].*') if d.is_dir()}
     names['10'] = '涨知识'
     names = {key: escape(name) for key, name in names.items()}
     lessons = {}
     courses = {}
+    wechat = {}
     for item in handouts:
-        courses.setdefault(item['number'], []).append(item)
+        group_map = wechat if 'series' in item else courses
+        group_map.setdefault(item['number'], []).append(item)
     for key, items in courses.items():
         rows = []
         for item in sorted(items, key=lambda p: p['order'], reverse=key in ('00', '10')):
@@ -154,6 +173,8 @@ def qiheng(folder, handouts):
             year_index, rows = by_year(lessons[key])
         else:
             rows = ''.join(_lesson(*row) for row in lessons[key])
+        if key in wechat:
+            rows += _wechat(key, wechat[key])
         hint = f'<p class="note">{note}</p>' if note else ''
         label = names[key] + (' · 原课' if key == '00' else '')
         return f'''<section class="directory" id="course-{key}" data-name="{names[key]}" data-part="{group_name}">

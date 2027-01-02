@@ -29,8 +29,9 @@ const catalogue = [...document.querySelectorAll('[data-name] .lesson')].map(row 
   const number = row.querySelector('i').textContent
   const title = row.querySelector('.lesson-title').textContent
   const source = row.querySelector('.handout')?.getAttribute('href')
+  const extra = row.dataset.series ? ' 公众号 奇衡涨知识 ' + row.dataset.series + ' ' + row.querySelector('time').dateTime : ''
   return {row, part, course, number, title, source, passages:[],
-    key:fold(part.dataset.name + part.dataset.part + number + title), local:fold(number + title)}
+    key:fold(part.dataset.name + part.dataset.part + number + title + extra), local:fold(number + title + extra)}
 })
 finder.hidden = false
 

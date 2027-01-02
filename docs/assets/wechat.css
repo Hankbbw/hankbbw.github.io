@@ -1,0 +1,16 @@
+/* Match the source article's light and dark text layers, including translucent ink. */
+:root { --paper:#fff; --copy:rgba(0,0,0,.9); --ink:rgba(0,0,0,.9); --accent:#576b95; --rule:#e1e3e6 }
+.headline h1 { font-weight:600; text-wrap:balance }
+.headline .source p { line-height:1.9 }
+.source time { white-space:nowrap }
+.series-links { display:grid; padding:1em 0; margin:1em 0; border-block:1px solid var(--rule) }
+.series-links a { display:block; padding:.55em 0; line-height:1.65; text-decoration:none }
+.series-links a[aria-current] { color:var(--accent); font-weight:650 }
+.prose>p { text-align:start; white-space:pre-wrap }
+.prose .slide img { width:auto; max-width:100%; margin-inline:auto }
+.prose .found mark { color:inherit; background:transparent; outline:2px solid #c09831 }
+@media (prefers-color-scheme:dark) {
+  :root { --paper:#191919; --ink:rgba(255,255,255,.8); --copy:rgba(255,255,255,.55);
+          --muted:#ababab; --accent:#7d90a9; --rule:#444 }
+  .prose>p span[style] { color:var(--ink-night)!important; background-color:var(--paper-night)!important }
+}

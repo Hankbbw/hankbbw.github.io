@@ -78,6 +78,27 @@ try {
   open('#course-09')
   jump('2')
   check($('.lesson-jump input').getAttribute('aria-invalid') === 'true', '缺号不跳错课')
+  for (const [key, count, last] of [['01',8,'10'], ['02',12,'18']]) {
+    const id = '#course-' + key + '-wechat'
+    open(id)
+    const group = $(id)
+    check(group.closest('.is-open') && group.previousElementSibling.querySelector('i').textContent === last,
+      '公众号增补位于正课之后')
+    check(group.querySelectorAll('.wechat-article').length === count, '增补篇数')
+    const first = group.querySelector('.lesson-title')
+    const original = group.querySelector('.origin')
+    check(first.pathname.startsWith('/handouts/') && original.hostname === 'mp.weixin.qq.com', '站内正文与原文分开')
+    jump('1')
+    check(clicked === $('#course-' + key + ' .lessons > .lesson .lesson-title').getAttribute('href'),
+      '公众号不占用课号')
+    type(first.textContent)
+    check($('#matches .lesson-title').pathname === first.pathname && $('#matches .origin').href === original.href,
+      '搜索结果保留微信原链')
+    $('#clear').click()
+  }
+  open('#course-02')
+  jump('14')
+  check(document.querySelectorAll('#jump-hint a').length === 2, '专业投机原理第 14 课保留上下篇')
   open(hash, state)
   check(document.activeElement.hash === '#p-22' && input.value === '主权债务', '返回原筛选、分页和焦点')
   $('#clear').click()

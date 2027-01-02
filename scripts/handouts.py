@@ -269,6 +269,41 @@ def read_qiheng(path, markdown, posts):
                 body=body, headings=headings, url=f'/handouts/{path.stem}/')
 
 
+def read_wechat():
+    """Keep each article in its parent course without assigning it a lesson number."""
+    for number, collection in json.loads((QIHENG/'wechat.json').read_text()).items():
+        folder, = QIHENG.glob(f'{number}.*')
+        course = folder.name[3:]
+        series = collection['series']
+        articles = collection['articles']
+        directory = f'/handouts/#course-{number}-wechat'
+        for i, item in enumerate(articles):
+            slug = item['slug']
+            if not re.fullmatch('[a-z0-9-]+', slug) or not item['url'].startswith('https://mp.weixin.qq.com/s?'):
+                raise ValueError(f'请核对公众号文章地址：{slug}')
+            text = (folder/'wechat'/f'{slug}.html').read_text()
+            for image in re.findall(r'<img src="([^"]+)"', text):
+                if not image.startswith(f'/assets/handouts/{slug}/') or not (OUT/image[1:]).is_file():
+                    raise ValueError(f'{slug} 配图缺失：{image}')
+            body, passages = index_body(text)
+            title = f'{i + 1}、{item["title"]}'
+            links = []
+            for j, entry in enumerate(articles):
+                current = ' aria-current="page"' if i == j else ''
+                links.append(f'<a href="/handouts/{entry["slug"]}/"{current}>'
+                             f'{j + 1}、{escape(entry["title"])}</a>')
+            back = f'<a href="{directory}">返回《{escape(series)}》增补目录</a>'
+            if i:
+                back = f'<a href="/handouts/{articles[i-1]["slug"]}/">← 上一篇</a>' + back
+            if i + 1 < len(articles):
+                back += f'<a href="/handouts/{articles[i+1]["slug"]}/">下一篇 →</a>'
+            yield dict(section='奇衡', course=course, number=number, series=series,
+                       title=title, slug=slug, url=f'/handouts/{slug}/', origin=item['url'],
+                       date=item['date'], time=item['time'], back=back, body=body, passages=passages,
+                       intro=f'奇衡DK · 奇衡涨知识《{series}》公众号增补 · {item["date"]}',
+                       series_links='<div class="series-links">' + ''.join(links) + '</div>')
+
+
 @contextmanager
 def read_courses(posts):
     """Only finalize staged images after every page has been rendered."""
@@ -278,5 +313,6 @@ def read_courses(posts):
     texts = {p: p.read_text() for p in q_files}
     edits, sources = prepare(texts)
     q_courses = [read_qiheng(path, texts[path], posts) for path in q_files]
+    q_courses.extend(read_wechat())
     yield q_courses
     finish(edits, sources)

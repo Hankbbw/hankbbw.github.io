@@ -172,9 +172,20 @@ def post_body(html):
 
 
 def article(p, search_assets, tools):
-    links = contents(p)
+    links = p.get('series_links') or contents(p)
     section = p.get('section', '')
-    if 'source' in p:
+    if 'series' in p:
+        title = escape(p['title'])
+        kind, credit = '合集', '奇衡DK · 奇衡涨知识'
+        body, back = p['body'], p['back']
+        version = sha256((OUT/'assets/wechat.css').read_bytes()).hexdigest()[:12]
+        tools += f'<link rel="stylesheet" href="/assets/wechat.css?v={version}">\n'
+        header = (f'<div class="source"><p>奇衡DK · 奇衡涨知识 · '
+                  f'<time datetime="{p["date"]}T{p["time"]}:00+08:00">{p["date"]} {p["time"]}</time><br>'
+                  f'<a href="/handouts/#course-{p["number"]}-wechat">《{escape(p["series"])}》公众号增补</a> · '
+                  f'<a class="origin" href="{escape(p["origin"])}" target="_blank" '
+                  'rel="noopener noreferrer">微信原文 ↗</a></p></div>')
+    elif 'source' in p:
         body = p['body']
         title = ''.join(f'<span>{escape(part)}</span>' for part in p['parts'])
         kind = '讲义'

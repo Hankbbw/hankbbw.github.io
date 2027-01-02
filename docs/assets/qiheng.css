@@ -108,7 +108,10 @@
 .year-index a { display:flex; align-items:center; justify-content:space-between; min-height:44px; border-bottom:1px solid var(--rule); font:normal 1.12rem Georgia,serif }
 .year-index span, .lesson-year h2 span { color:var(--muted); font:normal .88rem var(--sans) }
 .year-index a[aria-current], .year-index a[aria-current] span, .year-index a:hover span { color:var(--accent) }
-.lesson-year + .lesson-year { margin-top:44px; border-top:1px solid var(--ink) }
+.lesson-year + .lesson-year, .lesson-year.wechat { margin-top:44px; border-top:1px solid var(--ink) }
+.wechat-article i { font:normal .9rem var(--sans); white-space:nowrap }
+.wechat-article time { font:normal .9rem Georgia,serif; margin-right:20px; font-variant-numeric:tabular-nums }
+.lesson-year.wechat h2 { flex-wrap:wrap; gap:4px 12px; font:700 1.32rem/1.6 var(--song) }
 .lesson-year h2 { display:flex; align-items:baseline; gap:16px; padding:17px 0 14px; font:bold 1.65rem/1.38 Georgia,var(--song); border-bottom:1px solid var(--rule); outline:none }
 .result-summary, .filters { display:flex; align-items:center; flex-wrap:wrap }
 .result-summary { justify-content:space-between; border-bottom:1px solid var(--rule) }
